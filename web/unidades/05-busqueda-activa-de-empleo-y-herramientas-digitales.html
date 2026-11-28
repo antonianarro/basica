@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UD 5: Búsqueda activa de empleo y herramientas digitales — IPE FP Básica</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../estilos.css">
+</head>
+<body>
+  <div id="read-progress" class="no-print"></div>
+  <nav class="navbar navbar-expand-lg navbar-dark ipe-navbar sticky-top shadow-sm no-print">
+    <div class="container-xl">
+      <div class="d-flex align-items-center">
+        
+        <button class="btn btn-sm btn-outline-light d-lg-none me-2" type="button" data-bs-toggle="offcanvas" data-bs-target="#ipeSidebarMenu" aria-controls="ipeSidebarMenu" title="Abrir índice y temario">
+          <i class="bi bi-list fs-5"></i>
+        </button>
+        <a class="navbar-brand fw-bold d-flex align-items-center gap-2 mb-0" href="../index.html">
+          <i class="bi bi-mortarboard-fill"></i>
+          <span>IPE · FP Básica</span>
+          <span class="badge bg-light text-primary d-none d-sm-inline">3159</span>
+        </a>
+      </div>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#ipeNav" aria-controls="ipeNav" aria-expanded="false" aria-label="Menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="ipeNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-1">
+          <li class="nav-item"><a class="nav-link text-white" href="../index.html"><i class="bi bi-house-door-fill me-1"></i>Inicio</a></li>
+          
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle text-white active" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            <i class="bi bi-journal-bookmark-fill me-1"></i>Unidades
+          </a>
+          <ul class="dropdown-menu dropdown-menu-end shadow">
+            <li><a class="dropdown-item" href="01-autoconocimiento-y-orientacion.html"><span class="badge text-bg-primary me-1">UD 1</span> Autoconocimiento y orientación profesional</a></li><li><a class="dropdown-item" href="02-habilidades-sociales-y-trabajo-en-equipo.html"><span class="badge text-bg-primary me-1">UD 2</span> Habilidades sociales, comunicación y trabajo en equipo</a></li><li><a class="dropdown-item" href="03-itinerarios-formativos-y-sistema-fp.html"><span class="badge text-bg-primary me-1">UD 3</span> Itinerarios formativos y el nuevo Sistema de FP</a></li><li><a class="dropdown-item" href="04-mercado-laboral-derechos-y-proyecto-profesional.html"><span class="badge text-bg-primary me-1">UD 4</span> Mercado laboral, derechos básicos y proyecto profesional</a></li><li><a class="dropdown-item active" href="05-busqueda-activa-de-empleo-y-herramientas-digitales.html"><span class="badge text-bg-light text-primary me-1">UD 5</span> Búsqueda activa de empleo y herramientas digitales <i class="bi bi-check2 ms-1"></i></a></li><li><a class="dropdown-item" href="06-prl-conceptos-basicos-y-riesgos-laborales.html"><span class="badge text-bg-primary me-1">UD 6</span> Prevención de Riesgos Laborales (I): Conceptos básicos, riesgos y protección</a></li><li><a class="dropdown-item" href="07-prl-gestion-emergencias-y-primeros-auxilios.html"><span class="badge text-bg-primary me-1">UD 7</span> Prevención de Riesgos Laborales (II): Gestión, emergencias y primeros auxilios</a></li>
+          </ul>
+        </li>
+          <li class="nav-item"><a class="nav-link text-white" href="../cuadernillo-completo.html"><i class="bi bi-book me-1"></i>Cuadernillo</a></li><li class="nav-item"><a class="nav-link text-white" href="../../diapositivas/ud05.html"><i class="bi bi-easel me-1"></i>Diapositivas</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            <i class="bi bi-download me-1"></i>Descargas
+          </a>
+          <ul class="dropdown-menu dropdown-menu-end shadow">
+            <li><h6 class="dropdown-header">Cuadernillos editables</h6></li>
+            <li><a class="dropdown-item" href="../../documentos/odt/IPE_FP_Basica_Completo.odt"><i class="bi bi-file-earmark-text text-success me-2"></i>LibreOffice (.odt)</a></li>
+            <li><a class="dropdown-item" href="../../documentos/docx/IPE_FP_Basica_Completo.docx"><i class="bi bi-file-earmark-word text-primary me-2"></i>Word (.docx)</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><h6 class="dropdown-header">Aules / Moodle</h6></li>
+            <li><a class="dropdown-item" href="../../documentos/aules-moodle/IPE_FP_Basica_Aules_Paquete_HTML.zip"><i class="bi bi-file-earmark-zip text-warning me-2"></i>Paquete HTML (.zip)</a></li>
+            <li><a class="dropdown-item" href="../../documentos/aules-moodle/IPE_FP_Basica_Preguntas_GIFT.txt"><i class="bi bi-ui-checks text-info me-2"></i>Banco 62 preguntas (GIFT)</a></li>
+          </ul>
+        </li>
+          <li class="nav-item ms-lg-2 mt-2 mt-lg-0 d-flex flex-wrap gap-1">
+            <button class="btn btn-sm btn-outline-light" onclick="printDocument(false)" title="Imprimir o guardar PDF sin soluciones">
+              <i class="bi bi-printer me-1"></i>PDF
+            </button>
+            <button class="btn btn-sm btn-light text-primary fw-semibold" onclick="printDocument(true)" title="Imprimir o guardar PDF con soluciones">
+              <i class="bi bi-file-earmark-check me-1"></i>PDF + Sol.
+            </button>
+            <button id="theme-toggle" class="btn btn-sm btn-outline-light" onclick="toggleTheme()" title="Cambiar modo claro/oscuro">
+              <i class="bi bi-moon-stars-fill"></i>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <div class="offcanvas offcanvas-start no-print" tabindex="-1" id="ipeSidebarMenu" aria-labelledby="ipeSidebarMenuLabel">
+    <div class="offcanvas-header border-bottom">
+      <h5 class="offcanvas-title fw-bold" id="ipeSidebarMenuLabel"><i class="bi bi-compass me-1 text-primary"></i>Navegación IPE</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
+    </div>
+    <div class="offcanvas-body">
+      
+                <div class="fw-bold text-uppercase small text-body-secondary mb-2">
+                  <i class="bi bi-list-nested me-1"></i>En esta unidad
+                </div>
+                <nav class="d-flex flex-column gap-1">
+                  <a class="toc-link" href="#qu-vas-a-aprender-en-esta-unidad">¿Qué vas a aprender en esta unidad?</a>
+<a class="toc-link" href="#1-buscar-empleo-es-un-trabajo-canales-de-b-squed">1. Buscar empleo es un trabajo: canales de búsqueda</a>
+<a class="toc-link" href="#2-tu-identidad-digital-y-marca-personal">2. Tu identidad digital y marca personal</a>
+<a class="toc-link" href="#3-el-curr-culum-vitae-cv-y-europass">3. El Currículum Vitae (CV) y Europass</a>
+<a class="toc-link" href="#4-la-carta-de-presentaci-n-o-motivaci-n">4. La carta de presentación (o motivación)</a>
+<a class="toc-link" href="#5-la-entrevista-de-trabajo">5. La entrevista de trabajo</a>
+<a class="toc-link" href="#actividades-pr-cticas">Actividades prácticas</a>
+<a class="toc-link" href="#test-de-autoevaluaci-n">Test de autoevaluación</a>
+<a class="toc-link" href="#resumen-r-pido-de-la-unidad">Resumen rápido de la unidad</a>
+<a class="toc-link" href="#glosario">Glosario</a>
+                </nav>
+                <hr class="my-3">
+                <div class="fw-bold text-uppercase small text-body-secondary mb-2">
+                  <i class="bi bi-collection me-1"></i>Todas las unidades
+                </div>
+                <nav class="d-flex flex-column gap-1">
+                  <a class="unit-mini-link" href="01-autoconocimiento-y-orientacion.html"><span class="badge text-bg-secondary">UD 1</span><span class="text-truncate">Autoconocimiento y orientación profesional</span></a><a class="unit-mini-link" href="02-habilidades-sociales-y-trabajo-en-equipo.html"><span class="badge text-bg-secondary">UD 2</span><span class="text-truncate">Habilidades sociales, comunicación y trabajo en equipo</span></a><a class="unit-mini-link" href="03-itinerarios-formativos-y-sistema-fp.html"><span class="badge text-bg-secondary">UD 3</span><span class="text-truncate">Itinerarios formativos y el nuevo Sistema de FP</span></a><a class="unit-mini-link" href="04-mercado-laboral-derechos-y-proyecto-profesional.html"><span class="badge text-bg-secondary">UD 4</span><span class="text-truncate">Mercado laboral, derechos básicos y proyecto profesional</span></a><a class="unit-mini-link current" href="05-busqueda-activa-de-empleo-y-herramientas-digitales.html"><span class="badge text-bg-primary">UD 5</span><span class="text-truncate">Búsqueda activa de empleo y herramientas digitales</span></a><a class="unit-mini-link" href="06-prl-conceptos-basicos-y-riesgos-laborales.html"><span class="badge text-bg-secondary">UD 6</span><span class="text-truncate">Prevención de Riesgos Laborales (I): Conceptos básicos, riesgos y protección</span></a><a class="unit-mini-link" href="07-prl-gestion-emergencias-y-primeros-auxilios.html"><span class="badge text-bg-secondary">UD 7</span><span class="text-truncate">Prevención de Riesgos Laborales (II): Gestión, emergencias y primeros auxilios</span></a>
+                </nav>
+                <hr class="my-3">
+                <div class="d-grid gap-2">
+                  <a class="btn btn-sm btn-outline-primary" href="../index.html"><i class="bi bi-house-door me-1"></i>Índice general</a>
+                  <a class="btn btn-sm btn-outline-secondary" href="../cuadernillo-completo.html"><i class="bi bi-journal-text me-1"></i>Cuadernillo completo</a>
+                </div>
+    </div>
+  </div>
+  <main class="container-xl py-4 fallback-wrap">
+    
+        
+        <nav aria-label="breadcrumb" class="mb-3 no-print">
+          <ol class="breadcrumb small mb-0">
+            <li class="breadcrumb-item"><a class="text-decoration-none" href="../index.html"><i class="bi bi-house-door me-1"></i>Inicio</a></li>
+            <li class="breadcrumb-item active" aria-current="page">UD 5: Búsqueda activa de empleo y herramientas digitales</li>
+          </ol>
+        </nav>
+        
+        <header class="ipe-hero mb-4">
+          <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
+            <span class="badge bg-light text-primary fs-6">Unidad Didáctica 5</span>
+            <span class="badge bg-white bg-opacity-25 text-white">Módulo 3159 · FP Básica</span>
+          </div>
+          <h1 class="display-6 fw-bold mb-3">Búsqueda activa de empleo y herramientas digitales</h1>
+          <div class="ipe-ra-box small">
+            <i class="bi bi-award-fill me-1"></i> Resultado de Aprendizaje 5 (RA 5): Utiliza estrategias y herramientas digitales básicas de búsqueda de empleo.
+          </div>
+          
+            <div class="d-flex flex-wrap gap-2 mt-3 no-print">
+              <a class="btn btn-sm btn-light text-primary fw-semibold" href="../../diapositivas/ud05.html"><i class="bi bi-easel2-fill me-1"></i>Diapositivas</a>
+              <a class="btn btn-sm btn-outline-light" href="../../documentos/odt/05-busqueda-activa-de-empleo-y-herramientas-digitales.odt"><i class="bi bi-file-earmark-text me-1"></i>LibreOffice (.odt)</a>
+              <a class="btn btn-sm btn-outline-light" href="../../documentos/docx/05-busqueda-activa-de-empleo-y-herramientas-digitales.docx"><i class="bi bi-file-earmark-word me-1"></i>Word (.docx)</a>
+            </div>
+        </header>
+        
+        <div class="row g-4">
+          <aside class="col-lg-3 toc-col d-none d-lg-block no-print">
+            <div class="card border-0 shadow-sm toc-sticky">
+              <div class="card-body p-3">
+                
+                <div class="fw-bold text-uppercase small text-body-secondary mb-2">
+                  <i class="bi bi-list-nested me-1"></i>En esta unidad
+                </div>
+                <nav class="d-flex flex-column gap-1">
+                  <a class="toc-link" href="#qu-vas-a-aprender-en-esta-unidad">¿Qué vas a aprender en esta unidad?</a>
+<a class="toc-link" href="#1-buscar-empleo-es-un-trabajo-canales-de-b-squed">1. Buscar empleo es un trabajo: canales de búsqueda</a>
+<a class="toc-link" href="#2-tu-identidad-digital-y-marca-personal">2. Tu identidad digital y marca personal</a>
+<a class="toc-link" href="#3-el-curr-culum-vitae-cv-y-europass">3. El Currículum Vitae (CV) y Europass</a>
+<a class="toc-link" href="#4-la-carta-de-presentaci-n-o-motivaci-n">4. La carta de presentación (o motivación)</a>
+<a class="toc-link" href="#5-la-entrevista-de-trabajo">5. La entrevista de trabajo</a>
+<a class="toc-link" href="#actividades-pr-cticas">Actividades prácticas</a>
+<a class="toc-link" href="#test-de-autoevaluaci-n">Test de autoevaluación</a>
+<a class="toc-link" href="#resumen-r-pido-de-la-unidad">Resumen rápido de la unidad</a>
+<a class="toc-link" href="#glosario">Glosario</a>
+                </nav>
+                <hr class="my-3">
+                <div class="fw-bold text-uppercase small text-body-secondary mb-2">
+                  <i class="bi bi-collection me-1"></i>Todas las unidades
+                </div>
+                <nav class="d-flex flex-column gap-1">
+                  <a class="unit-mini-link" href="01-autoconocimiento-y-orientacion.html"><span class="badge text-bg-secondary">UD 1</span><span class="text-truncate">Autoconocimiento y orientación profesional</span></a><a class="unit-mini-link" href="02-habilidades-sociales-y-trabajo-en-equipo.html"><span class="badge text-bg-secondary">UD 2</span><span class="text-truncate">Habilidades sociales, comunicación y trabajo en equipo</span></a><a class="unit-mini-link" href="03-itinerarios-formativos-y-sistema-fp.html"><span class="badge text-bg-secondary">UD 3</span><span class="text-truncate">Itinerarios formativos y el nuevo Sistema de FP</span></a><a class="unit-mini-link" href="04-mercado-laboral-derechos-y-proyecto-profesional.html"><span class="badge text-bg-secondary">UD 4</span><span class="text-truncate">Mercado laboral, derechos básicos y proyecto profesional</span></a><a class="unit-mini-link current" href="05-busqueda-activa-de-empleo-y-herramientas-digitales.html"><span class="badge text-bg-primary">UD 5</span><span class="text-truncate">Búsqueda activa de empleo y herramientas digitales</span></a><a class="unit-mini-link" href="06-prl-conceptos-basicos-y-riesgos-laborales.html"><span class="badge text-bg-secondary">UD 6</span><span class="text-truncate">Prevención de Riesgos Laborales (I): Conceptos básicos, riesgos y protección</span></a><a class="unit-mini-link" href="07-prl-gestion-emergencias-y-primeros-auxilios.html"><span class="badge text-bg-secondary">UD 7</span><span class="text-truncate">Prevención de Riesgos Laborales (II): Gestión, emergencias y primeros auxilios</span></a>
+                </nav>
+                <hr class="my-3">
+                <div class="d-grid gap-2">
+                  <a class="btn btn-sm btn-outline-primary" href="../index.html"><i class="bi bi-house-door me-1"></i>Índice general</a>
+                  <a class="btn btn-sm btn-outline-secondary" href="../cuadernillo-completo.html"><i class="bi bi-journal-text me-1"></i>Cuadernillo completo</a>
+                </div>
+              </div>
+            </div>
+          </aside>
+          <div class="col-lg-9 print-full-width">
+            <section id="qu-vas-a-aprender-en-esta-unidad" class="card border-0 shadow-sm mb-4 section-card "><div class="card-body p-4"><h2><i class="bi bi-bullseye text-primary"></i> <span>¿Qué vas a aprender en esta unidad?</span></h2><ol>
+<li>Qué significa hacer una <strong>búsqueda activa de empleo</strong> y qué canales existen.</li>
+<li>Cómo cuidar tu <strong>identidad digital</strong> y tu correo electrónico profesional.</li>
+<li>Cómo redactar un <strong>Currículum Vitae (CV)</strong> claro, atractivo y sin errores (incluyendo <strong>Europass</strong>).</li>
+<li>Cómo escribir una <strong>carta de presentación / motivación</strong> breve y convincente.</li>
+<li>Cómo preparar y superar una <strong>entrevista de trabajo</strong> (presencial o por videollamada).</li>
+</ol></div></section>
+<section id="1-buscar-empleo-es-un-trabajo-canales-de-b-squed" class="card border-0 shadow-sm mb-4 section-card "><div class="card-body p-4"><h2><i class="bi bi-bookmark-fill text-primary"></i> <span>1. Buscar empleo es un trabajo: canales de búsqueda</span></h2><p>«Buscar trabajo» no consiste en esperar a que alguien te llame por suerte. Consiste en <strong>organizarse, moverse por varios canales y llevar un registro</strong> de dónde te inscribes.</p>
+<h3>Principales canales para encontrar ofertas</h3>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Canal</th><th>¿Cómo funciona?</th><th>Ejemplos / consejos</th></tr></thead><tbody><tr><td><strong>Portales de empleo digitales</strong></td><td>Creas un perfil, subes tu CV y te inscribes a ofertas filtrando por localidad y sector.</td><td>InfoJobs, Indeed, JobToday, Portal «Empléate» (SEPE).</td></tr><tr><td><strong>Servicios Públicos de Empleo</strong></td><td>Te inscribes como demandante de empleo para acceder a ofertas, orientación y cursos gratuitos.</td><td>SEPE y servicio autonómico (Labora, SAE, SOC, Lanbide, etc.).</td></tr><tr><td><strong>Empresas de Trabajo Temporal (ETT)</strong></td><td>Contratan personal para cubrir picos de trabajo o sustituciones en otras empresas.</td><td>Útiles para ganar primera experiencia (Adecco, Randstad, Manpower, etc.).</td></tr><tr><td><strong>Red de contactos (<em>networking</em>)</strong></td><td>Avisar a familiares, conocidos, profesores y antiguos centros de prácticas de que buscas trabajo.</td><td>Muchas ofertas nunca se publican en internet (<em>mercado oculto</em>).</td></tr><tr><td><strong>Autocandidatura</strong></td><td>Enviar tu CV o entregarlo en persona a empresas de tu zona donde te gustaría trabajar aunque no hayan publicado oferta.</td><td>Busca la sección «Trabaja con nosotros» en sus webs o acude en horario tranquilo bien arreglado.</td></tr><tr><td><strong>Redes profesionales</strong></td><td>Perfiles enfocados al mundo laboral.</td><td>LinkedIn (muy útil para seguir empresas, ver ofertas y mostrar tu formación).</td></tr></tbody></table></div>
+<blockquote class="callout"><strong>Consejo organizativo:</strong> Lleva una pequeña tabla (en libreta o en hoja de cálculo) anotando: <strong>Fecha | Empresa | Puesto | Cómo envié el CV | Respuesta</strong>. Así, si te llaman por teléfono, sabrás al instante de qué puesto te hablan.</blockquote></div></section>
+<section id="2-tu-identidad-digital-y-marca-personal" class="card border-0 shadow-sm mb-4 section-card "><div class="card-body p-4"><h2><i class="bi bi-bookmark-fill text-primary"></i> <span>2. Tu identidad digital y marca personal</span></h2><p>Hoy en día, muchas empresas buscan tu nombre en Google o en redes sociales antes de llamarte a una entrevista. A todo el rastro que dejas en internet se le llama <strong>huella digital</strong> o <strong>identidad digital</strong>.</p>
+<h3>5 reglas rápidas de higiene digital para buscar empleo</h3>
+<ol>
+<li><strong>Correo electrónico serio:</strong> Usa un formato tipo <code>nombre.apellido@gmail.com</code>. Evita correos informales (<em>elcrack2009@...</em>, <em>princesita_loca@...</em>).</li>
+<li><strong>Revisa tus redes sociales públicas:</strong> Configura como privadas tus cuentas personales (Instagram, TikTok) o asegúrate de que no haya fotos o comentarios ofensivos visibles para desconocidos.</li>
+<li><strong>Búscate en Google:</strong> Escribe tu nombre y apellidos entre comillas para ver qué encuentra una empresa sobre ti.</li>
+<li><strong>Cuida tu foto y estado de WhatsApp:</strong> Si pones tu teléfono en el CV, recuerda que te pueden escribir por WhatsApp; usa una foto normal y respetuosa.</li>
+<li><strong>Seguridad frente a estafas de empleo:</strong> Desconfía siempre de ofertas que pidan <strong>pagar dinero por adelantado</strong>, te prometan sueldos desorbitados sin experiencia o te pidan enviar fotos de tu DNI y cuenta bancaria por WhatsApp antes de firmar nada.</li>
+</ol></div></section>
+<section id="3-el-curr-culum-vitae-cv-y-europass" class="card border-0 shadow-sm mb-4 section-card "><div class="card-body p-4"><h2><i class="bi bi-bookmark-fill text-primary"></i> <span>3. El Currículum Vitae (CV) y Europass</span></h2><p>El <strong>Currículum Vitae</strong> es tu «tarjeta de presentación» escrita. Una persona de selección suele dedicar <strong>entre 15 y 30 segundos</strong> a mirarlo la primera vez, así que debe ser <strong>claro, limpio y caber en 1 sola página</strong> (especialmente al principio de tu carrera).</p>
+<h3>Apartados esenciales de un buen CV</h3>
+<pre class="schema"><code>+-------------------------------------------------------------------+
+|  [FOTO opcional,       NOMBRE Y APELLIDOS                         |
+|   neutra y clara]      Puesto al que aspiras (ej. Auxiliar de...) |
+|                        Teléfono | Correo serio | Localidad        |
++-------------------------------------------------------------------+
+|  PERFIL PROFESIONAL (2-3 líneas sobre quién eres y qué aportas)   |
++-------------------------------------------------------------------+
+|  FORMACIÓN ACADÉMICA                                              |
+|  • Técnico Básico en [tu ciclo] — IES [Nombre] (2025 - Actualidad)|
+|  • Formación en PRL Nivel Básico (incluida en IPE)                |
++-------------------------------------------------------------------+
+|  EXPERIENCIA / FORMACIÓN EN EMPRESA                               |
+|  • Prácticas en [Empresa] — Tareas principales realizadas         |
+|  (Si no tienes aún: proyectos de taller, voluntariado o ayudas)   |
++-------------------------------------------------------------------+
+|  COMPETENCIAS, IDIOMAS E INFORMÁTICA                              |
+|  • Técnicas: manejo de herramientas/programas de tu especialidad  |
+|  • Personales: puntualidad, trabajo en equipo, iniciativa         |
+|  • Idiomas: Español (nativo), Inglés (básico/A2), lengua cooficial|
+|  • Otros datos: disponibilidad horaria, carnet de conducir/ciclom.|
++-------------------------------------------------------------------+</code></pre>
+<h3>¿Qué es Europass?</h3>
+<p><strong>Europass</strong> (<code>europass.europa.eu</code>) es la herramienta oficial y gratuita de la Unión Europea para crear currículums y cartas de motivación con un formato estándar reconocido en toda Europa.</p>
+<ul>
+<li>Permite guardar tu perfil y descargarlo en <strong>PDF</strong>.</li>
+<li>Ayuda a describir tus competencias digitales y de idiomas con niveles oficiales (A1, A2, B1, B2…).</li>
+</ul>
+<h3>Errores típicos en un CV que debes evitar</h3>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Error frecuente</th><th>Cómo hacerlo bien</th></tr></thead><tbody><tr><td>Faltas de ortografía</td><td>Pasa el corrector y pide a otra persona que lo lea antes de enviarlo.</td></tr><tr><td>Enviar el archivo en Word (<code>.docx</code>) con nombre <code>cv_nuevo_final2.docx</code></td><td>Exporta siempre en <strong>PDF</strong> con un nombre claro: <code>CV_Nombre_Apellido.pdf</code>.</td></tr><tr><td>Foto recortada de una fiesta o con filtro</td><td>Foto actual, fondo neutro, buena luz y expresión amable (o sin foto si la empresa no la pide).</td></tr><tr><td>Mentir sobre experiencia o idiomas</td><td>Sé honesto: destaca tus prácticas, tu formación real y tus ganas de aprender.</td></tr><tr><td>Poner los estudios en desorden</td><td>Usa siempre <strong>orden cronológico inverso</strong> (lo más reciente primero).</td></tr></tbody></table></div></div></section>
+<section id="4-la-carta-de-presentaci-n-o-motivaci-n" class="card border-0 shadow-sm mb-4 section-card "><div class="card-body p-4"><h2><i class="bi bi-bookmark-fill text-primary"></i> <span>4. La carta de presentación (o motivación)</span></h2><p>La <strong>carta de presentación</strong> acompaña al CV (o va en el cuerpo del correo electrónico al enviarlo) y explica <strong>por qué te interesa esa empresa y qué puedes aportar</strong>. Debe ser breve (3 párrafos cortos).</p>
+<h3>Plantilla sencilla (3 párrafos)</h3>
+<blockquote class="callout"><strong>Asunto:</strong> Candidatura a puesto de [Nombre del puesto] — [Tu Nombre y Apellidos]<br><strong>Buenos días / Estimado equipo de selección:</strong><br><strong>Párrafo 1 (Motivo):</strong> Me pongo en contacto con ustedes porque he visto su oferta para el puesto de [puesto] (o porque conozco su empresa y me gustaría formar parte de su equipo). Actualmente estoy cursando / he finalizado el Ciclo Formativo de Grado Básico en [tu especialidad].<br><strong>Párrafo 2 (Qué aporto):</strong> Durante mi formación y prácticas en empresa he aprendido a [2 o 3 tareas concretas], además de contar con formación de nivel básico en Prevención de Riesgos Laborales. Me considero una persona puntual, responsable y con muchas ganas de seguir aprendiendo en un entorno profesional.<br><strong>Párrafo 3 (Cierre):</strong> Adjunto mi currículum vitae en formato PDF. Quedo a su disposición para ampliar cualquier información en una entrevista personal.<br><strong>Un cordial saludo,</strong><br>[Tu Nombre y Apellidos] · [Tu Teléfono]</blockquote></div></section>
+<section id="5-la-entrevista-de-trabajo" class="card border-0 shadow-sm mb-4 section-card "><div class="card-body p-4"><h2><i class="bi bi-bookmark-fill text-primary"></i> <span>5. La entrevista de trabajo</span></h2><p>Si te llaman a una entrevista, ¡buena noticia!: tu CV ya les ha gustado. Ahora quieren conocer tu <strong>actitud, educación y encaje en el equipo</strong>.</p>
+<h3>Antes, durante y después de la entrevista</h3>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Fase</th><th>Qué debes hacer</th></tr></thead><tbody><tr><td><strong>Antes</strong></td><td>• Infórmate sobre a qué se dedica la empresa.<br>• Repasa tu propio CV para saber explicarlo.<br>• Prepara ropa limpia, cómoda y acorde al puesto.<br>• Comprueba la ruta (o cámara, micrófono y conexión si es online) para llegar <strong>10 minutos antes</strong>.</td></tr><tr><td><strong>Durante</strong></td><td>• Saluda con educación, sonríe y mira a los ojos.<br>• Siéntate con postura abierta (sin cruzar brazos ni mirar el móvil; ponlo en silencio total).<br>• Responde con sinceridad, sin hablar mal de antiguos profesores o empresas.<br>• Haz 1 o 2 preguntas de interés al final (<em>«¿Cómo sería el día a día en el puesto?»</em>).</td></tr><tr><td><strong>Después</strong></td><td>• Despídete dando las gracias por su tiempo.<br>• Anota qué preguntas te resultaron más difíciles para mejorar en la siguiente.</td></tr></tbody></table></div>
+<h3>5 preguntas muy frecuentes en entrevistas (y cómo responderlas)</h3>
+<ol>
+<li><strong>«Háblame un poco de ti.»</strong></li>
+<li class="subitem"><em>Clave:</em> Resumen de 1 minuto centrado en tu formación actual, qué se te da bien y qué buscas (no cuentes toda tu vida personal).</li>
+<li><strong>«¿Por qué te interesa este puesto?»</strong></li>
+<li class="subitem"><em>Clave:</em> Relaciónalo con lo que estás estudiando y lo que te gusta hacer.</li>
+<li><strong>«¿Cuáles son tus puntos fuertes y un punto a mejorar?»</strong></li>
+<li class="subitem"><em>Clave:</em> Menciona 2 fortalezas reales y 1 aspecto a mejorar <strong>junto con lo que estás haciendo para corregirlo</strong> (<em>«Antes me costaba hablar en público, así que ahora me ofrezco a presentar los trabajos en clase»</em>).</li>
+<li><strong>«No tienes mucha experiencia laboral, ¿por qué deberíamos contratarte?»</strong></li>
+<li class="subitem"><em>Clave:</em> Destaca tu formación práctica en taller y en empresa, tu actitud responsable, puntualidad y rapidez para aprender sin malos hábitos.</li>
+<li><strong>«¿Qué haces cuando surge un problema o no sabes hacer algo?»</strong></li>
+<li class="subitem"><em>Clave:</em> Explicar que primero revisas bien las instrucciones y, si sigue habiendo dudas, preguntas con educación al encargado antes de estropear material o ponerte en riesgo.</li>
+</ol></div></section>
+<section id="actividades-pr-cticas" class="card border-0 shadow-sm mb-4 section-card section-activities"><div class="card-body p-4"><h2><i class="bi bi-pencil-square text-success"></i> <span>Actividades prácticas</span></h2><h3>Actividad 1: Auditoría de correo y archivo CV</h3>
+<p>Indica qué está mal en los siguientes casos y propón la versión correcta:</p>
+<ol>
+<li>Correo: <code>xX_diegopro2008_Xx@hotmail.com</code></li>
+<li>Nombre del archivo enviado: <code>curriculum mio 2026 sin terminar.docx</code></li>
+<li>Asunto del correo: <code>hola mando mi cv aver si ay trabajo</code></li>
+</ol>
+<h3>Actividad 2: Crea tu primer Currículum Vitae</h3>
+<p>Elabora tu propio <strong>Currículum Vitae en 1 página</strong> (puedes usar <strong>Europass</strong>, LibreOffice Writer o Canva) e inclúyelo en formato <strong>PDF</strong> bien nombrado. Debe contener:</p>
+<ul>
+<li>Datos de contacto profesionales.</li>
+<li>Un perfil profesional de 2–3 líneas.</li>
+<li>Tu formación de FP Básica (incluyendo PRL nivel básico).</li>
+<li>Prácticas, proyectos de taller o actividades destacadas.</li>
+<li>Competencias técnicas, personales, idiomas e informática.</li>
+</ul>
+<h3>Actividad 3: Simulacro de entrevista en parejas (<em>role-play</em>)</h3>
+<p>Por parejas, una persona hace de <strong>entrevistador/a</strong> de una empresa de vuestra familia profesional y la otra de <strong>candidato/a</strong>.</p>
+<ol>
+<li>Realizad una entrevista de 4 minutos usando las 5 preguntas frecuentes del apartado 5.</li>
+<li>Al terminar, el entrevistador da <strong>2 cosas que han salido muy bien</strong> y <strong>1 aspecto concreto a mejorar</strong> (postura, claridad, mirada o respuesta).</li>
+<li>Intercambiad los papeles.</li>
+</ol></div></section>
+<section id="test-de-autoevaluaci-n" class="card border-0 shadow-sm mb-4 section-card section-quiz"><div class="card-body p-4"><h2><i class="bi bi-ui-checks-grid text-indigo"></i> <span>Test de autoevaluación</span></h2><div class="interactive-only"><p class="text-body-secondary small mb-3"><i class="bi bi-lightning-charge-fill text-warning me-1"></i>Marca tus respuestas y pulsa <strong>Corregir test</strong> para obtener tu puntuación al instante.</p><div class="card border mb-3 iq-card" data-answer="b" data-feedback="La autocandidatura consiste en ofrecerte directamente a empresas donde te gustaría trabajar."><div class="card-body"><p class="fw-semibold mb-2"><span class="badge text-bg-primary me-2">1</span>¿Qué es la «autocandidatura»?</p><div class="list-group list-group-flush border rounded"><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud5_q1_a"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud5_q1" id="ud5_q1_a" value="a"><span><strong>a)</strong> Esperar a que te llamen del SEPE.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud5_q1_b"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud5_q1" id="ud5_q1_b" value="b"><span><strong>b)</strong> Enviar o entregar tu CV a empresas que te interesan aunque no hayan publicado ninguna oferta.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud5_q1_c"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud5_q1" id="ud5_q1_c" value="c"><span><strong>c)</strong> Responder solo a ofertas de redes sociales.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud5_q1_d"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud5_q1" id="ud5_q1_d" value="d"><span><strong>d)</strong> Crear tu propia empresa.</span></label></div><div class="iq-feedback d-none"></div></div></div><div class="card border mb-3 iq-card" data-answer="c" data-feedback="El formato PDF evita que se descuadre el diseño y un nombre claro facilita que la empresa encuentre tu archivo."><div class="card-body"><p class="fw-semibold mb-2"><span class="badge text-bg-primary me-2">2</span>¿Cuál es el formato y nombre más adecuado para enviar tu currículum por correo electrónico?</p><div class="list-group list-group-flush border rounded"><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud5_q2_a"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud5_q2" id="ud5_q2_a" value="a"><span><strong>a)</strong> <code>CV_final_definitivo.docx</code></span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud5_q2_b"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud5_q2" id="ud5_q2_b" value="b"><span><strong>b)</strong> <code>foto_curriculum.jpg</code></span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud5_q2_c"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud5_q2" id="ud5_q2_c" value="c"><span><strong>c)</strong> <code>CV_Nombre_Apellido.pdf</code></span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud5_q2_d"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud5_q2" id="ud5_q2_d" value="d"><span><strong>d)</strong> <code>documento1.txt</code></span></label></div><div class="iq-feedback d-none"></div></div></div><div class="card border mb-3 iq-card" data-answer="b" data-feedback="El orden cronológico inverso muestra primero tu formación y experiencia más actuales y relevantes."><div class="card-body"><p class="fw-semibold mb-2"><span class="badge text-bg-primary me-2">3</span>¿En qué orden se recomienda escribir la formación académica y la experiencia en un CV?</p><div class="list-group list-group-flush border rounded"><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud5_q3_a"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud5_q3" id="ud5_q3_a" value="a"><span><strong>a)</strong> Orden alfabético.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud5_q3_b"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud5_q3" id="ud5_q3_b" value="b"><span><strong>b)</strong> Orden cronológico inverso (lo más reciente primero).</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud5_q3_c"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud5_q3" id="ud5_q3_c" value="c"><span><strong>c)</strong> Lo más antiguo primero.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud5_q3_d"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud5_q3" id="ud5_q3_d" value="d"><span><strong>d)</strong> Sin fechas de ningún tipo.</span></label></div><div class="iq-feedback d-none"></div></div></div><div class="card border mb-3 iq-card" data-answer="b" data-feedback="Europass es la plataforma oficial europea gratuita para elaborar el CV y presentar competencias."><div class="card-body"><p class="fw-semibold mb-2"><span class="badge text-bg-primary me-2">4</span>¿Qué es Europass?</p><div class="list-group list-group-flush border rounded"><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud5_q4_a"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud5_q4" id="ud5_q4_a" value="a"><span><strong>a)</strong> Una empresa privada de trabajo temporal.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud5_q4_b"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud5_q4" id="ud5_q4_b" value="b"><span><strong>b)</strong> La plataforma oficial gratuita de la Unión Europea para crear CV y acreditar competencias.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud5_q4_c"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud5_q4" id="ud5_q4_c" value="c"><span><strong>c)</strong> Un tipo de contrato temporal.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud5_q4_d"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud5_q4" id="ud5_q4_d" value="d"><span><strong>d)</strong> Un examen obligatorio de idiomas.</span></label></div><div class="iq-feedback d-none"></div></div></div><div class="card border mb-3 iq-card" data-answer="c" data-feedback="Ninguna oferta de empleo legítima te exige pagar dinero por adelantado para trabajar."><div class="card-body"><p class="fw-semibold mb-2"><span class="badge text-bg-primary me-2">5</span>¿Cuál de estas señales alerta de una posible estafa en una oferta de empleo por internet?</p><div class="list-group list-group-flush border rounded"><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud5_q5_a"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud5_q5" id="ud5_q5_a" value="a"><span><strong>a)</strong> Piden enviar el CV en PDF.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud5_q5_b"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud5_q5" id="ud5_q5_b" value="b"><span><strong>b)</strong> Realizan una entrevista presencial en la sede de la empresa.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud5_q5_c"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud5_q5" id="ud5_q5_c" value="c"><span><strong>c)</strong> Te exigen pagar dinero por adelantado para «material» o «gestión» antes de empezar.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud5_q5_d"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud5_q5" id="ud5_q5_d" value="d"><span><strong>d)</strong> Indican el horario y el tipo de contrato.</span></label></div><div class="iq-feedback d-none"></div></div></div><div class="card border mb-3 iq-card" data-answer="c" data-feedback="Mostrar autoconocimiento y ganas de mejora transmite madurez y honestidad."><div class="card-body"><p class="fw-semibold mb-2"><span class="badge text-bg-primary me-2">6</span>En una entrevista de trabajo, ¿qué conviene hacer si te preguntan por un punto débil o aspecto a mejorar?</p><div class="list-group list-group-flush border rounded"><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud5_q6_a"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud5_q6" id="ud5_q6_a" value="a"><span><strong>a)</strong> Decir «no tengo ningún defecto, soy perfecto».</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud5_q6_b"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud5_q6" id="ud5_q6_b" value="b"><span><strong>b)</strong> Contar algo muy negativo y decir que nunca vas a cambiar.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud5_q6_c"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud5_q6" id="ud5_q6_c" value="c"><span><strong>c)</strong> Reconocer un aspecto real a mejorar y explicar qué estás haciendo para superarlo.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud5_q6_d"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud5_q6" id="ud5_q6_d" value="d"><span><strong>d)</strong> Negarte a contestar la pregunta.</span></label></div><div class="iq-feedback d-none"></div></div></div><div class="card border mb-3 iq-card" data-answer="b" data-feedback="Llegar unos 10 minutos antes demuestra puntualidad y organización sin resultar incómodo."><div class="card-body"><p class="fw-semibold mb-2"><span class="badge text-bg-primary me-2">7</span>¿Con cuánta antelación es recomendable llegar a una entrevista presencial?</p><div class="list-group list-group-flush border rounded"><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud5_q7_a"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud5_q7" id="ud5_q7_a" value="a"><span><strong>a)</strong> 1 hora antes para esperar en recepción.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud5_q7_b"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud5_q7" id="ud5_q7_b" value="b"><span><strong>b)</strong> Unos 10 minutos antes de la hora acordada.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud5_q7_c"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud5_q7" id="ud5_q7_c" value="c"><span><strong>c)</strong> 5 minutos tarde para parecer ocupado.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud5_q7_d"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud5_q7" id="ud5_q7_d" value="d"><span><strong>d)</strong> Justo cuando te llamen por teléfono.</span></label></div><div class="iq-feedback d-none"></div></div></div><div class="card border mb-3 iq-card" data-answer="b" data-feedback="Tu huella digital forma parte de tu imagen profesional ante posibles empleadores."><div class="card-body"><p class="fw-semibold mb-2"><span class="badge text-bg-primary me-2">8</span>¿Por qué es importante revisar la privacidad de tus redes sociales al buscar trabajo?</p><div class="list-group list-group-flush border rounded"><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud5_q8_a"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud5_q8" id="ud5_q8_a" value="a"><span><strong>a)</strong> Porque es ilegal tener redes sociales si trabajas.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud5_q8_b"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud5_q8" id="ud5_q8_b" value="b"><span><strong>b)</strong> Porque las empresas pueden consultar tu identidad digital pública para formarse una primera impresión.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud5_q8_c"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud5_q8" id="ud5_q8_c" value="c"><span><strong>c)</strong> Porque si no, no funciona el correo electrónico.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud5_q8_d"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud5_q8" id="ud5_q8_d" value="d"><span><strong>d)</strong> Porque Europass borra las redes sociales automáticamente.</span></label></div><div class="iq-feedback d-none"></div></div></div><div class="d-flex flex-wrap gap-2 mt-3"><button type="button" class="btn btn-primary" onclick="checkInteractiveQuiz()"><i class="bi bi-check2-circle me-1"></i>Corregir test</button><button type="button" class="btn btn-outline-secondary" onclick="resetInteractiveQuiz()"><i class="bi bi-arrow-counterclockwise me-1"></i>Reiniciar</button></div><div id="iq-result" class="d-none"></div></div><div class="d-none d-print-block"><p><strong>1. ¿Qué es la «autocandidatura»?</strong></p>
+<ul>
+<li>a) Esperar a que te llamen del SEPE.</li>
+<li>b) Enviar o entregar tu CV a empresas que te interesan aunque no hayan publicado ninguna oferta.</li>
+<li>c) Responder solo a ofertas de redes sociales.</li>
+<li>d) Crear tu propia empresa.</li>
+</ul>
+<p><strong>2. ¿Cuál es el formato y nombre más adecuado para enviar tu currículum por correo electrónico?</strong></p>
+<ul>
+<li>a) <code>CV_final_definitivo.docx</code></li>
+<li>b) <code>foto_curriculum.jpg</code></li>
+<li>c) <code>CV_Nombre_Apellido.pdf</code></li>
+<li>d) <code>documento1.txt</code></li>
+</ul>
+<p><strong>3. ¿En qué orden se recomienda escribir la formación académica y la experiencia en un CV?</strong></p>
+<ul>
+<li>a) Orden alfabético.</li>
+<li>b) Orden cronológico inverso (lo más reciente primero).</li>
+<li>c) Lo más antiguo primero.</li>
+<li>d) Sin fechas de ningún tipo.</li>
+</ul>
+<p><strong>4. ¿Qué es Europass?</strong></p>
+<ul>
+<li>a) Una empresa privada de trabajo temporal.</li>
+<li>b) La plataforma oficial gratuita de la Unión Europea para crear CV y acreditar competencias.</li>
+<li>c) Un tipo de contrato temporal.</li>
+<li>d) Un examen obligatorio de idiomas.</li>
+</ul>
+<p><strong>5. ¿Cuál de estas señales alerta de una posible estafa en una oferta de empleo por internet?</strong></p>
+<ul>
+<li>a) Piden enviar el CV en PDF.</li>
+<li>b) Realizan una entrevista presencial en la sede de la empresa.</li>
+<li>c) Te exigen pagar dinero por adelantado para «material» o «gestión» antes de empezar.</li>
+<li>d) Indican el horario y el tipo de contrato.</li>
+</ul>
+<p><strong>6. En una entrevista de trabajo, ¿qué conviene hacer si te preguntan por un punto débil o aspecto a mejorar?</strong></p>
+<ul>
+<li>a) Decir «no tengo ningún defecto, soy perfecto».</li>
+<li>b) Contar algo muy negativo y decir que nunca vas a cambiar.</li>
+<li>c) Reconocer un aspecto real a mejorar y explicar qué estás haciendo para superarlo.</li>
+<li>d) Negarte a contestar la pregunta.</li>
+</ul>
+<p><strong>7. ¿Con cuánta antelación es recomendable llegar a una entrevista presencial?</strong></p>
+<ul>
+<li>a) 1 hora antes para esperar en recepción.</li>
+<li>b) Unos 10 minutos antes de la hora acordada.</li>
+<li>c) 5 minutos tarde para parecer ocupado.</li>
+<li>d) Justo cuando te llamen por teléfono.</li>
+</ul>
+<p><strong>8. ¿Por qué es importante revisar la privacidad de tus redes sociales al buscar trabajo?</strong></p>
+<ul>
+<li>a) Porque es ilegal tener redes sociales si trabajas.</li>
+<li>b) Porque las empresas pueden consultar tu identidad digital pública para formarse una primera impresión.</li>
+<li>c) Porque si no, no funciona el correo electrónico.</li>
+<li>d) Porque Europass borra las redes sociales automáticamente.</li>
+</ul></div><details class="solutions card border-success-subtle bg-success-subtle bg-opacity-10 p-3 my-3"><summary class="fw-bold text-success-emphasis">Ver soluciones del test (haz clic para desplegar)</summary><div class="solutions-body mt-2"><ol>
+<li><strong>b)</strong> La autocandidatura consiste en ofrecerte directamente a empresas donde te gustaría trabajar.</li>
+<li><strong>c)</strong> El formato PDF evita que se descuadre el diseño y un nombre claro facilita que la empresa encuentre tu archivo.</li>
+<li><strong>b)</strong> El orden cronológico inverso muestra primero tu formación y experiencia más actuales y relevantes.</li>
+<li><strong>b)</strong> Europass es la plataforma oficial europea gratuita para elaborar el CV y presentar competencias.</li>
+<li><strong>c)</strong> Ninguna oferta de empleo legítima te exige pagar dinero por adelantado para trabajar.</li>
+<li><strong>c)</strong> Mostrar autoconocimiento y ganas de mejora transmite madurez y honestidad.</li>
+<li><strong>b)</strong> Llegar unos 10 minutos antes demuestra puntualidad y organización sin resultar incómodo.</li>
+<li><strong>b)</strong> Tu huella digital forma parte de tu imagen profesional ante posibles empleadores.</li>
+</ol></div></details></div></section>
+<section id="resumen-r-pido-de-la-unidad" class="card border-0 shadow-sm mb-4 section-card section-summary"><div class="card-body p-4"><h2><i class="bi bi-card-checklist text-primary"></i> <span>Resumen rápido de la unidad</span></h2><ul>
+<li>Combina varios <strong>canales de búsqueda</strong>: portales digitales, servicios públicos de empleo, ETT, red de contactos y autocandidatura.</li>
+<li>Cuida tu <strong>identidad digital</strong>: correo profesional, redes revisadas y atención ante posibles estafas.</li>
+<li>Tu <strong>Currículum Vitae</strong> (o <strong>Europass</strong>) debe caber en <strong>1 página</strong>, ir en <strong>PDF</strong>, sin faltas y en orden cronológico inverso.</li>
+<li>Acompaña el envío con una <strong>carta de motivación</strong> breve y personalizada.</li>
+<li>Prepara la <strong>entrevista</strong> informándote sobre la empresa, cuidando tu puntualidad y comunicación no verbal, y ensayando las preguntas habituales.</li>
+</ul></div></section>
+<section id="glosario" class="card border-0 shadow-sm mb-4 section-card section-glossary"><div class="card-body p-4"><h2><i class="bi bi-book-half text-warning"></i> <span>Glosario</span></h2><ul>
+<li><strong>Autocandidatura:</strong> Envío espontáneo del CV a una empresa sin que exista una oferta pública abierta.</li>
+<li><strong>Carta de motivación / presentación:</strong> Escrito breve que acompaña al CV explicando por qué te interesa el puesto y qué puedes aportar.</li>
+<li><strong>Currículum Vitae (CV):</strong> Documento resumido que recoge tu formación, experiencia, competencias y datos de contacto para optar a un empleo.</li>
+<li><strong>ETT (Empresa de Trabajo Temporal):</strong> Empresa autorizada para contratar trabajadores y ponerlos a disposición temporal de otra empresa.</li>
+<li><strong>Europass:</strong> Plataforma gratuita de la Unión Europea para crear currículums y documentar competencias con formato oficial.</li>
+<li><strong>Identidad digital (huella digital):</strong> Imagen y rastro público que proyecta una persona en internet y redes sociales.</li>
+<li><strong>Mercado oculto de empleo:</strong> Ofertas de trabajo que las empresas cubren mediante contactos, recomendaciones o autocandidaturas sin llegar a publicarlas.</li>
+<li><strong>Networking:</strong> Creación y cuidado de una red de contactos profesionales que puede ayudarte a conocer oportunidades de empleo.</li>
+</ul></div></section>
+            <nav class="d-flex justify-content-between align-items-center flex-wrap gap-2 mt-4 pt-3 border-top no-print">
+              <a class="btn btn-outline-primary" href="04-mercado-laboral-derechos-y-proyecto-profesional.html"><i class="bi bi-arrow-left me-1"></i>UD 4: Mercado laboral, derechos básicos y proyecto profesional</a>
+              <a class="btn btn-primary" href="06-prl-conceptos-basicos-y-riesgos-laborales.html">UD 6: Prevención de Riesgos Laborales (I): Conceptos básicos, riesgos y protección<i class="bi bi-arrow-right ms-1"></i></a>
+            </nav>
+          </div>
+        </div>
+        
+  </main>
+  <button id="back-to-top" class="btn btn-primary rounded-circle shadow no-print" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Volver arriba" style="width:44px;height:44px;">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+  <footer class="text-center text-body-secondary small py-4 border-top mt-4 no-print">
+    Módulo profesional <strong>3159 · Itinerario Personal para la Empleabilidad (IPE)</strong> — FP de Grado Básico (LO 3/2022 · RD 659/2023 · RD 498/2024)
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>// Modo oscuro / claro persistente
+(function initTheme() {
+  const saved = localStorage.getItem('ipe-theme') || 'light';
+  document.documentElement.setAttribute('data-bs-theme', saved);
+  const btn = document.getElementById('theme-toggle');
+  if (btn) btn.innerHTML = saved === 'dark' ? '<i class="bi bi-sun-fill"></i>' : '<i class="bi bi-moon-stars-fill"></i>';
+})();
+
+function toggleTheme() {
+  const cur = document.documentElement.getAttribute('data-bs-theme') || 'light';
+  const next = cur === 'dark' ? 'light' : 'dark';
+  document.documentElement.setAttribute('data-bs-theme', next);
+  localStorage.setItem('ipe-theme', next);
+  const btn = document.getElementById('theme-toggle');
+  if (btn) btn.innerHTML = next === 'dark' ? '<i class="bi bi-sun-fill"></i>' : '<i class="bi bi-moon-stars-fill"></i>';
+}
+
+function toggleAllSolutions(openState) {
+  document.querySelectorAll('details.solutions').forEach(d => { d.open = openState; });
+}
+
+function printDocument(includeSolutions) {
+  if (typeof includeSolutions === 'boolean') toggleAllSolutions(includeSolutions);
+  window.print();
+}
+
+// Barra de progreso de lectura + TOC activo + botón volver arriba
+window.addEventListener('scroll', () => {
+  const bar = document.getElementById('read-progress');
+  if (bar) {
+    const h = document.documentElement;
+    const pct = (h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight)) * 100;
+    bar.style.width = Math.min(100, Math.max(0, pct)) + '%';
+  }
+  const topBtn = document.getElementById('back-to-top');
+  if (topBtn) topBtn.classList.toggle('show', window.scrollY > 360);
+  const tocLinks = document.querySelectorAll('.toc-link');
+  if (tocLinks.length) {
+    let activeId = null;
+    document.querySelectorAll('.section-card[id]').forEach(sec => {
+      if (sec.getBoundingClientRect().top <= 130) activeId = sec.id;
+    });
+    tocLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + activeId));
+  }
+});
+
+// Respaldo ligero si Bootstrap JS no carga (modo 100 % sin conexión)
+(function offlineBootstrapFallback() {
+  if (typeof window.bootstrap !== 'undefined') return;
+  document.querySelectorAll('[data-bs-toggle="dropdown"]').forEach(btn => {
+    btn.addEventListener('click', e => {
+      e.preventDefault();
+      const menu = btn.nextElementSibling;
+      if (menu) menu.classList.toggle('show');
+    });
+  });
+  document.querySelectorAll('[data-bs-toggle="pill"]').forEach(tabBtn => {
+    tabBtn.addEventListener('click', () => {
+      const targetSel = tabBtn.getAttribute('data-bs-target');
+      const nav = tabBtn.closest('.nav');
+      if (nav) nav.querySelectorAll('.nav-link').forEach(b => b.classList.remove('active'));
+      tabBtn.classList.add('active');
+      const pane = document.querySelector(targetSel);
+      if (pane && pane.parentElement) {
+        pane.parentElement.querySelectorAll('.tab-pane').forEach(p => p.classList.remove('show', 'active'));
+        pane.classList.add('show', 'active');
+      }
+    });
+  });
+})();
+
+// Test interactivo autocorregible
+function checkInteractiveQuiz() {
+  const questions = document.querySelectorAll('.iq-card');
+  if (!questions.length) return;
+  let correct = 0;
+  let answered = 0;
+  questions.forEach(card => {
+    const ans = card.dataset.answer;
+    const fb = card.dataset.feedback || '';
+    const chosen = card.querySelector('input[type="radio"]:checked');
+    const fbBox = card.querySelector('.iq-feedback');
+    card.querySelectorAll('.quiz-option').forEach(lbl => lbl.classList.remove('opt-correct', 'opt-wrong'));
+    if (chosen) {
+      answered++;
+      const chosenLbl = chosen.closest('.quiz-option');
+      if (chosen.value === ans) {
+        correct++;
+        chosenLbl.classList.add('opt-correct');
+        fbBox.className = 'iq-feedback alert alert-success py-2 px-3 mt-2 mb-0 small';
+        fbBox.innerHTML = '<strong>¡Correcto!</strong> ' + fb;
+      } else {
+        chosenLbl.classList.add('opt-wrong');
+        const rightInput = card.querySelector('input[value="' + ans + '"]');
+        if (rightInput) rightInput.closest('.quiz-option').classList.add('opt-correct');
+        fbBox.className = 'iq-feedback alert alert-danger py-2 px-3 mt-2 mb-0 small';
+        fbBox.innerHTML = '<strong>Respuesta correcta: ' + ans + ')</strong> — ' + fb;
+      }
+      fbBox.classList.remove('d-none');
+    } else {
+      fbBox.className = 'iq-feedback alert alert-warning py-2 px-3 mt-2 mb-0 small';
+      fbBox.innerHTML = 'Sin responder. Selecciona una opción y vuelve a corregir.';
+      fbBox.classList.remove('d-none');
+    }
+  });
+  const total = questions.length;
+  const pct = Math.round((correct / total) * 100);
+  const res = document.getElementById('iq-result');
+  if (res) {
+    const tone = pct >= 80 ? 'success' : (pct >= 50 ? 'warning' : 'danger');
+    const msg = pct >= 80 ? '¡Excelente dominio de la unidad!' : (pct >= 50 ? 'Buen trabajo, repasa las preguntas marcadas.' : 'Conviene repasar el resumen antes de intentarlo de nuevo.');
+    res.className = 'alert alert-' + tone + ' mt-3 mb-0';
+    res.innerHTML = '<div class="d-flex justify-content-between align-items-center flex-wrap gap-2"><div><strong>Resultado: ' + correct + ' / ' + total + ' (' + pct + '%)</strong> — ' + msg + '</div><span class="badge text-bg-' + tone + ' fs-6">Nota: ' + (correct * 10 / total).toFixed(1) + '</span></div>';
+    res.classList.remove('d-none');
+  }
+}
+
+function resetInteractiveQuiz() {
+  document.querySelectorAll('.iq-card').forEach(card => {
+    card.querySelectorAll('input[type="radio"]').forEach(r => r.checked = false);
+    card.querySelectorAll('.quiz-option').forEach(l => l.classList.remove('opt-correct', 'opt-wrong'));
+    const fbBox = card.querySelector('.iq-feedback');
+    if (fbBox) fbBox.classList.add('d-none');
+  });
+  const res = document.getElementById('iq-result');
+  if (res) res.classList.add('d-none');
+}
+
+// Laboratorio interactivo UD 1: Calculadora RIASEC + Borrador DAFO guardado en localStorage
+function calcRiasec() {
+  const labels = {
+    R: ['Realista (Práctico)', 'Electricidad, mecánica, mantenimiento, informática de sistemas, cocina o jardinería.'],
+    I: ['Investigador (Analítico)', 'Soporte informático, diagnóstico de averías, laboratorio o control técnico.'],
+    A: ['Artístico (Creativo)', 'Peluquería y estética, cocina creativa, diseño gráfico, escaparatismo o carpintería.'],
+    S: ['Social (Personas)', 'Comercio, recepción, atención a clientes, hostelería o atención sociosanitaria.'],
+    E: ['Emprendedor (Iniciativa)', 'Ventas, encargado de tienda, gestión de proyectos o trabajo autónomo.'],
+    C: ['Convencional (Organizado)', 'Servicios administrativos, archivo digital, almacén o control de pedidos.']
+  };
+  const scores = Object.keys(labels).map(k => {
+    const el = document.getElementById('riasec-' + k);
+    return { key: k, val: el ? parseInt(el.value, 10) : 3 };
+  }).sort((a, b) => b.val - a.val);
+  const top1 = scores[0], top2 = scores[1];
+  const out = document.getElementById('riasec-result');
+  if (out) {
+    out.innerHTML =
+      '<div class="alert alert-primary mb-0">' +
+      '<h6 class="fw-bold mb-2"><i class="bi bi-compass-fill me-1"></i>Tus dos perfiles predominantes: ' + top1.key + ' + ' + top2.key + '</h6>' +
+      '<p class="mb-1"><strong>1.º ' + labels[top1.key][0] + ' (' + top1.val + '/5):</strong> ' + labels[top1.key][1] + '</p>' +
+      '<p class="mb-0"><strong>2.º ' + labels[top2.key][0] + ' (' + top2.val + '/5):</strong> ' + labels[top2.key][1] + '</p>' +
+      '</div>';
+  }
+}
+
+(function initDafoDraft() {
+  const fields = ['dafo-f', 'dafo-d', 'dafo-o', 'dafo-a'];
+  fields.forEach(id => {
+    const el = document.getElementById(id);
+    if (!el) return;
+    el.value = localStorage.getItem('ipe-' + id) || '';
+    el.addEventListener('input', () => localStorage.setItem('ipe-' + id, el.value));
+  });
+})();
+
+function clearDafoDraft() {
+  ['dafo-f', 'dafo-d', 'dafo-o', 'dafo-a'].forEach(id => {
+    localStorage.removeItem('ipe-' + id);
+    const el = document.getElementById(id);
+    if (el) el.value = '';
+  });
+}</script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Temporales del generador
+documentos/aules-moodle/_pkg_tmp/
+
+# Archivos de bloqueo / temporales de LibreOffice y Word
+.~lock.*#
+~$*
+*.tmp
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/

@@ -1,0 +1,450 @@
+// Banco de preguntas IPE - FP de Grado Básico (módulo 3159)
+// Importar en Aules / Moodle: Banco de preguntas -> Importar -> Formato GIFT
+
+$CATEGORY: IPE_FP_Basica/UD01_01_autoconocimiento_y_orientacion
+
+::UD01_P01::¿Cuál de las siguientes opciones es una competencia personal (soft skill)? {
+  ~Soldar una tubería de cobre.
+  =Ser puntual, responsable y mantener ordenado el puesto de trabajo. #La puntualidad, la responsabilidad y el orden son competencias personales (soft skills); las demás son competencias técnicas.
+  ~Configurar una impresora en red.
+  ~Conocer el código de barras de un producto.
+}
+
+::UD01_P02::La diferencia principal entre autoconcepto y autoestima es que\: {
+  ~Son exactamente sinónimos.
+  =El autoconcepto es la imagen que tienes de ti mismo y la autoestima es cuánto te valoras y aprecias. #El autoconcepto describe cómo te percibes (parte cognitiva) y la autoestima refleja el valor o aprecio que sientes por ti mismo (parte emocional).
+  ~La autoestima solo influye en los deportes y el autoconcepto en el trabajo.
+  ~El autoconcepto nunca cambia a lo largo de la vida.
+}
+
+::UD01_P03::Según el modelo RIASEC de intereses profesionales, una persona a la que le encanta trabajar con herramientas, máquinas y tareas manuales destaca sobre todo en el perfil\: {
+  =Realista (R). #El perfil Realista (R) se caracteriza por el gusto por el trabajo práctico, manual y con herramientas o equipos.
+  ~Convencional (C).
+  ~Artístico (A).
+  ~Emprendedor (E).
+}
+
+::UD01_P04::Cuando alguien estudia o trabaja únicamente porque le han prometido un premio económico o para evitar un castigo, hablamos de\: {
+  ~Motivación intrínseca.
+  =Motivación extrínseca. #La motivación extrínseca nace de incentivos o consecuencias externas (dinero, premios, notas).
+  ~Mentalidad de crecimiento.
+  ~Competencia técnica.
+}
+
+::UD01_P05::¿Cuál de estas frases refleja una «mentalidad de crecimiento» ante un error en el taller? {
+  ~«Soy un desastre, nunca se me va a dar bien esto.»
+  ~«La culpa es siempre de las herramientas.»
+  =«Todavía no me sale bien, pero voy a preguntar en qué paso fallé y practicarlo de nuevo.» #La mentalidad de crecimiento entiende que las habilidades se entrenan y que el error es parte del aprendizaje.
+  ~«Prefiero no intentarlo para no volver a equivocarme.»
+}
+
+::UD01_P06::En un análisis DAFO personal, «tener poca experiencia laboral y distraerme con el móvil» corresponde a\: {
+  ~Fortalezas.
+  ~Oportunidades.
+  =Debilidades. #Son aspectos negativos que dependen de ti (ámbito interno), por tanto son Debilidades.
+  ~Amenazas.
+}
+
+::UD01_P07::En un análisis DAFO personal, «que haya poco transporte público hacia el polígono industrial de tu zona» es una\: {
+  ~Debilidad (factor interno).
+  =Amenaza (factor externo). #Es un obstáculo que proviene del entorno exterior y no depende directamente de ti, por tanto es una Amenaza.
+  ~Fortaleza (factor interno).
+  ~Oportunidad (factor externo).
+}
+
+::UD01_P08::¿Para qué sirve la estrategia CAME después de elaborar tu análisis DAFO? {
+  ~Para copiar el currículum de un compañero.
+  =Para transformar el diagnóstico DAFO en acciones prácticas (Corregir, Afrontar, Mantener y Explotar). #CAME convierte cada cuadrante del DAFO en un paso concreto\: Corregir debilidades, Afrontar amenazas, Mantener fortalezas y Explotar oportunidades.
+  ~Para calcular el salario neto de una nómina.
+  ~Para elegir un contrato temporal.
+}
+
+::UD01_P09::¿Qué significa la letra «T» en un objetivo SMART? {
+  ~Técnico.
+  ~Total.
+  =Con un plazo de tiempo definido (Time-bound). #Todo objetivo SMART necesita una fecha límite concreta para poder comprobar si se ha cumplido.
+  ~Trabajado en grupo.
+}
+
+::UD01_P10::¿Cuál de estos objetivos está mejor formulado siguiendo el método SMART? {
+  ~«Quiero ser rico algún día.»
+  ~«Voy a portarme mejor en general.»
+  =«Voy a crear mi currículum Europass en PDF y revisarlo con mi profesor antes del viernes 20 de marzo.» #Es específico, medible, alcanzable, relevante y tiene una fecha límite clara.
+  ~«Me gustaría trabajar pronto en algo que me guste.»
+}
+
+$CATEGORY: IPE_FP_Basica/UD02_02_habilidades_sociales_y_trabajo_en_equipo
+
+::UD02_P01::Ponerse en el lugar de otra persona para comprender cómo se siente y por qué actúa así se llama\: {
+  ~Autorregulación.
+  =Empatía. #La empatía es la capacidad de comprender los sentimientos y puntos de vista ajenos.
+  ~Asertividad.
+  ~Mediación.
+}
+
+::UD02_P02::¿Qué elemento forma parte de la comunicación NO verbal? {
+  ~Escribir un correo electrónico.
+  ~El vocabulario técnico.
+  =La postura corporal, la mirada y los gestos. #La postura, los gestos y la mirada comunican sin palabras (comunicación no verbal).
+  ~Leer un manual en voz alta.
+}
+
+::UD02_P03::Si un compañero te pide algo injusto y tú dices «sí» por miedo a que se enfade, estás usando un estilo\: {
+  ~Asertivo.
+  ~Agresivo.
+  =Pasivo. #El estilo pasivo prioriza evitar el conflicto a costa de los propios derechos y necesidades.
+  ~Mediador.
+}
+
+::UD02_P04::¿Cuál de las siguientes conductas es propia de la escucha activa? {
+  ~Mirar el reloj y pensar en lo que vas a contestar mientras el otro habla.
+  ~Interrumpir para contar una anécdota tuya.
+  =Repetir con tus palabras lo esencial para confirmar que lo has entendido bien. #Parafrasear o resumir lo escuchado demuestra atención y evita malentendidos.
+  ~Decir «sí, sí» mirando el teléfono móvil.
+}
+
+::UD02_P05::La técnica asertiva del «disco rayado» consiste en\: {
+  ~Hablar cada vez más alto hasta que el otro se calle.
+  =Repetir tu postura con calma y respeto sin ceder ante presiones ni enfadarte. #El disco rayado mantiene firme un límite de forma serena y educada.
+  ~Cambiar de tema rápidamente para evitar hablar.
+  ~Dar siempre la razón a todo el mundo.
+}
+
+::UD02_P06::En un correo electrónico profesional, escribir todo el mensaje en MAYÚSCULAS\: {
+  ~Es recomendable porque se lee mejor.
+  =Se interpreta como si estuvieras gritando y debe evitarse. #En comunicación escrita digital, las mayúsculas sostenidas equivalen a gritar.
+  ~Es obligatorio en el saludo.
+  ~Solo se usa para los jefes.
+}
+
+::UD02_P07::¿Qué diferencia principalmente a un equipo de un simple grupo de personas? {
+  ~Que en un equipo todos tienen la misma edad.
+  =Que un equipo se coordina y colabora para lograr un objetivo común. #La cooperación coordinada hacia una meta compartida define a un equipo.
+  ~Que un equipo nunca tiene conflictos.
+  ~Que un grupo siempre tiene más de 10 personas.
+}
+
+::UD02_P08::¿Cuál es el primer paso recomendable para gestionar bien un conflicto? {
+  ~Buscar culpables delante de todos.
+  ~Contárselo a otros compañeros por redes sociales.
+  =Parar y calmarse para no reaccionar en caliente. #Bajar la tensión emocional primero permite escuchar y dialogar de forma constructiva.
+  ~Ignorar a la otra persona durante una semana.
+}
+
+$CATEGORY: IPE_FP_Basica/UD03_03_itinerarios_formativos_y_sistema_fp
+
+::UD03_P01::Al superar todos los módulos de un Ciclo Formativo de Grado Básico se obtiene\: {
+  ~Solo un certificado de asistencia.
+  =El título de Técnico Básico y el título de Graduado en ESO. #Al completar la FP Básica se obtiene el título de Técnico Básico y el Graduado en ESO.
+  ~El título de Técnico Superior directamente.
+  ~Únicamente el acceso a la universidad.
+}
+
+::UD03_P02::En el nuevo Sistema de FP (LO 3/2022), los Ciclos Formativos (Básico, Medio y Superior) corresponden al\: {
+  ~Grado A.
+  ~Grado B.
+  =Grado D. #El Grado D agrupa los ciclos formativos de Grado Básico, Grado Medio y Grado Superior.
+  ~Grado E.
+}
+
+::UD03_P03::¿Qué son los Cursos de Especialización (Grado E)? {
+  ~Cursos de refuerzo de la ESO.
+  =Programas para especializarse en áreas avanzadas tras un Grado Medio o Superior. #El Grado E equivale a cursos de especialización profesional tras titular en Grado Medio o Superior.
+  ~Permisos de conducir profesionales.
+  ~Prácticas obligatorias de 1.º de FP Básica.
+}
+
+::UD03_P04::¿Es posible acceder a un Ciclo Formativo de Grado Medio tras superar la FP Básica? {
+  ~No, primero hay que hacer una prueba de acceso obligatoria.
+  =Sí, se tiene acceso directo con el título de Técnico Básico. #El título de Técnico Básico permite el acceso directo a Ciclos Formativos de Grado Medio.
+  ~Solo si eres mayor de 25 años.
+  ~Solo si estudias primero Bachillerato.
+}
+
+::UD03_P05::¿Qué significa que toda la nueva Formación Profesional tiene carácter Dual? {
+  ~Que siempre se estudia en dos idiomas distintos.
+  =Que combina la formación en el centro educativo con un periodo obligatorio de formación en empresa u organismo equiparado. #La FP Dual une el aprendizaje en el centro con aprendizaje real en empresas u organismos equiparados.
+  ~Que hay que estudiar dos ciclos a la vez.
+  ~Que solo se puede hacer por internet.
+}
+
+::UD03_P06::¿Para qué sirve el procedimiento de acreditación de competencias profesionales? {
+  ~Para convalidar asignaturas de primaria.
+  =Para reconocer oficialmente la experiencia laboral adquirida trabajando, aunque no se tuviera título previo. #Permite validar oficialmente competencias adquiridas mediante experiencia laboral o formación no formal.
+  ~Para pedir vacaciones en la empresa.
+  ~Para crear una cuenta bancaria.
+}
+
+::UD03_P07::¿Cuál es el portal oficial del Ministerio de Educación para consultar toda la oferta de Formación Profesional en España? {
+  =TodoFP (todofp.es). #TodoFP es el portal oficial de referencia para consultar títulos, módulos y salidas de FP.
+  ~Wikipedia.
+  ~Cualquier red social.
+  ~Un foro anónimo de internet.
+}
+
+::UD03_P08::El programa europeo que permite realizar prácticas de FP en empresas de otros países de la Unión Europea se llama\: {
+  ~DAFO+.
+  =Erasmus+. #Erasmus+ financia movilidades educativas y de prácticas en otros países europeos.
+  ~SMART+.
+  ~LPRL+.
+}
+
+$CATEGORY: IPE_FP_Basica/UD04_04_mercado_laboral_derechos_y_proyecto_profesional
+
+::UD04_P01::Trabajar para una empresa recibiendo un salario mensual a cambio de tu trabajo es trabajar\: {
+  ~Por cuenta propia.
+  =Por cuenta ajena. #El trabajador por cuenta ajena presta sus servicios para una empresa bajo su dirección a cambio de un salario.
+  ~Como funcionario.
+  ~Sin relación laboral.
+}
+
+::UD04_P02::¿Qué norma puede mejorar las condiciones mínimas del Estatuto de los Trabajadores para un sector concreto (por ejemplo, hostelería o metal)? {
+  =El Convenio Colectivo. #El Convenio Colectivo regula condiciones específicas de un sector o empresa y siempre debe respetar o mejorar los mínimos legales.
+  ~Un cartel del tablón de anuncios.
+  ~El análisis DAFO.
+  ~El catálogo de herramientas.
+}
+
+::UD04_P03::¿Cuál de las siguientes afirmaciones sobre trabajadores menores de 18 años es CORRECTA? {
+  ~Pueden hacer horas extraordinarias si ellos quieren.
+  ~Pueden trabajar en turno de noche sin restricciones.
+  =Tienen prohibido hacer trabajos nocturnos, horas extra y tareas peligrosas. #La normativa protege a los menores prohibiendo trabajo nocturno, horas extra y actividades peligrosas.
+  ~No tienen derecho a vacaciones.
+}
+
+::UD04_P04::Durante el periodo de prueba de un contrato de trabajo\: {
+  ~No hace falta cobrar ni estar dado de alta en la Seguridad Social.
+  =El trabajador debe cobrar y estar dado de alta desde el primer día. #El periodo de prueba es trabajo efectivo a todos los efectos\: debe haber contrato, alta en Seguridad Social y salario desde el día 1.
+  ~Solo la empresa puede terminar el contrato, nunca el trabajador.
+  ~Dura siempre cinco años.
+}
+
+::UD04_P05::En una nómina, la cantidad real de dinero que ingresa el trabajador en su cuenta bancaria se llama\: {
+  ~Salario bruto o total devengado.
+  ~Deductivo total.
+  =Salario neto o líquido a percibir. #El líquido a percibir (salario neto) es el salario bruto menos las deducciones de Seguridad Social e IRPF.
+  ~Cotización patronal.
+}
+
+::UD04_P06::¿Para qué sirve el Informe de Vida Laboral? {
+  ~Para consultar las notas del instituto.
+  =Para comprobar todos los periodos en los que has estado dado de alta y cotizando en la Seguridad Social. #La Vida Laboral recoge oficialmente todas tus altas, bajas y días cotizados en la Seguridad Social.
+  ~Para pedir una beca escolar.
+  ~Para apuntarse a una red social.
+}
+
+::UD04_P07::¿Cuál es el mínimo legal de vacaciones retribuidas al año en España por año completo trabajado? {
+  ~15 días naturales.
+  ~20 días naturales.
+  =30 días naturales. #El Estatuto de los Trabajadores fija un mínimo de 30 días naturales de vacaciones retribuidas al año.
+  ~45 días naturales.
+}
+
+::UD04_P08::Un Proyecto Profesional Individualizado debe incluir siempre\: {
+  ~Solo deseos generales sin fechas.
+  =Autoconocimiento, opciones exploradas, objetivos concretos, un plan de acción y un plan B. #Un buen proyecto profesional conecta quién eres con metas concretas, pasos fechados y alternativas.
+  ~Únicamente las notas de 1.º de la ESO.
+  ~La dirección de todas las empresas del país.
+}
+
+$CATEGORY: IPE_FP_Basica/UD05_05_busqueda_activa_de_empleo_y_herramientas_digitales
+
+::UD05_P01::¿Qué es la «autocandidatura»? {
+  ~Esperar a que te llamen del SEPE.
+  =Enviar o entregar tu CV a empresas que te interesan aunque no hayan publicado ninguna oferta. #La autocandidatura consiste en ofrecerte directamente a empresas donde te gustaría trabajar.
+  ~Responder solo a ofertas de redes sociales.
+  ~Crear tu propia empresa.
+}
+
+::UD05_P02::¿Cuál es el formato y nombre más adecuado para enviar tu currículum por correo electrónico? {
+  ~CV_final_definitivo.docx
+  ~foto_curriculum.jpg
+  =CV_Nombre_Apellido.pdf #El formato PDF evita que se descuadre el diseño y un nombre claro facilita que la empresa encuentre tu archivo.
+  ~documento1.txt
+}
+
+::UD05_P03::¿En qué orden se recomienda escribir la formación académica y la experiencia en un CV? {
+  ~Orden alfabético.
+  =Orden cronológico inverso (lo más reciente primero). #El orden cronológico inverso muestra primero tu formación y experiencia más actuales y relevantes.
+  ~Lo más antiguo primero.
+  ~Sin fechas de ningún tipo.
+}
+
+::UD05_P04::¿Qué es Europass? {
+  ~Una empresa privada de trabajo temporal.
+  =La plataforma oficial gratuita de la Unión Europea para crear CV y acreditar competencias. #Europass es la plataforma oficial europea gratuita para elaborar el CV y presentar competencias.
+  ~Un tipo de contrato temporal.
+  ~Un examen obligatorio de idiomas.
+}
+
+::UD05_P05::¿Cuál de estas señales alerta de una posible estafa en una oferta de empleo por internet? {
+  ~Piden enviar el CV en PDF.
+  ~Realizan una entrevista presencial en la sede de la empresa.
+  =Te exigen pagar dinero por adelantado para «material» o «gestión» antes de empezar. #Ninguna oferta de empleo legítima te exige pagar dinero por adelantado para trabajar.
+  ~Indican el horario y el tipo de contrato.
+}
+
+::UD05_P06::En una entrevista de trabajo, ¿qué conviene hacer si te preguntan por un punto débil o aspecto a mejorar? {
+  ~Decir «no tengo ningún defecto, soy perfecto».
+  ~Contar algo muy negativo y decir que nunca vas a cambiar.
+  =Reconocer un aspecto real a mejorar y explicar qué estás haciendo para superarlo. #Mostrar autoconocimiento y ganas de mejora transmite madurez y honestidad.
+  ~Negarte a contestar la pregunta.
+}
+
+::UD05_P07::¿Con cuánta antelación es recomendable llegar a una entrevista presencial? {
+  ~1 hora antes para esperar en recepción.
+  =Unos 10 minutos antes de la hora acordada. #Llegar unos 10 minutos antes demuestra puntualidad y organización sin resultar incómodo.
+  ~5 minutos tarde para parecer ocupado.
+  ~Justo cuando te llamen por teléfono.
+}
+
+::UD05_P08::¿Por qué es importante revisar la privacidad de tus redes sociales al buscar trabajo? {
+  ~Porque es ilegal tener redes sociales si trabajas.
+  =Porque las empresas pueden consultar tu identidad digital pública para formarse una primera impresión. #Tu huella digital forma parte de tu imagen profesional ante posibles empleadores.
+  ~Porque si no, no funciona el correo electrónico.
+  ~Porque Europass borra las redes sociales automáticamente.
+}
+
+$CATEGORY: IPE_FP_Basica/UD06_06_prl_conceptos_basicos_y_riesgos_laborales
+
+::UD06_P01::Según la OMS, la salud es\: {
+  ~Simplemente no tener ninguna enfermedad física.
+  =Un estado completo de bienestar físico, mental y social. #La salud abarca las dimensiones física, mental y social.
+  ~No haber tenido nunca un accidente de trabajo.
+  ~Hacer deporte todos los días.
+}
+
+::UD06_P02::Un accidente que sufre un trabajador de camino directo desde su casa al trabajo se denomina\: {
+  ~Enfermedad profesional.
+  ~Incidente leve.
+  =Accidente in itinere. #El accidente in itinere ocurre en el desplazamiento habitual entre el domicilio y el puesto de trabajo.
+  ~Riesgo psicosocial.
+}
+
+::UD06_P03::¿Qué es un «incidente» en Prevención de Riesgos Laborales? {
+  ~Un accidente mortal.
+  =Un suceso que no llega a producir lesión, pero que podría haberla provocado («casi accidente»). #Los incidentes son avisos valiosos para corregir un peligro antes de que alguien se lesione.
+  ~Una enfermedad que aparece tras 10 años de trabajo.
+  ~Una multa de la Inspección de Trabajo.
+}
+
+::UD06_P04::¿Qué tipo de protección debe aplicarse SIEMPRE con prioridad según la Ley de PRL? {
+  ~La protección individual (EPI).
+  =La protección colectiva. #La Ley de PRL obliga a anteponer siempre la protección colectiva frente a la individual.
+  ~La señalización solamente.
+  ~Ninguna, depende de lo que quiera cada persona.
+}
+
+::UD06_P05::¿Quién debe pagar los Equipos de Protección Individual (EPI) obligatorios para un puesto de trabajo? {
+  ~El trabajador con su propio dinero.
+  =La empresa, de forma gratuita para el trabajador. #La empresa está obligada a proporcionar los EPI adecuados de manera gratuita.
+  ~A medias entre la empresa y el trabajador.
+  ~El ayuntamiento.
+}
+
+::UD06_P06::Una señal con forma de TRIÁNGULO y color AMARILLO indica\: {
+  ~Prohibición.
+  ~Obligación.
+  =Advertencia de peligro. #Triángulo amarillo con borde negro \= señal de advertencia de peligro.
+  ~Salida de emergencia.
+}
+
+::UD06_P07::Una señal CIRCULAR de color AZUL con el dibujo blanco de unas gafas indica\: {
+  ~Prohibido llevar gafas.
+  =Uso obligatorio de protección ocular. #Círculo azul con pictograma blanco \= señal de obligación.
+  ~Zona de descanso.
+  ~Extintor cercano.
+}
+
+::UD06_P08::¿Cuál es la postura correcta para levantar manualmente una carga pesada del suelo? {
+  ~Doblar la espalda manteniendo las piernas totalmente estiradas.
+  =Flexionar las rodillas manteniendo la espalda recta y pegar la carga al cuerpo. #Flexionar las rodillas y mantener la espalda recta y la carga pegada al cuerpo protege la columna lumbar.
+  ~Girar bruscamente la cintura al levantar el peso.
+  ~Sujetar la carga lo más lejos posible del cuerpo.
+}
+
+::UD06_P09::¿Qué norma básica debe respetarse siempre con los productos químicos peligrosos? {
+  ~Guardarlos en botellas de refresco para ahorrar espacio.
+  ~Mezclarlos todos para que limpien más rápido.
+  =Mantenerlos en su envase original etiquetado y consultar su Ficha de Datos de Seguridad. #Nunca se deben trasvasar productos químicos a envases de bebidas/alimentos; deben conservar su etiqueta original y su FDS.
+  ~Olerlos directamente para saber qué producto es.
+}
+
+::UD06_P10::La señalización de seguridad en el centro de trabajo\: {
+  ~Elimina por sí sola el riesgo por completo.
+  ~Sustituye a las barandillas y a los EPI.
+  =Avisa, prohíbe u obliga, pero NO elimina el riesgo por sí sola. #La señalización complementa a las medidas preventivas y de protección, pero nunca elimina el riesgo por sí misma.
+  ~Solo sirve para decorar el taller.
+}
+
+$CATEGORY: IPE_FP_Basica/UD07_07_prl_gestion_emergencias_y_primeros_auxilios
+
+::UD07_P01::¿Qué organismo público tiene autoridad para inspeccionar empresas, poner multas y paralizar trabajos con riesgo grave e inminente? {
+  ~El INSST.
+  =La Inspección de Trabajo y Seguridad Social (ITSS). #La ITSS es el organismo que vigila el cumplimiento de la ley y puede sancionar o paralizar actividades peligrosas; el INSST es técnico-asesor.
+  ~El departamento de orientación.
+  ~Europass.
+}
+
+::UD07_P02::Con respecto a los reconocimientos médicos de vigilancia de la salud, ¿qué información recibe la empresa? {
+  ~Todo el historial médico detallado del trabajador.
+  =Únicamente la valoración de aptitud («Apto», «Apto con limitaciones» o «No apto»). #Los resultados clínicos son estrictamente confidenciales; la empresa solo conoce si la persona es apta o no para el puesto.
+  ~Los resultados de análisis de sangre completos.
+  ~Ninguna información de ningún tipo.
+}
+
+::UD07_P03::¿Cuál de las siguientes SÍ es una función de nivel básico en Prevención de Riesgos Laborales? {
+  ~Realizar operaciones quirúrgicas en la empresa.
+  =Promover comportamientos seguros, el uso de EPI y colaborar en emergencias y primeros auxilios. #El nivel básico promueve hábitos seguros, realiza evaluaciones elementales y actúa en emergencias/primeros auxilios.
+  ~Imponer multas económicas a otras empresas.
+  ~Sustituir a los bomberos en incendios generales.
+}
+
+::UD07_P04::Durante una evacuación por incendio en un edificio de varias plantas, debemos\: {
+  ~Usar el ascensor para bajar más rápido.
+  ~Volver a clase a por la mochila antes de salir.
+  =Salir con calma por las escaleras siguiendo las señales verdes hasta el Punto de Reunión. #Nunca se debe usar el ascensor ni volver atrás; se evacúa por escaleras hasta el Punto de Reunión exterior.
+  ~Correr empujando a los demás.
+}
+
+::UD07_P05::Al utilizar un extintor portátil ante un conato de incendio, ¿hacia dónde debemos dirigir el chorro? {
+  ~Hacia la parte más alta de las llamas.
+  ~Hacia el techo de la habitación.
+  =Hacia la base de las llamas haciendo un movimiento en zigzag. #Apuntar a la base de las llamas ataca el foco real del combustible donde se genera el fuego.
+  ~Hacia el humo negro.
+}
+
+::UD07_P06::¿Qué significa la sigla PAS en primeros auxilios y en qué orden se aplica? {
+  ~Preguntar, Ayudar, Salir.
+  =Proteger, Avisar, Socorrer. #Primero Proteger (evitar más víctimas), luego Avisar (112) y por último Socorrer.
+  ~Parar, Actuar, Sanar.
+  ~Pedir ayuda, Acompañar, Sentar.
+}
+
+::UD07_P07::Si encontramos a una persona accidentada que está INCONSCIENTE pero RESPIRA CON NORMALIDAD, debemos\: {
+  ~Iniciar compresiones torácicas (RCP) inmediatamente.
+  ~Darle un vaso de agua con azúcar.
+  =Colocarla en Posición Lateral de Seguridad (PLS) y vigilarla hasta que llegue el 112. #La PLS mantiene abierta la vía aérea y evita que la víctima se atragante si vomita mientras llega la ambulancia.
+  ~Dejarla boca arriba y marcharnos.
+}
+
+::UD07_P08::¿Cuál es el ritmo adecuado de las compresiones torácicas durante una RCP en adultos? {
+  ~30 a 40 compresiones por minuto.
+  =100 a 120 compresiones por minuto. #Las guías internacionales marcan un ritmo de 100–120 compresiones por minuto en el centro del pecho.
+  ~200 compresiones por minuto.
+  ~10 compresiones por minuto.
+}
+
+::UD07_P09::Ante una quemadura leve por contacto con una superficie caliente, lo más adecuado es\: {
+  ~Aplicar pasta de dientes o aceite.
+  ~Reventar las ampollas con una aguja.
+  =Enfriar con agua corriente fresca durante 10–20 minutos y cubrir con gasa estéril. #El agua corriente fresca calma el dolor y frena el daño térmico; nunca se deben aplicar remedios caseros ni reventar ampollas.
+  ~Poner hielo directamente sobre la piel.
+}
+
+::UD07_P10::Ante una hemorragia externa abundante en un brazo (sin objetos clavados), la primera medida es\: {
+  =Aplicar presión directa y firme sobre la herida con gasas o paño limpio. #La presión directa continuada es la medida principal y más eficaz para frenar una hemorragia externa.
+  ~Quitar la gasa cada 10 segundos para mirar si sigue sangrando.
+  ~Echar alcohol y dejarla al aire.
+  ~Pedirle al herido que corra para bajar la tensión.
+}

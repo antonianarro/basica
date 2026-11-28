@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UD 3: Itinerarios formativos y el nuevo Sistema de FP — IPE FP Básica</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../estilos.css">
+</head>
+<body>
+  <div id="read-progress" class="no-print"></div>
+  <nav class="navbar navbar-expand-lg navbar-dark ipe-navbar sticky-top shadow-sm no-print">
+    <div class="container-xl">
+      <div class="d-flex align-items-center">
+        
+        <button class="btn btn-sm btn-outline-light d-lg-none me-2" type="button" data-bs-toggle="offcanvas" data-bs-target="#ipeSidebarMenu" aria-controls="ipeSidebarMenu" title="Abrir índice y temario">
+          <i class="bi bi-list fs-5"></i>
+        </button>
+        <a class="navbar-brand fw-bold d-flex align-items-center gap-2 mb-0" href="../index.html">
+          <i class="bi bi-mortarboard-fill"></i>
+          <span>IPE · FP Básica</span>
+          <span class="badge bg-light text-primary d-none d-sm-inline">3159</span>
+        </a>
+      </div>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#ipeNav" aria-controls="ipeNav" aria-expanded="false" aria-label="Menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="ipeNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-1">
+          <li class="nav-item"><a class="nav-link text-white" href="../index.html"><i class="bi bi-house-door-fill me-1"></i>Inicio</a></li>
+          
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle text-white active" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            <i class="bi bi-journal-bookmark-fill me-1"></i>Unidades
+          </a>
+          <ul class="dropdown-menu dropdown-menu-end shadow">
+            <li><a class="dropdown-item" href="01-autoconocimiento-y-orientacion.html"><span class="badge text-bg-primary me-1">UD 1</span> Autoconocimiento y orientación profesional</a></li><li><a class="dropdown-item" href="02-habilidades-sociales-y-trabajo-en-equipo.html"><span class="badge text-bg-primary me-1">UD 2</span> Habilidades sociales, comunicación y trabajo en equipo</a></li><li><a class="dropdown-item active" href="03-itinerarios-formativos-y-sistema-fp.html"><span class="badge text-bg-light text-primary me-1">UD 3</span> Itinerarios formativos y el nuevo Sistema de FP <i class="bi bi-check2 ms-1"></i></a></li><li><a class="dropdown-item" href="04-mercado-laboral-derechos-y-proyecto-profesional.html"><span class="badge text-bg-primary me-1">UD 4</span> Mercado laboral, derechos básicos y proyecto profesional</a></li><li><a class="dropdown-item" href="05-busqueda-activa-de-empleo-y-herramientas-digitales.html"><span class="badge text-bg-primary me-1">UD 5</span> Búsqueda activa de empleo y herramientas digitales</a></li><li><a class="dropdown-item" href="06-prl-conceptos-basicos-y-riesgos-laborales.html"><span class="badge text-bg-primary me-1">UD 6</span> Prevención de Riesgos Laborales (I): Conceptos básicos, riesgos y protección</a></li><li><a class="dropdown-item" href="07-prl-gestion-emergencias-y-primeros-auxilios.html"><span class="badge text-bg-primary me-1">UD 7</span> Prevención de Riesgos Laborales (II): Gestión, emergencias y primeros auxilios</a></li>
+          </ul>
+        </li>
+          <li class="nav-item"><a class="nav-link text-white" href="../cuadernillo-completo.html"><i class="bi bi-book me-1"></i>Cuadernillo</a></li><li class="nav-item"><a class="nav-link text-white" href="../../diapositivas/ud03.html"><i class="bi bi-easel me-1"></i>Diapositivas</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            <i class="bi bi-download me-1"></i>Descargas
+          </a>
+          <ul class="dropdown-menu dropdown-menu-end shadow">
+            <li><h6 class="dropdown-header">Cuadernillos editables</h6></li>
+            <li><a class="dropdown-item" href="../../documentos/odt/IPE_FP_Basica_Completo.odt"><i class="bi bi-file-earmark-text text-success me-2"></i>LibreOffice (.odt)</a></li>
+            <li><a class="dropdown-item" href="../../documentos/docx/IPE_FP_Basica_Completo.docx"><i class="bi bi-file-earmark-word text-primary me-2"></i>Word (.docx)</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><h6 class="dropdown-header">Aules / Moodle</h6></li>
+            <li><a class="dropdown-item" href="../../documentos/aules-moodle/IPE_FP_Basica_Aules_Paquete_HTML.zip"><i class="bi bi-file-earmark-zip text-warning me-2"></i>Paquete HTML (.zip)</a></li>
+            <li><a class="dropdown-item" href="../../documentos/aules-moodle/IPE_FP_Basica_Preguntas_GIFT.txt"><i class="bi bi-ui-checks text-info me-2"></i>Banco 62 preguntas (GIFT)</a></li>
+          </ul>
+        </li>
+          <li class="nav-item ms-lg-2 mt-2 mt-lg-0 d-flex flex-wrap gap-1">
+            <button class="btn btn-sm btn-outline-light" onclick="printDocument(false)" title="Imprimir o guardar PDF sin soluciones">
+              <i class="bi bi-printer me-1"></i>PDF
+            </button>
+            <button class="btn btn-sm btn-light text-primary fw-semibold" onclick="printDocument(true)" title="Imprimir o guardar PDF con soluciones">
+              <i class="bi bi-file-earmark-check me-1"></i>PDF + Sol.
+            </button>
+            <button id="theme-toggle" class="btn btn-sm btn-outline-light" onclick="toggleTheme()" title="Cambiar modo claro/oscuro">
+              <i class="bi bi-moon-stars-fill"></i>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <div class="offcanvas offcanvas-start no-print" tabindex="-1" id="ipeSidebarMenu" aria-labelledby="ipeSidebarMenuLabel">
+    <div class="offcanvas-header border-bottom">
+      <h5 class="offcanvas-title fw-bold" id="ipeSidebarMenuLabel"><i class="bi bi-compass me-1 text-primary"></i>Navegación IPE</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
+    </div>
+    <div class="offcanvas-body">
+      
+                <div class="fw-bold text-uppercase small text-body-secondary mb-2">
+                  <i class="bi bi-list-nested me-1"></i>En esta unidad
+                </div>
+                <nav class="d-flex flex-column gap-1">
+                  <a class="toc-link" href="#qu-vas-a-aprender-en-esta-unidad">¿Qué vas a aprender en esta unidad?</a>
+<a class="toc-link" href="#1-qu-consigues-al-superar-tu-fp-b-sica">1. ¿Qué consigues al superar tu FP Básica?</a>
+<a class="toc-link" href="#2-el-nuevo-sistema-de-formaci-n-profesional-grad">2. El nuevo Sistema de Formación Profesional (Grados A, B, C, D y E)</a>
+<a class="toc-link" href="#3-qu-puedes-hacer-al-terminar-la-fp-b-sica">3. ¿Qué puedes hacer al terminar la FP Básica?</a>
+<a class="toc-link" href="#4-formaci-n-en-empresa-fp-dual-y-aprendizaje-per">4. Formación en empresa (FP Dual) y aprendizaje permanente</a>
+<a class="toc-link" href="#5-fuentes-fiables-de-informaci-n-y-orientaci-n">5. Fuentes fiables de información y orientación</a>
+<a class="toc-link" href="#actividades-pr-cticas">Actividades prácticas</a>
+<a class="toc-link" href="#test-de-autoevaluaci-n">Test de autoevaluación</a>
+<a class="toc-link" href="#resumen-r-pido-de-la-unidad">Resumen rápido de la unidad</a>
+<a class="toc-link" href="#glosario">Glosario</a>
+                </nav>
+                <hr class="my-3">
+                <div class="fw-bold text-uppercase small text-body-secondary mb-2">
+                  <i class="bi bi-collection me-1"></i>Todas las unidades
+                </div>
+                <nav class="d-flex flex-column gap-1">
+                  <a class="unit-mini-link" href="01-autoconocimiento-y-orientacion.html"><span class="badge text-bg-secondary">UD 1</span><span class="text-truncate">Autoconocimiento y orientación profesional</span></a><a class="unit-mini-link" href="02-habilidades-sociales-y-trabajo-en-equipo.html"><span class="badge text-bg-secondary">UD 2</span><span class="text-truncate">Habilidades sociales, comunicación y trabajo en equipo</span></a><a class="unit-mini-link current" href="03-itinerarios-formativos-y-sistema-fp.html"><span class="badge text-bg-primary">UD 3</span><span class="text-truncate">Itinerarios formativos y el nuevo Sistema de FP</span></a><a class="unit-mini-link" href="04-mercado-laboral-derechos-y-proyecto-profesional.html"><span class="badge text-bg-secondary">UD 4</span><span class="text-truncate">Mercado laboral, derechos básicos y proyecto profesional</span></a><a class="unit-mini-link" href="05-busqueda-activa-de-empleo-y-herramientas-digitales.html"><span class="badge text-bg-secondary">UD 5</span><span class="text-truncate">Búsqueda activa de empleo y herramientas digitales</span></a><a class="unit-mini-link" href="06-prl-conceptos-basicos-y-riesgos-laborales.html"><span class="badge text-bg-secondary">UD 6</span><span class="text-truncate">Prevención de Riesgos Laborales (I): Conceptos básicos, riesgos y protección</span></a><a class="unit-mini-link" href="07-prl-gestion-emergencias-y-primeros-auxilios.html"><span class="badge text-bg-secondary">UD 7</span><span class="text-truncate">Prevención de Riesgos Laborales (II): Gestión, emergencias y primeros auxilios</span></a>
+                </nav>
+                <hr class="my-3">
+                <div class="d-grid gap-2">
+                  <a class="btn btn-sm btn-outline-primary" href="../index.html"><i class="bi bi-house-door me-1"></i>Índice general</a>
+                  <a class="btn btn-sm btn-outline-secondary" href="../cuadernillo-completo.html"><i class="bi bi-journal-text me-1"></i>Cuadernillo completo</a>
+                </div>
+    </div>
+  </div>
+  <main class="container-xl py-4 fallback-wrap">
+    
+        
+        <nav aria-label="breadcrumb" class="mb-3 no-print">
+          <ol class="breadcrumb small mb-0">
+            <li class="breadcrumb-item"><a class="text-decoration-none" href="../index.html"><i class="bi bi-house-door me-1"></i>Inicio</a></li>
+            <li class="breadcrumb-item active" aria-current="page">UD 3: Itinerarios formativos y el nuevo Sistema de FP</li>
+          </ol>
+        </nav>
+        
+        <header class="ipe-hero mb-4">
+          <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
+            <span class="badge bg-light text-primary fs-6">Unidad Didáctica 3</span>
+            <span class="badge bg-white bg-opacity-25 text-white">Módulo 3159 · FP Básica</span>
+          </div>
+          <h1 class="display-6 fw-bold mb-3">Itinerarios formativos y el nuevo Sistema de FP</h1>
+          <div class="ipe-ra-box small">
+            <i class="bi bi-award-fill me-1"></i> Resultado de Aprendizaje 3 (RA 3): Accede a la información de los posibles itinerarios académicos y/o profesionales.
+          </div>
+          
+            <div class="d-flex flex-wrap gap-2 mt-3 no-print">
+              <a class="btn btn-sm btn-light text-primary fw-semibold" href="../../diapositivas/ud03.html"><i class="bi bi-easel2-fill me-1"></i>Diapositivas</a>
+              <a class="btn btn-sm btn-outline-light" href="../../documentos/odt/03-itinerarios-formativos-y-sistema-fp.odt"><i class="bi bi-file-earmark-text me-1"></i>LibreOffice (.odt)</a>
+              <a class="btn btn-sm btn-outline-light" href="../../documentos/docx/03-itinerarios-formativos-y-sistema-fp.docx"><i class="bi bi-file-earmark-word me-1"></i>Word (.docx)</a>
+            </div>
+        </header>
+        
+        <div class="row g-4">
+          <aside class="col-lg-3 toc-col d-none d-lg-block no-print">
+            <div class="card border-0 shadow-sm toc-sticky">
+              <div class="card-body p-3">
+                
+                <div class="fw-bold text-uppercase small text-body-secondary mb-2">
+                  <i class="bi bi-list-nested me-1"></i>En esta unidad
+                </div>
+                <nav class="d-flex flex-column gap-1">
+                  <a class="toc-link" href="#qu-vas-a-aprender-en-esta-unidad">¿Qué vas a aprender en esta unidad?</a>
+<a class="toc-link" href="#1-qu-consigues-al-superar-tu-fp-b-sica">1. ¿Qué consigues al superar tu FP Básica?</a>
+<a class="toc-link" href="#2-el-nuevo-sistema-de-formaci-n-profesional-grad">2. El nuevo Sistema de Formación Profesional (Grados A, B, C, D y E)</a>
+<a class="toc-link" href="#3-qu-puedes-hacer-al-terminar-la-fp-b-sica">3. ¿Qué puedes hacer al terminar la FP Básica?</a>
+<a class="toc-link" href="#4-formaci-n-en-empresa-fp-dual-y-aprendizaje-per">4. Formación en empresa (FP Dual) y aprendizaje permanente</a>
+<a class="toc-link" href="#5-fuentes-fiables-de-informaci-n-y-orientaci-n">5. Fuentes fiables de información y orientación</a>
+<a class="toc-link" href="#actividades-pr-cticas">Actividades prácticas</a>
+<a class="toc-link" href="#test-de-autoevaluaci-n">Test de autoevaluación</a>
+<a class="toc-link" href="#resumen-r-pido-de-la-unidad">Resumen rápido de la unidad</a>
+<a class="toc-link" href="#glosario">Glosario</a>
+                </nav>
+                <hr class="my-3">
+                <div class="fw-bold text-uppercase small text-body-secondary mb-2">
+                  <i class="bi bi-collection me-1"></i>Todas las unidades
+                </div>
+                <nav class="d-flex flex-column gap-1">
+                  <a class="unit-mini-link" href="01-autoconocimiento-y-orientacion.html"><span class="badge text-bg-secondary">UD 1</span><span class="text-truncate">Autoconocimiento y orientación profesional</span></a><a class="unit-mini-link" href="02-habilidades-sociales-y-trabajo-en-equipo.html"><span class="badge text-bg-secondary">UD 2</span><span class="text-truncate">Habilidades sociales, comunicación y trabajo en equipo</span></a><a class="unit-mini-link current" href="03-itinerarios-formativos-y-sistema-fp.html"><span class="badge text-bg-primary">UD 3</span><span class="text-truncate">Itinerarios formativos y el nuevo Sistema de FP</span></a><a class="unit-mini-link" href="04-mercado-laboral-derechos-y-proyecto-profesional.html"><span class="badge text-bg-secondary">UD 4</span><span class="text-truncate">Mercado laboral, derechos básicos y proyecto profesional</span></a><a class="unit-mini-link" href="05-busqueda-activa-de-empleo-y-herramientas-digitales.html"><span class="badge text-bg-secondary">UD 5</span><span class="text-truncate">Búsqueda activa de empleo y herramientas digitales</span></a><a class="unit-mini-link" href="06-prl-conceptos-basicos-y-riesgos-laborales.html"><span class="badge text-bg-secondary">UD 6</span><span class="text-truncate">Prevención de Riesgos Laborales (I): Conceptos básicos, riesgos y protección</span></a><a class="unit-mini-link" href="07-prl-gestion-emergencias-y-primeros-auxilios.html"><span class="badge text-bg-secondary">UD 7</span><span class="text-truncate">Prevención de Riesgos Laborales (II): Gestión, emergencias y primeros auxilios</span></a>
+                </nav>
+                <hr class="my-3">
+                <div class="d-grid gap-2">
+                  <a class="btn btn-sm btn-outline-primary" href="../index.html"><i class="bi bi-house-door me-1"></i>Índice general</a>
+                  <a class="btn btn-sm btn-outline-secondary" href="../cuadernillo-completo.html"><i class="bi bi-journal-text me-1"></i>Cuadernillo completo</a>
+                </div>
+              </div>
+            </div>
+          </aside>
+          <div class="col-lg-9 print-full-width">
+            <section id="qu-vas-a-aprender-en-esta-unidad" class="card border-0 shadow-sm mb-4 section-card "><div class="card-body p-4"><h2><i class="bi bi-bullseye text-primary"></i> <span>¿Qué vas a aprender en esta unidad?</span></h2><ol>
+<li>Qué obtienes al terminar un <strong>Ciclo Formativo de Grado Básico (FP Básica)</strong>.</li>
+<li>Cómo se organiza el <strong>nuevo Sistema de Formación Profesional</strong> (Grados A, B, C, D y E).</li>
+<li>Qué <strong>caminos académicos y profesionales</strong> se abren después de la FP Básica.</li>
+<li>Qué es la <strong>Formación Dual</strong> (formación en empresa) y el <strong>aprendizaje a lo largo de la vida</strong>.</li>
+<li>Dónde encontrar <strong>información oficial y fiable</strong> para tomar buenas decisiones.</li>
+</ol></div></section>
+<section id="1-qu-consigues-al-superar-tu-fp-b-sica" class="card border-0 shadow-sm mb-4 section-card "><div class="card-body p-4"><h2><i class="bi bi-bookmark-fill text-primary"></i> <span>1. ¿Qué consigues al superar tu FP Básica?</span></h2><p>Estudiar un Ciclo Formativo de Grado Básico es una gran oportunidad porque, al superarlo completo, obtienes <strong>dos títulos oficiales al mismo tiempo</strong>:</p>
+<ol>
+<li><strong>Título de Técnico Básico</strong> en tu especialidad profesional (por ejemplo, Técnico Básico en Servicios Administrativos, en Informática de Oficina, en Electricidad y Electrónica, en Cocina y Restauración, etc.).</li>
+<li><strong>Título de Graduado en Educación Secundaria Obligatoria (ESO)</strong>, con el que puedes continuar cualquier estudio postobligatorio.</li>
+</ol>
+<blockquote class="callout"><strong>Importante:</strong> No necesitas hacer ninguna prueba extra para obtener el título de la ESO si apruebas todos los módulos de tu ciclo de Grado Básico.</blockquote></div></section>
+<section id="2-el-nuevo-sistema-de-formaci-n-profesional-grad" class="card border-0 shadow-sm mb-4 section-card "><div class="card-body p-4"><h2><i class="bi bi-bookmark-fill text-primary"></i> <span>2. El nuevo Sistema de Formación Profesional (Grados A, B, C, D y E)</span></h2><p>Con la <strong>Ley de Formación Profesional (LO 3/2022 y RD 659/2023)</strong>, toda la FP en España funciona como una escalera flexible en la que cada peldaño suma y se puede acumular:</p>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Grado</th><th>Nombre</th><th>¿En qué consiste?</th><th>Duración orientativa</th></tr></thead><tbody><tr><td><strong>Grado A</strong></td><td><strong>Acreditación parcial de competencia</strong></td><td>La pieza más pequeña: acredita una parte concreta de un oficio (un Resultado de Aprendizaje o microformación).</td><td>Corta (horas)</td></tr><tr><td><strong>Grado B</strong></td><td><strong>Certificado de competencia</strong></td><td>Equivale a un módulo profesional completo.</td><td>Semanas / meses</td></tr><tr><td><strong>Grado C</strong></td><td><strong>Certificado Profesional</strong></td><td>Varios módulos profesionales agrupados para ejercer una ocupación (Niveles 1, 2 y 3).</td><td>Varios meses</td></tr><tr><td><strong>Grado D</strong></td><td><strong>Ciclos Formativos</strong></td><td><strong>Grado Básico</strong>, <strong>Grado Medio</strong> y <strong>Grado Superior</strong>.</td><td>2 cursos académicos</td></tr><tr><td><strong>Grado E</strong></td><td><strong>Cursos de Especialización</strong></td><td>«Másteres de FP» para especializarse tras un Grado Medio o Superior (ciberseguridad, panadería artesanal, vehículos híbridos, etc.).</td><td>1 curso (300–720 h)</td></tr></tbody></table></div>
+<pre class="schema"><code>                        [ Grado E: Cursos de Especialización ]
+                                         ^
+                        [ Grado D: Grado Superior (Técnico Superior) ]
+                                         ^
+                        [ Grado D: Grado Medio (Técnico) ]
+                                         ^
+  TÚ ESTÁS AQUÍ ------&gt; [ Grado D: Grado Básico (Técnico Básico + ESO) ]
+                                         ^
+             (A, B y C: píldoras, módulos y Certificados Profesionales acumulables)</code></pre></div></section>
+<section id="3-qu-puedes-hacer-al-terminar-la-fp-b-sica" class="card border-0 shadow-sm mb-4 section-card "><div class="card-body p-4"><h2><i class="bi bi-bookmark-fill text-primary"></i> <span>3. ¿Qué puedes hacer al terminar la FP Básica?</span></h2><p>Cuando termines 2.º de FP Básica, tienes <strong>cuatro caminos principales</strong> (y puedes combinar algunos):</p>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Opción</th><th>¿Cómo se accede?</th><th>¿Para quién es ideal?</th></tr></thead><tbody><tr><td><strong>1. Seguir a un Grado Medio (FP)</strong></td><td><strong>Acceso directo</strong> con tu título de Técnico Básico (y con prioridad en ciclos de la misma familia profesional en muchos casos).</td><td>Quienes quieren profundizar en su oficio o aprender uno nuevo con mayor cualificación y mejores condiciones salariales.</td></tr><tr><td><strong>2. Entrar al mercado laboral</strong></td><td>Con tu título de Técnico Básico, experiencia en empresa y formación básica en PRL.</td><td>Quienes desean empezar a trabajar ya, independizarse y ganar experiencia real.</td></tr><tr><td><strong>3. Estudiar Bachillerato</strong></td><td>Con el título de <strong>Graduado en ESO</strong> que obtienes al superar la FP Básica.</td><td>Quienes quieren orientarse hacia estudios universitarios o una rama académica general.</td></tr><tr><td><strong>4. Cursos cortos / Certificados Profesionales (Grados A, B y C)</strong></td><td>A través de centros de FP y servicios públicos de empleo.</td><td>Quienes quieren añadir competencias concretas (idiomas, carretillas, informática, atención al cliente) mientras trabajan.</td></tr></tbody></table></div>
+<blockquote class="callout"><strong>Recuerda:</strong> También puedes estudiar <strong>FP en modalidad a distancia u online</strong> o por módulos sueltos si decides trabajar y seguir formándote al mismo tiempo.</blockquote></div></section>
+<section id="4-formaci-n-en-empresa-fp-dual-y-aprendizaje-per" class="card border-0 shadow-sm mb-4 section-card "><div class="card-body p-4"><h2><i class="bi bi-bookmark-fill text-primary"></i> <span>4. Formación en empresa (FP Dual) y aprendizaje permanente</span></h2><h3>Toda la FP es ahora Dual</h3>
+<p>En el nuevo sistema, <strong>todos los ciclos de FP incluyen un periodo obligatorio de formación en empresa u organismo equiparado</strong>, repartido entre 1.º y 2.º curso. Existen dos modalidades:</p>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Modalidad</th><th>Tiempo en empresa</th><th>Características clave</th></tr></thead><tbody><tr><td><strong>FP Dual General</strong></td><td>Entre el <strong>25 % y el 35 %</strong> de la duración total del ciclo.</td><td>Es la más habitual en Grado Básico. El alumnado aprende en el centro y completa resultados de aprendizaje en una empresa real, con alta en la Seguridad Social.</td></tr><tr><td><strong>FP Dual Intensiva</strong></td><td>A partir del <strong>35 %</strong> de la duración del ciclo.</td><td>Mayor estancia en empresa, acompañada de un contrato de formación en alternancia (remunerado).</td></tr></tbody></table></div>
+<h3>Aprendizaje a lo largo de la vida</h3>
+<p>Hoy en día ningún oficio se queda igual durante 40 años: cambian las herramientas, las normativas y las tecnologías. Por eso hablamos de <strong>aprendizaje a lo largo de la vida</strong> (<em>lifelong learning</em>): seguir actualizándote mediante:</p>
+<ul>
+<li>Formación reglada (Grado Medio, Grado Superior, Especialización).</li>
+<li>Formación para el empleo (cursos gratuitos del SEPE o del servicio autonómico de empleo).</li>
+<li><strong>Acreditación de competencias profesionales:</strong> Si más adelante trabajas varios años sin título en un oficio, el Estado permite reconocer oficialmente esa experiencia para conseguir certificados o convalidar módulos de FP.</li>
+</ul>
+<h3>Estudiar y formarse en Europa</h3>
+<p>También existen programas para conocer otros países y mejorar tu empleabilidad:</p>
+<ul>
+<li><strong>Erasmus+ (FP):</strong> Becas para hacer parte de las prácticas en empresa en otro país de la Unión Europea.</li>
+<li><strong>EURES:</strong> Red europea que ofrece información y ofertas de empleo y formación en toda Europa.</li>
+<li><strong>Europass:</strong> Plataforma europea gratuita para organizar tus títulos, competencias y currículum.</li>
+</ul></div></section>
+<section id="5-fuentes-fiables-de-informaci-n-y-orientaci-n" class="card border-0 shadow-sm mb-4 section-card "><div class="card-body p-4"><h2><i class="bi bi-bookmark-fill text-primary"></i> <span>5. Fuentes fiables de información y orientación</span></h2><p>A la hora de informarte sobre estudios y salidas, evita rumores (<em>«me ha dicho un amigo que…»</em>) y acude a fuentes oficiales:</p>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Fuente</th><th>¿Qué puedes consultar ahí?</th></tr></thead><tbody><tr><td><strong>Departamento de Orientación de tu instituto y tu tutor/a</strong></td><td>Plazos de admisión, ciclos disponibles en tu zona, becas y consejo personalizado.</td></tr><tr><td><strong>TodoFP (<code>todofp.es</code>)</strong></td><td>Portal oficial del Ministerio de Educación con todos los títulos de FP, módulos, salidas profesionales y dónde estudiarlos.</td></tr><tr><td><strong>Consejería / Conselleria de Educación de tu comunidad autónoma</strong></td><td>Calendario de matrícula, oferta local de ciclos, notas de corte y becas autonómicas.</td></tr><tr><td><strong>SEPE (<code>sepe.es</code>) y servicio autonómico de empleo</strong></td><td>Cursos gratuitos, Certificados Profesionales, datos de ocupaciones con más demanda y orientación laboral.</td></tr><tr><td><strong>Portal de Becas del Ministerio de Educación</strong></td><td>Ayudas económicas para continuar estudiando FP de Grado Medio, Grado Superior o Bachillerato.</td></tr></tbody></table></div></div></section>
+<section id="actividades-pr-cticas" class="card border-0 shadow-sm mb-4 section-card section-activities"><div class="card-body p-4"><h2><i class="bi bi-pencil-square text-success"></i> <span>Actividades prácticas</span></h2><h3>Actividad 1: Investiga tu siguiente paso en TodoFP</h3>
+<p>Entra en el portal <strong>TodoFP</strong> (o consulta con tu profesor/a) y elige <strong>dos ciclos de Grado Medio</strong> que te llamen la atención (uno de tu misma familia profesional y otro distinto). Rellena esta ficha para cada uno:</p>
+<ul>
+<li>Nombre oficial del ciclo de Grado Medio.</li>
+<li>Familia profesional.</li>
+<li>Dos módulos profesionales que te parezcan interesantes.</li>
+<li>Dos puestos de trabajo a los que da acceso.</li>
+<li>Centro más cercano donde se imparte.</li>
+</ul>
+<h3>Actividad 2: Caso práctico — «Las opciones de Elena»</h3>
+<blockquote class="callout">Elena está en 2.º de FP Básica de Servicios Administrativos. Le gusta mucho el trato con la gente y usar el ordenador, pero en su casa necesitan ayuda económica y cree que tendrá que ponerse a trabajar nada más terminar. Le da miedo no poder seguir estudiando nunca más.</blockquote>
+<p>Responde:</p>
+<ol>
+<li>¿Qué <strong>dos títulos</strong> obtendrá Elena al aprobar su ciclo de FP Básica?</li>
+<li>¿Es verdad que si empieza a trabajar ya no podrá seguir formándose? Propón <strong>dos alternativas realistas</strong> para compatibilizar trabajo y formación.</li>
+<li>¿A qué dos fuentes oficiales le recomendarías acudir para consultar cursos, becas o FP a distancia?</li>
+</ol>
+<h3>Actividad 3: Dibuja tu escalera formativa</h3>
+<p>Dibuja un esquema desde tu situación actual (<strong>1.º/2.º de FP Básica</strong>) hasta dónde te gustaría estar dentro de <strong>4 años</strong>, incluyendo un <strong>Plan A</strong> (tu opción preferida) y un <strong>Plan B</strong> (una alternativa válida si cambian tus circunstancias).</p></div></section>
+<section id="test-de-autoevaluaci-n" class="card border-0 shadow-sm mb-4 section-card section-quiz"><div class="card-body p-4"><h2><i class="bi bi-ui-checks-grid text-indigo"></i> <span>Test de autoevaluación</span></h2><div class="interactive-only"><p class="text-body-secondary small mb-3"><i class="bi bi-lightning-charge-fill text-warning me-1"></i>Marca tus respuestas y pulsa <strong>Corregir test</strong> para obtener tu puntuación al instante.</p><div class="card border mb-3 iq-card" data-answer="b" data-feedback="Al completar la FP Básica se obtiene el título de Técnico Básico y el Graduado en ESO."><div class="card-body"><p class="fw-semibold mb-2"><span class="badge text-bg-primary me-2">1</span>Al superar todos los módulos de un Ciclo Formativo de Grado Básico se obtiene:</p><div class="list-group list-group-flush border rounded"><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud3_q1_a"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud3_q1" id="ud3_q1_a" value="a"><span><strong>a)</strong> Solo un certificado de asistencia.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud3_q1_b"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud3_q1" id="ud3_q1_b" value="b"><span><strong>b)</strong> El título de Técnico Básico y el título de Graduado en ESO.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud3_q1_c"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud3_q1" id="ud3_q1_c" value="c"><span><strong>c)</strong> El título de Técnico Superior directamente.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud3_q1_d"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud3_q1" id="ud3_q1_d" value="d"><span><strong>d)</strong> Únicamente el acceso a la universidad.</span></label></div><div class="iq-feedback d-none"></div></div></div><div class="card border mb-3 iq-card" data-answer="c" data-feedback="El Grado D agrupa los ciclos formativos de Grado Básico, Grado Medio y Grado Superior."><div class="card-body"><p class="fw-semibold mb-2"><span class="badge text-bg-primary me-2">2</span>En el nuevo Sistema de FP (LO 3/2022), los Ciclos Formativos (Básico, Medio y Superior) corresponden al:</p><div class="list-group list-group-flush border rounded"><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud3_q2_a"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud3_q2" id="ud3_q2_a" value="a"><span><strong>a)</strong> Grado A.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud3_q2_b"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud3_q2" id="ud3_q2_b" value="b"><span><strong>b)</strong> Grado B.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud3_q2_c"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud3_q2" id="ud3_q2_c" value="c"><span><strong>c)</strong> Grado D.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud3_q2_d"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud3_q2" id="ud3_q2_d" value="d"><span><strong>d)</strong> Grado E.</span></label></div><div class="iq-feedback d-none"></div></div></div><div class="card border mb-3 iq-card" data-answer="b" data-feedback="El Grado E equivale a cursos de especialización profesional tras titular en Grado Medio o Superior."><div class="card-body"><p class="fw-semibold mb-2"><span class="badge text-bg-primary me-2">3</span>¿Qué son los Cursos de Especialización (Grado E)?</p><div class="list-group list-group-flush border rounded"><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud3_q3_a"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud3_q3" id="ud3_q3_a" value="a"><span><strong>a)</strong> Cursos de refuerzo de la ESO.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud3_q3_b"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud3_q3" id="ud3_q3_b" value="b"><span><strong>b)</strong> Programas para especializarse en áreas avanzadas tras un Grado Medio o Superior.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud3_q3_c"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud3_q3" id="ud3_q3_c" value="c"><span><strong>c)</strong> Permisos de conducir profesionales.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud3_q3_d"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud3_q3" id="ud3_q3_d" value="d"><span><strong>d)</strong> Prácticas obligatorias de 1.º de FP Básica.</span></label></div><div class="iq-feedback d-none"></div></div></div><div class="card border mb-3 iq-card" data-answer="b" data-feedback="El título de Técnico Básico permite el acceso directo a Ciclos Formativos de Grado Medio."><div class="card-body"><p class="fw-semibold mb-2"><span class="badge text-bg-primary me-2">4</span>¿Es posible acceder a un Ciclo Formativo de Grado Medio tras superar la FP Básica?</p><div class="list-group list-group-flush border rounded"><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud3_q4_a"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud3_q4" id="ud3_q4_a" value="a"><span><strong>a)</strong> No, primero hay que hacer una prueba de acceso obligatoria.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud3_q4_b"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud3_q4" id="ud3_q4_b" value="b"><span><strong>b)</strong> Sí, se tiene acceso directo con el título de Técnico Básico.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud3_q4_c"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud3_q4" id="ud3_q4_c" value="c"><span><strong>c)</strong> Solo si eres mayor de 25 años.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud3_q4_d"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud3_q4" id="ud3_q4_d" value="d"><span><strong>d)</strong> Solo si estudias primero Bachillerato.</span></label></div><div class="iq-feedback d-none"></div></div></div><div class="card border mb-3 iq-card" data-answer="b" data-feedback="La FP Dual une el aprendizaje en el centro con aprendizaje real en empresas u organismos equiparados."><div class="card-body"><p class="fw-semibold mb-2"><span class="badge text-bg-primary me-2">5</span>¿Qué significa que toda la nueva Formación Profesional tiene carácter Dual?</p><div class="list-group list-group-flush border rounded"><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud3_q5_a"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud3_q5" id="ud3_q5_a" value="a"><span><strong>a)</strong> Que siempre se estudia en dos idiomas distintos.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud3_q5_b"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud3_q5" id="ud3_q5_b" value="b"><span><strong>b)</strong> Que combina la formación en el centro educativo con un periodo obligatorio de formación en empresa u organismo equiparado.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud3_q5_c"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud3_q5" id="ud3_q5_c" value="c"><span><strong>c)</strong> Que hay que estudiar dos ciclos a la vez.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud3_q5_d"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud3_q5" id="ud3_q5_d" value="d"><span><strong>d)</strong> Que solo se puede hacer por internet.</span></label></div><div class="iq-feedback d-none"></div></div></div><div class="card border mb-3 iq-card" data-answer="b" data-feedback="Permite validar oficialmente competencias adquiridas mediante experiencia laboral o formación no formal."><div class="card-body"><p class="fw-semibold mb-2"><span class="badge text-bg-primary me-2">6</span>¿Para qué sirve el procedimiento de acreditación de competencias profesionales?</p><div class="list-group list-group-flush border rounded"><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud3_q6_a"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud3_q6" id="ud3_q6_a" value="a"><span><strong>a)</strong> Para convalidar asignaturas de primaria.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud3_q6_b"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud3_q6" id="ud3_q6_b" value="b"><span><strong>b)</strong> Para reconocer oficialmente la experiencia laboral adquirida trabajando, aunque no se tuviera título previo.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud3_q6_c"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud3_q6" id="ud3_q6_c" value="c"><span><strong>c)</strong> Para pedir vacaciones en la empresa.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud3_q6_d"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud3_q6" id="ud3_q6_d" value="d"><span><strong>d)</strong> Para crear una cuenta bancaria.</span></label></div><div class="iq-feedback d-none"></div></div></div><div class="card border mb-3 iq-card" data-answer="a" data-feedback="TodoFP es el portal oficial de referencia para consultar títulos, módulos y salidas de FP."><div class="card-body"><p class="fw-semibold mb-2"><span class="badge text-bg-primary me-2">7</span>¿Cuál es el portal oficial del Ministerio de Educación para consultar toda la oferta de Formación Profesional en España?</p><div class="list-group list-group-flush border rounded"><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud3_q7_a"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud3_q7" id="ud3_q7_a" value="a"><span><strong>a)</strong> TodoFP (<code>todofp.es</code>).</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud3_q7_b"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud3_q7" id="ud3_q7_b" value="b"><span><strong>b)</strong> Wikipedia.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud3_q7_c"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud3_q7" id="ud3_q7_c" value="c"><span><strong>c)</strong> Cualquier red social.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud3_q7_d"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud3_q7" id="ud3_q7_d" value="d"><span><strong>d)</strong> Un foro anónimo de internet.</span></label></div><div class="iq-feedback d-none"></div></div></div><div class="card border mb-3 iq-card" data-answer="b" data-feedback="Erasmus+ financia movilidades educativas y de prácticas en otros países europeos."><div class="card-body"><p class="fw-semibold mb-2"><span class="badge text-bg-primary me-2">8</span>El programa europeo que permite realizar prácticas de FP en empresas de otros países de la Unión Europea se llama:</p><div class="list-group list-group-flush border rounded"><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud3_q8_a"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud3_q8" id="ud3_q8_a" value="a"><span><strong>a)</strong> DAFO+.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud3_q8_b"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud3_q8" id="ud3_q8_b" value="b"><span><strong>b)</strong> Erasmus+.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud3_q8_c"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud3_q8" id="ud3_q8_c" value="c"><span><strong>c)</strong> SMART+.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud3_q8_d"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud3_q8" id="ud3_q8_d" value="d"><span><strong>d)</strong> LPRL+.</span></label></div><div class="iq-feedback d-none"></div></div></div><div class="d-flex flex-wrap gap-2 mt-3"><button type="button" class="btn btn-primary" onclick="checkInteractiveQuiz()"><i class="bi bi-check2-circle me-1"></i>Corregir test</button><button type="button" class="btn btn-outline-secondary" onclick="resetInteractiveQuiz()"><i class="bi bi-arrow-counterclockwise me-1"></i>Reiniciar</button></div><div id="iq-result" class="d-none"></div></div><div class="d-none d-print-block"><p><strong>1. Al superar todos los módulos de un Ciclo Formativo de Grado Básico se obtiene:</strong></p>
+<ul>
+<li>a) Solo un certificado de asistencia.</li>
+<li>b) El título de Técnico Básico y el título de Graduado en ESO.</li>
+<li>c) El título de Técnico Superior directamente.</li>
+<li>d) Únicamente el acceso a la universidad.</li>
+</ul>
+<p><strong>2. En el nuevo Sistema de FP (LO 3/2022), los Ciclos Formativos (Básico, Medio y Superior) corresponden al:</strong></p>
+<ul>
+<li>a) Grado A.</li>
+<li>b) Grado B.</li>
+<li>c) Grado D.</li>
+<li>d) Grado E.</li>
+</ul>
+<p><strong>3. ¿Qué son los Cursos de Especialización (Grado E)?</strong></p>
+<ul>
+<li>a) Cursos de refuerzo de la ESO.</li>
+<li>b) Programas para especializarse en áreas avanzadas tras un Grado Medio o Superior.</li>
+<li>c) Permisos de conducir profesionales.</li>
+<li>d) Prácticas obligatorias de 1.º de FP Básica.</li>
+</ul>
+<p><strong>4. ¿Es posible acceder a un Ciclo Formativo de Grado Medio tras superar la FP Básica?</strong></p>
+<ul>
+<li>a) No, primero hay que hacer una prueba de acceso obligatoria.</li>
+<li>b) Sí, se tiene acceso directo con el título de Técnico Básico.</li>
+<li>c) Solo si eres mayor de 25 años.</li>
+<li>d) Solo si estudias primero Bachillerato.</li>
+</ul>
+<p><strong>5. ¿Qué significa que toda la nueva Formación Profesional tiene carácter Dual?</strong></p>
+<ul>
+<li>a) Que siempre se estudia en dos idiomas distintos.</li>
+<li>b) Que combina la formación en el centro educativo con un periodo obligatorio de formación en empresa u organismo equiparado.</li>
+<li>c) Que hay que estudiar dos ciclos a la vez.</li>
+<li>d) Que solo se puede hacer por internet.</li>
+</ul>
+<p><strong>6. ¿Para qué sirve el procedimiento de acreditación de competencias profesionales?</strong></p>
+<ul>
+<li>a) Para convalidar asignaturas de primaria.</li>
+<li>b) Para reconocer oficialmente la experiencia laboral adquirida trabajando, aunque no se tuviera título previo.</li>
+<li>c) Para pedir vacaciones en la empresa.</li>
+<li>d) Para crear una cuenta bancaria.</li>
+</ul>
+<p><strong>7. ¿Cuál es el portal oficial del Ministerio de Educación para consultar toda la oferta de Formación Profesional en España?</strong></p>
+<ul>
+<li>a) TodoFP (<code>todofp.es</code>).</li>
+<li>b) Wikipedia.</li>
+<li>c) Cualquier red social.</li>
+<li>d) Un foro anónimo de internet.</li>
+</ul>
+<p><strong>8. El programa europeo que permite realizar prácticas de FP en empresas de otros países de la Unión Europea se llama:</strong></p>
+<ul>
+<li>a) DAFO+.</li>
+<li>b) Erasmus+.</li>
+<li>c) SMART+.</li>
+<li>d) LPRL+.</li>
+</ul></div><details class="solutions card border-success-subtle bg-success-subtle bg-opacity-10 p-3 my-3"><summary class="fw-bold text-success-emphasis">Ver soluciones del test (haz clic para desplegar)</summary><div class="solutions-body mt-2"><ol>
+<li><strong>b)</strong> Al completar la FP Básica se obtiene el título de Técnico Básico y el Graduado en ESO.</li>
+<li><strong>c)</strong> El Grado D agrupa los ciclos formativos de Grado Básico, Grado Medio y Grado Superior.</li>
+<li><strong>b)</strong> El Grado E equivale a cursos de especialización profesional tras titular en Grado Medio o Superior.</li>
+<li><strong>b)</strong> El título de Técnico Básico permite el acceso directo a Ciclos Formativos de Grado Medio.</li>
+<li><strong>b)</strong> La FP Dual une el aprendizaje en el centro con aprendizaje real en empresas u organismos equiparados.</li>
+<li><strong>b)</strong> Permite validar oficialmente competencias adquiridas mediante experiencia laboral o formación no formal.</li>
+<li><strong>a)</strong> TodoFP es el portal oficial de referencia para consultar títulos, módulos y salidas de FP.</li>
+<li><strong>b)</strong> Erasmus+ financia movilidades educativas y de prácticas en otros países europeos.</li>
+</ol></div></details></div></section>
+<section id="resumen-r-pido-de-la-unidad" class="card border-0 shadow-sm mb-4 section-card section-summary"><div class="card-body p-4"><h2><i class="bi bi-card-checklist text-primary"></i> <span>Resumen rápido de la unidad</span></h2><ul>
+<li>Al superar la FP Básica consigues <strong>Técnico Básico + Graduado en ESO</strong>.</li>
+<li>El nuevo Sistema de FP se organiza en <strong>5 grados acumulables (A, B, C, D y E)</strong>, desde microformaciones hasta Cursos de Especialización.</li>
+<li>Tras la FP Básica puedes acceder directamente a <strong>Grado Medio</strong>, entrar al <strong>mercado laboral</strong>, cursar <strong>Bachillerato</strong> o realizar <strong>Certificados Profesionales</strong>.</li>
+<li>Toda la FP incluye <strong>formación en empresa (Dual)</strong> y fomenta el <strong>aprendizaje a lo largo de la vida</strong>.</li>
+<li>Consulta siempre <strong>fuentes oficiales</strong>: Orientación del centro, TodoFP, tu Consejería de Educación y el SEPE.</li>
+</ul></div></section>
+<section id="glosario" class="card border-0 shadow-sm mb-4 section-card section-glossary"><div class="card-body p-4"><h2><i class="bi bi-book-half text-warning"></i> <span>Glosario</span></h2><ul>
+<li><strong>Acreditación de competencias:</strong> Procedimiento oficial para certificar lo que sabes hacer gracias a tu experiencia laboral o formación no reglada.</li>
+<li><strong>Certificado Profesional (Grado C):</strong> Acreditación oficial que valida las competencias necesarias para ejercer una ocupación concreta.</li>
+<li><strong>FP Dual:</strong> Modelo de formación que combina el aprendizaje en el centro educativo con la formación práctica en una empresa.</li>
+<li><strong>Grados A, B, C, D y E:</strong> Estructura escalonada y acumulable del nuevo Sistema de Formación Profesional en España.</li>
+<li><strong>Itinerario formativo:</strong> Camino de estudios y cursos que una persona elige para alcanzar una meta profesional.</li>
+<li><strong>TodoFP:</strong> Portal oficial del Ministerio de Educación dedicado a la información sobre la Formación Profesional.</li>
+</ul></div></section>
+            <nav class="d-flex justify-content-between align-items-center flex-wrap gap-2 mt-4 pt-3 border-top no-print">
+              <a class="btn btn-outline-primary" href="02-habilidades-sociales-y-trabajo-en-equipo.html"><i class="bi bi-arrow-left me-1"></i>UD 2: Habilidades sociales, comunicación y trabajo en equipo</a>
+              <a class="btn btn-primary" href="04-mercado-laboral-derechos-y-proyecto-profesional.html">UD 4: Mercado laboral, derechos básicos y proyecto profesional<i class="bi bi-arrow-right ms-1"></i></a>
+            </nav>
+          </div>
+        </div>
+        
+  </main>
+  <button id="back-to-top" class="btn btn-primary rounded-circle shadow no-print" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Volver arriba" style="width:44px;height:44px;">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+  <footer class="text-center text-body-secondary small py-4 border-top mt-4 no-print">
+    Módulo profesional <strong>3159 · Itinerario Personal para la Empleabilidad (IPE)</strong> — FP de Grado Básico (LO 3/2022 · RD 659/2023 · RD 498/2024)
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>// Modo oscuro / claro persistente
+(function initTheme() {
+  const saved = localStorage.getItem('ipe-theme') || 'light';
+  document.documentElement.setAttribute('data-bs-theme', saved);
+  const btn = document.getElementById('theme-toggle');
+  if (btn) btn.innerHTML = saved === 'dark' ? '<i class="bi bi-sun-fill"></i>' : '<i class="bi bi-moon-stars-fill"></i>';
+})();
+
+function toggleTheme() {
+  const cur = document.documentElement.getAttribute('data-bs-theme') || 'light';
+  const next = cur === 'dark' ? 'light' : 'dark';
+  document.documentElement.setAttribute('data-bs-theme', next);
+  localStorage.setItem('ipe-theme', next);
+  const btn = document.getElementById('theme-toggle');
+  if (btn) btn.innerHTML = next === 'dark' ? '<i class="bi bi-sun-fill"></i>' : '<i class="bi bi-moon-stars-fill"></i>';
+}
+
+function toggleAllSolutions(openState) {
+  document.querySelectorAll('details.solutions').forEach(d => { d.open = openState; });
+}
+
+function printDocument(includeSolutions) {
+  if (typeof includeSolutions === 'boolean') toggleAllSolutions(includeSolutions);
+  window.print();
+}
+
+// Barra de progreso de lectura + TOC activo + botón volver arriba
+window.addEventListener('scroll', () => {
+  const bar = document.getElementById('read-progress');
+  if (bar) {
+    const h = document.documentElement;
+    const pct = (h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight)) * 100;
+    bar.style.width = Math.min(100, Math.max(0, pct)) + '%';
+  }
+  const topBtn = document.getElementById('back-to-top');
+  if (topBtn) topBtn.classList.toggle('show', window.scrollY > 360);
+  const tocLinks = document.querySelectorAll('.toc-link');
+  if (tocLinks.length) {
+    let activeId = null;
+    document.querySelectorAll('.section-card[id]').forEach(sec => {
+      if (sec.getBoundingClientRect().top <= 130) activeId = sec.id;
+    });
+    tocLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + activeId));
+  }
+});
+
+// Respaldo ligero si Bootstrap JS no carga (modo 100 % sin conexión)
+(function offlineBootstrapFallback() {
+  if (typeof window.bootstrap !== 'undefined') return;
+  document.querySelectorAll('[data-bs-toggle="dropdown"]').forEach(btn => {
+    btn.addEventListener('click', e => {
+      e.preventDefault();
+      const menu = btn.nextElementSibling;
+      if (menu) menu.classList.toggle('show');
+    });
+  });
+  document.querySelectorAll('[data-bs-toggle="pill"]').forEach(tabBtn => {
+    tabBtn.addEventListener('click', () => {
+      const targetSel = tabBtn.getAttribute('data-bs-target');
+      const nav = tabBtn.closest('.nav');
+      if (nav) nav.querySelectorAll('.nav-link').forEach(b => b.classList.remove('active'));
+      tabBtn.classList.add('active');
+      const pane = document.querySelector(targetSel);
+      if (pane && pane.parentElement) {
+        pane.parentElement.querySelectorAll('.tab-pane').forEach(p => p.classList.remove('show', 'active'));
+        pane.classList.add('show', 'active');
+      }
+    });
+  });
+})();
+
+// Test interactivo autocorregible
+function checkInteractiveQuiz() {
+  const questions = document.querySelectorAll('.iq-card');
+  if (!questions.length) return;
+  let correct = 0;
+  let answered = 0;
+  questions.forEach(card => {
+    const ans = card.dataset.answer;
+    const fb = card.dataset.feedback || '';
+    const chosen = card.querySelector('input[type="radio"]:checked');
+    const fbBox = card.querySelector('.iq-feedback');
+    card.querySelectorAll('.quiz-option').forEach(lbl => lbl.classList.remove('opt-correct', 'opt-wrong'));
+    if (chosen) {
+      answered++;
+      const chosenLbl = chosen.closest('.quiz-option');
+      if (chosen.value === ans) {
+        correct++;
+        chosenLbl.classList.add('opt-correct');
+        fbBox.className = 'iq-feedback alert alert-success py-2 px-3 mt-2 mb-0 small';
+        fbBox.innerHTML = '<strong>¡Correcto!</strong> ' + fb;
+      } else {
+        chosenLbl.classList.add('opt-wrong');
+        const rightInput = card.querySelector('input[value="' + ans + '"]');
+        if (rightInput) rightInput.closest('.quiz-option').classList.add('opt-correct');
+        fbBox.className = 'iq-feedback alert alert-danger py-2 px-3 mt-2 mb-0 small';
+        fbBox.innerHTML = '<strong>Respuesta correcta: ' + ans + ')</strong> — ' + fb;
+      }
+      fbBox.classList.remove('d-none');
+    } else {
+      fbBox.className = 'iq-feedback alert alert-warning py-2 px-3 mt-2 mb-0 small';
+      fbBox.innerHTML = 'Sin responder. Selecciona una opción y vuelve a corregir.';
+      fbBox.classList.remove('d-none');
+    }
+  });
+  const total = questions.length;
+  const pct = Math.round((correct / total) * 100);
+  const res = document.getElementById('iq-result');
+  if (res) {
+    const tone = pct >= 80 ? 'success' : (pct >= 50 ? 'warning' : 'danger');
+    const msg = pct >= 80 ? '¡Excelente dominio de la unidad!' : (pct >= 50 ? 'Buen trabajo, repasa las preguntas marcadas.' : 'Conviene repasar el resumen antes de intentarlo de nuevo.');
+    res.className = 'alert alert-' + tone + ' mt-3 mb-0';
+    res.innerHTML = '<div class="d-flex justify-content-between align-items-center flex-wrap gap-2"><div><strong>Resultado: ' + correct + ' / ' + total + ' (' + pct + '%)</strong> — ' + msg + '</div><span class="badge text-bg-' + tone + ' fs-6">Nota: ' + (correct * 10 / total).toFixed(1) + '</span></div>';
+    res.classList.remove('d-none');
+  }
+}
+
+function resetInteractiveQuiz() {
+  document.querySelectorAll('.iq-card').forEach(card => {
+    card.querySelectorAll('input[type="radio"]').forEach(r => r.checked = false);
+    card.querySelectorAll('.quiz-option').forEach(l => l.classList.remove('opt-correct', 'opt-wrong'));
+    const fbBox = card.querySelector('.iq-feedback');
+    if (fbBox) fbBox.classList.add('d-none');
+  });
+  const res = document.getElementById('iq-result');
+  if (res) res.classList.add('d-none');
+}
+
+// Laboratorio interactivo UD 1: Calculadora RIASEC + Borrador DAFO guardado en localStorage
+function calcRiasec() {
+  const labels = {
+    R: ['Realista (Práctico)', 'Electricidad, mecánica, mantenimiento, informática de sistemas, cocina o jardinería.'],
+    I: ['Investigador (Analítico)', 'Soporte informático, diagnóstico de averías, laboratorio o control técnico.'],
+    A: ['Artístico (Creativo)', 'Peluquería y estética, cocina creativa, diseño gráfico, escaparatismo o carpintería.'],
+    S: ['Social (Personas)', 'Comercio, recepción, atención a clientes, hostelería o atención sociosanitaria.'],
+    E: ['Emprendedor (Iniciativa)', 'Ventas, encargado de tienda, gestión de proyectos o trabajo autónomo.'],
+    C: ['Convencional (Organizado)', 'Servicios administrativos, archivo digital, almacén o control de pedidos.']
+  };
+  const scores = Object.keys(labels).map(k => {
+    const el = document.getElementById('riasec-' + k);
+    return { key: k, val: el ? parseInt(el.value, 10) : 3 };
+  }).sort((a, b) => b.val - a.val);
+  const top1 = scores[0], top2 = scores[1];
+  const out = document.getElementById('riasec-result');
+  if (out) {
+    out.innerHTML =
+      '<div class="alert alert-primary mb-0">' +
+      '<h6 class="fw-bold mb-2"><i class="bi bi-compass-fill me-1"></i>Tus dos perfiles predominantes: ' + top1.key + ' + ' + top2.key + '</h6>' +
+      '<p class="mb-1"><strong>1.º ' + labels[top1.key][0] + ' (' + top1.val + '/5):</strong> ' + labels[top1.key][1] + '</p>' +
+      '<p class="mb-0"><strong>2.º ' + labels[top2.key][0] + ' (' + top2.val + '/5):</strong> ' + labels[top2.key][1] + '</p>' +
+      '</div>';
+  }
+}
+
+(function initDafoDraft() {
+  const fields = ['dafo-f', 'dafo-d', 'dafo-o', 'dafo-a'];
+  fields.forEach(id => {
+    const el = document.getElementById(id);
+    if (!el) return;
+    el.value = localStorage.getItem('ipe-' + id) || '';
+    el.addEventListener('input', () => localStorage.setItem('ipe-' + id, el.value));
+  });
+})();
+
+function clearDafoDraft() {
+  ['dafo-f', 'dafo-d', 'dafo-o', 'dafo-a'].forEach(id => {
+    localStorage.removeItem('ipe-' + id);
+    const el = document.getElementById(id);
+    if (el) el.value = '';
+  });
+}</script>
+</body>
+</html>

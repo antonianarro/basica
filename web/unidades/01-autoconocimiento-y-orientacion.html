@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UD 1: Autoconocimiento y orientación profesional — IPE FP Básica</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../estilos.css">
+</head>
+<body>
+  <div id="read-progress" class="no-print"></div>
+  <nav class="navbar navbar-expand-lg navbar-dark ipe-navbar sticky-top shadow-sm no-print">
+    <div class="container-xl">
+      <div class="d-flex align-items-center">
+        
+        <button class="btn btn-sm btn-outline-light d-lg-none me-2" type="button" data-bs-toggle="offcanvas" data-bs-target="#ipeSidebarMenu" aria-controls="ipeSidebarMenu" title="Abrir índice y temario">
+          <i class="bi bi-list fs-5"></i>
+        </button>
+        <a class="navbar-brand fw-bold d-flex align-items-center gap-2 mb-0" href="../index.html">
+          <i class="bi bi-mortarboard-fill"></i>
+          <span>IPE · FP Básica</span>
+          <span class="badge bg-light text-primary d-none d-sm-inline">3159</span>
+        </a>
+      </div>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#ipeNav" aria-controls="ipeNav" aria-expanded="false" aria-label="Menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="ipeNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-1">
+          <li class="nav-item"><a class="nav-link text-white" href="../index.html"><i class="bi bi-house-door-fill me-1"></i>Inicio</a></li>
+          
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle text-white active" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            <i class="bi bi-journal-bookmark-fill me-1"></i>Unidades
+          </a>
+          <ul class="dropdown-menu dropdown-menu-end shadow">
+            <li><a class="dropdown-item active" href="01-autoconocimiento-y-orientacion.html"><span class="badge text-bg-light text-primary me-1">UD 1</span> Autoconocimiento y orientación profesional <i class="bi bi-check2 ms-1"></i></a></li><li><a class="dropdown-item" href="02-habilidades-sociales-y-trabajo-en-equipo.html"><span class="badge text-bg-primary me-1">UD 2</span> Habilidades sociales, comunicación y trabajo en equipo</a></li><li><a class="dropdown-item" href="03-itinerarios-formativos-y-sistema-fp.html"><span class="badge text-bg-primary me-1">UD 3</span> Itinerarios formativos y el nuevo Sistema de FP</a></li><li><a class="dropdown-item" href="04-mercado-laboral-derechos-y-proyecto-profesional.html"><span class="badge text-bg-primary me-1">UD 4</span> Mercado laboral, derechos básicos y proyecto profesional</a></li><li><a class="dropdown-item" href="05-busqueda-activa-de-empleo-y-herramientas-digitales.html"><span class="badge text-bg-primary me-1">UD 5</span> Búsqueda activa de empleo y herramientas digitales</a></li><li><a class="dropdown-item" href="06-prl-conceptos-basicos-y-riesgos-laborales.html"><span class="badge text-bg-primary me-1">UD 6</span> Prevención de Riesgos Laborales (I): Conceptos básicos, riesgos y protección</a></li><li><a class="dropdown-item" href="07-prl-gestion-emergencias-y-primeros-auxilios.html"><span class="badge text-bg-primary me-1">UD 7</span> Prevención de Riesgos Laborales (II): Gestión, emergencias y primeros auxilios</a></li>
+          </ul>
+        </li>
+          <li class="nav-item"><a class="nav-link text-white" href="../cuadernillo-completo.html"><i class="bi bi-book me-1"></i>Cuadernillo</a></li><li class="nav-item"><a class="nav-link text-white" href="../../diapositivas/ud01.html"><i class="bi bi-easel me-1"></i>Diapositivas</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            <i class="bi bi-download me-1"></i>Descargas
+          </a>
+          <ul class="dropdown-menu dropdown-menu-end shadow">
+            <li><h6 class="dropdown-header">Cuadernillos editables</h6></li>
+            <li><a class="dropdown-item" href="../../documentos/odt/IPE_FP_Basica_Completo.odt"><i class="bi bi-file-earmark-text text-success me-2"></i>LibreOffice (.odt)</a></li>
+            <li><a class="dropdown-item" href="../../documentos/docx/IPE_FP_Basica_Completo.docx"><i class="bi bi-file-earmark-word text-primary me-2"></i>Word (.docx)</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><h6 class="dropdown-header">Aules / Moodle</h6></li>
+            <li><a class="dropdown-item" href="../../documentos/aules-moodle/IPE_FP_Basica_Aules_Paquete_HTML.zip"><i class="bi bi-file-earmark-zip text-warning me-2"></i>Paquete HTML (.zip)</a></li>
+            <li><a class="dropdown-item" href="../../documentos/aules-moodle/IPE_FP_Basica_Preguntas_GIFT.txt"><i class="bi bi-ui-checks text-info me-2"></i>Banco 62 preguntas (GIFT)</a></li>
+          </ul>
+        </li>
+          <li class="nav-item ms-lg-2 mt-2 mt-lg-0 d-flex flex-wrap gap-1">
+            <button class="btn btn-sm btn-outline-light" onclick="printDocument(false)" title="Imprimir o guardar PDF sin soluciones">
+              <i class="bi bi-printer me-1"></i>PDF
+            </button>
+            <button class="btn btn-sm btn-light text-primary fw-semibold" onclick="printDocument(true)" title="Imprimir o guardar PDF con soluciones">
+              <i class="bi bi-file-earmark-check me-1"></i>PDF + Sol.
+            </button>
+            <button id="theme-toggle" class="btn btn-sm btn-outline-light" onclick="toggleTheme()" title="Cambiar modo claro/oscuro">
+              <i class="bi bi-moon-stars-fill"></i>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <div class="offcanvas offcanvas-start no-print" tabindex="-1" id="ipeSidebarMenu" aria-labelledby="ipeSidebarMenuLabel">
+    <div class="offcanvas-header border-bottom">
+      <h5 class="offcanvas-title fw-bold" id="ipeSidebarMenuLabel"><i class="bi bi-compass me-1 text-primary"></i>Navegación IPE</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
+    </div>
+    <div class="offcanvas-body">
+      
+                <div class="fw-bold text-uppercase small text-body-secondary mb-2">
+                  <i class="bi bi-list-nested me-1"></i>En esta unidad
+                </div>
+                <nav class="d-flex flex-column gap-1">
+                  <a class="toc-link" href="#qu-vas-a-aprender-en-esta-unidad">¿Qué vas a aprender en esta unidad?</a>
+<a class="toc-link" href="#1-por-qu-empezar-por-conocerte-a-ti-mismo">1. ¿Por qué empezar por conocerte a ti mismo?</a>
+<a class="toc-link" href="#2-intereses-motivaciones-valores-y-el-modelo-ria">2. Intereses, motivaciones, valores y el modelo RIASEC</a>
+<a class="toc-link" href="#3-competencias-t-cnicas-personales-y-sociales">3. Competencias técnicas, personales y sociales</a>
+<a class="toc-link" href="#4-autoconcepto-autoestima-y-mentalidad-de-crecim">4. Autoconcepto, autoestima y mentalidad de crecimiento</a>
+<a class="toc-link" href="#5-el-an-lisis-dafo-personal-y-la-estrategia-came">5. El análisis DAFO personal y la estrategia CAME</a>
+<a class="toc-link" href="#6-expectativas-de-futuro-objetivos-smart-y-micro">6. Expectativas de futuro: objetivos SMART y micro-hábitos</a>
+<a class="toc-link" href="#lab-autoconocimiento">Laboratorio interactivo</a>
+<a class="toc-link" href="#actividades-pr-cticas">Actividades prácticas</a>
+<a class="toc-link" href="#test-de-autoevaluaci-n">Test de autoevaluación</a>
+<a class="toc-link" href="#resumen-r-pido-de-la-unidad">Resumen rápido de la unidad</a>
+<a class="toc-link" href="#glosario">Glosario</a>
+                </nav>
+                <hr class="my-3">
+                <div class="fw-bold text-uppercase small text-body-secondary mb-2">
+                  <i class="bi bi-collection me-1"></i>Todas las unidades
+                </div>
+                <nav class="d-flex flex-column gap-1">
+                  <a class="unit-mini-link current" href="01-autoconocimiento-y-orientacion.html"><span class="badge text-bg-primary">UD 1</span><span class="text-truncate">Autoconocimiento y orientación profesional</span></a><a class="unit-mini-link" href="02-habilidades-sociales-y-trabajo-en-equipo.html"><span class="badge text-bg-secondary">UD 2</span><span class="text-truncate">Habilidades sociales, comunicación y trabajo en equipo</span></a><a class="unit-mini-link" href="03-itinerarios-formativos-y-sistema-fp.html"><span class="badge text-bg-secondary">UD 3</span><span class="text-truncate">Itinerarios formativos y el nuevo Sistema de FP</span></a><a class="unit-mini-link" href="04-mercado-laboral-derechos-y-proyecto-profesional.html"><span class="badge text-bg-secondary">UD 4</span><span class="text-truncate">Mercado laboral, derechos básicos y proyecto profesional</span></a><a class="unit-mini-link" href="05-busqueda-activa-de-empleo-y-herramientas-digitales.html"><span class="badge text-bg-secondary">UD 5</span><span class="text-truncate">Búsqueda activa de empleo y herramientas digitales</span></a><a class="unit-mini-link" href="06-prl-conceptos-basicos-y-riesgos-laborales.html"><span class="badge text-bg-secondary">UD 6</span><span class="text-truncate">Prevención de Riesgos Laborales (I): Conceptos básicos, riesgos y protección</span></a><a class="unit-mini-link" href="07-prl-gestion-emergencias-y-primeros-auxilios.html"><span class="badge text-bg-secondary">UD 7</span><span class="text-truncate">Prevención de Riesgos Laborales (II): Gestión, emergencias y primeros auxilios</span></a>
+                </nav>
+                <hr class="my-3">
+                <div class="d-grid gap-2">
+                  <a class="btn btn-sm btn-outline-primary" href="../index.html"><i class="bi bi-house-door me-1"></i>Índice general</a>
+                  <a class="btn btn-sm btn-outline-secondary" href="../cuadernillo-completo.html"><i class="bi bi-journal-text me-1"></i>Cuadernillo completo</a>
+                </div>
+    </div>
+  </div>
+  <main class="container-xl py-4 fallback-wrap">
+    
+        
+        <nav aria-label="breadcrumb" class="mb-3 no-print">
+          <ol class="breadcrumb small mb-0">
+            <li class="breadcrumb-item"><a class="text-decoration-none" href="../index.html"><i class="bi bi-house-door me-1"></i>Inicio</a></li>
+            <li class="breadcrumb-item active" aria-current="page">UD 1: Autoconocimiento y orientación profesional</li>
+          </ol>
+        </nav>
+        
+        <header class="ipe-hero mb-4">
+          <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
+            <span class="badge bg-light text-primary fs-6">Unidad Didáctica 1</span>
+            <span class="badge bg-white bg-opacity-25 text-white">Módulo 3159 · FP Básica</span>
+          </div>
+          <h1 class="display-6 fw-bold mb-3">Autoconocimiento y orientación profesional</h1>
+          <div class="ipe-ra-box small">
+            <i class="bi bi-award-fill me-1"></i> Resultado de Aprendizaje 1 (RA 1): Desarrolla actividades de autoconocimiento que le permiten orientarse a campos profesionales motivadores en los que puede desplegar todas sus capacidades.
+          </div>
+          
+            <div class="d-flex flex-wrap gap-2 mt-3 no-print">
+              <a class="btn btn-sm btn-light text-primary fw-semibold" href="../../diapositivas/ud01.html"><i class="bi bi-easel2-fill me-1"></i>Diapositivas</a>
+              <a class="btn btn-sm btn-outline-light" href="../../documentos/odt/01-autoconocimiento-y-orientacion.odt"><i class="bi bi-file-earmark-text me-1"></i>LibreOffice (.odt)</a>
+              <a class="btn btn-sm btn-outline-light" href="../../documentos/docx/01-autoconocimiento-y-orientacion.docx"><i class="bi bi-file-earmark-word me-1"></i>Word (.docx)</a>
+            </div>
+        </header>
+        
+        <div class="row g-4">
+          <aside class="col-lg-3 toc-col d-none d-lg-block no-print">
+            <div class="card border-0 shadow-sm toc-sticky">
+              <div class="card-body p-3">
+                
+                <div class="fw-bold text-uppercase small text-body-secondary mb-2">
+                  <i class="bi bi-list-nested me-1"></i>En esta unidad
+                </div>
+                <nav class="d-flex flex-column gap-1">
+                  <a class="toc-link" href="#qu-vas-a-aprender-en-esta-unidad">¿Qué vas a aprender en esta unidad?</a>
+<a class="toc-link" href="#1-por-qu-empezar-por-conocerte-a-ti-mismo">1. ¿Por qué empezar por conocerte a ti mismo?</a>
+<a class="toc-link" href="#2-intereses-motivaciones-valores-y-el-modelo-ria">2. Intereses, motivaciones, valores y el modelo RIASEC</a>
+<a class="toc-link" href="#3-competencias-t-cnicas-personales-y-sociales">3. Competencias técnicas, personales y sociales</a>
+<a class="toc-link" href="#4-autoconcepto-autoestima-y-mentalidad-de-crecim">4. Autoconcepto, autoestima y mentalidad de crecimiento</a>
+<a class="toc-link" href="#5-el-an-lisis-dafo-personal-y-la-estrategia-came">5. El análisis DAFO personal y la estrategia CAME</a>
+<a class="toc-link" href="#6-expectativas-de-futuro-objetivos-smart-y-micro">6. Expectativas de futuro: objetivos SMART y micro-hábitos</a>
+<a class="toc-link" href="#lab-autoconocimiento">Laboratorio interactivo</a>
+<a class="toc-link" href="#actividades-pr-cticas">Actividades prácticas</a>
+<a class="toc-link" href="#test-de-autoevaluaci-n">Test de autoevaluación</a>
+<a class="toc-link" href="#resumen-r-pido-de-la-unidad">Resumen rápido de la unidad</a>
+<a class="toc-link" href="#glosario">Glosario</a>
+                </nav>
+                <hr class="my-3">
+                <div class="fw-bold text-uppercase small text-body-secondary mb-2">
+                  <i class="bi bi-collection me-1"></i>Todas las unidades
+                </div>
+                <nav class="d-flex flex-column gap-1">
+                  <a class="unit-mini-link current" href="01-autoconocimiento-y-orientacion.html"><span class="badge text-bg-primary">UD 1</span><span class="text-truncate">Autoconocimiento y orientación profesional</span></a><a class="unit-mini-link" href="02-habilidades-sociales-y-trabajo-en-equipo.html"><span class="badge text-bg-secondary">UD 2</span><span class="text-truncate">Habilidades sociales, comunicación y trabajo en equipo</span></a><a class="unit-mini-link" href="03-itinerarios-formativos-y-sistema-fp.html"><span class="badge text-bg-secondary">UD 3</span><span class="text-truncate">Itinerarios formativos y el nuevo Sistema de FP</span></a><a class="unit-mini-link" href="04-mercado-laboral-derechos-y-proyecto-profesional.html"><span class="badge text-bg-secondary">UD 4</span><span class="text-truncate">Mercado laboral, derechos básicos y proyecto profesional</span></a><a class="unit-mini-link" href="05-busqueda-activa-de-empleo-y-herramientas-digitales.html"><span class="badge text-bg-secondary">UD 5</span><span class="text-truncate">Búsqueda activa de empleo y herramientas digitales</span></a><a class="unit-mini-link" href="06-prl-conceptos-basicos-y-riesgos-laborales.html"><span class="badge text-bg-secondary">UD 6</span><span class="text-truncate">Prevención de Riesgos Laborales (I): Conceptos básicos, riesgos y protección</span></a><a class="unit-mini-link" href="07-prl-gestion-emergencias-y-primeros-auxilios.html"><span class="badge text-bg-secondary">UD 7</span><span class="text-truncate">Prevención de Riesgos Laborales (II): Gestión, emergencias y primeros auxilios</span></a>
+                </nav>
+                <hr class="my-3">
+                <div class="d-grid gap-2">
+                  <a class="btn btn-sm btn-outline-primary" href="../index.html"><i class="bi bi-house-door me-1"></i>Índice general</a>
+                  <a class="btn btn-sm btn-outline-secondary" href="../cuadernillo-completo.html"><i class="bi bi-journal-text me-1"></i>Cuadernillo completo</a>
+                </div>
+              </div>
+            </div>
+          </aside>
+          <div class="col-lg-9 print-full-width">
+            <section id="qu-vas-a-aprender-en-esta-unidad" class="card border-0 shadow-sm mb-4 section-card "><div class="card-body p-4"><h2><i class="bi bi-bullseye text-primary"></i> <span>¿Qué vas a aprender en esta unidad?</span></h2><ol>
+<li>Qué es el <strong>autoconocimiento</strong> y por qué es el punto de partida para elegir un trabajo que te motive y encaje contigo.</li>
+<li>Diferenciar <strong>intereses, motivaciones, valores, habilidades y competencias</strong> (y descubrir tu perfil profesional con el modelo <strong>RIASEC</strong>).</li>
+<li>Identificar tus <strong>competencias técnicas, personales y sociales</strong>, incluso si todavía no tienes experiencia laboral previa.</li>
+<li>Fortalecer tu <strong>autoestima</strong>, tu <strong>autoconcepto</strong> y desarrollar una <strong>mentalidad de crecimiento</strong> ante los errores.</li>
+<li>Elaborar tu propio <strong>análisis DAFO personal</strong> y transformarlo en acciones concretas con la estrategia <strong>CAME</strong>.</li>
+<li>Convertir tus metas en <strong>objetivos SMART</strong> y pequeños hábitos semanales fáciles de cumplir.</li>
+</ol></div></section>
+<section id="1-por-qu-empezar-por-conocerte-a-ti-mismo" class="card border-0 shadow-sm mb-4 section-card "><div class="card-body p-4"><h2><i class="bi bi-bookmark-fill text-primary"></i> <span>1. ¿Por qué empezar por conocerte a ti mismo?</span></h2><p>Elegir un oficio o aceptar cualquier empleo sin conocerte es como intentar comprar unas zapatillas sin saber tu número ni para qué las vas a usar. El <strong>autoconocimiento profesional</strong> consiste en parar un momento, observarte con honestidad y responder a cinco preguntas clave:</p>
+<ul>
+<li><strong>¿Qué me gusta hacer?</strong> <em>(Intereses)</em></li>
+<li><strong>¿Qué me da ganas de esforzarme?</strong> <em>(Motivaciones)</em></li>
+<li><strong>¿Qué es importante para mí en un trabajo?</strong> <em>(Valores)</em></li>
+<li><strong>¿Qué se me da bien o aprendo rápido?</strong> <em>(Habilidades y competencias)</em></li>
+<li><strong>¿Qué necesito practicar o mejorar?</strong> <em>(Áreas de mejora)</em></li>
+</ul>
+<pre class="schema"><code>                  +---------------------------+
+                  |     AUTOCONOCIMIENTO      |
+                  +-------------+-------------+
+                                |
+      +----------------+--------+--------+----------------+
+      |                |                 |                |
+  INTERESES       HABILIDADES         VALORES       MOTIVACIONES
+(¿Qué me gusta?) (¿Qué sé hacer?) (¿Qué me importa?) (¿Qué me impulsa?)
+      |                |                 |                |
+      +----------------+--------+--------+----------------+
+                                |
+                                v
+                  +---------------------------+
+                  |   ORIENTACIÓN PROFESIONAL |
+                  | (Elegir bien mi camino)   |
+                  +---------------------------+</code></pre>
+<blockquote class="callout"><strong>Ejemplo cotidiano:</strong> A Lucía le encanta ayudar a la gente y tiene mucha paciencia (interés y habilidad), pero se agobia si pasa 8 horas sola delante de una pantalla. Sabiendo esto, disfrutará mucho más en puestos con trato al público (comercio, peluquería, recepción, cocina de cara al cliente o atención a personas) que en un puesto aislado sin contacto humano.</blockquote></div></section>
+<section id="2-intereses-motivaciones-valores-y-el-modelo-ria" class="card border-0 shadow-sm mb-4 section-card "><div class="card-body p-4"><h2><i class="bi bi-bookmark-fill text-primary"></i> <span>2. Intereses, motivaciones, valores y el modelo RIASEC</span></h2><p>Muchas veces usamos estas palabras como si fueran lo mismo, pero cada una aporta una pista distinta sobre tu futuro trabajo:</p>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Concepto</th><th>Pregunta clave</th><th>Ejemplos reales en FP Básica</th></tr></thead><tbody><tr><td><strong>Intereses profesionales</strong></td><td>¿Qué actividades me atraen y hacen que se me pase el tiempo rápido?</td><td>Reparar equipos, cocinar, peinar y maquillar, atender clientes, organizar documentos, trabajar con ordenadores o cuidar plantas.</td></tr><tr><td><strong>Motivaciones</strong></td><td>¿Qué motor me empuja a levantarme y dar lo mejor de mí?</td><td>Ganar mi propio dinero, ser independiente, aprender un oficio real, ayudar a otras personas, sentirme útil y valorado.</td></tr><tr><td><strong>Valores laborales</strong></td><td>¿Qué condiciones considero irrenunciables para estar a gusto?</td><td>Buen ambiente de equipo, respeto, estabilidad, horario que deje tiempo libre, seguridad, creatividad o trabajo bien hecho.</td></tr><tr><td><strong>Habilidades y destrezas</strong></td><td>¿Qué hago con soltura o aprendo con facilidad?</td><td>Montar piezas con precisión, escuchar, explicar bien, mantener el orden, detectar fallos rápido, tratar con educación.</td></tr></tbody></table></div>
+<h3>Motivación intrínseca vs. extrínseca</h3>
+<ul>
+<li><strong>Motivación intrínseca (nace de dentro):</strong> Haces una tarea porque te interesa, disfrutas aprendiendo o te da orgullo ver el resultado. <em>Ejemplo: desmontar y arreglar un ordenador viejo porque te fascina entender cómo funciona por dentro.</em></li>
+<li><strong>Motivación extrínseca (viene de fuera):</strong> Actúas para conseguir una recompensa externa o evitar un castigo. <em>Ejemplo: hacer horas extra para cobrar más dinero o entregar un trabajo solo para no suspender.</em></li>
+</ul>
+<blockquote class="callout"><strong>Truco profesional:</strong> En cualquier empleo se combinan las dos. El sueldo (extrínseca) es fundamental para vivir, pero si tu trabajo también conecta con algo que te gusta o valoras (intrínseca), rendirás mejor, aprenderás más rápido y te quemarás menos.</blockquote>
+<h3>Descubre tu perfil de intereses: el modelo RIASEC (Holland)</h3>
+<p>El psicólogo John Holland descubrió que casi todos los oficios y personas combinan <strong>6 grandes áreas de interés</strong> (normalmente destacas en 2 o 3):</p>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Letra</th><th>Perfil</th><th>Te gusta…</th><th>Ejemplos de profesiones cercanas</th></tr></thead><tbody><tr><td><strong>R</strong></td><td><strong>Realista (Práctico)</strong></td><td>Trabajar con las manos, herramientas, máquinas, tecnología o al aire libre.</td><td>Electricista, mecánico, técnico de mantenimiento, informático de sistemas, jardinero, cocinero.</td></tr><tr><td><strong>I</strong></td><td><strong>Investigador (Analítico)</strong></td><td>Entender cómo funcionan las cosas, resolver problemas lógicos y buscar fallos.</td><td>Soporte técnico informático, diagnóstico de averías, laboratorio, análisis de datos.</td></tr><tr><td><strong>A</strong></td><td><strong>Artístico (Creativo)</strong></td><td>Diseñar, crear, decorar, innovar y dar tu toque personal.</td><td>Peluquería y estética, cocina creativa, diseño gráfico, escaparatismo, carpintería artesanal.</td></tr><tr><td><strong>S</strong></td><td><strong>Social (Ayuda y trato)</strong></td><td>Tratar con personas, escuchar, enseñar, cuidar o atender al público.</td><td>Dependiente de comercio, recepcionista, atención sociosanitaria, monitor, camarero.</td></tr><tr><td><strong>E</strong></td><td><strong>Emprendedor (Liderazgo)</strong></td><td>Convencer, vender, organizar proyectos, tomar la iniciativa o montar un negocio.</td><td>Comercial, encargado de tienda, gestión de eventos, trabajador autónomo.</td></tr><tr><td><strong>C</strong></td><td><strong>Convencional (Organizado)</strong></td><td>Ordenar datos, seguir procedimientos claros, clasificar y llevar control.</td><td>Auxiliar administrativo, gestión de almacén, contabilidad básica, archivo digital.</td></tr></tbody></table></div></div></section>
+<section id="3-competencias-t-cnicas-personales-y-sociales" class="card border-0 shadow-sm mb-4 section-card "><div class="card-body p-4"><h2><i class="bi bi-bookmark-fill text-primary"></i> <span>3. Competencias técnicas, personales y sociales</span></h2><p>Cuando una empresa entrevista a alguien para su primer empleo o para prácticas, no mira solo las notas. Evalúa el conjunto de sus <strong>competencias profesionales</strong>, divididas en tres bloques:</p>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Tipo de competencia</th><th>¿Qué mide?</th><th>Ejemplos muy valorados en FP Básica</th></tr></thead><tbody><tr><td><strong>Competencias técnicas</strong> (<em>Hard skills</em>)</td><td>Lo que sabes hacer propio de tu oficio (se aprende en clase, taller y empresa).</td><td>Instalar un sistema operativo, cablear un cuadro eléctrico, elaborar un menú, archivar facturas, realizar una manicura o cambiar un filtro.</td></tr><tr><td><strong>Competencias personales</strong> (<em>Soft skills</em>)</td><td>Cómo te organizas, te comportas y respondes ante los retos.</td><td><strong>Puntualidad</strong>, responsabilidad, orden y limpieza, iniciativa, tolerancia a la frustración, ganas de aprender y adaptación a cambios.</td></tr><tr><td><strong>Competencias sociales</strong> (<em>Soft skills</em>)</td><td>Cómo te relacionas con compañeros, encargados y clientes.</td><td>Trato respetuoso, trabajo en equipo, empatía, escucha activa, saber pedir ayuda a tiempo y aceptar consejos sin enfadarte.</td></tr></tbody></table></div>
+<blockquote class="callout"><strong>Realidad del mercado laboral:</strong> Muchas empresas repiten la misma frase: <em>«Contratamos por las competencias técnicas, pero mantenemos (o despedimos) por la actitud y las competencias personales y sociales»</em>. Si una empresa ve que eres puntual, educado, cuidas las herramientas y tienes ganas de aprender, estará encantada de enseñarte la parte técnica que te falte.</blockquote>
+<h3>¿Cómo demostrar competencias si todavía NO tienes experiencia laboral?</h3>
+<p>Muchos alumnos piensan: <em>«Como nunca he tenido contrato, no tengo nada que aportar»</em>. ¡Error! Ya has desarrollado competencias reales en tu día a día:</p>
+<ul>
+<li><strong>En las prácticas de taller o proyectos de clase:</strong> Cumplir plazos, usar herramientas con seguridad y trabajar en equipo.</li>
+<li><strong>En el deporte, música o actividades de grupo:</strong> Constancia, disciplina, compañerismo y saber perder o ganar.</li>
+<li><strong>Ayudando en casa o en negocios familiares:</strong> Responsabilidad, organización del tiempo, atención a personas o pequeñas reparaciones.</li>
+<li><strong>En voluntariado o cuidado de hermanos/mayores:</strong> Paciencia, empatía, resolución de imprevistos y confianza.</li>
+</ul></div></section>
+<section id="4-autoconcepto-autoestima-y-mentalidad-de-crecim" class="card border-0 shadow-sm mb-4 section-card "><div class="card-body p-4"><h2><i class="bi bi-bookmark-fill text-primary"></i> <span>4. Autoconcepto, autoestima y mentalidad de crecimiento</span></h2><p>Lo que piensas de ti mismo determina hasta dónde te atreves a llegar:</p>
+<ul>
+<li><strong>Autoconcepto (cabeza):</strong> Es la <strong>imagen descriptiva</strong> que tienes de ti (<em>«soy bueno arreglando cosas», «me cuesta concentrarme por la tarde», «soy amable con la gente»</em>).</li>
+<li><strong>Autoestima (corazón):</strong> Es el <strong>aprecio y valor</strong> que sientes hacia ti mismo.</li>
+</ul>
+<h3>Tres niveles de autoestima en el entorno laboral</h3>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Autoestima baja</th><th>Autoestima sana y realista (objetivo)</th><th>Exceso de confianza irreal</th></tr></thead><tbody><tr><td>Piensas <em>«no sirvo para nada»</em> y ni siquiera entregas el currículum.</td><td>Reconoces tus puntos fuertes y aceptas tus fallos para mejorar.</td><td>Crees que ya lo sabes todo y desprecias consejos.</td></tr><tr><td>Si te equivocas una vez, te bloqueas y abandonas.</td><td>Ves el error como información útil para hacerlo mejor la próxima vez.</td><td>Cuando algo sale mal, la culpa siempre es de los demás.</td></tr></tbody></table></div>
+<h3>Mentalidad fija vs. Mentalidad de crecimiento</h3>
+<p>La psicóloga Carol Dweck demostró que cambiar tu diálogo interior transforma tus resultados. Nadie nace sabiendo un oficio: <strong>las capacidades se entrenan como un músculo</strong>.</p>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Mentalidad fija (te frena)</th><th>Mentalidad de crecimiento (te impulsa)</th></tr></thead><tbody><tr><td><em>«Se me da fatal la informática / el taller, no valgo para esto.»</em></td><td><em>«Todavía no lo domino; si practico paso a paso, mejoraré.»</em></td></tr><tr><td><em>«Si pregunto una duda, pensarán que soy tonto.»</em></td><td><em>«Preguntar a tiempo demuestra interés y evita errores graves.»</em></td></tr><tr><td><em>«Me ha salido mal a la primera, lo dejo.»</em></td><td><em>«¿En qué paso me he equivocado? Voy a probar de otra forma.»</em></td></tr><tr><td><em>«El profesor me corrige porque me tiene manía.»</em></td><td><em>«Una corrección es una pista gratuita para subir de nivel.»</em></td></tr></tbody></table></div>
+<h3>Un truco extra: la Ventana de Johari</h3>
+<p>No siempre nos conocemos del todo solos. A veces tienes virtudes que <strong>tú no ves, pero tus compañeros y profesores sí notan</strong> (eso se llama tu <em>área ciega</em>). Pedir opinión sincera a personas de confianza te ayuda a descubrir talentos ocultos y pequeños fallos que puedes corregir fácilmente.</p></div></section>
+<section id="5-el-an-lisis-dafo-personal-y-la-estrategia-came" class="card border-0 shadow-sm mb-4 section-card "><div class="card-body p-4"><h2><i class="bi bi-bookmark-fill text-primary"></i> <span>5. El análisis DAFO personal y la estrategia CAME</span></h2><p>El <strong>DAFO</strong> (Debilidades, Amenazas, Fortalezas y Oportunidades) es la herramienta más usada en orientación laboral para hacer una «radiografía» clara de tu situación actual.</p>
+<p>Combina <strong>dos miradas</strong>:</p>
+<ul>
+<li><strong>Interna (depende de ti):</strong> Fortalezas (+) y Debilidades (-).</li>
+<li><strong>Externa (depende del entorno):</strong> Oportunidades (+) y Amenazas (-).</li>
+</ul>
+<pre class="schema"><code>+-----------------------------------+-----------------------------------+
+|         ANÁLISIS INTERNO          |         ANÁLISIS EXTERNO          |
+|        (Depende de ti)            |       (Viene de tu entorno)       |
++-----------------------------------+-----------------------------------+
+|  [F] FORTALEZAS (+)               |  [O] OPORTUNIDADES (+)            |
+|  Tus puntos fuertes: actitud,     |  Ventajas de tu zona, sector o    |
+|  habilidades, idiomas, formación. |  centro que puedes aprovechar.    |
++-----------------------------------+-----------------------------------+
+|  [D] DEBILIDADES (-)              |  [A] AMENAZAS (-)                 |
+|  Aspectos tuyos que te frenan y   |  Obstáculos externos que debes    |
+|  puedes entrenar o mejorar.       |  prever para que no te sorprendan.|
++-----------------------------------+-----------------------------------+</code></pre>
+<h3>Ejemplo resuelto de DAFO personal (estudiante de FP Básica)</h3>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th></th><th>Aspectos positivos (+)</th><th>Aspectos negativos (-)</th></tr></thead><tbody><tr><td><strong>Interno (tuyo)</strong></td><td><strong>Fortalezas:</strong><br>• Soy puntual, educado y constante.<br>• Aprendo rápido viendo ejemplos prácticos.<br>• Tengo facilidad para el trato con clientes.<br>• Domino herramientas digitales básicas.</td><td><strong>Debilidades:</strong><br>• Me pongo muy nervioso al hablar en público.<br>• No tengo experiencia laboral con contrato.<br>• Me distraigo con el móvil al estudiar.<br>• Mi nivel de inglés es básico.</td></tr><tr><td><strong>Externo (entorno)</strong></td><td><strong>Oportunidades:</strong><br>• Haré formación en una empresa real este curso.<br>• Hay varias empresas de mi sector en mi comarca.<br>• Al terminar tengo acceso directo a Grado Medio.<br>• Existen cursos gratuitos de idiomas y FP en mi localidad.</td><td><strong>Amenazas:</strong><br>• Hay candidatos con más experiencia para puestos similares.<br>• El transporte público en mi zona tiene pocos horarios.<br>• Las tecnologías y herramientas del sector cambian rápido.<br>• Algunos puestos requieren carnet de conducir.</td></tr></tbody></table></div>
+<blockquote class="callout"><strong>Error muy frecuente al hacer un DAFO:</strong> No confundas <strong>Debilidad</strong> con <strong>Amenaza</strong>.<br>- <em>«No tengo carnet de conducir»</em> → depende de ti → <strong>Debilidad</strong>.<br>- <em>«No hay autobús directo al polígono industrial»</em> → viene de fuera → <strong>Amenaza</strong>.</blockquote>
+<h3>Del diagnóstico a la acción: la estrategia CAME</h3>
+<p>Un DAFO que no lleva a decisiones se queda en papel mojado. Por eso se completa siempre con el plan <strong>CAME</strong>:</p>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Acción CAME</th><th>Se aplica sobre…</th><th>Ejemplo práctico</th></tr></thead><tbody><tr><td><strong>C — Corregir</strong></td><td><strong>Debilidades</strong></td><td>Dejar el móvil en otra habitación 30 min al día para mejorar mi concentración y entregar todo a tiempo.</td></tr><tr><td><strong>A — Afrontar</strong></td><td><strong>Amenazas</strong></td><td>Informarme sobre líneas de bus, compartir coche o preparar el permiso AM/B en cuanto tenga edad.</td></tr><tr><td><strong>M — Mantener</strong></td><td><strong>Fortalezas</strong></td><td>Seguir llegando 5 minutos antes a clase y al taller, cuidando mi buena relación con el equipo.</td></tr><tr><td><strong>E — Explotar</strong></td><td><strong>Oportunidades</strong></td><td>Aprovechar al máximo la formación en empresa preguntando dudas y dejando muy buena impresión para futuras contrataciones.</td></tr></tbody></table></div></div></section>
+<section id="6-expectativas-de-futuro-objetivos-smart-y-micro" class="card border-0 shadow-sm mb-4 section-card "><div class="card-body p-4"><h2><i class="bi bi-bookmark-fill text-primary"></i> <span>6. Expectativas de futuro: objetivos SMART y micro-hábitos</span></h2><p>Tener un deseo general (<em>«quiero encontrar un buen trabajo»</em>) está bien para empezar, pero es demasiado difuso para ponerse en marcha. La fórmula <strong>SMART</strong> convierte un deseo en un plan real:</p>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Letra</th><th>Significado</th><th>Pregunta guía</th><th>Ejemplo bien formulado</th></tr></thead><tbody><tr><td><strong>S</strong></td><td><strong>Específico</strong> (<em>Specific</em>)</td><td>¿Qué quiero conseguir exactamente?</td><td>Aprobar todos los módulos de 1.º de FP Básica sin pendientes.</td></tr><tr><td><strong>M</strong></td><td><strong>Medible</strong> (<em>Medible</em>)</td><td>¿Cómo comprobaré si lo he logrado?</td><td>Sacando al menos un 6 en cada módulo y entregando el 100 % de las prácticas.</td></tr><tr><td><strong>A</strong></td><td><strong>Alcanzable</strong> (<em>Alcanzable</em>)</td><td>¿Es realista con mis medios actuales?</td><td>Sí, asistiendo cada día y dedicando 25 minutos por tarde a repasar.</td></tr><tr><td><strong>R</strong></td><td><strong>Relevante</strong> (<em>Relevante</em>)</td><td>¿Por qué importa para mi futuro?</td><td>Me permite pasar a 2.º con buena base y acercarme al Grado Medio o a un contrato.</td></tr><tr><td><strong>T</strong></td><td><strong>Con plazo</strong> (<em>Time-bound</em>)</td><td>¿Cuál es la fecha límite?</td><td>Antes de la evaluación final de junio.</td></tr></tbody></table></div>
+<h3>Cómo no abandonar a la semana: divide tu meta en micro-hábitos</h3>
+<p>Los objetivos grandes asustan si solo miras el final. El secreto es bajarlos a <strong>acciones pequeñas de cada semana</strong>:</p>
+<pre class="schema"><code>  META SMART (junio):       &quot;Mejorar mi soltura al hablar en público en clase&quot;
+            |
+            v
+  MICRO-HÁBITO SEMANAL:     1) Esta semana: levantar la mano al menos 2 veces para responder.
+                            2) Próximo mes: explicar 2 minutos una práctica a mi grupo.
+                            3) Trimestre: presentar un trabajo breve delante de toda la clase.</code></pre>
+<blockquote class="callout"><strong>Comparación rápida:</strong><br>- <strong>Deseo vago:</strong> <em>«Quiero mejorar mis notas y mi futuro.»</em><br>- <strong>Objetivo SMART:</strong> <em>«Voy a crear mi currículum en formato Europass y revisarlo con mi profesor de IPE antes del viernes 20 de marzo.»</em></blockquote></div></section>
+
+    <section id="lab-autoconocimiento" class="card border-0 shadow-sm mb-4 section-card interactive-only" style="border-top: 4px solid #0ea5e9 !important;">
+      <div class="card-body p-4">
+        <h2><i class="bi bi-stars text-info"></i> Laboratorio interactivo: descubre tu perfil</h2>
+        <ul class="nav nav-pills mb-3" role="tablist">
+          <li class="nav-item" role="presentation">
+            <button class="nav-link active" data-bs-toggle="pill" data-bs-target="#tab-riasec" type="button">
+              <i class="bi bi-compass me-1"></i>Calculadora RIASEC
+            </button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" data-bs-toggle="pill" data-bs-target="#tab-dafo" type="button">
+              <i class="bi bi-grid-2x2 me-1"></i>Mi borrador DAFO
+            </button>
+          </li>
+        </ul>
+        <div class="tab-content">
+          <div class="tab-pane fade show active" id="tab-riasec">
+            <p class="small text-body-secondary">Puntúa del <strong>1 (nada)</strong> al <strong>5 (mucho)</strong> cuánto te atraen estas tareas y pulsa en calcular:</p>
+            <div class="row g-3"><div class="col-md-6">
+          <label for="riasec-R" class="form-label fw-semibold mb-1 d-flex justify-content-between">
+            <span><span class="badge text-bg-primary me-1">R</span> Realista (Práctico)</span>
+            <span class="text-primary fw-bold" id="riasec-val-R">3</span>
+          </label>
+          <div class="small text-body-secondary mb-1">Trabajar con herramientas, máquinas, tecnología o actividades manuales</div>
+          <input type="range" class="form-range" min="1" max="5" value="3" id="riasec-R"
+            oninput="document.getElementById('riasec-val-R').textContent=this.value">
+        </div><div class="col-md-6">
+          <label for="riasec-I" class="form-label fw-semibold mb-1 d-flex justify-content-between">
+            <span><span class="badge text-bg-primary me-1">I</span> Investigador (Analítico)</span>
+            <span class="text-primary fw-bold" id="riasec-val-I">3</span>
+          </label>
+          <div class="small text-body-secondary mb-1">Investigar averías, entender cómo funcionan las cosas y resolver problemas</div>
+          <input type="range" class="form-range" min="1" max="5" value="3" id="riasec-I"
+            oninput="document.getElementById('riasec-val-I').textContent=this.value">
+        </div><div class="col-md-6">
+          <label for="riasec-A" class="form-label fw-semibold mb-1 d-flex justify-content-between">
+            <span><span class="badge text-bg-primary me-1">A</span> Artístico (Creativo)</span>
+            <span class="text-primary fw-bold" id="riasec-val-A">3</span>
+          </label>
+          <div class="small text-body-secondary mb-1">Diseñar, decorar, cocinar de forma creativa o cuidar la estética</div>
+          <input type="range" class="form-range" min="1" max="5" value="3" id="riasec-A"
+            oninput="document.getElementById('riasec-val-A').textContent=this.value">
+        </div><div class="col-md-6">
+          <label for="riasec-S" class="form-label fw-semibold mb-1 d-flex justify-content-between">
+            <span><span class="badge text-bg-primary me-1">S</span> Social (Personas)</span>
+            <span class="text-primary fw-bold" id="riasec-val-S">3</span>
+          </label>
+          <div class="small text-body-secondary mb-1">Atender al público, escuchar, ayudar, cuidar o enseñar a otros</div>
+          <input type="range" class="form-range" min="1" max="5" value="3" id="riasec-S"
+            oninput="document.getElementById('riasec-val-S').textContent=this.value">
+        </div><div class="col-md-6">
+          <label for="riasec-E" class="form-label fw-semibold mb-1 d-flex justify-content-between">
+            <span><span class="badge text-bg-primary me-1">E</span> Emprendedor (Iniciativa)</span>
+            <span class="text-primary fw-bold" id="riasec-val-E">3</span>
+          </label>
+          <div class="small text-body-secondary mb-1">Vender, convencer, coordinar equipos o impulsar un proyecto propio</div>
+          <input type="range" class="form-range" min="1" max="5" value="3" id="riasec-E"
+            oninput="document.getElementById('riasec-val-E').textContent=this.value">
+        </div><div class="col-md-6">
+          <label for="riasec-C" class="form-label fw-semibold mb-1 d-flex justify-content-between">
+            <span><span class="badge text-bg-primary me-1">C</span> Convencional (Organizado)</span>
+            <span class="text-primary fw-bold" id="riasec-val-C">3</span>
+          </label>
+          <div class="small text-body-secondary mb-1">Ordenar documentos, llevar control de datos, archivo o almacén</div>
+          <input type="range" class="form-range" min="1" max="5" value="3" id="riasec-C"
+            oninput="document.getElementById('riasec-val-C').textContent=this.value">
+        </div></div>
+            <div class="mt-3 d-flex align-items-center gap-2">
+              <button type="button" class="btn btn-primary" onclick="calcRiasec()"><i class="bi bi-magic me-1"></i>Calcular mi perfil RIASEC</button>
+            </div>
+            <div id="riasec-result" class="mt-3"></div>
+          </div>
+          <div class="tab-pane fade" id="tab-dafo">
+            <p class="small text-body-secondary">Escribe tu borrador DAFO personal. Se guarda automáticamente en este navegador para que puedas continuarlo o imprimirlo.</p>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <div class="p-3 rounded border border-success-subtle bg-success-subtle bg-opacity-10 h-100">
+                  <label for="dafo-f" class="form-label fw-bold text-success"><i class="bi bi-plus-circle-fill me-1"></i>Fortalezas (Interno +)</label>
+                  <textarea id="dafo-f" class="form-control" rows="3" placeholder="Ej.: Soy puntual, aprendo rápido en taller..."></textarea>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="p-3 rounded border border-primary-subtle bg-primary-subtle bg-opacity-10 h-100">
+                  <label for="dafo-o" class="form-label fw-bold text-primary"><i class="bi bi-lightbulb-fill me-1"></i>Oportunidades (Externo +)</label>
+                  <textarea id="dafo-o" class="form-control" rows="3" placeholder="Ej.: Prácticas en empresa, acceso directo a Grado Medio..."></textarea>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="p-3 rounded border border-warning-subtle bg-warning-subtle bg-opacity-10 h-100">
+                  <label for="dafo-d" class="form-label fw-bold text-warning-emphasis"><i class="bi bi-exclamation-triangle-fill me-1"></i>Debilidades (Interno -)</label>
+                  <textarea id="dafo-d" class="form-control" rows="3" placeholder="Ej.: Me pongo nervioso al exponer, me distraigo con el móvil..."></textarea>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="p-3 rounded border border-danger-subtle bg-danger-subtle bg-opacity-10 h-100">
+                  <label for="dafo-a" class="form-label fw-bold text-danger"><i class="bi bi-shield-exclamation me-1"></i>Amenazas (Externo -)</label>
+                  <textarea id="dafo-a" class="form-control" rows="3" placeholder="Ej.: Pocos horarios de bus, candidatos con más experiencia..."></textarea>
+                </div>
+              </div>
+            </div>
+            <div class="mt-3">
+              <button type="button" class="btn btn-sm btn-outline-danger" onclick="clearDafoDraft()"><i class="bi bi-trash me-1"></i>Limpiar borrador</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+<section id="actividades-pr-cticas" class="card border-0 shadow-sm mb-4 section-card section-activities"><div class="card-body p-4"><h2><i class="bi bi-pencil-square text-success"></i> <span>Actividades prácticas</span></h2><h3>Actividad 1: Mini-test rápido de intereses (RIASEC)</h3>
+<p>Puntúa del <strong>1 (nada)</strong> al <strong>5 (mucho)</strong> cuánto te gustaría hacer cada tarea y suma los resultados por letra para descubrir tus <strong>2 perfiles principales</strong>:</p>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Letra</th><th>Afirmación</th><th>Tu nota (1–5)</th></tr></thead><tbody><tr><td><strong>R</strong></td><td>Montar, reparar o fabricar cosas usando herramientas o máquinas.</td><td>___</td></tr><tr><td><strong>I</strong></td><td>Investigar por qué falla un aparato, programa o proceso hasta encontrar la causa.</td><td>___</td></tr><tr><td><strong>A</strong></td><td>Diseñar, decorar, cocinar de forma creativa o mejorar la imagen de algo/alguien.</td><td>___</td></tr><tr><td><strong>S</strong></td><td>Ayudar, atender, escuchar o enseñar a otras personas cara a cara.</td><td>___</td></tr><tr><td><strong>E</strong></td><td>Convencer a clientes, vender productos, coordinar gente o llevar un negocio propio.</td><td>___</td></tr><tr><td><strong>C</strong></td><td>Organizar archivos, llevar cuentas claras, clasificar stock o seguir un orden preciso.</td><td>___</td></tr></tbody></table></div>
+<p><em>Anota tus dos letras más altas y escribe <strong>3 profesiones</strong> que encajen con esa combinación.</em></p>
+<h3>Actividad 2: Mi inventario de competencias (sin experiencia laboral)</h3>
+<p>Completa una tabla con <strong>3 competencias técnicas</strong> que estés aprendiendo en tu ciclo, <strong>3 competencias personales</strong> y <strong>3 competencias sociales</strong>. Al lado de cada competencia personal o social, escribe <strong>un ejemplo real</strong> de tu vida (instituto, deporte, casa o amistades) que demuestre que la tienes.</p>
+<h3>Actividad 3: Caso práctico — «El dilema de Marcos»</h3>
+<blockquote class="callout">Marcos cursa 1.º de FP Básica. Se le da genial el trabajo práctico, siempre llega puntual y ayuda a sus compañeros cuando terminan tarde. Sin embargo, cada vez que comete un error en el taller se dice a sí mismo <em>«soy un inútil, esto no es para mí»</em>, se enfada y deja de preguntar dudas por vergüenza. Además, como no tiene experiencia laboral, cree que ninguna empresa querrá contar con él en prácticas.</blockquote>
+<p>Responde de forma razonada:</p>
+<ol>
+<li>Identifica <strong>2 fortalezas</strong> y <strong>2 debilidades</strong> de Marcos.</li>
+<li>¿Qué tipo de mentalidad (fija o de crecimiento) muestra Marcos cuando falla? Reescribe su frase interna usando <strong>mentalidad de crecimiento</strong>.</li>
+<li>¿Qué <strong>competencias</strong> puede destacar Marcos ante una empresa aunque todavía no haya tenido un contrato de trabajo?</li>
+</ol>
+<h3>Actividad 4: Dinámica en parejas — «El espejo positivo» (Ventana de Johari)</h3>
+<p>Colócate con un compañero/a de clase:</p>
+<ol>
+<li>Cada uno escribe en secreto <strong>2 puntos fuertes propios</strong> y <strong>2 puntos fuertes que ve en su compañero/a</strong> (por ejemplo: paciencia, sentido del humor, orden, rapidez, compañerismo).</li>
+<li>Intercambiad las notas y comentad si habéis descubierto alguna cualidad que vosotros mismos no habíais valorado.</li>
+</ol>
+<h3>Actividad 5: Proyecto personal de la unidad — Mi DAFO + Plan CAME + 2 objetivos SMART</h3>
+<p>Elabora en tu cuaderno (o documento digital):</p>
+<ol>
+<li>Tu matriz <strong>DAFO personal</strong> con al menos <strong>3 elementos en cada cuadrante</strong> (sin confundir factores internos y externos).</li>
+<li>Un cuadro <strong>CAME</strong> indicando una acción concreta para <strong>Corregir, Afrontar, Mantener y Explotar</strong>.</li>
+<li><strong>2 objetivos SMART</strong> (uno académico para este trimestre y otro profesional/personal para este año) con <strong>1 micro-hábito semanal</strong> para cada uno.</li>
+</ol></div></section>
+<section id="test-de-autoevaluaci-n" class="card border-0 shadow-sm mb-4 section-card section-quiz"><div class="card-body p-4"><h2><i class="bi bi-ui-checks-grid text-indigo"></i> <span>Test de autoevaluación</span></h2><div class="interactive-only"><p class="text-body-secondary small mb-3"><i class="bi bi-lightning-charge-fill text-warning me-1"></i>Marca tus respuestas y pulsa <strong>Corregir test</strong> para obtener tu puntuación al instante.</p><div class="card border mb-3 iq-card" data-answer="b" data-feedback="La puntualidad, la responsabilidad y el orden son competencias personales (soft skills); las demás son competencias técnicas."><div class="card-body"><p class="fw-semibold mb-2"><span class="badge text-bg-primary me-2">1</span>¿Cuál de las siguientes opciones es una competencia personal (<em>soft skill</em>)?</p><div class="list-group list-group-flush border rounded"><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud1_q1_a"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud1_q1" id="ud1_q1_a" value="a"><span><strong>a)</strong> Soldar una tubería de cobre.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud1_q1_b"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud1_q1" id="ud1_q1_b" value="b"><span><strong>b)</strong> Ser puntual, responsable y mantener ordenado el puesto de trabajo.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud1_q1_c"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud1_q1" id="ud1_q1_c" value="c"><span><strong>c)</strong> Configurar una impresora en red.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud1_q1_d"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud1_q1" id="ud1_q1_d" value="d"><span><strong>d)</strong> Conocer el código de barras de un producto.</span></label></div><div class="iq-feedback d-none"></div></div></div><div class="card border mb-3 iq-card" data-answer="b" data-feedback="El autoconcepto describe cómo te percibes (parte cognitiva) y la autoestima refleja el valor o aprecio que sientes por ti mismo (parte emocional)."><div class="card-body"><p class="fw-semibold mb-2"><span class="badge text-bg-primary me-2">2</span>La diferencia principal entre autoconcepto y autoestima es que:</p><div class="list-group list-group-flush border rounded"><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud1_q2_a"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud1_q2" id="ud1_q2_a" value="a"><span><strong>a)</strong> Son exactamente sinónimos.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud1_q2_b"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud1_q2" id="ud1_q2_b" value="b"><span><strong>b)</strong> El autoconcepto es la imagen que tienes de ti mismo y la autoestima es cuánto te valoras y aprecias.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud1_q2_c"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud1_q2" id="ud1_q2_c" value="c"><span><strong>c)</strong> La autoestima solo influye en los deportes y el autoconcepto en el trabajo.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud1_q2_d"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud1_q2" id="ud1_q2_d" value="d"><span><strong>d)</strong> El autoconcepto nunca cambia a lo largo de la vida.</span></label></div><div class="iq-feedback d-none"></div></div></div><div class="card border mb-3 iq-card" data-answer="a" data-feedback="El perfil Realista (R) se caracteriza por el gusto por el trabajo práctico, manual y con herramientas o equipos."><div class="card-body"><p class="fw-semibold mb-2"><span class="badge text-bg-primary me-2">3</span>Según el modelo RIASEC de intereses profesionales, una persona a la que le encanta trabajar con herramientas, máquinas y tareas manuales destaca sobre todo en el perfil:</p><div class="list-group list-group-flush border rounded"><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud1_q3_a"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud1_q3" id="ud1_q3_a" value="a"><span><strong>a)</strong> Realista (R).</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud1_q3_b"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud1_q3" id="ud1_q3_b" value="b"><span><strong>b)</strong> Convencional (C).</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud1_q3_c"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud1_q3" id="ud1_q3_c" value="c"><span><strong>c)</strong> Artístico (A).</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud1_q3_d"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud1_q3" id="ud1_q3_d" value="d"><span><strong>d)</strong> Emprendedor (E).</span></label></div><div class="iq-feedback d-none"></div></div></div><div class="card border mb-3 iq-card" data-answer="b" data-feedback="La motivación extrínseca nace de incentivos o consecuencias externas (dinero, premios, notas)."><div class="card-body"><p class="fw-semibold mb-2"><span class="badge text-bg-primary me-2">4</span>Cuando alguien estudia o trabaja únicamente porque le han prometido un premio económico o para evitar un castigo, hablamos de:</p><div class="list-group list-group-flush border rounded"><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud1_q4_a"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud1_q4" id="ud1_q4_a" value="a"><span><strong>a)</strong> Motivación intrínseca.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud1_q4_b"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud1_q4" id="ud1_q4_b" value="b"><span><strong>b)</strong> Motivación extrínseca.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud1_q4_c"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud1_q4" id="ud1_q4_c" value="c"><span><strong>c)</strong> Mentalidad de crecimiento.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud1_q4_d"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud1_q4" id="ud1_q4_d" value="d"><span><strong>d)</strong> Competencia técnica.</span></label></div><div class="iq-feedback d-none"></div></div></div><div class="card border mb-3 iq-card" data-answer="c" data-feedback="La mentalidad de crecimiento entiende que las habilidades se entrenan y que el error es parte del aprendizaje."><div class="card-body"><p class="fw-semibold mb-2"><span class="badge text-bg-primary me-2">5</span>¿Cuál de estas frases refleja una «mentalidad de crecimiento» ante un error en el taller?</p><div class="list-group list-group-flush border rounded"><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud1_q5_a"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud1_q5" id="ud1_q5_a" value="a"><span><strong>a)</strong> «Soy un desastre, nunca se me va a dar bien esto.»</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud1_q5_b"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud1_q5" id="ud1_q5_b" value="b"><span><strong>b)</strong> «La culpa es siempre de las herramientas.»</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud1_q5_c"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud1_q5" id="ud1_q5_c" value="c"><span><strong>c)</strong> «Todavía no me sale bien, pero voy a preguntar en qué paso fallé y practicarlo de nuevo.»</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud1_q5_d"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud1_q5" id="ud1_q5_d" value="d"><span><strong>d)</strong> «Prefiero no intentarlo para no volver a equivocarme.»</span></label></div><div class="iq-feedback d-none"></div></div></div><div class="card border mb-3 iq-card" data-answer="c" data-feedback="Son aspectos negativos que dependen de ti (ámbito interno), por tanto son Debilidades."><div class="card-body"><p class="fw-semibold mb-2"><span class="badge text-bg-primary me-2">6</span>En un análisis DAFO personal, «tener poca experiencia laboral y distraerme con el móvil» corresponde a:</p><div class="list-group list-group-flush border rounded"><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud1_q6_a"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud1_q6" id="ud1_q6_a" value="a"><span><strong>a)</strong> Fortalezas.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud1_q6_b"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud1_q6" id="ud1_q6_b" value="b"><span><strong>b)</strong> Oportunidades.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud1_q6_c"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud1_q6" id="ud1_q6_c" value="c"><span><strong>c)</strong> Debilidades.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud1_q6_d"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud1_q6" id="ud1_q6_d" value="d"><span><strong>d)</strong> Amenazas.</span></label></div><div class="iq-feedback d-none"></div></div></div><div class="card border mb-3 iq-card" data-answer="b" data-feedback="Es un obstáculo que proviene del entorno exterior y no depende directamente de ti, por tanto es una Amenaza."><div class="card-body"><p class="fw-semibold mb-2"><span class="badge text-bg-primary me-2">7</span>En un análisis DAFO personal, «que haya poco transporte público hacia el polígono industrial de tu zona» es una:</p><div class="list-group list-group-flush border rounded"><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud1_q7_a"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud1_q7" id="ud1_q7_a" value="a"><span><strong>a)</strong> Debilidad (factor interno).</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud1_q7_b"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud1_q7" id="ud1_q7_b" value="b"><span><strong>b)</strong> Amenaza (factor externo).</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud1_q7_c"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud1_q7" id="ud1_q7_c" value="c"><span><strong>c)</strong> Fortaleza (factor interno).</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud1_q7_d"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud1_q7" id="ud1_q7_d" value="d"><span><strong>d)</strong> Oportunidad (factor externo).</span></label></div><div class="iq-feedback d-none"></div></div></div><div class="card border mb-3 iq-card" data-answer="b" data-feedback="CAME convierte cada cuadrante del DAFO en un paso concreto: Corregir debilidades, Afrontar amenazas, Mantener fortalezas y Explotar oportunidades."><div class="card-body"><p class="fw-semibold mb-2"><span class="badge text-bg-primary me-2">8</span>¿Para qué sirve la estrategia CAME después de elaborar tu análisis DAFO?</p><div class="list-group list-group-flush border rounded"><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud1_q8_a"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud1_q8" id="ud1_q8_a" value="a"><span><strong>a)</strong> Para copiar el currículum de un compañero.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud1_q8_b"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud1_q8" id="ud1_q8_b" value="b"><span><strong>b)</strong> Para transformar el diagnóstico DAFO en acciones prácticas (Corregir, Afrontar, Mantener y Explotar).</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud1_q8_c"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud1_q8" id="ud1_q8_c" value="c"><span><strong>c)</strong> Para calcular el salario neto de una nómina.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud1_q8_d"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud1_q8" id="ud1_q8_d" value="d"><span><strong>d)</strong> Para elegir un contrato temporal.</span></label></div><div class="iq-feedback d-none"></div></div></div><div class="card border mb-3 iq-card" data-answer="c" data-feedback="Todo objetivo SMART necesita una fecha límite concreta para poder comprobar si se ha cumplido."><div class="card-body"><p class="fw-semibold mb-2"><span class="badge text-bg-primary me-2">9</span>¿Qué significa la letra «T» en un objetivo SMART?</p><div class="list-group list-group-flush border rounded"><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud1_q9_a"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud1_q9" id="ud1_q9_a" value="a"><span><strong>a)</strong> Técnico.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud1_q9_b"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud1_q9" id="ud1_q9_b" value="b"><span><strong>b)</strong> Total.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud1_q9_c"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud1_q9" id="ud1_q9_c" value="c"><span><strong>c)</strong> Con un plazo de tiempo definido (<em>Time-bound</em>).</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud1_q9_d"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud1_q9" id="ud1_q9_d" value="d"><span><strong>d)</strong> Trabajado en grupo.</span></label></div><div class="iq-feedback d-none"></div></div></div><div class="card border mb-3 iq-card" data-answer="c" data-feedback="Es específico, medible, alcanzable, relevante y tiene una fecha límite clara."><div class="card-body"><p class="fw-semibold mb-2"><span class="badge text-bg-primary me-2">10</span>¿Cuál de estos objetivos está mejor formulado siguiendo el método SMART?</p><div class="list-group list-group-flush border rounded"><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud1_q10_a"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud1_q10" id="ud1_q10_a" value="a"><span><strong>a)</strong> «Quiero ser rico algún día.»</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud1_q10_b"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud1_q10" id="ud1_q10_b" value="b"><span><strong>b)</strong> «Voy a portarme mejor en general.»</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud1_q10_c"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud1_q10" id="ud1_q10_c" value="c"><span><strong>c)</strong> «Voy a crear mi currículum Europass en PDF y revisarlo con mi profesor antes del viernes 20 de marzo.»</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud1_q10_d"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud1_q10" id="ud1_q10_d" value="d"><span><strong>d)</strong> «Me gustaría trabajar pronto en algo que me guste.»</span></label></div><div class="iq-feedback d-none"></div></div></div><div class="d-flex flex-wrap gap-2 mt-3"><button type="button" class="btn btn-primary" onclick="checkInteractiveQuiz()"><i class="bi bi-check2-circle me-1"></i>Corregir test</button><button type="button" class="btn btn-outline-secondary" onclick="resetInteractiveQuiz()"><i class="bi bi-arrow-counterclockwise me-1"></i>Reiniciar</button></div><div id="iq-result" class="d-none"></div></div><div class="d-none d-print-block"><p><strong>1. ¿Cuál de las siguientes opciones es una competencia personal (<em>soft skill</em>)?</strong></p>
+<ul>
+<li>a) Soldar una tubería de cobre.</li>
+<li>b) Ser puntual, responsable y mantener ordenado el puesto de trabajo.</li>
+<li>c) Configurar una impresora en red.</li>
+<li>d) Conocer el código de barras de un producto.</li>
+</ul>
+<p><strong>2. La diferencia principal entre autoconcepto y autoestima es que:</strong></p>
+<ul>
+<li>a) Son exactamente sinónimos.</li>
+<li>b) El autoconcepto es la imagen que tienes de ti mismo y la autoestima es cuánto te valoras y aprecias.</li>
+<li>c) La autoestima solo influye en los deportes y el autoconcepto en el trabajo.</li>
+<li>d) El autoconcepto nunca cambia a lo largo de la vida.</li>
+</ul>
+<p><strong>3. Según el modelo RIASEC de intereses profesionales, una persona a la que le encanta trabajar con herramientas, máquinas y tareas manuales destaca sobre todo en el perfil:</strong></p>
+<ul>
+<li>a) Realista (R).</li>
+<li>b) Convencional (C).</li>
+<li>c) Artístico (A).</li>
+<li>d) Emprendedor (E).</li>
+</ul>
+<p><strong>4. Cuando alguien estudia o trabaja únicamente porque le han prometido un premio económico o para evitar un castigo, hablamos de:</strong></p>
+<ul>
+<li>a) Motivación intrínseca.</li>
+<li>b) Motivación extrínseca.</li>
+<li>c) Mentalidad de crecimiento.</li>
+<li>d) Competencia técnica.</li>
+</ul>
+<p><strong>5. ¿Cuál de estas frases refleja una «mentalidad de crecimiento» ante un error en el taller?</strong></p>
+<ul>
+<li>a) «Soy un desastre, nunca se me va a dar bien esto.»</li>
+<li>b) «La culpa es siempre de las herramientas.»</li>
+<li>c) «Todavía no me sale bien, pero voy a preguntar en qué paso fallé y practicarlo de nuevo.»</li>
+<li>d) «Prefiero no intentarlo para no volver a equivocarme.»</li>
+</ul>
+<p><strong>6. En un análisis DAFO personal, «tener poca experiencia laboral y distraerme con el móvil» corresponde a:</strong></p>
+<ul>
+<li>a) Fortalezas.</li>
+<li>b) Oportunidades.</li>
+<li>c) Debilidades.</li>
+<li>d) Amenazas.</li>
+</ul>
+<p><strong>7. En un análisis DAFO personal, «que haya poco transporte público hacia el polígono industrial de tu zona» es una:</strong></p>
+<ul>
+<li>a) Debilidad (factor interno).</li>
+<li>b) Amenaza (factor externo).</li>
+<li>c) Fortaleza (factor interno).</li>
+<li>d) Oportunidad (factor externo).</li>
+</ul>
+<p><strong>8. ¿Para qué sirve la estrategia CAME después de elaborar tu análisis DAFO?</strong></p>
+<ul>
+<li>a) Para copiar el currículum de un compañero.</li>
+<li>b) Para transformar el diagnóstico DAFO en acciones prácticas (Corregir, Afrontar, Mantener y Explotar).</li>
+<li>c) Para calcular el salario neto de una nómina.</li>
+<li>d) Para elegir un contrato temporal.</li>
+</ul>
+<p><strong>9. ¿Qué significa la letra «T» en un objetivo SMART?</strong></p>
+<ul>
+<li>a) Técnico.</li>
+<li>b) Total.</li>
+<li>c) Con un plazo de tiempo definido (<em>Time-bound</em>).</li>
+<li>d) Trabajado en grupo.</li>
+</ul>
+<p><strong>10. ¿Cuál de estos objetivos está mejor formulado siguiendo el método SMART?</strong></p>
+<ul>
+<li>a) «Quiero ser rico algún día.»</li>
+<li>b) «Voy a portarme mejor en general.»</li>
+<li>c) «Voy a crear mi currículum Europass en PDF y revisarlo con mi profesor antes del viernes 20 de marzo.»</li>
+<li>d) «Me gustaría trabajar pronto en algo que me guste.»</li>
+</ul></div><details class="solutions card border-success-subtle bg-success-subtle bg-opacity-10 p-3 my-3"><summary class="fw-bold text-success-emphasis">Ver soluciones del test (haz clic para desplegar)</summary><div class="solutions-body mt-2"><ol>
+<li><strong>b)</strong> La puntualidad, la responsabilidad y el orden son competencias personales (<em>soft skills</em>); las demás son competencias técnicas.</li>
+<li><strong>b)</strong> El autoconcepto describe cómo te percibes (parte cognitiva) y la autoestima refleja el valor o aprecio que sientes por ti mismo (parte emocional).</li>
+<li><strong>a)</strong> El perfil Realista (R) se caracteriza por el gusto por el trabajo práctico, manual y con herramientas o equipos.</li>
+<li><strong>b)</strong> La motivación extrínseca nace de incentivos o consecuencias externas (dinero, premios, notas).</li>
+<li><strong>c)</strong> La mentalidad de crecimiento entiende que las habilidades se entrenan y que el error es parte del aprendizaje.</li>
+<li><strong>c)</strong> Son aspectos negativos que dependen de ti (ámbito interno), por tanto son Debilidades.</li>
+<li><strong>b)</strong> Es un obstáculo que proviene del entorno exterior y no depende directamente de ti, por tanto es una Amenaza.</li>
+<li><strong>b)</strong> CAME convierte cada cuadrante del DAFO en un paso concreto: Corregir debilidades, Afrontar amenazas, Mantener fortalezas y Explotar oportunidades.</li>
+<li><strong>c)</strong> Todo objetivo SMART necesita una fecha límite concreta para poder comprobar si se ha cumplido.</li>
+<li><strong>c)</strong> Es específico, medible, alcanzable, relevante y tiene una fecha límite clara.</li>
+</ol></div></details></div></section>
+<section id="resumen-r-pido-de-la-unidad" class="card border-0 shadow-sm mb-4 section-card section-summary"><div class="card-body p-4"><h2><i class="bi bi-card-checklist text-primary"></i> <span>Resumen rápido de la unidad</span></h2><ul>
+<li>El <strong>autoconocimiento</strong> analiza tus <strong>intereses (RIASEC), motivaciones, valores y competencias</strong> para elegir un camino profesional motivador y realista.</li>
+<li>Las empresas valoran tanto las <strong>competencias técnicas</strong> (saber hacer el oficio) como las <strong>personales y sociales</strong> (puntualidad, actitud, respeto y ganas de aprender), que ya puedes demostrar aunque no tengas experiencia laboral previa.</li>
+<li>Una <strong>autoestima sana</strong> y una <strong>mentalidad de crecimiento</strong> te permiten aprender de los errores y pedir opinión externa (Ventana de Johari) para mejorar.</li>
+<li>El <strong>DAFO personal</strong> ordena tus factores internos (<strong>Fortalezas y Debilidades</strong>) y externos (<strong>Oportunidades y Amenazas</strong>), y el plan <strong>CAME</strong> los traduce en acciones reales.</li>
+<li>Los <strong>objetivos SMART</strong> divididos en <strong>micro-hábitos semanales</strong> convierten un deseo vago en avances visibles.</li>
+</ul></div></section>
+<section id="glosario" class="card border-0 shadow-sm mb-4 section-card section-glossary"><div class="card-body p-4"><h2><i class="bi bi-book-half text-warning"></i> <span>Glosario</span></h2><ul>
+<li><strong>Autoconcepto:</strong> Imagen o descripción mental que una persona tiene de sí misma (sus rasgos, capacidades y limitaciones).</li>
+<li><strong>Autoconocimiento:</strong> Proceso de observar y comprender tus intereses, motivaciones, valores, emociones, fortalezas y áreas de mejora.</li>
+<li><strong>Autoestima:</strong> Valoración afectiva y aprecio que sientes hacia ti mismo.</li>
+<li><strong>CAME:</strong> Estrategia de acción posterior al DAFO: Corregir debilidades, Afrontar amenazas, Mantener fortalezas y Explotar oportunidades.</li>
+<li><strong>Competencia profesional:</strong> Conjunto de conocimientos, destrezas técnicas y actitudes personales/sociales que permiten desempeñar bien un trabajo.</li>
+<li><strong>DAFO:</strong> Herramienta de análisis personal o empresarial que organiza Debilidades, Amenazas, Fortalezas y Oportunidades.</li>
+<li><strong>Mentalidad de crecimiento:</strong> Creencia de que las capacidades y talentos se desarrollan mediante práctica, esfuerzo y aprendizaje a partir de los errores.</li>
+<li><strong>Modelo RIASEC:</strong> Clasificación de intereses profesionales en 6 áreas (Realista, Investigador, Artístico, Social, Emprendedor y Convencional).</li>
+<li><strong>Motivación extrínseca:</strong> Impulso para actuar movido por recompensas o consecuencias externas (sueldo, premios, notas).</li>
+<li><strong>Motivación intrínseca:</strong> Impulso para actuar nacido del disfrute, el interés personal o la satisfacción de aprender.</li>
+<li><strong>Objetivo SMART:</strong> Meta bien definida que es Específica, Medible, Alcanzable, Relevante y con un Plazo concreto.</li>
+<li><strong>Ventana de Johari:</strong> Modelo que ayuda a mejorar el autoconocimiento comparando lo que tú conoces de ti con lo que perciben los demás.</li>
+</ul></div></section>
+            <nav class="d-flex justify-content-between align-items-center flex-wrap gap-2 mt-4 pt-3 border-top no-print">
+              <span></span>
+              <a class="btn btn-primary" href="02-habilidades-sociales-y-trabajo-en-equipo.html">UD 2: Habilidades sociales, comunicación y trabajo en equipo<i class="bi bi-arrow-right ms-1"></i></a>
+            </nav>
+          </div>
+        </div>
+        
+  </main>
+  <button id="back-to-top" class="btn btn-primary rounded-circle shadow no-print" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Volver arriba" style="width:44px;height:44px;">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+  <footer class="text-center text-body-secondary small py-4 border-top mt-4 no-print">
+    Módulo profesional <strong>3159 · Itinerario Personal para la Empleabilidad (IPE)</strong> — FP de Grado Básico (LO 3/2022 · RD 659/2023 · RD 498/2024)
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>// Modo oscuro / claro persistente
+(function initTheme() {
+  const saved = localStorage.getItem('ipe-theme') || 'light';
+  document.documentElement.setAttribute('data-bs-theme', saved);
+  const btn = document.getElementById('theme-toggle');
+  if (btn) btn.innerHTML = saved === 'dark' ? '<i class="bi bi-sun-fill"></i>' : '<i class="bi bi-moon-stars-fill"></i>';
+})();
+
+function toggleTheme() {
+  const cur = document.documentElement.getAttribute('data-bs-theme') || 'light';
+  const next = cur === 'dark' ? 'light' : 'dark';
+  document.documentElement.setAttribute('data-bs-theme', next);
+  localStorage.setItem('ipe-theme', next);
+  const btn = document.getElementById('theme-toggle');
+  if (btn) btn.innerHTML = next === 'dark' ? '<i class="bi bi-sun-fill"></i>' : '<i class="bi bi-moon-stars-fill"></i>';
+}
+
+function toggleAllSolutions(openState) {
+  document.querySelectorAll('details.solutions').forEach(d => { d.open = openState; });
+}
+
+function printDocument(includeSolutions) {
+  if (typeof includeSolutions === 'boolean') toggleAllSolutions(includeSolutions);
+  window.print();
+}
+
+// Barra de progreso de lectura + TOC activo + botón volver arriba
+window.addEventListener('scroll', () => {
+  const bar = document.getElementById('read-progress');
+  if (bar) {
+    const h = document.documentElement;
+    const pct = (h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight)) * 100;
+    bar.style.width = Math.min(100, Math.max(0, pct)) + '%';
+  }
+  const topBtn = document.getElementById('back-to-top');
+  if (topBtn) topBtn.classList.toggle('show', window.scrollY > 360);
+  const tocLinks = document.querySelectorAll('.toc-link');
+  if (tocLinks.length) {
+    let activeId = null;
+    document.querySelectorAll('.section-card[id]').forEach(sec => {
+      if (sec.getBoundingClientRect().top <= 130) activeId = sec.id;
+    });
+    tocLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + activeId));
+  }
+});
+
+// Respaldo ligero si Bootstrap JS no carga (modo 100 % sin conexión)
+(function offlineBootstrapFallback() {
+  if (typeof window.bootstrap !== 'undefined') return;
+  document.querySelectorAll('[data-bs-toggle="dropdown"]').forEach(btn => {
+    btn.addEventListener('click', e => {
+      e.preventDefault();
+      const menu = btn.nextElementSibling;
+      if (menu) menu.classList.toggle('show');
+    });
+  });
+  document.querySelectorAll('[data-bs-toggle="pill"]').forEach(tabBtn => {
+    tabBtn.addEventListener('click', () => {
+      const targetSel = tabBtn.getAttribute('data-bs-target');
+      const nav = tabBtn.closest('.nav');
+      if (nav) nav.querySelectorAll('.nav-link').forEach(b => b.classList.remove('active'));
+      tabBtn.classList.add('active');
+      const pane = document.querySelector(targetSel);
+      if (pane && pane.parentElement) {
+        pane.parentElement.querySelectorAll('.tab-pane').forEach(p => p.classList.remove('show', 'active'));
+        pane.classList.add('show', 'active');
+      }
+    });
+  });
+})();
+
+// Test interactivo autocorregible
+function checkInteractiveQuiz() {
+  const questions = document.querySelectorAll('.iq-card');
+  if (!questions.length) return;
+  let correct = 0;
+  let answered = 0;
+  questions.forEach(card => {
+    const ans = card.dataset.answer;
+    const fb = card.dataset.feedback || '';
+    const chosen = card.querySelector('input[type="radio"]:checked');
+    const fbBox = card.querySelector('.iq-feedback');
+    card.querySelectorAll('.quiz-option').forEach(lbl => lbl.classList.remove('opt-correct', 'opt-wrong'));
+    if (chosen) {
+      answered++;
+      const chosenLbl = chosen.closest('.quiz-option');
+      if (chosen.value === ans) {
+        correct++;
+        chosenLbl.classList.add('opt-correct');
+        fbBox.className = 'iq-feedback alert alert-success py-2 px-3 mt-2 mb-0 small';
+        fbBox.innerHTML = '<strong>¡Correcto!</strong> ' + fb;
+      } else {
+        chosenLbl.classList.add('opt-wrong');
+        const rightInput = card.querySelector('input[value="' + ans + '"]');
+        if (rightInput) rightInput.closest('.quiz-option').classList.add('opt-correct');
+        fbBox.className = 'iq-feedback alert alert-danger py-2 px-3 mt-2 mb-0 small';
+        fbBox.innerHTML = '<strong>Respuesta correcta: ' + ans + ')</strong> — ' + fb;
+      }
+      fbBox.classList.remove('d-none');
+    } else {
+      fbBox.className = 'iq-feedback alert alert-warning py-2 px-3 mt-2 mb-0 small';
+      fbBox.innerHTML = 'Sin responder. Selecciona una opción y vuelve a corregir.';
+      fbBox.classList.remove('d-none');
+    }
+  });
+  const total = questions.length;
+  const pct = Math.round((correct / total) * 100);
+  const res = document.getElementById('iq-result');
+  if (res) {
+    const tone = pct >= 80 ? 'success' : (pct >= 50 ? 'warning' : 'danger');
+    const msg = pct >= 80 ? '¡Excelente dominio de la unidad!' : (pct >= 50 ? 'Buen trabajo, repasa las preguntas marcadas.' : 'Conviene repasar el resumen antes de intentarlo de nuevo.');
+    res.className = 'alert alert-' + tone + ' mt-3 mb-0';
+    res.innerHTML = '<div class="d-flex justify-content-between align-items-center flex-wrap gap-2"><div><strong>Resultado: ' + correct + ' / ' + total + ' (' + pct + '%)</strong> — ' + msg + '</div><span class="badge text-bg-' + tone + ' fs-6">Nota: ' + (correct * 10 / total).toFixed(1) + '</span></div>';
+    res.classList.remove('d-none');
+  }
+}
+
+function resetInteractiveQuiz() {
+  document.querySelectorAll('.iq-card').forEach(card => {
+    card.querySelectorAll('input[type="radio"]').forEach(r => r.checked = false);
+    card.querySelectorAll('.quiz-option').forEach(l => l.classList.remove('opt-correct', 'opt-wrong'));
+    const fbBox = card.querySelector('.iq-feedback');
+    if (fbBox) fbBox.classList.add('d-none');
+  });
+  const res = document.getElementById('iq-result');
+  if (res) res.classList.add('d-none');
+}
+
+// Laboratorio interactivo UD 1: Calculadora RIASEC + Borrador DAFO guardado en localStorage
+function calcRiasec() {
+  const labels = {
+    R: ['Realista (Práctico)', 'Electricidad, mecánica, mantenimiento, informática de sistemas, cocina o jardinería.'],
+    I: ['Investigador (Analítico)', 'Soporte informático, diagnóstico de averías, laboratorio o control técnico.'],
+    A: ['Artístico (Creativo)', 'Peluquería y estética, cocina creativa, diseño gráfico, escaparatismo o carpintería.'],
+    S: ['Social (Personas)', 'Comercio, recepción, atención a clientes, hostelería o atención sociosanitaria.'],
+    E: ['Emprendedor (Iniciativa)', 'Ventas, encargado de tienda, gestión de proyectos o trabajo autónomo.'],
+    C: ['Convencional (Organizado)', 'Servicios administrativos, archivo digital, almacén o control de pedidos.']
+  };
+  const scores = Object.keys(labels).map(k => {
+    const el = document.getElementById('riasec-' + k);
+    return { key: k, val: el ? parseInt(el.value, 10) : 3 };
+  }).sort((a, b) => b.val - a.val);
+  const top1 = scores[0], top2 = scores[1];
+  const out = document.getElementById('riasec-result');
+  if (out) {
+    out.innerHTML =
+      '<div class="alert alert-primary mb-0">' +
+      '<h6 class="fw-bold mb-2"><i class="bi bi-compass-fill me-1"></i>Tus dos perfiles predominantes: ' + top1.key + ' + ' + top2.key + '</h6>' +
+      '<p class="mb-1"><strong>1.º ' + labels[top1.key][0] + ' (' + top1.val + '/5):</strong> ' + labels[top1.key][1] + '</p>' +
+      '<p class="mb-0"><strong>2.º ' + labels[top2.key][0] + ' (' + top2.val + '/5):</strong> ' + labels[top2.key][1] + '</p>' +
+      '</div>';
+  }
+}
+
+(function initDafoDraft() {
+  const fields = ['dafo-f', 'dafo-d', 'dafo-o', 'dafo-a'];
+  fields.forEach(id => {
+    const el = document.getElementById(id);
+    if (!el) return;
+    el.value = localStorage.getItem('ipe-' + id) || '';
+    el.addEventListener('input', () => localStorage.setItem('ipe-' + id, el.value));
+  });
+})();
+
+function clearDafoDraft() {
+  ['dafo-f', 'dafo-d', 'dafo-o', 'dafo-a'].forEach(id => {
+    localStorage.removeItem('ipe-' + id);
+    const el = document.getElementById(id);
+    if (el) el.value = '';
+  });
+}</script>
+</body>
+</html>

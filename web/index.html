@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Índice general — IPE FP Básica</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <div id="read-progress" class="no-print"></div>
+  <nav class="navbar navbar-expand-lg navbar-dark ipe-navbar sticky-top shadow-sm no-print">
+    <div class="container-xl">
+      <div class="d-flex align-items-center">
+        
+        <button class="btn btn-sm btn-outline-light d-lg-none me-2" type="button" data-bs-toggle="offcanvas" data-bs-target="#ipeSidebarMenu" aria-controls="ipeSidebarMenu" title="Abrir índice y temario">
+          <i class="bi bi-list fs-5"></i>
+        </button>
+        <a class="navbar-brand fw-bold d-flex align-items-center gap-2 mb-0" href="index.html">
+          <i class="bi bi-mortarboard-fill"></i>
+          <span>IPE · FP Básica</span>
+          <span class="badge bg-light text-primary d-none d-sm-inline">3159</span>
+        </a>
+      </div>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#ipeNav" aria-controls="ipeNav" aria-expanded="false" aria-label="Menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="ipeNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-1">
+          <li class="nav-item"><a class="nav-link text-white active" href="index.html"><i class="bi bi-house-door-fill me-1"></i>Inicio</a></li>
+          
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            <i class="bi bi-journal-bookmark-fill me-1"></i>Unidades
+          </a>
+          <ul class="dropdown-menu dropdown-menu-end shadow">
+            <li><a class="dropdown-item" href="unidades/01-autoconocimiento-y-orientacion.html"><span class="badge text-bg-primary me-1">UD 1</span> Autoconocimiento y orientación profesional</a></li><li><a class="dropdown-item" href="unidades/02-habilidades-sociales-y-trabajo-en-equipo.html"><span class="badge text-bg-primary me-1">UD 2</span> Habilidades sociales, comunicación y trabajo en equipo</a></li><li><a class="dropdown-item" href="unidades/03-itinerarios-formativos-y-sistema-fp.html"><span class="badge text-bg-primary me-1">UD 3</span> Itinerarios formativos y el nuevo Sistema de FP</a></li><li><a class="dropdown-item" href="unidades/04-mercado-laboral-derechos-y-proyecto-profesional.html"><span class="badge text-bg-primary me-1">UD 4</span> Mercado laboral, derechos básicos y proyecto profesional</a></li><li><a class="dropdown-item" href="unidades/05-busqueda-activa-de-empleo-y-herramientas-digitales.html"><span class="badge text-bg-primary me-1">UD 5</span> Búsqueda activa de empleo y herramientas digitales</a></li><li><a class="dropdown-item" href="unidades/06-prl-conceptos-basicos-y-riesgos-laborales.html"><span class="badge text-bg-primary me-1">UD 6</span> Prevención de Riesgos Laborales (I): Conceptos básicos, riesgos y protección</a></li><li><a class="dropdown-item" href="unidades/07-prl-gestion-emergencias-y-primeros-auxilios.html"><span class="badge text-bg-primary me-1">UD 7</span> Prevención de Riesgos Laborales (II): Gestión, emergencias y primeros auxilios</a></li>
+          </ul>
+        </li>
+          <li class="nav-item"><a class="nav-link text-white" href="cuadernillo-completo.html"><i class="bi bi-book me-1"></i>Cuadernillo</a></li><li class="nav-item"><a class="nav-link text-white" href="../diapositivas/index.html"><i class="bi bi-easel me-1"></i>Diapositivas</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            <i class="bi bi-download me-1"></i>Descargas
+          </a>
+          <ul class="dropdown-menu dropdown-menu-end shadow">
+            <li><h6 class="dropdown-header">Cuadernillos editables</h6></li>
+            <li><a class="dropdown-item" href="../documentos/odt/IPE_FP_Basica_Completo.odt"><i class="bi bi-file-earmark-text text-success me-2"></i>LibreOffice (.odt)</a></li>
+            <li><a class="dropdown-item" href="../documentos/docx/IPE_FP_Basica_Completo.docx"><i class="bi bi-file-earmark-word text-primary me-2"></i>Word (.docx)</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><h6 class="dropdown-header">Aules / Moodle</h6></li>
+            <li><a class="dropdown-item" href="../documentos/aules-moodle/IPE_FP_Basica_Aules_Paquete_HTML.zip"><i class="bi bi-file-earmark-zip text-warning me-2"></i>Paquete HTML (.zip)</a></li>
+            <li><a class="dropdown-item" href="../documentos/aules-moodle/IPE_FP_Basica_Preguntas_GIFT.txt"><i class="bi bi-ui-checks text-info me-2"></i>Banco 62 preguntas (GIFT)</a></li>
+          </ul>
+        </li>
+          <li class="nav-item ms-lg-2 mt-2 mt-lg-0 d-flex flex-wrap gap-1">
+            <button class="btn btn-sm btn-outline-light" onclick="printDocument(false)" title="Imprimir o guardar PDF sin soluciones">
+              <i class="bi bi-printer me-1"></i>PDF
+            </button>
+            <button class="btn btn-sm btn-light text-primary fw-semibold" onclick="printDocument(true)" title="Imprimir o guardar PDF con soluciones">
+              <i class="bi bi-file-earmark-check me-1"></i>PDF + Sol.
+            </button>
+            <button id="theme-toggle" class="btn btn-sm btn-outline-light" onclick="toggleTheme()" title="Cambiar modo claro/oscuro">
+              <i class="bi bi-moon-stars-fill"></i>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <div class="offcanvas offcanvas-start no-print" tabindex="-1" id="ipeSidebarMenu" aria-labelledby="ipeSidebarMenuLabel">
+    <div class="offcanvas-header border-bottom">
+      <h5 class="offcanvas-title fw-bold" id="ipeSidebarMenuLabel"><i class="bi bi-compass me-1 text-primary"></i>Navegación IPE</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
+    </div>
+    <div class="offcanvas-body">
+      <div class="fw-bold text-uppercase small text-body-secondary mb-2">Unidades Didácticas</div><a class="unit-mini-link" href="unidades/01-autoconocimiento-y-orientacion.html"><span class="badge text-bg-secondary">UD 1</span><span class="text-truncate">Autoconocimiento y orientación profesional</span></a><a class="unit-mini-link" href="unidades/02-habilidades-sociales-y-trabajo-en-equipo.html"><span class="badge text-bg-secondary">UD 2</span><span class="text-truncate">Habilidades sociales, comunicación y trabajo en equipo</span></a><a class="unit-mini-link" href="unidades/03-itinerarios-formativos-y-sistema-fp.html"><span class="badge text-bg-secondary">UD 3</span><span class="text-truncate">Itinerarios formativos y el nuevo Sistema de FP</span></a><a class="unit-mini-link" href="unidades/04-mercado-laboral-derechos-y-proyecto-profesional.html"><span class="badge text-bg-secondary">UD 4</span><span class="text-truncate">Mercado laboral, derechos básicos y proyecto profesional</span></a><a class="unit-mini-link" href="unidades/05-busqueda-activa-de-empleo-y-herramientas-digitales.html"><span class="badge text-bg-secondary">UD 5</span><span class="text-truncate">Búsqueda activa de empleo y herramientas digitales</span></a><a class="unit-mini-link" href="unidades/06-prl-conceptos-basicos-y-riesgos-laborales.html"><span class="badge text-bg-secondary">UD 6</span><span class="text-truncate">Prevención de Riesgos Laborales (I): Conceptos básicos, riesgos y protección</span></a><a class="unit-mini-link" href="unidades/07-prl-gestion-emergencias-y-primeros-auxilios.html"><span class="badge text-bg-secondary">UD 7</span><span class="text-truncate">Prevención de Riesgos Laborales (II): Gestión, emergencias y primeros auxilios</span></a>
+    </div>
+  </div>
+  <main class="container-xl py-4 fallback-wrap">
+    
+    <header class="ipe-hero mb-4">
+      <span class="badge bg-light text-primary mb-2 fs-6">Módulo profesional 3159 · FP de Grado Básico</span>
+      <h1 class="display-5 fw-bold mb-2">Itinerario Personal para la Empleabilidad (IPE)</h1>
+      <p class="lead mb-3 opacity-90">Apuntes interactivos, actividades prácticas, cuestionarios autocorregibles y glosarios adaptados al nuevo Sistema de FP (LO 3/2022, RD 659/2023 y RD 498/2024).</p>
+      <div class="d-flex flex-wrap gap-2">
+        <a class="btn btn-light text-primary fw-semibold" href="unidades/01-autoconocimiento-y-orientacion.html"><i class="bi bi-play-circle-fill me-1"></i>Empezar por la UD 1</a>
+        <a class="btn btn-outline-light" href="cuadernillo-completo.html"><i class="bi bi-file-earmark-pdf me-1"></i>Cuadernillo completo (PDF)</a>
+      </div>
+    </header>
+    <div class="alert alert-info border-0 shadow-sm d-flex align-items-center gap-2 mb-4">
+      <i class="bi bi-info-circle-fill fs-5"></i>
+      <div><strong>Importante sobre PRL (UD 6 y UD 7):</strong> Deben superarse antes de iniciar el periodo de formación en empresa y habilitan para funciones de nivel básico en Prevención de Riesgos Laborales.</div>
+    </div>
+    <h2 class="h4 fw-bold mb-3"><i class="bi bi-journal-bookmark-fill text-primary me-2"></i>Unidades Didácticas</h2>
+    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4"><div class="col">
+              <article class="card h-100 border-0 shadow-sm unit-card">
+                <div class="card-body d-flex flex-column">
+                  <div class="d-flex justify-content-between align-items-center mb-2">
+                    <span class="badge text-bg-primary">UD 1</span>
+                    <i class="bi bi-person-check-fill fs-4 text-primary opacity-75"></i>
+                  </div>
+                  <h3 class="h5 fw-bold mb-2">Autoconocimiento y orientación profesional</h3>
+                  <p class="small text-body-secondary flex-grow-1 mb-3">Resultado de Aprendizaje 1 (RA 1): Desarrolla actividades de autoconocimiento que le permiten orientarse a campos profesionales motivadores en los que puede desplegar todas sus capacidades.</p>
+                  <div class="d-flex flex-wrap gap-1 pt-2 border-top">
+                    <a class="btn btn-sm btn-primary" href="unidades/01-autoconocimiento-y-orientacion.html"><i class="bi bi-book-half me-1"></i>Abrir tema</a>
+                    <a class="btn btn-sm btn-outline-secondary" href="../diapositivas/ud01.html"><i class="bi bi-easel"></i> Diapos</a><a class="btn btn-sm btn-outline-secondary" href="../documentos/odt/01-autoconocimiento-y-orientacion.odt">ODT</a><a class="btn btn-sm btn-outline-secondary" href="../documentos/docx/01-autoconocimiento-y-orientacion.docx">DOCX</a>
+                  </div>
+                </div>
+              </article>
+            </div><div class="col">
+              <article class="card h-100 border-0 shadow-sm unit-card">
+                <div class="card-body d-flex flex-column">
+                  <div class="d-flex justify-content-between align-items-center mb-2">
+                    <span class="badge text-bg-primary">UD 2</span>
+                    <i class="bi bi-people-fill fs-4 text-primary opacity-75"></i>
+                  </div>
+                  <h3 class="h5 fw-bold mb-2">Habilidades sociales, comunicación y trabajo en equipo</h3>
+                  <p class="small text-body-secondary flex-grow-1 mb-3">Resultado de Aprendizaje 2 (RA 2): Desarrolla habilidades sociales concretas que se han demostrado como fundamentales a la hora de encontrar un empleo y mantenerlo.</p>
+                  <div class="d-flex flex-wrap gap-1 pt-2 border-top">
+                    <a class="btn btn-sm btn-primary" href="unidades/02-habilidades-sociales-y-trabajo-en-equipo.html"><i class="bi bi-book-half me-1"></i>Abrir tema</a>
+                    <a class="btn btn-sm btn-outline-secondary" href="../diapositivas/ud02.html"><i class="bi bi-easel"></i> Diapos</a><a class="btn btn-sm btn-outline-secondary" href="../documentos/odt/02-habilidades-sociales-y-trabajo-en-equipo.odt">ODT</a><a class="btn btn-sm btn-outline-secondary" href="../documentos/docx/02-habilidades-sociales-y-trabajo-en-equipo.docx">DOCX</a>
+                  </div>
+                </div>
+              </article>
+            </div><div class="col">
+              <article class="card h-100 border-0 shadow-sm unit-card">
+                <div class="card-body d-flex flex-column">
+                  <div class="d-flex justify-content-between align-items-center mb-2">
+                    <span class="badge text-bg-primary">UD 3</span>
+                    <i class="bi bi-signpost-split-fill fs-4 text-primary opacity-75"></i>
+                  </div>
+                  <h3 class="h5 fw-bold mb-2">Itinerarios formativos y el nuevo Sistema de FP</h3>
+                  <p class="small text-body-secondary flex-grow-1 mb-3">Resultado de Aprendizaje 3 (RA 3): Accede a la información de los posibles itinerarios académicos y/o profesionales.</p>
+                  <div class="d-flex flex-wrap gap-1 pt-2 border-top">
+                    <a class="btn btn-sm btn-primary" href="unidades/03-itinerarios-formativos-y-sistema-fp.html"><i class="bi bi-book-half me-1"></i>Abrir tema</a>
+                    <a class="btn btn-sm btn-outline-secondary" href="../diapositivas/ud03.html"><i class="bi bi-easel"></i> Diapos</a><a class="btn btn-sm btn-outline-secondary" href="../documentos/odt/03-itinerarios-formativos-y-sistema-fp.odt">ODT</a><a class="btn btn-sm btn-outline-secondary" href="../documentos/docx/03-itinerarios-formativos-y-sistema-fp.docx">DOCX</a>
+                  </div>
+                </div>
+              </article>
+            </div><div class="col">
+              <article class="card h-100 border-0 shadow-sm unit-card">
+                <div class="card-body d-flex flex-column">
+                  <div class="d-flex justify-content-between align-items-center mb-2">
+                    <span class="badge text-bg-primary">UD 4</span>
+                    <i class="bi bi-briefcase-fill fs-4 text-primary opacity-75"></i>
+                  </div>
+                  <h3 class="h5 fw-bold mb-2">Mercado laboral, derechos básicos y proyecto profesional</h3>
+                  <p class="small text-body-secondary flex-grow-1 mb-3">Resultado de Aprendizaje 4 (RA 4): Diseña y desarrolla su propio itinerario académico y profesional en función de sus capacidades e intereses.</p>
+                  <div class="d-flex flex-wrap gap-1 pt-2 border-top">
+                    <a class="btn btn-sm btn-primary" href="unidades/04-mercado-laboral-derechos-y-proyecto-profesional.html"><i class="bi bi-book-half me-1"></i>Abrir tema</a>
+                    <a class="btn btn-sm btn-outline-secondary" href="../diapositivas/ud04.html"><i class="bi bi-easel"></i> Diapos</a><a class="btn btn-sm btn-outline-secondary" href="../documentos/odt/04-mercado-laboral-derechos-y-proyecto-profesional.odt">ODT</a><a class="btn btn-sm btn-outline-secondary" href="../documentos/docx/04-mercado-laboral-derechos-y-proyecto-profesional.docx">DOCX</a>
+                  </div>
+                </div>
+              </article>
+            </div><div class="col">
+              <article class="card h-100 border-0 shadow-sm unit-card">
+                <div class="card-body d-flex flex-column">
+                  <div class="d-flex justify-content-between align-items-center mb-2">
+                    <span class="badge text-bg-primary">UD 5</span>
+                    <i class="bi bi-search fs-4 text-primary opacity-75"></i>
+                  </div>
+                  <h3 class="h5 fw-bold mb-2">Búsqueda activa de empleo y herramientas digitales</h3>
+                  <p class="small text-body-secondary flex-grow-1 mb-3">Resultado de Aprendizaje 5 (RA 5): Utiliza estrategias y herramientas digitales básicas de búsqueda de empleo.</p>
+                  <div class="d-flex flex-wrap gap-1 pt-2 border-top">
+                    <a class="btn btn-sm btn-primary" href="unidades/05-busqueda-activa-de-empleo-y-herramientas-digitales.html"><i class="bi bi-book-half me-1"></i>Abrir tema</a>
+                    <a class="btn btn-sm btn-outline-secondary" href="../diapositivas/ud05.html"><i class="bi bi-easel"></i> Diapos</a><a class="btn btn-sm btn-outline-secondary" href="../documentos/odt/05-busqueda-activa-de-empleo-y-herramientas-digitales.odt">ODT</a><a class="btn btn-sm btn-outline-secondary" href="../documentos/docx/05-busqueda-activa-de-empleo-y-herramientas-digitales.docx">DOCX</a>
+                  </div>
+                </div>
+              </article>
+            </div><div class="col">
+              <article class="card h-100 border-0 shadow-sm unit-card">
+                <div class="card-body d-flex flex-column">
+                  <div class="d-flex justify-content-between align-items-center mb-2">
+                    <span class="badge text-bg-primary">UD 6</span>
+                    <i class="bi bi-shield-check fs-4 text-primary opacity-75"></i>
+                  </div>
+                  <h3 class="h5 fw-bold mb-2">Prevención de Riesgos Laborales (I): Conceptos básicos, riesgos y protección</h3>
+                  <p class="small text-body-secondary flex-grow-1 mb-3">Resultado de Aprendizaje 6 (RA 6 — Parte 1): Adquiere las competencias necesarias para el desempeño de las funciones de nivel básico en Prevención de Riesgos Laborales.</p>
+                  <div class="d-flex flex-wrap gap-1 pt-2 border-top">
+                    <a class="btn btn-sm btn-primary" href="unidades/06-prl-conceptos-basicos-y-riesgos-laborales.html"><i class="bi bi-book-half me-1"></i>Abrir tema</a>
+                    <a class="btn btn-sm btn-outline-secondary" href="../diapositivas/ud06.html"><i class="bi bi-easel"></i> Diapos</a><a class="btn btn-sm btn-outline-secondary" href="../documentos/odt/06-prl-conceptos-basicos-y-riesgos-laborales.odt">ODT</a><a class="btn btn-sm btn-outline-secondary" href="../documentos/docx/06-prl-conceptos-basicos-y-riesgos-laborales.docx">DOCX</a>
+                  </div>
+                </div>
+              </article>
+            </div><div class="col">
+              <article class="card h-100 border-0 shadow-sm unit-card">
+                <div class="card-body d-flex flex-column">
+                  <div class="d-flex justify-content-between align-items-center mb-2">
+                    <span class="badge text-bg-primary">UD 7</span>
+                    <i class="bi bi-heart-pulse-fill fs-4 text-primary opacity-75"></i>
+                  </div>
+                  <h3 class="h5 fw-bold mb-2">Prevención de Riesgos Laborales (II): Gestión, emergencias y primeros auxilios</h3>
+                  <p class="small text-body-secondary flex-grow-1 mb-3">Resultado de Aprendizaje 6 (RA 6 — Parte 2): Adquiere las competencias necesarias para el desempeño de las funciones de nivel básico en Prevención de Riesgos Laborales (gestión preventiva, emergencias y primeros auxilios).</p>
+                  <div class="d-flex flex-wrap gap-1 pt-2 border-top">
+                    <a class="btn btn-sm btn-primary" href="unidades/07-prl-gestion-emergencias-y-primeros-auxilios.html"><i class="bi bi-book-half me-1"></i>Abrir tema</a>
+                    <a class="btn btn-sm btn-outline-secondary" href="../diapositivas/ud07.html"><i class="bi bi-easel"></i> Diapos</a><a class="btn btn-sm btn-outline-secondary" href="../documentos/odt/07-prl-gestion-emergencias-y-primeros-auxilios.odt">ODT</a><a class="btn btn-sm btn-outline-secondary" href="../documentos/docx/07-prl-gestion-emergencias-y-primeros-auxilios.docx">DOCX</a>
+                  </div>
+                </div>
+              </article>
+            </div></div>
+    
+        <section class="mt-5">
+          <h2 class="h4 fw-bold mb-3"><i class="bi bi-collection-fill text-primary me-2"></i>Otros formatos listos para clase</h2>
+          <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-3">
+            <div class="col"><div class="card h-100 border-0 shadow-sm"><div class="card-body d-flex flex-column">
+              <span class="badge text-bg-danger align-self-start mb-2">PDF / Impresión</span>
+              <h3 class="h6 fw-bold">Cuadernillo completo</h3>
+              <p class="small text-body-secondary flex-grow-1">Las 7 unidades juntas con portada, índice y saltos de página para Guardar como PDF.</p>
+              <a class="btn btn-sm btn-outline-primary" href="cuadernillo-completo.html">Abrir cuadernillo</a>
+            </div></div></div>
+            <div class="col"><div class="card h-100 border-0 shadow-sm"><div class="card-body d-flex flex-column">
+              <span class="badge text-bg-info align-self-start mb-2">Proyector / Aula</span>
+              <h3 class="h6 fw-bold">Diapositivas 16:9</h3>
+              <p class="small text-body-secondary flex-grow-1">Presentación interactiva por cada unidad para explicar en clase (teclas ← → y F).</p>
+              <a class="btn btn-sm btn-outline-primary" href="../diapositivas/index.html">Abrir diapositivas</a>
+            </div></div></div>
+            <div class="col"><div class="card h-100 border-0 shadow-sm"><div class="card-body d-flex flex-column">
+              <span class="badge text-bg-success align-self-start mb-2">LibreOffice / Word</span>
+              <h3 class="h6 fw-bold">Documentos editables</h3>
+              <p class="small text-body-secondary flex-grow-1">Archivos .odt y .docx completos para personalizar en LliureX o Word.</p>
+              <div class="d-flex gap-1"><a class="btn btn-sm btn-outline-success flex-fill" href="../documentos/odt/IPE_FP_Basica_Completo.odt">.ODT</a><a class="btn btn-sm btn-outline-primary flex-fill" href="../documentos/docx/IPE_FP_Basica_Completo.docx">.DOCX</a></div>
+            </div></div></div>
+            <div class="col"><div class="card h-100 border-0 shadow-sm"><div class="card-body d-flex flex-column">
+              <span class="badge text-bg-warning align-self-start mb-2">Aules / Moodle</span>
+              <h3 class="h6 fw-bold">Paquete aula virtual</h3>
+              <p class="small text-body-secondary flex-grow-1">Paquete HTML .zip y banco de preguntas tipo test en formato GIFT importable.</p>
+              <div class="d-flex gap-1"><a class="btn btn-sm btn-outline-dark flex-fill" href="../documentos/aules-moodle/IPE_FP_Basica_Aules_Paquete_HTML.zip">.ZIP</a><a class="btn btn-sm btn-outline-dark flex-fill" href="../documentos/aules-moodle/IPE_FP_Basica_Preguntas_GIFT.txt">GIFT</a></div>
+            </div></div></div>
+          </div>
+        </section>
+        
+    
+  </main>
+  <button id="back-to-top" class="btn btn-primary rounded-circle shadow no-print" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Volver arriba" style="width:44px;height:44px;">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+  <footer class="text-center text-body-secondary small py-4 border-top mt-4 no-print">
+    Módulo profesional <strong>3159 · Itinerario Personal para la Empleabilidad (IPE)</strong> — FP de Grado Básico (LO 3/2022 · RD 659/2023 · RD 498/2024)
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>// Modo oscuro / claro persistente
+(function initTheme() {
+  const saved = localStorage.getItem('ipe-theme') || 'light';
+  document.documentElement.setAttribute('data-bs-theme', saved);
+  const btn = document.getElementById('theme-toggle');
+  if (btn) btn.innerHTML = saved === 'dark' ? '<i class="bi bi-sun-fill"></i>' : '<i class="bi bi-moon-stars-fill"></i>';
+})();
+
+function toggleTheme() {
+  const cur = document.documentElement.getAttribute('data-bs-theme') || 'light';
+  const next = cur === 'dark' ? 'light' : 'dark';
+  document.documentElement.setAttribute('data-bs-theme', next);
+  localStorage.setItem('ipe-theme', next);
+  const btn = document.getElementById('theme-toggle');
+  if (btn) btn.innerHTML = next === 'dark' ? '<i class="bi bi-sun-fill"></i>' : '<i class="bi bi-moon-stars-fill"></i>';
+}
+
+function toggleAllSolutions(openState) {
+  document.querySelectorAll('details.solutions').forEach(d => { d.open = openState; });
+}
+
+function printDocument(includeSolutions) {
+  if (typeof includeSolutions === 'boolean') toggleAllSolutions(includeSolutions);
+  window.print();
+}
+
+// Barra de progreso de lectura + TOC activo + botón volver arriba
+window.addEventListener('scroll', () => {
+  const bar = document.getElementById('read-progress');
+  if (bar) {
+    const h = document.documentElement;
+    const pct = (h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight)) * 100;
+    bar.style.width = Math.min(100, Math.max(0, pct)) + '%';
+  }
+  const topBtn = document.getElementById('back-to-top');
+  if (topBtn) topBtn.classList.toggle('show', window.scrollY > 360);
+  const tocLinks = document.querySelectorAll('.toc-link');
+  if (tocLinks.length) {
+    let activeId = null;
+    document.querySelectorAll('.section-card[id]').forEach(sec => {
+      if (sec.getBoundingClientRect().top <= 130) activeId = sec.id;
+    });
+    tocLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + activeId));
+  }
+});
+
+// Respaldo ligero si Bootstrap JS no carga (modo 100 % sin conexión)
+(function offlineBootstrapFallback() {
+  if (typeof window.bootstrap !== 'undefined') return;
+  document.querySelectorAll('[data-bs-toggle="dropdown"]').forEach(btn => {
+    btn.addEventListener('click', e => {
+      e.preventDefault();
+      const menu = btn.nextElementSibling;
+      if (menu) menu.classList.toggle('show');
+    });
+  });
+  document.querySelectorAll('[data-bs-toggle="pill"]').forEach(tabBtn => {
+    tabBtn.addEventListener('click', () => {
+      const targetSel = tabBtn.getAttribute('data-bs-target');
+      const nav = tabBtn.closest('.nav');
+      if (nav) nav.querySelectorAll('.nav-link').forEach(b => b.classList.remove('active'));
+      tabBtn.classList.add('active');
+      const pane = document.querySelector(targetSel);
+      if (pane && pane.parentElement) {
+        pane.parentElement.querySelectorAll('.tab-pane').forEach(p => p.classList.remove('show', 'active'));
+        pane.classList.add('show', 'active');
+      }
+    });
+  });
+})();
+
+// Test interactivo autocorregible
+function checkInteractiveQuiz() {
+  const questions = document.querySelectorAll('.iq-card');
+  if (!questions.length) return;
+  let correct = 0;
+  let answered = 0;
+  questions.forEach(card => {
+    const ans = card.dataset.answer;
+    const fb = card.dataset.feedback || '';
+    const chosen = card.querySelector('input[type="radio"]:checked');
+    const fbBox = card.querySelector('.iq-feedback');
+    card.querySelectorAll('.quiz-option').forEach(lbl => lbl.classList.remove('opt-correct', 'opt-wrong'));
+    if (chosen) {
+      answered++;
+      const chosenLbl = chosen.closest('.quiz-option');
+      if (chosen.value === ans) {
+        correct++;
+        chosenLbl.classList.add('opt-correct');
+        fbBox.className = 'iq-feedback alert alert-success py-2 px-3 mt-2 mb-0 small';
+        fbBox.innerHTML = '<strong>¡Correcto!</strong> ' + fb;
+      } else {
+        chosenLbl.classList.add('opt-wrong');
+        const rightInput = card.querySelector('input[value="' + ans + '"]');
+        if (rightInput) rightInput.closest('.quiz-option').classList.add('opt-correct');
+        fbBox.className = 'iq-feedback alert alert-danger py-2 px-3 mt-2 mb-0 small';
+        fbBox.innerHTML = '<strong>Respuesta correcta: ' + ans + ')</strong> — ' + fb;
+      }
+      fbBox.classList.remove('d-none');
+    } else {
+      fbBox.className = 'iq-feedback alert alert-warning py-2 px-3 mt-2 mb-0 small';
+      fbBox.innerHTML = 'Sin responder. Selecciona una opción y vuelve a corregir.';
+      fbBox.classList.remove('d-none');
+    }
+  });
+  const total = questions.length;
+  const pct = Math.round((correct / total) * 100);
+  const res = document.getElementById('iq-result');
+  if (res) {
+    const tone = pct >= 80 ? 'success' : (pct >= 50 ? 'warning' : 'danger');
+    const msg = pct >= 80 ? '¡Excelente dominio de la unidad!' : (pct >= 50 ? 'Buen trabajo, repasa las preguntas marcadas.' : 'Conviene repasar el resumen antes de intentarlo de nuevo.');
+    res.className = 'alert alert-' + tone + ' mt-3 mb-0';
+    res.innerHTML = '<div class="d-flex justify-content-between align-items-center flex-wrap gap-2"><div><strong>Resultado: ' + correct + ' / ' + total + ' (' + pct + '%)</strong> — ' + msg + '</div><span class="badge text-bg-' + tone + ' fs-6">Nota: ' + (correct * 10 / total).toFixed(1) + '</span></div>';
+    res.classList.remove('d-none');
+  }
+}
+
+function resetInteractiveQuiz() {
+  document.querySelectorAll('.iq-card').forEach(card => {
+    card.querySelectorAll('input[type="radio"]').forEach(r => r.checked = false);
+    card.querySelectorAll('.quiz-option').forEach(l => l.classList.remove('opt-correct', 'opt-wrong'));
+    const fbBox = card.querySelector('.iq-feedback');
+    if (fbBox) fbBox.classList.add('d-none');
+  });
+  const res = document.getElementById('iq-result');
+  if (res) res.classList.add('d-none');
+}
+
+// Laboratorio interactivo UD 1: Calculadora RIASEC + Borrador DAFO guardado en localStorage
+function calcRiasec() {
+  const labels = {
+    R: ['Realista (Práctico)', 'Electricidad, mecánica, mantenimiento, informática de sistemas, cocina o jardinería.'],
+    I: ['Investigador (Analítico)', 'Soporte informático, diagnóstico de averías, laboratorio o control técnico.'],
+    A: ['Artístico (Creativo)', 'Peluquería y estética, cocina creativa, diseño gráfico, escaparatismo o carpintería.'],
+    S: ['Social (Personas)', 'Comercio, recepción, atención a clientes, hostelería o atención sociosanitaria.'],
+    E: ['Emprendedor (Iniciativa)', 'Ventas, encargado de tienda, gestión de proyectos o trabajo autónomo.'],
+    C: ['Convencional (Organizado)', 'Servicios administrativos, archivo digital, almacén o control de pedidos.']
+  };
+  const scores = Object.keys(labels).map(k => {
+    const el = document.getElementById('riasec-' + k);
+    return { key: k, val: el ? parseInt(el.value, 10) : 3 };
+  }).sort((a, b) => b.val - a.val);
+  const top1 = scores[0], top2 = scores[1];
+  const out = document.getElementById('riasec-result');
+  if (out) {
+    out.innerHTML =
+      '<div class="alert alert-primary mb-0">' +
+      '<h6 class="fw-bold mb-2"><i class="bi bi-compass-fill me-1"></i>Tus dos perfiles predominantes: ' + top1.key + ' + ' + top2.key + '</h6>' +
+      '<p class="mb-1"><strong>1.º ' + labels[top1.key][0] + ' (' + top1.val + '/5):</strong> ' + labels[top1.key][1] + '</p>' +
+      '<p class="mb-0"><strong>2.º ' + labels[top2.key][0] + ' (' + top2.val + '/5):</strong> ' + labels[top2.key][1] + '</p>' +
+      '</div>';
+  }
+}
+
+(function initDafoDraft() {
+  const fields = ['dafo-f', 'dafo-d', 'dafo-o', 'dafo-a'];
+  fields.forEach(id => {
+    const el = document.getElementById(id);
+    if (!el) return;
+    el.value = localStorage.getItem('ipe-' + id) || '';
+    el.addEventListener('input', () => localStorage.setItem('ipe-' + id, el.value));
+  });
+})();
+
+function clearDafoDraft() {
+  ['dafo-f', 'dafo-d', 'dafo-o', 'dafo-a'].forEach(id => {
+    localStorage.removeItem('ipe-' + id);
+    const el = document.getElementById(id);
+    if (el) el.value = '';
+  });
+}</script>
+</body>
+</html>

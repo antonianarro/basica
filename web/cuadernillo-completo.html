@@ -1,0 +1,1803 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cuadernillo completo — IPE FP Básica — IPE FP Básica</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <div id="read-progress" class="no-print"></div>
+  <nav class="navbar navbar-expand-lg navbar-dark ipe-navbar sticky-top shadow-sm no-print">
+    <div class="container-xl">
+      <div class="d-flex align-items-center">
+        
+        <button class="btn btn-sm btn-outline-light d-lg-none me-2" type="button" data-bs-toggle="offcanvas" data-bs-target="#ipeSidebarMenu" aria-controls="ipeSidebarMenu" title="Abrir índice y temario">
+          <i class="bi bi-list fs-5"></i>
+        </button>
+        <a class="navbar-brand fw-bold d-flex align-items-center gap-2 mb-0" href="index.html">
+          <i class="bi bi-mortarboard-fill"></i>
+          <span>IPE · FP Básica</span>
+          <span class="badge bg-light text-primary d-none d-sm-inline">3159</span>
+        </a>
+      </div>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#ipeNav" aria-controls="ipeNav" aria-expanded="false" aria-label="Menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="ipeNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-1">
+          <li class="nav-item"><a class="nav-link text-white" href="index.html"><i class="bi bi-house-door-fill me-1"></i>Inicio</a></li>
+          
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            <i class="bi bi-journal-bookmark-fill me-1"></i>Unidades
+          </a>
+          <ul class="dropdown-menu dropdown-menu-end shadow">
+            <li><a class="dropdown-item" href="unidades/01-autoconocimiento-y-orientacion.html"><span class="badge text-bg-primary me-1">UD 1</span> Autoconocimiento y orientación profesional</a></li><li><a class="dropdown-item" href="unidades/02-habilidades-sociales-y-trabajo-en-equipo.html"><span class="badge text-bg-primary me-1">UD 2</span> Habilidades sociales, comunicación y trabajo en equipo</a></li><li><a class="dropdown-item" href="unidades/03-itinerarios-formativos-y-sistema-fp.html"><span class="badge text-bg-primary me-1">UD 3</span> Itinerarios formativos y el nuevo Sistema de FP</a></li><li><a class="dropdown-item" href="unidades/04-mercado-laboral-derechos-y-proyecto-profesional.html"><span class="badge text-bg-primary me-1">UD 4</span> Mercado laboral, derechos básicos y proyecto profesional</a></li><li><a class="dropdown-item" href="unidades/05-busqueda-activa-de-empleo-y-herramientas-digitales.html"><span class="badge text-bg-primary me-1">UD 5</span> Búsqueda activa de empleo y herramientas digitales</a></li><li><a class="dropdown-item" href="unidades/06-prl-conceptos-basicos-y-riesgos-laborales.html"><span class="badge text-bg-primary me-1">UD 6</span> Prevención de Riesgos Laborales (I): Conceptos básicos, riesgos y protección</a></li><li><a class="dropdown-item" href="unidades/07-prl-gestion-emergencias-y-primeros-auxilios.html"><span class="badge text-bg-primary me-1">UD 7</span> Prevención de Riesgos Laborales (II): Gestión, emergencias y primeros auxilios</a></li>
+          </ul>
+        </li>
+          <li class="nav-item"><a class="nav-link text-white active" href="cuadernillo-completo.html"><i class="bi bi-book me-1"></i>Cuadernillo</a></li><li class="nav-item"><a class="nav-link text-white" href="../diapositivas/index.html"><i class="bi bi-easel me-1"></i>Diapositivas</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            <i class="bi bi-download me-1"></i>Descargas
+          </a>
+          <ul class="dropdown-menu dropdown-menu-end shadow">
+            <li><h6 class="dropdown-header">Cuadernillos editables</h6></li>
+            <li><a class="dropdown-item" href="../documentos/odt/IPE_FP_Basica_Completo.odt"><i class="bi bi-file-earmark-text text-success me-2"></i>LibreOffice (.odt)</a></li>
+            <li><a class="dropdown-item" href="../documentos/docx/IPE_FP_Basica_Completo.docx"><i class="bi bi-file-earmark-word text-primary me-2"></i>Word (.docx)</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><h6 class="dropdown-header">Aules / Moodle</h6></li>
+            <li><a class="dropdown-item" href="../documentos/aules-moodle/IPE_FP_Basica_Aules_Paquete_HTML.zip"><i class="bi bi-file-earmark-zip text-warning me-2"></i>Paquete HTML (.zip)</a></li>
+            <li><a class="dropdown-item" href="../documentos/aules-moodle/IPE_FP_Basica_Preguntas_GIFT.txt"><i class="bi bi-ui-checks text-info me-2"></i>Banco 62 preguntas (GIFT)</a></li>
+          </ul>
+        </li>
+          <li class="nav-item ms-lg-2 mt-2 mt-lg-0 d-flex flex-wrap gap-1">
+            <button class="btn btn-sm btn-outline-light" onclick="printDocument(false)" title="Imprimir o guardar PDF sin soluciones">
+              <i class="bi bi-printer me-1"></i>PDF
+            </button>
+            <button class="btn btn-sm btn-light text-primary fw-semibold" onclick="printDocument(true)" title="Imprimir o guardar PDF con soluciones">
+              <i class="bi bi-file-earmark-check me-1"></i>PDF + Sol.
+            </button>
+            <button id="theme-toggle" class="btn btn-sm btn-outline-light" onclick="toggleTheme()" title="Cambiar modo claro/oscuro">
+              <i class="bi bi-moon-stars-fill"></i>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <div class="offcanvas offcanvas-start no-print" tabindex="-1" id="ipeSidebarMenu" aria-labelledby="ipeSidebarMenuLabel">
+    <div class="offcanvas-header border-bottom">
+      <h5 class="offcanvas-title fw-bold" id="ipeSidebarMenuLabel"><i class="bi bi-compass me-1 text-primary"></i>Navegación IPE</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
+    </div>
+    <div class="offcanvas-body">
+      <div class="fw-bold text-uppercase small text-body-secondary mb-2">Unidades</div><a class="unit-mini-link" href="unidades/01-autoconocimiento-y-orientacion.html"><span class="badge text-bg-secondary">UD 1</span><span class="text-truncate">Autoconocimiento y orientación profesional</span></a><a class="unit-mini-link" href="unidades/02-habilidades-sociales-y-trabajo-en-equipo.html"><span class="badge text-bg-secondary">UD 2</span><span class="text-truncate">Habilidades sociales, comunicación y trabajo en equipo</span></a><a class="unit-mini-link" href="unidades/03-itinerarios-formativos-y-sistema-fp.html"><span class="badge text-bg-secondary">UD 3</span><span class="text-truncate">Itinerarios formativos y el nuevo Sistema de FP</span></a><a class="unit-mini-link" href="unidades/04-mercado-laboral-derechos-y-proyecto-profesional.html"><span class="badge text-bg-secondary">UD 4</span><span class="text-truncate">Mercado laboral, derechos básicos y proyecto profesional</span></a><a class="unit-mini-link" href="unidades/05-busqueda-activa-de-empleo-y-herramientas-digitales.html"><span class="badge text-bg-secondary">UD 5</span><span class="text-truncate">Búsqueda activa de empleo y herramientas digitales</span></a><a class="unit-mini-link" href="unidades/06-prl-conceptos-basicos-y-riesgos-laborales.html"><span class="badge text-bg-secondary">UD 6</span><span class="text-truncate">Prevención de Riesgos Laborales (I): Conceptos básicos, riesgos y protección</span></a><a class="unit-mini-link" href="unidades/07-prl-gestion-emergencias-y-primeros-auxilios.html"><span class="badge text-bg-secondary">UD 7</span><span class="text-truncate">Prevención de Riesgos Laborales (II): Gestión, emergencias y primeros auxilios</span></a>
+    </div>
+  </div>
+  <main class="container py-4 fallback-wrap">
+    <section class="cover card border-0 shadow-sm mb-4">
+          <div class="card-body py-5">
+            <span class="badge text-bg-primary mb-3 fs-6">Formación Profesional de Grado Básico · Código 3159</span>
+            <h1 class="display-5 fw-bold text-primary mb-2">Itinerario Personal para la Empleabilidad (IPE)</h1>
+            <p class="lead text-body-secondary mb-1">Apuntes completos, actividades prácticas, cuestionarios tipo test y glosarios (RA 1 a RA 6)</p>
+            <p class="small text-body-secondary mb-4">LO 3/2022 · Real Decreto 659/2023 · Real Decreto 498/2024</p>
+            <div class="d-flex justify-content-center flex-wrap gap-2 no-print">
+              <button class="btn btn-primary btn-lg" onclick="printDocument(false)"><i class="bi bi-printer me-1"></i>Guardar PDF (alumnado, sin soluciones)</button>
+              <button class="btn btn-outline-primary btn-lg" onclick="printDocument(true)"><i class="bi bi-file-earmark-check me-1"></i>Guardar PDF (docente, con soluciones)</button>
+            </div>
+          </div>
+        </section>
+        <section class="card border-0 shadow-sm mb-4">
+          <div class="card-body p-4">
+            <h2 class="h4 fw-bold mb-3">Índice general del cuadernillo</h2>
+            <ol class="mb-3"><li class="mb-1"><a class="text-decoration-none" href="#ud01"><strong>UD 1:</strong> Autoconocimiento y orientación profesional</a></li>
+<li class="mb-1"><a class="text-decoration-none" href="#ud02"><strong>UD 2:</strong> Habilidades sociales, comunicación y trabajo en equipo</a></li>
+<li class="mb-1"><a class="text-decoration-none" href="#ud03"><strong>UD 3:</strong> Itinerarios formativos y el nuevo Sistema de FP</a></li>
+<li class="mb-1"><a class="text-decoration-none" href="#ud04"><strong>UD 4:</strong> Mercado laboral, derechos básicos y proyecto profesional</a></li>
+<li class="mb-1"><a class="text-decoration-none" href="#ud05"><strong>UD 5:</strong> Búsqueda activa de empleo y herramientas digitales</a></li>
+<li class="mb-1"><a class="text-decoration-none" href="#ud06"><strong>UD 6:</strong> Prevención de Riesgos Laborales (I): Conceptos básicos, riesgos y protección</a></li>
+<li class="mb-1"><a class="text-decoration-none" href="#ud07"><strong>UD 7:</strong> Prevención de Riesgos Laborales (II): Gestión, emergencias y primeros auxilios</a></li></ol>
+            <blockquote class="callout mb-0"><strong>Nota sobre PRL (UD 6 y UD 7):</strong> Los contenidos de Prevención de Riesgos Laborales habilitan para las funciones de nivel básico y deben superarse obligatoriamente antes de iniciar la formación en empresa.</blockquote>
+          </div>
+        </section>
+<article id="ud01" class="unit-break card border-0 shadow-sm mb-4"><div class="card-body p-4"><h1>UD 1: Autoconocimiento y orientación profesional</h1>
+<blockquote class="callout"><strong>Resultado de Aprendizaje 1 (RA 1):</strong> Desarrolla actividades de autoconocimiento que le permiten orientarse a campos profesionales motivadores en los que puede desplegar todas sus capacidades.</blockquote>
+<hr>
+<h2>¿Qué vas a aprender en esta unidad?</h2>
+<ol>
+<li>Qué es el <strong>autoconocimiento</strong> y por qué es el punto de partida para elegir un trabajo que te motive y encaje contigo.</li>
+<li>Diferenciar <strong>intereses, motivaciones, valores, habilidades y competencias</strong> (y descubrir tu perfil profesional con el modelo <strong>RIASEC</strong>).</li>
+<li>Identificar tus <strong>competencias técnicas, personales y sociales</strong>, incluso si todavía no tienes experiencia laboral previa.</li>
+<li>Fortalecer tu <strong>autoestima</strong>, tu <strong>autoconcepto</strong> y desarrollar una <strong>mentalidad de crecimiento</strong> ante los errores.</li>
+<li>Elaborar tu propio <strong>análisis DAFO personal</strong> y transformarlo en acciones concretas con la estrategia <strong>CAME</strong>.</li>
+<li>Convertir tus metas en <strong>objetivos SMART</strong> y pequeños hábitos semanales fáciles de cumplir.</li>
+</ol>
+<hr>
+<h2>1. ¿Por qué empezar por conocerte a ti mismo?</h2>
+<p>Elegir un oficio o aceptar cualquier empleo sin conocerte es como intentar comprar unas zapatillas sin saber tu número ni para qué las vas a usar. El <strong>autoconocimiento profesional</strong> consiste en parar un momento, observarte con honestidad y responder a cinco preguntas clave:</p>
+<ul>
+<li><strong>¿Qué me gusta hacer?</strong> <em>(Intereses)</em></li>
+<li><strong>¿Qué me da ganas de esforzarme?</strong> <em>(Motivaciones)</em></li>
+<li><strong>¿Qué es importante para mí en un trabajo?</strong> <em>(Valores)</em></li>
+<li><strong>¿Qué se me da bien o aprendo rápido?</strong> <em>(Habilidades y competencias)</em></li>
+<li><strong>¿Qué necesito practicar o mejorar?</strong> <em>(Áreas de mejora)</em></li>
+</ul>
+<pre class="schema"><code>                  +---------------------------+
+                  |     AUTOCONOCIMIENTO      |
+                  +-------------+-------------+
+                                |
+      +----------------+--------+--------+----------------+
+      |                |                 |                |
+  INTERESES       HABILIDADES         VALORES       MOTIVACIONES
+(¿Qué me gusta?) (¿Qué sé hacer?) (¿Qué me importa?) (¿Qué me impulsa?)
+      |                |                 |                |
+      +----------------+--------+--------+----------------+
+                                |
+                                v
+                  +---------------------------+
+                  |   ORIENTACIÓN PROFESIONAL |
+                  | (Elegir bien mi camino)   |
+                  +---------------------------+</code></pre>
+<blockquote class="callout"><strong>Ejemplo cotidiano:</strong> A Lucía le encanta ayudar a la gente y tiene mucha paciencia (interés y habilidad), pero se agobia si pasa 8 horas sola delante de una pantalla. Sabiendo esto, disfrutará mucho más en puestos con trato al público (comercio, peluquería, recepción, cocina de cara al cliente o atención a personas) que en un puesto aislado sin contacto humano.</blockquote>
+<hr>
+<h2>2. Intereses, motivaciones, valores y el modelo RIASEC</h2>
+<p>Muchas veces usamos estas palabras como si fueran lo mismo, pero cada una aporta una pista distinta sobre tu futuro trabajo:</p>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Concepto</th><th>Pregunta clave</th><th>Ejemplos reales en FP Básica</th></tr></thead><tbody><tr><td><strong>Intereses profesionales</strong></td><td>¿Qué actividades me atraen y hacen que se me pase el tiempo rápido?</td><td>Reparar equipos, cocinar, peinar y maquillar, atender clientes, organizar documentos, trabajar con ordenadores o cuidar plantas.</td></tr><tr><td><strong>Motivaciones</strong></td><td>¿Qué motor me empuja a levantarme y dar lo mejor de mí?</td><td>Ganar mi propio dinero, ser independiente, aprender un oficio real, ayudar a otras personas, sentirme útil y valorado.</td></tr><tr><td><strong>Valores laborales</strong></td><td>¿Qué condiciones considero irrenunciables para estar a gusto?</td><td>Buen ambiente de equipo, respeto, estabilidad, horario que deje tiempo libre, seguridad, creatividad o trabajo bien hecho.</td></tr><tr><td><strong>Habilidades y destrezas</strong></td><td>¿Qué hago con soltura o aprendo con facilidad?</td><td>Montar piezas con precisión, escuchar, explicar bien, mantener el orden, detectar fallos rápido, tratar con educación.</td></tr></tbody></table></div>
+<h3>Motivación intrínseca vs. extrínseca</h3>
+<ul>
+<li><strong>Motivación intrínseca (nace de dentro):</strong> Haces una tarea porque te interesa, disfrutas aprendiendo o te da orgullo ver el resultado. <em>Ejemplo: desmontar y arreglar un ordenador viejo porque te fascina entender cómo funciona por dentro.</em></li>
+<li><strong>Motivación extrínseca (viene de fuera):</strong> Actúas para conseguir una recompensa externa o evitar un castigo. <em>Ejemplo: hacer horas extra para cobrar más dinero o entregar un trabajo solo para no suspender.</em></li>
+</ul>
+<blockquote class="callout"><strong>Truco profesional:</strong> En cualquier empleo se combinan las dos. El sueldo (extrínseca) es fundamental para vivir, pero si tu trabajo también conecta con algo que te gusta o valoras (intrínseca), rendirás mejor, aprenderás más rápido y te quemarás menos.</blockquote>
+<h3>Descubre tu perfil de intereses: el modelo RIASEC (Holland)</h3>
+<p>El psicólogo John Holland descubrió que casi todos los oficios y personas combinan <strong>6 grandes áreas de interés</strong> (normalmente destacas en 2 o 3):</p>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Letra</th><th>Perfil</th><th>Te gusta…</th><th>Ejemplos de profesiones cercanas</th></tr></thead><tbody><tr><td><strong>R</strong></td><td><strong>Realista (Práctico)</strong></td><td>Trabajar con las manos, herramientas, máquinas, tecnología o al aire libre.</td><td>Electricista, mecánico, técnico de mantenimiento, informático de sistemas, jardinero, cocinero.</td></tr><tr><td><strong>I</strong></td><td><strong>Investigador (Analítico)</strong></td><td>Entender cómo funcionan las cosas, resolver problemas lógicos y buscar fallos.</td><td>Soporte técnico informático, diagnóstico de averías, laboratorio, análisis de datos.</td></tr><tr><td><strong>A</strong></td><td><strong>Artístico (Creativo)</strong></td><td>Diseñar, crear, decorar, innovar y dar tu toque personal.</td><td>Peluquería y estética, cocina creativa, diseño gráfico, escaparatismo, carpintería artesanal.</td></tr><tr><td><strong>S</strong></td><td><strong>Social (Ayuda y trato)</strong></td><td>Tratar con personas, escuchar, enseñar, cuidar o atender al público.</td><td>Dependiente de comercio, recepcionista, atención sociosanitaria, monitor, camarero.</td></tr><tr><td><strong>E</strong></td><td><strong>Emprendedor (Liderazgo)</strong></td><td>Convencer, vender, organizar proyectos, tomar la iniciativa o montar un negocio.</td><td>Comercial, encargado de tienda, gestión de eventos, trabajador autónomo.</td></tr><tr><td><strong>C</strong></td><td><strong>Convencional (Organizado)</strong></td><td>Ordenar datos, seguir procedimientos claros, clasificar y llevar control.</td><td>Auxiliar administrativo, gestión de almacén, contabilidad básica, archivo digital.</td></tr></tbody></table></div>
+<hr>
+<h2>3. Competencias técnicas, personales y sociales</h2>
+<p>Cuando una empresa entrevista a alguien para su primer empleo o para prácticas, no mira solo las notas. Evalúa el conjunto de sus <strong>competencias profesionales</strong>, divididas en tres bloques:</p>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Tipo de competencia</th><th>¿Qué mide?</th><th>Ejemplos muy valorados en FP Básica</th></tr></thead><tbody><tr><td><strong>Competencias técnicas</strong> (<em>Hard skills</em>)</td><td>Lo que sabes hacer propio de tu oficio (se aprende en clase, taller y empresa).</td><td>Instalar un sistema operativo, cablear un cuadro eléctrico, elaborar un menú, archivar facturas, realizar una manicura o cambiar un filtro.</td></tr><tr><td><strong>Competencias personales</strong> (<em>Soft skills</em>)</td><td>Cómo te organizas, te comportas y respondes ante los retos.</td><td><strong>Puntualidad</strong>, responsabilidad, orden y limpieza, iniciativa, tolerancia a la frustración, ganas de aprender y adaptación a cambios.</td></tr><tr><td><strong>Competencias sociales</strong> (<em>Soft skills</em>)</td><td>Cómo te relacionas con compañeros, encargados y clientes.</td><td>Trato respetuoso, trabajo en equipo, empatía, escucha activa, saber pedir ayuda a tiempo y aceptar consejos sin enfadarte.</td></tr></tbody></table></div>
+<blockquote class="callout"><strong>Realidad del mercado laboral:</strong> Muchas empresas repiten la misma frase: <em>«Contratamos por las competencias técnicas, pero mantenemos (o despedimos) por la actitud y las competencias personales y sociales»</em>. Si una empresa ve que eres puntual, educado, cuidas las herramientas y tienes ganas de aprender, estará encantada de enseñarte la parte técnica que te falte.</blockquote>
+<h3>¿Cómo demostrar competencias si todavía NO tienes experiencia laboral?</h3>
+<p>Muchos alumnos piensan: <em>«Como nunca he tenido contrato, no tengo nada que aportar»</em>. ¡Error! Ya has desarrollado competencias reales en tu día a día:</p>
+<ul>
+<li><strong>En las prácticas de taller o proyectos de clase:</strong> Cumplir plazos, usar herramientas con seguridad y trabajar en equipo.</li>
+<li><strong>En el deporte, música o actividades de grupo:</strong> Constancia, disciplina, compañerismo y saber perder o ganar.</li>
+<li><strong>Ayudando en casa o en negocios familiares:</strong> Responsabilidad, organización del tiempo, atención a personas o pequeñas reparaciones.</li>
+<li><strong>En voluntariado o cuidado de hermanos/mayores:</strong> Paciencia, empatía, resolución de imprevistos y confianza.</li>
+</ul>
+<hr>
+<h2>4. Autoconcepto, autoestima y mentalidad de crecimiento</h2>
+<p>Lo que piensas de ti mismo determina hasta dónde te atreves a llegar:</p>
+<ul>
+<li><strong>Autoconcepto (cabeza):</strong> Es la <strong>imagen descriptiva</strong> que tienes de ti (<em>«soy bueno arreglando cosas», «me cuesta concentrarme por la tarde», «soy amable con la gente»</em>).</li>
+<li><strong>Autoestima (corazón):</strong> Es el <strong>aprecio y valor</strong> que sientes hacia ti mismo.</li>
+</ul>
+<h3>Tres niveles de autoestima en el entorno laboral</h3>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Autoestima baja</th><th>Autoestima sana y realista (objetivo)</th><th>Exceso de confianza irreal</th></tr></thead><tbody><tr><td>Piensas <em>«no sirvo para nada»</em> y ni siquiera entregas el currículum.</td><td>Reconoces tus puntos fuertes y aceptas tus fallos para mejorar.</td><td>Crees que ya lo sabes todo y desprecias consejos.</td></tr><tr><td>Si te equivocas una vez, te bloqueas y abandonas.</td><td>Ves el error como información útil para hacerlo mejor la próxima vez.</td><td>Cuando algo sale mal, la culpa siempre es de los demás.</td></tr></tbody></table></div>
+<h3>Mentalidad fija vs. Mentalidad de crecimiento</h3>
+<p>La psicóloga Carol Dweck demostró que cambiar tu diálogo interior transforma tus resultados. Nadie nace sabiendo un oficio: <strong>las capacidades se entrenan como un músculo</strong>.</p>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Mentalidad fija (te frena)</th><th>Mentalidad de crecimiento (te impulsa)</th></tr></thead><tbody><tr><td><em>«Se me da fatal la informática / el taller, no valgo para esto.»</em></td><td><em>«Todavía no lo domino; si practico paso a paso, mejoraré.»</em></td></tr><tr><td><em>«Si pregunto una duda, pensarán que soy tonto.»</em></td><td><em>«Preguntar a tiempo demuestra interés y evita errores graves.»</em></td></tr><tr><td><em>«Me ha salido mal a la primera, lo dejo.»</em></td><td><em>«¿En qué paso me he equivocado? Voy a probar de otra forma.»</em></td></tr><tr><td><em>«El profesor me corrige porque me tiene manía.»</em></td><td><em>«Una corrección es una pista gratuita para subir de nivel.»</em></td></tr></tbody></table></div>
+<h3>Un truco extra: la Ventana de Johari</h3>
+<p>No siempre nos conocemos del todo solos. A veces tienes virtudes que <strong>tú no ves, pero tus compañeros y profesores sí notan</strong> (eso se llama tu <em>área ciega</em>). Pedir opinión sincera a personas de confianza te ayuda a descubrir talentos ocultos y pequeños fallos que puedes corregir fácilmente.</p>
+<hr>
+<h2>5. El análisis DAFO personal y la estrategia CAME</h2>
+<p>El <strong>DAFO</strong> (Debilidades, Amenazas, Fortalezas y Oportunidades) es la herramienta más usada en orientación laboral para hacer una «radiografía» clara de tu situación actual.</p>
+<p>Combina <strong>dos miradas</strong>:</p>
+<ul>
+<li><strong>Interna (depende de ti):</strong> Fortalezas (+) y Debilidades (-).</li>
+<li><strong>Externa (depende del entorno):</strong> Oportunidades (+) y Amenazas (-).</li>
+</ul>
+<pre class="schema"><code>+-----------------------------------+-----------------------------------+
+|         ANÁLISIS INTERNO          |         ANÁLISIS EXTERNO          |
+|        (Depende de ti)            |       (Viene de tu entorno)       |
++-----------------------------------+-----------------------------------+
+|  [F] FORTALEZAS (+)               |  [O] OPORTUNIDADES (+)            |
+|  Tus puntos fuertes: actitud,     |  Ventajas de tu zona, sector o    |
+|  habilidades, idiomas, formación. |  centro que puedes aprovechar.    |
++-----------------------------------+-----------------------------------+
+|  [D] DEBILIDADES (-)              |  [A] AMENAZAS (-)                 |
+|  Aspectos tuyos que te frenan y   |  Obstáculos externos que debes    |
+|  puedes entrenar o mejorar.       |  prever para que no te sorprendan.|
++-----------------------------------+-----------------------------------+</code></pre>
+<h3>Ejemplo resuelto de DAFO personal (estudiante de FP Básica)</h3>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th></th><th>Aspectos positivos (+)</th><th>Aspectos negativos (-)</th></tr></thead><tbody><tr><td><strong>Interno (tuyo)</strong></td><td><strong>Fortalezas:</strong><br>• Soy puntual, educado y constante.<br>• Aprendo rápido viendo ejemplos prácticos.<br>• Tengo facilidad para el trato con clientes.<br>• Domino herramientas digitales básicas.</td><td><strong>Debilidades:</strong><br>• Me pongo muy nervioso al hablar en público.<br>• No tengo experiencia laboral con contrato.<br>• Me distraigo con el móvil al estudiar.<br>• Mi nivel de inglés es básico.</td></tr><tr><td><strong>Externo (entorno)</strong></td><td><strong>Oportunidades:</strong><br>• Haré formación en una empresa real este curso.<br>• Hay varias empresas de mi sector en mi comarca.<br>• Al terminar tengo acceso directo a Grado Medio.<br>• Existen cursos gratuitos de idiomas y FP en mi localidad.</td><td><strong>Amenazas:</strong><br>• Hay candidatos con más experiencia para puestos similares.<br>• El transporte público en mi zona tiene pocos horarios.<br>• Las tecnologías y herramientas del sector cambian rápido.<br>• Algunos puestos requieren carnet de conducir.</td></tr></tbody></table></div>
+<blockquote class="callout"><strong>Error muy frecuente al hacer un DAFO:</strong> No confundas <strong>Debilidad</strong> con <strong>Amenaza</strong>.<br>- <em>«No tengo carnet de conducir»</em> → depende de ti → <strong>Debilidad</strong>.<br>- <em>«No hay autobús directo al polígono industrial»</em> → viene de fuera → <strong>Amenaza</strong>.</blockquote>
+<h3>Del diagnóstico a la acción: la estrategia CAME</h3>
+<p>Un DAFO que no lleva a decisiones se queda en papel mojado. Por eso se completa siempre con el plan <strong>CAME</strong>:</p>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Acción CAME</th><th>Se aplica sobre…</th><th>Ejemplo práctico</th></tr></thead><tbody><tr><td><strong>C — Corregir</strong></td><td><strong>Debilidades</strong></td><td>Dejar el móvil en otra habitación 30 min al día para mejorar mi concentración y entregar todo a tiempo.</td></tr><tr><td><strong>A — Afrontar</strong></td><td><strong>Amenazas</strong></td><td>Informarme sobre líneas de bus, compartir coche o preparar el permiso AM/B en cuanto tenga edad.</td></tr><tr><td><strong>M — Mantener</strong></td><td><strong>Fortalezas</strong></td><td>Seguir llegando 5 minutos antes a clase y al taller, cuidando mi buena relación con el equipo.</td></tr><tr><td><strong>E — Explotar</strong></td><td><strong>Oportunidades</strong></td><td>Aprovechar al máximo la formación en empresa preguntando dudas y dejando muy buena impresión para futuras contrataciones.</td></tr></tbody></table></div>
+<hr>
+<h2>6. Expectativas de futuro: objetivos SMART y micro-hábitos</h2>
+<p>Tener un deseo general (<em>«quiero encontrar un buen trabajo»</em>) está bien para empezar, pero es demasiado difuso para ponerse en marcha. La fórmula <strong>SMART</strong> convierte un deseo en un plan real:</p>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Letra</th><th>Significado</th><th>Pregunta guía</th><th>Ejemplo bien formulado</th></tr></thead><tbody><tr><td><strong>S</strong></td><td><strong>Específico</strong> (<em>Specific</em>)</td><td>¿Qué quiero conseguir exactamente?</td><td>Aprobar todos los módulos de 1.º de FP Básica sin pendientes.</td></tr><tr><td><strong>M</strong></td><td><strong>Medible</strong> (<em>Medible</em>)</td><td>¿Cómo comprobaré si lo he logrado?</td><td>Sacando al menos un 6 en cada módulo y entregando el 100 % de las prácticas.</td></tr><tr><td><strong>A</strong></td><td><strong>Alcanzable</strong> (<em>Alcanzable</em>)</td><td>¿Es realista con mis medios actuales?</td><td>Sí, asistiendo cada día y dedicando 25 minutos por tarde a repasar.</td></tr><tr><td><strong>R</strong></td><td><strong>Relevante</strong> (<em>Relevante</em>)</td><td>¿Por qué importa para mi futuro?</td><td>Me permite pasar a 2.º con buena base y acercarme al Grado Medio o a un contrato.</td></tr><tr><td><strong>T</strong></td><td><strong>Con plazo</strong> (<em>Time-bound</em>)</td><td>¿Cuál es la fecha límite?</td><td>Antes de la evaluación final de junio.</td></tr></tbody></table></div>
+<h3>Cómo no abandonar a la semana: divide tu meta en micro-hábitos</h3>
+<p>Los objetivos grandes asustan si solo miras el final. El secreto es bajarlos a <strong>acciones pequeñas de cada semana</strong>:</p>
+<pre class="schema"><code>  META SMART (junio):       &quot;Mejorar mi soltura al hablar en público en clase&quot;
+            |
+            v
+  MICRO-HÁBITO SEMANAL:     1) Esta semana: levantar la mano al menos 2 veces para responder.
+                            2) Próximo mes: explicar 2 minutos una práctica a mi grupo.
+                            3) Trimestre: presentar un trabajo breve delante de toda la clase.</code></pre>
+<blockquote class="callout"><strong>Comparación rápida:</strong><br>- <strong>Deseo vago:</strong> <em>«Quiero mejorar mis notas y mi futuro.»</em><br>- <strong>Objetivo SMART:</strong> <em>«Voy a crear mi currículum en formato Europass y revisarlo con mi profesor de IPE antes del viernes 20 de marzo.»</em></blockquote>
+<hr>
+<h2>Actividades prácticas</h2>
+<h3>Actividad 1: Mini-test rápido de intereses (RIASEC)</h3>
+<p>Puntúa del <strong>1 (nada)</strong> al <strong>5 (mucho)</strong> cuánto te gustaría hacer cada tarea y suma los resultados por letra para descubrir tus <strong>2 perfiles principales</strong>:</p>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Letra</th><th>Afirmación</th><th>Tu nota (1–5)</th></tr></thead><tbody><tr><td><strong>R</strong></td><td>Montar, reparar o fabricar cosas usando herramientas o máquinas.</td><td>___</td></tr><tr><td><strong>I</strong></td><td>Investigar por qué falla un aparato, programa o proceso hasta encontrar la causa.</td><td>___</td></tr><tr><td><strong>A</strong></td><td>Diseñar, decorar, cocinar de forma creativa o mejorar la imagen de algo/alguien.</td><td>___</td></tr><tr><td><strong>S</strong></td><td>Ayudar, atender, escuchar o enseñar a otras personas cara a cara.</td><td>___</td></tr><tr><td><strong>E</strong></td><td>Convencer a clientes, vender productos, coordinar gente o llevar un negocio propio.</td><td>___</td></tr><tr><td><strong>C</strong></td><td>Organizar archivos, llevar cuentas claras, clasificar stock o seguir un orden preciso.</td><td>___</td></tr></tbody></table></div>
+<p><em>Anota tus dos letras más altas y escribe <strong>3 profesiones</strong> que encajen con esa combinación.</em></p>
+<h3>Actividad 2: Mi inventario de competencias (sin experiencia laboral)</h3>
+<p>Completa una tabla con <strong>3 competencias técnicas</strong> que estés aprendiendo en tu ciclo, <strong>3 competencias personales</strong> y <strong>3 competencias sociales</strong>. Al lado de cada competencia personal o social, escribe <strong>un ejemplo real</strong> de tu vida (instituto, deporte, casa o amistades) que demuestre que la tienes.</p>
+<h3>Actividad 3: Caso práctico — «El dilema de Marcos»</h3>
+<blockquote class="callout">Marcos cursa 1.º de FP Básica. Se le da genial el trabajo práctico, siempre llega puntual y ayuda a sus compañeros cuando terminan tarde. Sin embargo, cada vez que comete un error en el taller se dice a sí mismo <em>«soy un inútil, esto no es para mí»</em>, se enfada y deja de preguntar dudas por vergüenza. Además, como no tiene experiencia laboral, cree que ninguna empresa querrá contar con él en prácticas.</blockquote>
+<p>Responde de forma razonada:</p>
+<ol>
+<li>Identifica <strong>2 fortalezas</strong> y <strong>2 debilidades</strong> de Marcos.</li>
+<li>¿Qué tipo de mentalidad (fija o de crecimiento) muestra Marcos cuando falla? Reescribe su frase interna usando <strong>mentalidad de crecimiento</strong>.</li>
+<li>¿Qué <strong>competencias</strong> puede destacar Marcos ante una empresa aunque todavía no haya tenido un contrato de trabajo?</li>
+</ol>
+<h3>Actividad 4: Dinámica en parejas — «El espejo positivo» (Ventana de Johari)</h3>
+<p>Colócate con un compañero/a de clase:</p>
+<ol>
+<li>Cada uno escribe en secreto <strong>2 puntos fuertes propios</strong> y <strong>2 puntos fuertes que ve en su compañero/a</strong> (por ejemplo: paciencia, sentido del humor, orden, rapidez, compañerismo).</li>
+<li>Intercambiad las notas y comentad si habéis descubierto alguna cualidad que vosotros mismos no habíais valorado.</li>
+</ol>
+<h3>Actividad 5: Proyecto personal de la unidad — Mi DAFO + Plan CAME + 2 objetivos SMART</h3>
+<p>Elabora en tu cuaderno (o documento digital):</p>
+<ol>
+<li>Tu matriz <strong>DAFO personal</strong> con al menos <strong>3 elementos en cada cuadrante</strong> (sin confundir factores internos y externos).</li>
+<li>Un cuadro <strong>CAME</strong> indicando una acción concreta para <strong>Corregir, Afrontar, Mantener y Explotar</strong>.</li>
+<li><strong>2 objetivos SMART</strong> (uno académico para este trimestre y otro profesional/personal para este año) con <strong>1 micro-hábito semanal</strong> para cada uno.</li>
+</ol>
+<hr>
+<h2>Test de autoevaluación</h2>
+<p><strong>1. ¿Cuál de las siguientes opciones es una competencia personal (<em>soft skill</em>)?</strong></p>
+<ul>
+<li>a) Soldar una tubería de cobre.</li>
+<li>b) Ser puntual, responsable y mantener ordenado el puesto de trabajo.</li>
+<li>c) Configurar una impresora en red.</li>
+<li>d) Conocer el código de barras de un producto.</li>
+</ul>
+<p><strong>2. La diferencia principal entre autoconcepto y autoestima es que:</strong></p>
+<ul>
+<li>a) Son exactamente sinónimos.</li>
+<li>b) El autoconcepto es la imagen que tienes de ti mismo y la autoestima es cuánto te valoras y aprecias.</li>
+<li>c) La autoestima solo influye en los deportes y el autoconcepto en el trabajo.</li>
+<li>d) El autoconcepto nunca cambia a lo largo de la vida.</li>
+</ul>
+<p><strong>3. Según el modelo RIASEC de intereses profesionales, una persona a la que le encanta trabajar con herramientas, máquinas y tareas manuales destaca sobre todo en el perfil:</strong></p>
+<ul>
+<li>a) Realista (R).</li>
+<li>b) Convencional (C).</li>
+<li>c) Artístico (A).</li>
+<li>d) Emprendedor (E).</li>
+</ul>
+<p><strong>4. Cuando alguien estudia o trabaja únicamente porque le han prometido un premio económico o para evitar un castigo, hablamos de:</strong></p>
+<ul>
+<li>a) Motivación intrínseca.</li>
+<li>b) Motivación extrínseca.</li>
+<li>c) Mentalidad de crecimiento.</li>
+<li>d) Competencia técnica.</li>
+</ul>
+<p><strong>5. ¿Cuál de estas frases refleja una «mentalidad de crecimiento» ante un error en el taller?</strong></p>
+<ul>
+<li>a) «Soy un desastre, nunca se me va a dar bien esto.»</li>
+<li>b) «La culpa es siempre de las herramientas.»</li>
+<li>c) «Todavía no me sale bien, pero voy a preguntar en qué paso fallé y practicarlo de nuevo.»</li>
+<li>d) «Prefiero no intentarlo para no volver a equivocarme.»</li>
+</ul>
+<p><strong>6. En un análisis DAFO personal, «tener poca experiencia laboral y distraerme con el móvil» corresponde a:</strong></p>
+<ul>
+<li>a) Fortalezas.</li>
+<li>b) Oportunidades.</li>
+<li>c) Debilidades.</li>
+<li>d) Amenazas.</li>
+</ul>
+<p><strong>7. En un análisis DAFO personal, «que haya poco transporte público hacia el polígono industrial de tu zona» es una:</strong></p>
+<ul>
+<li>a) Debilidad (factor interno).</li>
+<li>b) Amenaza (factor externo).</li>
+<li>c) Fortaleza (factor interno).</li>
+<li>d) Oportunidad (factor externo).</li>
+</ul>
+<p><strong>8. ¿Para qué sirve la estrategia CAME después de elaborar tu análisis DAFO?</strong></p>
+<ul>
+<li>a) Para copiar el currículum de un compañero.</li>
+<li>b) Para transformar el diagnóstico DAFO en acciones prácticas (Corregir, Afrontar, Mantener y Explotar).</li>
+<li>c) Para calcular el salario neto de una nómina.</li>
+<li>d) Para elegir un contrato temporal.</li>
+</ul>
+<p><strong>9. ¿Qué significa la letra «T» en un objetivo SMART?</strong></p>
+<ul>
+<li>a) Técnico.</li>
+<li>b) Total.</li>
+<li>c) Con un plazo de tiempo definido (<em>Time-bound</em>).</li>
+<li>d) Trabajado en grupo.</li>
+</ul>
+<p><strong>10. ¿Cuál de estos objetivos está mejor formulado siguiendo el método SMART?</strong></p>
+<ul>
+<li>a) «Quiero ser rico algún día.»</li>
+<li>b) «Voy a portarme mejor en general.»</li>
+<li>c) «Voy a crear mi currículum Europass en PDF y revisarlo con mi profesor antes del viernes 20 de marzo.»</li>
+<li>d) «Me gustaría trabajar pronto en algo que me guste.»</li>
+</ul>
+<details class="solutions card border-success-subtle bg-success-subtle bg-opacity-10 p-3 my-3"><summary class="fw-bold text-success-emphasis">Ver soluciones del test (haz clic para desplegar)</summary><div class="solutions-body mt-2"><ol>
+<li><strong>b)</strong> La puntualidad, la responsabilidad y el orden son competencias personales (<em>soft skills</em>); las demás son competencias técnicas.</li>
+<li><strong>b)</strong> El autoconcepto describe cómo te percibes (parte cognitiva) y la autoestima refleja el valor o aprecio que sientes por ti mismo (parte emocional).</li>
+<li><strong>a)</strong> El perfil Realista (R) se caracteriza por el gusto por el trabajo práctico, manual y con herramientas o equipos.</li>
+<li><strong>b)</strong> La motivación extrínseca nace de incentivos o consecuencias externas (dinero, premios, notas).</li>
+<li><strong>c)</strong> La mentalidad de crecimiento entiende que las habilidades se entrenan y que el error es parte del aprendizaje.</li>
+<li><strong>c)</strong> Son aspectos negativos que dependen de ti (ámbito interno), por tanto son Debilidades.</li>
+<li><strong>b)</strong> Es un obstáculo que proviene del entorno exterior y no depende directamente de ti, por tanto es una Amenaza.</li>
+<li><strong>b)</strong> CAME convierte cada cuadrante del DAFO en un paso concreto: Corregir debilidades, Afrontar amenazas, Mantener fortalezas y Explotar oportunidades.</li>
+<li><strong>c)</strong> Todo objetivo SMART necesita una fecha límite concreta para poder comprobar si se ha cumplido.</li>
+<li><strong>c)</strong> Es específico, medible, alcanzable, relevante y tiene una fecha límite clara.</li>
+</ol></div></details>
+<hr>
+<h2>Resumen rápido de la unidad</h2>
+<ul>
+<li>El <strong>autoconocimiento</strong> analiza tus <strong>intereses (RIASEC), motivaciones, valores y competencias</strong> para elegir un camino profesional motivador y realista.</li>
+<li>Las empresas valoran tanto las <strong>competencias técnicas</strong> (saber hacer el oficio) como las <strong>personales y sociales</strong> (puntualidad, actitud, respeto y ganas de aprender), que ya puedes demostrar aunque no tengas experiencia laboral previa.</li>
+<li>Una <strong>autoestima sana</strong> y una <strong>mentalidad de crecimiento</strong> te permiten aprender de los errores y pedir opinión externa (Ventana de Johari) para mejorar.</li>
+<li>El <strong>DAFO personal</strong> ordena tus factores internos (<strong>Fortalezas y Debilidades</strong>) y externos (<strong>Oportunidades y Amenazas</strong>), y el plan <strong>CAME</strong> los traduce en acciones reales.</li>
+<li>Los <strong>objetivos SMART</strong> divididos en <strong>micro-hábitos semanales</strong> convierten un deseo vago en avances visibles.</li>
+</ul>
+<hr>
+<h2>Glosario</h2>
+<ul>
+<li><strong>Autoconcepto:</strong> Imagen o descripción mental que una persona tiene de sí misma (sus rasgos, capacidades y limitaciones).</li>
+<li><strong>Autoconocimiento:</strong> Proceso de observar y comprender tus intereses, motivaciones, valores, emociones, fortalezas y áreas de mejora.</li>
+<li><strong>Autoestima:</strong> Valoración afectiva y aprecio que sientes hacia ti mismo.</li>
+<li><strong>CAME:</strong> Estrategia de acción posterior al DAFO: Corregir debilidades, Afrontar amenazas, Mantener fortalezas y Explotar oportunidades.</li>
+<li><strong>Competencia profesional:</strong> Conjunto de conocimientos, destrezas técnicas y actitudes personales/sociales que permiten desempeñar bien un trabajo.</li>
+<li><strong>DAFO:</strong> Herramienta de análisis personal o empresarial que organiza Debilidades, Amenazas, Fortalezas y Oportunidades.</li>
+<li><strong>Mentalidad de crecimiento:</strong> Creencia de que las capacidades y talentos se desarrollan mediante práctica, esfuerzo y aprendizaje a partir de los errores.</li>
+<li><strong>Modelo RIASEC:</strong> Clasificación de intereses profesionales en 6 áreas (Realista, Investigador, Artístico, Social, Emprendedor y Convencional).</li>
+<li><strong>Motivación extrínseca:</strong> Impulso para actuar movido por recompensas o consecuencias externas (sueldo, premios, notas).</li>
+<li><strong>Motivación intrínseca:</strong> Impulso para actuar nacido del disfrute, el interés personal o la satisfacción de aprender.</li>
+<li><strong>Objetivo SMART:</strong> Meta bien definida que es Específica, Medible, Alcanzable, Relevante y con un Plazo concreto.</li>
+<li><strong>Ventana de Johari:</strong> Modelo que ayuda a mejorar el autoconocimiento comparando lo que tú conoces de ti con lo que perciben los demás.</li>
+</ul>
+<hr></div></article>
+<article id="ud02" class="unit-break card border-0 shadow-sm mb-4"><div class="card-body p-4"><h1>UD 2: Habilidades sociales, comunicación y trabajo en equipo</h1>
+<blockquote class="callout"><strong>Resultado de Aprendizaje 2 (RA 2):</strong> Desarrolla habilidades sociales concretas que se han demostrado como fundamentales a la hora de encontrar un empleo y mantenerlo.</blockquote>
+<hr>
+<h2>¿Qué vas a aprender en esta unidad?</h2>
+<ol>
+<li>Qué son las <strong>habilidades sociales</strong> y la <strong>inteligencia emocional</strong> en el trabajo.</li>
+<li>Cómo funciona la <strong>comunicación</strong> (verbal, no verbal y escucha activa).</li>
+<li>Diferenciar los tres estilos de comunicación: <strong>pasivo, agresivo y asertivo</strong>.</li>
+<li>Aplicar pautas básicas para hacer buenas <strong>presentaciones orales y comunicaciones escritas</strong>.</li>
+<li>Claves del <strong>trabajo en equipo</strong> y cómo resolver <strong>conflictos</strong> de forma positiva.</li>
+</ol>
+<hr>
+<h2>1. Habilidades sociales e inteligencia emocional</h2>
+<p>En casi cualquier oficio vas a relacionarte con otras personas: compañeros, encargados, clientes, proveedores o profesores. Las <strong>habilidades sociales</strong> son los comportamientos que nos permiten relacionarnos con respeto, eficacia y buen clima.</p>
+<p>Están muy unidas a la <strong>inteligencia emocional</strong>, que es la capacidad de reconocer, entender y gestionar tanto tus propias emociones como las de los demás.</p>
+<h3>Los 5 pilares de la inteligencia emocional en el trabajo</h3>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Pilar</th><th>¿Qué significa?</th><th>Ejemplo en el entorno laboral</th></tr></thead><tbody><tr><td><strong>Autoconciencia</strong></td><td>Darte cuenta de qué estás sintiendo en cada momento.</td><td>Notar que estás muy nervioso o enfadado antes de contestar mal a un cliente.</td></tr><tr><td><strong>Autorregulación</strong></td><td>Controlar tus impulsos y reaccionar con calma.</td><td>Respirar hondo y responder con educación aunque un compañero se haya equivocado.</td></tr><tr><td><strong>Automotivación</strong></td><td>Mantener el esfuerzo y una actitud positiva ante dificultades.</td><td>No tirar la toalla cuando una tarea nueva te cuesta al principio.</td></tr><tr><td><strong>Empatía</strong></td><td>Ponerte en el lugar del otro para entender cómo se siente.</td><td>Comprender que un cliente viene con prisa o que un compañero nuevo está perdido.</td></tr><tr><td><strong>Habilidades sociales</strong></td><td>Comunicarte bien, cooperar y resolver desacuerdos.</td><td>Pedir ayuda a tiempo, dar las gracias y trabajar coordinado con tu equipo.</td></tr></tbody></table></div>
+<hr>
+<h2>2. La comunicación eficaz: verbal, no verbal y escucha activa</h2>
+<p>Comunicar no es solo hablar; es conseguir que la otra persona <strong>entienda lo que quieres transmitir</strong> y entender también lo que ella te dice.</p>
+<pre class="schema"><code>  EMISOR ----------&gt; [ MENSAJE (palabras + gestos) ] ----------&gt; RECEPTOR
+    ^                                                               |
+    |                                                               |
+    +------------- RETROALIMENTACIÓN (feedback / respuesta) --------+</code></pre>
+<h3>Los tres canales de tu mensaje</h3>
+<ol>
+<li><strong>Comunicación verbal (lo que dices):</strong> Las palabras que eliges. En el trabajo deben ser claras, respetuosas y adaptadas a con quién hablas (no hablas igual a un amigo que a un cliente o a tu jefe).</li>
+<li><strong>Comunicación paraverbal (cómo lo dices):</strong> Tono de voz, volumen, ritmo y pausas. Un simple <em>«vale»</em> puede sonar amable o borde según el tono.</li>
+<li><strong>Comunicación no verbal (lo que dice tu cuerpo):</strong> Mirada, postura, expresión de la cara, gestos y distancia personal.</li>
+</ol>
+<blockquote class="callout"><strong>Fíjate bien:</strong> Si dices <em>«sí, te estoy escuchando»</em> mientras miras el móvil con los brazos cruzados, tu cuerpo contradice tus palabras y genera desconfianza.</blockquote>
+<h3>La escucha activa: oír no es escuchar</h3>
+<ul>
+<li><strong>Oír</strong> es simplemente percibir sonidos.</li>
+<li><strong>Escuchar activamente</strong> es prestar atención completa a la otra persona y demostrarle que la entiendes.</li>
+</ul>
+<p><strong>5 claves de la escucha activa:</strong></p>
+<ol>
+<li>Mira a la persona que habla y aparta distracciones (móvil, pantallas).</li>
+<li>No interrumpas ni termines sus frases.</li>
+<li>Asiente o usa señales breves (<em>«entiendo», «claro»</em>).</li>
+<li>Parafrasea para comprobar que lo has entendido (<em>«Entonces, ¿quieres que primero revise el pedido y luego avise al encargado?»</em>).</li>
+<li>Pregunta si algo no queda claro; preguntar a tiempo evita errores caros.</li>
+</ol>
+<hr>
+<h2>3. Estilos de comunicación: pasivo, agresivo y asertivo</h2>
+<p>Ante una situación incómoda (una injusticia, un error, una crítica o tener que decir «no»), las personas suelen reaccionar con uno de estos tres estilos:</p>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Estilo</th><th>Actitud</th><th>Cómo habla / actúa</th><th>Consecuencias</th></tr></thead><tbody><tr><td><strong>Pasivo</strong></td><td>«Tú ganas, yo pierdo»</td><td>Calla, agacha la cabeza, dice que sí a todo por miedo a molestar.</td><td>Se acumula frustración, otros se aprovechan y baja la autoestima.</td></tr><tr><td><strong>Agresivo</strong></td><td>«Yo gano, tú pierdes»</td><td>Grita, interrumpe, acusa, falta al respeto o impone su opinión.</td><td>Crea enemigos, mal ambiente laboral y problemas disciplinarios.</td></tr><tr><td><strong>Asertivo</strong></td><td>«Yo gano, tú ganas»</td><td>Expresa sus ideas, límites y derechos con claridad, calma y respeto.</td><td>Genera confianza, resuelve problemas y mejora el ambiente.</td></tr></tbody></table></div>
+<h3>Ejemplo práctico de los tres estilos</h3>
+<blockquote class="callout"><strong>Situación:</strong> Un compañero siempre deja las herramientas desordenadas y al final acabas recogiéndolas tú para que no os riña el encargado.</blockquote>
+<ul>
+<li><strong>Respuesta pasiva:</strong> <em>(No dices nada, las recoges enfadado por dentro y te quejas a sus espaldas).</em></li>
+<li><strong>Respuesta agresiva:</strong> <em>«¡Eres un vago y un desastre! ¡Siempre igual, recoge tus porquerías ahora mismo!»</em></li>
+<li><strong>Respuesta asertiva:</strong> <em>«Oye, cuando las herramientas se quedan fuera al terminar, yo tardo quince minutos más en recogerlo todo. Me gustaría que a partir de hoy cada uno guarde lo que usa al acabar su turno. ¿Te parece bien?»</em></li>
+</ul>
+<h3>Técnicas sencillas de asertividad</h3>
+<ol>
+<li><strong>Mensajes «YO»:</strong> Habla desde cómo te afecta la situación en lugar de atacar (<em>«Yo necesito…»</em>, <em>«Cuando pasa esto, me siento…»</em>) en vez de <em>«Tú siempre…»</em>.</li>
+<li><strong>Disco rayado:</strong> Repetir tu postura con calma y respeto sin enfadarte ni ceder cuando alguien insiste demasiado (<em>«Entiendo que tengas prisa, pero sin autorización del encargado no puedo entregar este material»</em>).</li>
+<li><strong>Banco de niebla:</strong> Dar la razón en la parte que sea cierta ante una crítica, sin entrar al trapo ni perder la calma (<em>«Es verdad que hoy he tardado un poco más, estoy revisando cada paso para no cometer fallos»</em>).</li>
+<li><strong>Saber decir «no» con educación:</strong> Negarse sin dar mil excusas falsas (<em>«Ahora mismo no puedo quedarme más tiempo porque tengo clase; mañana a primera hora lo termino»</em>).</li>
+</ol>
+<hr>
+<h2>4. Presentaciones orales y comunicación escrita en el trabajo</h2>
+<h3>Cómo hablar en público o exponer un trabajo sin bloquearte</h3>
+<ul>
+<li><strong>Prepara un guion corto:</strong> No memorices un texto largo palabra por palabra; apunta 4 o 5 ideas clave.</li>
+<li><strong>Estructura en 3 partes:</strong> 1. <strong>Inicio:</strong> Saluda y di de qué vas a hablar. 2. <strong>Desarrollo:</strong> Explica las ideas principales en orden, con ejemplos. 3. <strong>Cierre:</strong> Haz un resumen breve y da las gracias.</li>
+<li><strong>Cuida el cuerpo y la voz:</strong> Habla despacio, mira a varias personas (no solo al suelo o a la pantalla) y respira antes de empezar.</li>
+</ul>
+<h3>Cómo escribir mensajes y correos profesionales</h3>
+<p>En el trabajo también te valoran por cómo escribes un correo electrónico, un parte de trabajo o un mensaje de WhatsApp laboral:</p>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Bien hecho</th><th>Evitar siempre</th></tr></thead><tbody><tr><td>Asunto claro: <em>«Confirmación horario prácticas — Ana López»</em></td><td>Dejar el asunto vacío o poner <em>«Hola»</em></td></tr><tr><td>Saludo formal o cordial: <em>«Buenos días, Marta:»</em></td><td>Empezar sin saludo: <em>«Oye dime a qué hora entro»</em></td></tr><tr><td>Texto breve, ordenado en párrafos y sin faltas</td><td>Escribir todo en MAYÚSCULAS (parece que gritas) o abreviaturas tipo <em>«xq», «k», «tmb»</em></td></tr><tr><td>Despedida y firma: <em>«Un saludo, Ana López»</em></td><td>Enviar el mensaje sin revisar ni firmar</td></tr></tbody></table></div>
+<hr>
+<h2>5. Trabajo en equipo</h2>
+<p>Un <strong>grupo</strong> son varias personas que coinciden en el mismo sitio (por ejemplo, gente esperando el autobús). Un <strong>equipo</strong> es un grupo de personas organizadas que <strong>colaboran para lograr un objetivo común</strong>.</p>
+<h3>Las 5 «C» del trabajo en equipo</h3>
+<ol>
+<li><strong>Complementariedad:</strong> Cada miembro aporta algo distinto y necesario.</li>
+<li><strong>Coordinación:</strong> Repartir tareas y saber quién hace qué y cuándo.</li>
+<li><strong>Comunicación:</strong> Compartir información y avisar si surge un problema.</li>
+<li><strong>Confianza:</strong> Confiar en que cada persona cumplirá con su parte.</li>
+<li><strong>Compromiso:</strong> Esforzarse por el resultado de todos, no solo por lo propio.</li>
+</ol>
+<h3>Ventajas del trabajo en equipo</h3>
+<ul>
+<li>Se combinan ideas y habilidades distintas.</li>
+<li>Se reparte la carga de trabajo y se aprende de los compañeros.</li>
+<li>Aumenta la motivación y se resuelven problemas más rápido.</li>
+</ul>
+<h3>Reglas de oro para ser un buen compañero de equipo</h3>
+<ul>
+<li>Cumple tu parte a tiempo (y avisa cuanto antes si no llegas).</li>
+<li>Escucha las ideas de los demás aunque sean distintas a las tuyas.</li>
+<li>Ayuda cuando termines tu tarea si ves a un compañero saturado.</li>
+<li>Reconoce los méritos ajenos y asume tus propios errores.</li>
+</ul>
+<hr>
+<h2>6. Gestión positiva de conflictos</h2>
+<p>Un <strong>conflicto</strong> aparece cuando dos o más personas tienen intereses, opiniones o necesidades que chocan. <strong>Tener conflictos es normal</strong>; lo que marca la diferencia es cómo los resolvemos.</p>
+<h3>Pasos para resolver un conflicto de forma constructiva</h3>
+<pre class="schema"><code>  1. PARAR Y CALMARSE        (No hablar en caliente)
+            |
+            v
+  2. ESCUCHAR AMBAS PARTES   (Entender qué ocurrió realmente)
+            |
+            v
+  3. DEFINIR EL PROBLEMA     (Atacar al problema, NO a la persona)
+            |
+            v
+  4. BUSCAR SOLUCIONES       (Proponer opciones donde todos cedan algo)
+            |
+            v
+  5. ACORDAR Y CUMPLIR       (Concretar qué hará cada uno a partir de ahora)</code></pre>
+<h3>Actitudes ante un conflicto</h3>
+<ul>
+<li><strong>Evitación:</strong> Hacer como que no pasa nada (el problema suele crecer).</li>
+<li><strong>Competición:</strong> Querer imponerse a toda costa (uno gana y el otro pierde).</li>
+<li><strong>Negociación / Colaboración (la más recomendable):</strong> Hablar con asertividad para llegar a un acuerdo justo y duradero.</li>
+<li><strong>Mediación:</strong> Pedir ayuda a una tercera persona neutral (por ejemplo, el tutor o el encargado) cuando las partes no consiguen entenderse solas.</li>
+</ul>
+<hr>
+<h2>Actividades prácticas</h2>
+<h3>Actividad 1: Transforma la frase en asertiva</h3>
+<p>Reescribe las siguientes respuestas usando comunicación <strong>asertiva</strong> (mensajes «YO» y respeto):</p>
+<ol>
+<li><em>(Agresiva)</em> «¡Me tienes harto, nunca me dejas hablar en las reuniones del equipo!»</li>
+<li><em>(Pasiva)</em> «Bueno… supongo que si quieres te hago yo toda la presentación, no pasa nada…»</li>
+<li><em>(Agresiva)</em> «¡Este cliente es un pesado, que se espere!»</li>
+</ol>
+<h3>Actividad 2: Redacta un correo profesional</h3>
+<p>Imagina que mañana tienes una cita médica a las 10:00 y llegarás una hora más tarde a tu centro de prácticas. Redacta un correo electrónico dirigido a tu tutor de empresa (<strong>Carlos Ruiz</strong>) avisando con antelación, indicando que llevarás justificante y ofreciendo recuperar el tiempo si es necesario. Incluye <strong>Asunto, Saludo, Cuerpo, Despedida y Firma</strong>.</p>
+<h3>Actividad 3: Caso práctico — «Conflicto en el proyecto de clase»</h3>
+<blockquote class="callout">En un equipo de 3 personas (Nadia, Hugo y Samir) tienen que preparar un trabajo práctico para el viernes. Nadia siente que está haciendo casi todo sola; Hugo dice que no sabía exactamente qué parte le tocaba porque nadie le explicó bien; y Samir se ha enfadado porque Nadia le corrigió delante de toda la clase con mal tono.</blockquote>
+<p>Responde:</p>
+<ol>
+<li>¿Qué falló respecto a las <strong>5 «C» del trabajo en equipo</strong>?</li>
+<li>¿Qué error de comunicación cometió Nadia? ¿Cómo podría haberlo hecho mejor?</li>
+<li>Aplica los <strong>5 pasos de resolución de conflictos</strong> para proponer una solución justa para los tres.</li>
+</ol>
+<hr>
+<h2>Test de autoevaluación</h2>
+<p><strong>1. Ponerse en el lugar de otra persona para comprender cómo se siente y por qué actúa así se llama:</strong></p>
+<ul>
+<li>a) Autorregulación.</li>
+<li>b) Empatía.</li>
+<li>c) Asertividad.</li>
+<li>d) Mediación.</li>
+</ul>
+<p><strong>2. ¿Qué elemento forma parte de la comunicación NO verbal?</strong></p>
+<ul>
+<li>a) Escribir un correo electrónico.</li>
+<li>b) El vocabulario técnico.</li>
+<li>c) La postura corporal, la mirada y los gestos.</li>
+<li>d) Leer un manual en voz alta.</li>
+</ul>
+<p><strong>3. Si un compañero te pide algo injusto y tú dices «sí» por miedo a que se enfade, estás usando un estilo:</strong></p>
+<ul>
+<li>a) Asertivo.</li>
+<li>b) Agresivo.</li>
+<li>c) Pasivo.</li>
+<li>d) Mediador.</li>
+</ul>
+<p><strong>4. ¿Cuál de las siguientes conductas es propia de la escucha activa?</strong></p>
+<ul>
+<li>a) Mirar el reloj y pensar en lo que vas a contestar mientras el otro habla.</li>
+<li>b) Interrumpir para contar una anécdota tuya.</li>
+<li>c) Repetir con tus palabras lo esencial para confirmar que lo has entendido bien.</li>
+<li>d) Decir «sí, sí» mirando el teléfono móvil.</li>
+</ul>
+<p><strong>5. La técnica asertiva del «disco rayado» consiste en:</strong></p>
+<ul>
+<li>a) Hablar cada vez más alto hasta que el otro se calle.</li>
+<li>b) Repetir tu postura con calma y respeto sin ceder ante presiones ni enfadarte.</li>
+<li>c) Cambiar de tema rápidamente para evitar hablar.</li>
+<li>d) Dar siempre la razón a todo el mundo.</li>
+</ul>
+<p><strong>6. En un correo electrónico profesional, escribir todo el mensaje en MAYÚSCULAS:</strong></p>
+<ul>
+<li>a) Es recomendable porque se lee mejor.</li>
+<li>b) Se interpreta como si estuvieras gritando y debe evitarse.</li>
+<li>c) Es obligatorio en el saludo.</li>
+<li>d) Solo se usa para los jefes.</li>
+</ul>
+<p><strong>7. ¿Qué diferencia principalmente a un equipo de un simple grupo de personas?</strong></p>
+<ul>
+<li>a) Que en un equipo todos tienen la misma edad.</li>
+<li>b) Que un equipo se coordina y colabora para lograr un objetivo común.</li>
+<li>c) Que un equipo nunca tiene conflictos.</li>
+<li>d) Que un grupo siempre tiene más de 10 personas.</li>
+</ul>
+<p><strong>8. ¿Cuál es el primer paso recomendable para gestionar bien un conflicto?</strong></p>
+<ul>
+<li>a) Buscar culpables delante de todos.</li>
+<li>b) Contárselo a otros compañeros por redes sociales.</li>
+<li>c) Parar y calmarse para no reaccionar en caliente.</li>
+<li>d) Ignorar a la otra persona durante una semana.</li>
+</ul>
+<details class="solutions card border-success-subtle bg-success-subtle bg-opacity-10 p-3 my-3"><summary class="fw-bold text-success-emphasis">Ver soluciones del test (haz clic para desplegar)</summary><div class="solutions-body mt-2"><ol>
+<li><strong>b)</strong> La empatía es la capacidad de comprender los sentimientos y puntos de vista ajenos.</li>
+<li><strong>c)</strong> La postura, los gestos y la mirada comunican sin palabras (comunicación no verbal).</li>
+<li><strong>c)</strong> El estilo pasivo prioriza evitar el conflicto a costa de los propios derechos y necesidades.</li>
+<li><strong>c)</strong> Parafrasear o resumir lo escuchado demuestra atención y evita malentendidos.</li>
+<li><strong>b)</strong> El disco rayado mantiene firme un límite de forma serena y educada.</li>
+<li><strong>b)</strong> En comunicación escrita digital, las mayúsculas sostenidas equivalen a gritar.</li>
+<li><strong>b)</strong> La cooperación coordinada hacia una meta compartida define a un equipo.</li>
+<li><strong>c)</strong> Bajar la tensión emocional primero permite escuchar y dialogar de forma constructiva.</li>
+</ol></div></details>
+<hr>
+<h2>Resumen rápido de la unidad</h2>
+<ul>
+<li>La <strong>inteligencia emocional</strong> (autoconciencia, autorregulación, automotivación, empatía y habilidades sociales) es clave para mantener un empleo.</li>
+<li>Comunicar bien exige coherencia entre <strong>palabras, tono de voz y lenguaje corporal</strong>, además de practicar la <strong>escucha activa</strong>.</li>
+<li>El estilo <strong>asertivo</strong> («yo gano, tú ganas») defiende tus derechos con respeto, evitando la sumisión (pasivo) y la falta de respeto (agresivo).</li>
+<li>En presentaciones y correos laborales hay que ser <strong>claro, ordenado y educado</strong>.</li>
+<li>El <strong>trabajo en equipo</strong> se apoya en las <strong>5 «C»</strong>: complementariedad, coordinación, comunicación, confianza y compromiso.</li>
+<li>Los <strong>conflictos</strong> se resuelven mejor en frío, escuchando a ambas partes y buscando soluciones centradas en el problema, no en atacar a la persona.</li>
+</ul>
+<hr>
+<h2>Glosario</h2>
+<ul>
+<li><strong>Asertividad:</strong> Habilidad para expresar opiniones, deseos y límites de forma clara, honesta y respetuosa.</li>
+<li><strong>Comunicación no verbal:</strong> Mensajes transmitidos sin palabras mediante gestos, postura, mirada y expresión facial.</li>
+<li><strong>Empatía:</strong> Capacidad de ponerse en el lugar de otra persona y comprender sus emociones y perspectiva.</li>
+<li><strong>Escucha activa:</strong> Atención plena y consciente hacia quien habla, mostrando comprensión y confirmando el mensaje.</li>
+<li><strong>Feedback (retroalimentación):</strong> Respuesta que devuelve el receptor al emisor y permite saber si el mensaje se entendió bien.</li>
+<li><strong>Inteligencia emocional:</strong> Capacidad de identificar, comprender y gestionar las emociones propias y ajenas.</li>
+<li><strong>Mediación:</strong> Intervención de una persona neutral que ayuda a dos partes enfrentadas a dialogar y alcanzar un acuerdo.</li>
+<li><strong>Mensaje «YO»:</strong> Forma asertiva de expresarse hablando desde la propia experiencia o necesidad en lugar de acusar al otro.</li>
+</ul>
+<hr></div></article>
+<article id="ud03" class="unit-break card border-0 shadow-sm mb-4"><div class="card-body p-4"><h1>UD 3: Itinerarios formativos y el nuevo Sistema de FP</h1>
+<blockquote class="callout"><strong>Resultado de Aprendizaje 3 (RA 3):</strong> Accede a la información de los posibles itinerarios académicos y/o profesionales.</blockquote>
+<hr>
+<h2>¿Qué vas a aprender en esta unidad?</h2>
+<ol>
+<li>Qué obtienes al terminar un <strong>Ciclo Formativo de Grado Básico (FP Básica)</strong>.</li>
+<li>Cómo se organiza el <strong>nuevo Sistema de Formación Profesional</strong> (Grados A, B, C, D y E).</li>
+<li>Qué <strong>caminos académicos y profesionales</strong> se abren después de la FP Básica.</li>
+<li>Qué es la <strong>Formación Dual</strong> (formación en empresa) y el <strong>aprendizaje a lo largo de la vida</strong>.</li>
+<li>Dónde encontrar <strong>información oficial y fiable</strong> para tomar buenas decisiones.</li>
+</ol>
+<hr>
+<h2>1. ¿Qué consigues al superar tu FP Básica?</h2>
+<p>Estudiar un Ciclo Formativo de Grado Básico es una gran oportunidad porque, al superarlo completo, obtienes <strong>dos títulos oficiales al mismo tiempo</strong>:</p>
+<ol>
+<li><strong>Título de Técnico Básico</strong> en tu especialidad profesional (por ejemplo, Técnico Básico en Servicios Administrativos, en Informática de Oficina, en Electricidad y Electrónica, en Cocina y Restauración, etc.).</li>
+<li><strong>Título de Graduado en Educación Secundaria Obligatoria (ESO)</strong>, con el que puedes continuar cualquier estudio postobligatorio.</li>
+</ol>
+<blockquote class="callout"><strong>Importante:</strong> No necesitas hacer ninguna prueba extra para obtener el título de la ESO si apruebas todos los módulos de tu ciclo de Grado Básico.</blockquote>
+<hr>
+<h2>2. El nuevo Sistema de Formación Profesional (Grados A, B, C, D y E)</h2>
+<p>Con la <strong>Ley de Formación Profesional (LO 3/2022 y RD 659/2023)</strong>, toda la FP en España funciona como una escalera flexible en la que cada peldaño suma y se puede acumular:</p>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Grado</th><th>Nombre</th><th>¿En qué consiste?</th><th>Duración orientativa</th></tr></thead><tbody><tr><td><strong>Grado A</strong></td><td><strong>Acreditación parcial de competencia</strong></td><td>La pieza más pequeña: acredita una parte concreta de un oficio (un Resultado de Aprendizaje o microformación).</td><td>Corta (horas)</td></tr><tr><td><strong>Grado B</strong></td><td><strong>Certificado de competencia</strong></td><td>Equivale a un módulo profesional completo.</td><td>Semanas / meses</td></tr><tr><td><strong>Grado C</strong></td><td><strong>Certificado Profesional</strong></td><td>Varios módulos profesionales agrupados para ejercer una ocupación (Niveles 1, 2 y 3).</td><td>Varios meses</td></tr><tr><td><strong>Grado D</strong></td><td><strong>Ciclos Formativos</strong></td><td><strong>Grado Básico</strong>, <strong>Grado Medio</strong> y <strong>Grado Superior</strong>.</td><td>2 cursos académicos</td></tr><tr><td><strong>Grado E</strong></td><td><strong>Cursos de Especialización</strong></td><td>«Másteres de FP» para especializarse tras un Grado Medio o Superior (ciberseguridad, panadería artesanal, vehículos híbridos, etc.).</td><td>1 curso (300–720 h)</td></tr></tbody></table></div>
+<pre class="schema"><code>                        [ Grado E: Cursos de Especialización ]
+                                         ^
+                        [ Grado D: Grado Superior (Técnico Superior) ]
+                                         ^
+                        [ Grado D: Grado Medio (Técnico) ]
+                                         ^
+  TÚ ESTÁS AQUÍ ------&gt; [ Grado D: Grado Básico (Técnico Básico + ESO) ]
+                                         ^
+             (A, B y C: píldoras, módulos y Certificados Profesionales acumulables)</code></pre>
+<hr>
+<h2>3. ¿Qué puedes hacer al terminar la FP Básica?</h2>
+<p>Cuando termines 2.º de FP Básica, tienes <strong>cuatro caminos principales</strong> (y puedes combinar algunos):</p>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Opción</th><th>¿Cómo se accede?</th><th>¿Para quién es ideal?</th></tr></thead><tbody><tr><td><strong>1. Seguir a un Grado Medio (FP)</strong></td><td><strong>Acceso directo</strong> con tu título de Técnico Básico (y con prioridad en ciclos de la misma familia profesional en muchos casos).</td><td>Quienes quieren profundizar en su oficio o aprender uno nuevo con mayor cualificación y mejores condiciones salariales.</td></tr><tr><td><strong>2. Entrar al mercado laboral</strong></td><td>Con tu título de Técnico Básico, experiencia en empresa y formación básica en PRL.</td><td>Quienes desean empezar a trabajar ya, independizarse y ganar experiencia real.</td></tr><tr><td><strong>3. Estudiar Bachillerato</strong></td><td>Con el título de <strong>Graduado en ESO</strong> que obtienes al superar la FP Básica.</td><td>Quienes quieren orientarse hacia estudios universitarios o una rama académica general.</td></tr><tr><td><strong>4. Cursos cortos / Certificados Profesionales (Grados A, B y C)</strong></td><td>A través de centros de FP y servicios públicos de empleo.</td><td>Quienes quieren añadir competencias concretas (idiomas, carretillas, informática, atención al cliente) mientras trabajan.</td></tr></tbody></table></div>
+<blockquote class="callout"><strong>Recuerda:</strong> También puedes estudiar <strong>FP en modalidad a distancia u online</strong> o por módulos sueltos si decides trabajar y seguir formándote al mismo tiempo.</blockquote>
+<hr>
+<h2>4. Formación en empresa (FP Dual) y aprendizaje permanente</h2>
+<h3>Toda la FP es ahora Dual</h3>
+<p>En el nuevo sistema, <strong>todos los ciclos de FP incluyen un periodo obligatorio de formación en empresa u organismo equiparado</strong>, repartido entre 1.º y 2.º curso. Existen dos modalidades:</p>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Modalidad</th><th>Tiempo en empresa</th><th>Características clave</th></tr></thead><tbody><tr><td><strong>FP Dual General</strong></td><td>Entre el <strong>25 % y el 35 %</strong> de la duración total del ciclo.</td><td>Es la más habitual en Grado Básico. El alumnado aprende en el centro y completa resultados de aprendizaje en una empresa real, con alta en la Seguridad Social.</td></tr><tr><td><strong>FP Dual Intensiva</strong></td><td>A partir del <strong>35 %</strong> de la duración del ciclo.</td><td>Mayor estancia en empresa, acompañada de un contrato de formación en alternancia (remunerado).</td></tr></tbody></table></div>
+<h3>Aprendizaje a lo largo de la vida</h3>
+<p>Hoy en día ningún oficio se queda igual durante 40 años: cambian las herramientas, las normativas y las tecnologías. Por eso hablamos de <strong>aprendizaje a lo largo de la vida</strong> (<em>lifelong learning</em>): seguir actualizándote mediante:</p>
+<ul>
+<li>Formación reglada (Grado Medio, Grado Superior, Especialización).</li>
+<li>Formación para el empleo (cursos gratuitos del SEPE o del servicio autonómico de empleo).</li>
+<li><strong>Acreditación de competencias profesionales:</strong> Si más adelante trabajas varios años sin título en un oficio, el Estado permite reconocer oficialmente esa experiencia para conseguir certificados o convalidar módulos de FP.</li>
+</ul>
+<h3>Estudiar y formarse en Europa</h3>
+<p>También existen programas para conocer otros países y mejorar tu empleabilidad:</p>
+<ul>
+<li><strong>Erasmus+ (FP):</strong> Becas para hacer parte de las prácticas en empresa en otro país de la Unión Europea.</li>
+<li><strong>EURES:</strong> Red europea que ofrece información y ofertas de empleo y formación en toda Europa.</li>
+<li><strong>Europass:</strong> Plataforma europea gratuita para organizar tus títulos, competencias y currículum.</li>
+</ul>
+<hr>
+<h2>5. Fuentes fiables de información y orientación</h2>
+<p>A la hora de informarte sobre estudios y salidas, evita rumores (<em>«me ha dicho un amigo que…»</em>) y acude a fuentes oficiales:</p>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Fuente</th><th>¿Qué puedes consultar ahí?</th></tr></thead><tbody><tr><td><strong>Departamento de Orientación de tu instituto y tu tutor/a</strong></td><td>Plazos de admisión, ciclos disponibles en tu zona, becas y consejo personalizado.</td></tr><tr><td><strong>TodoFP (<code>todofp.es</code>)</strong></td><td>Portal oficial del Ministerio de Educación con todos los títulos de FP, módulos, salidas profesionales y dónde estudiarlos.</td></tr><tr><td><strong>Consejería / Conselleria de Educación de tu comunidad autónoma</strong></td><td>Calendario de matrícula, oferta local de ciclos, notas de corte y becas autonómicas.</td></tr><tr><td><strong>SEPE (<code>sepe.es</code>) y servicio autonómico de empleo</strong></td><td>Cursos gratuitos, Certificados Profesionales, datos de ocupaciones con más demanda y orientación laboral.</td></tr><tr><td><strong>Portal de Becas del Ministerio de Educación</strong></td><td>Ayudas económicas para continuar estudiando FP de Grado Medio, Grado Superior o Bachillerato.</td></tr></tbody></table></div>
+<hr>
+<h2>Actividades prácticas</h2>
+<h3>Actividad 1: Investiga tu siguiente paso en TodoFP</h3>
+<p>Entra en el portal <strong>TodoFP</strong> (o consulta con tu profesor/a) y elige <strong>dos ciclos de Grado Medio</strong> que te llamen la atención (uno de tu misma familia profesional y otro distinto). Rellena esta ficha para cada uno:</p>
+<ul>
+<li>Nombre oficial del ciclo de Grado Medio.</li>
+<li>Familia profesional.</li>
+<li>Dos módulos profesionales que te parezcan interesantes.</li>
+<li>Dos puestos de trabajo a los que da acceso.</li>
+<li>Centro más cercano donde se imparte.</li>
+</ul>
+<h3>Actividad 2: Caso práctico — «Las opciones de Elena»</h3>
+<blockquote class="callout">Elena está en 2.º de FP Básica de Servicios Administrativos. Le gusta mucho el trato con la gente y usar el ordenador, pero en su casa necesitan ayuda económica y cree que tendrá que ponerse a trabajar nada más terminar. Le da miedo no poder seguir estudiando nunca más.</blockquote>
+<p>Responde:</p>
+<ol>
+<li>¿Qué <strong>dos títulos</strong> obtendrá Elena al aprobar su ciclo de FP Básica?</li>
+<li>¿Es verdad que si empieza a trabajar ya no podrá seguir formándose? Propón <strong>dos alternativas realistas</strong> para compatibilizar trabajo y formación.</li>
+<li>¿A qué dos fuentes oficiales le recomendarías acudir para consultar cursos, becas o FP a distancia?</li>
+</ol>
+<h3>Actividad 3: Dibuja tu escalera formativa</h3>
+<p>Dibuja un esquema desde tu situación actual (<strong>1.º/2.º de FP Básica</strong>) hasta dónde te gustaría estar dentro de <strong>4 años</strong>, incluyendo un <strong>Plan A</strong> (tu opción preferida) y un <strong>Plan B</strong> (una alternativa válida si cambian tus circunstancias).</p>
+<hr>
+<h2>Test de autoevaluación</h2>
+<p><strong>1. Al superar todos los módulos de un Ciclo Formativo de Grado Básico se obtiene:</strong></p>
+<ul>
+<li>a) Solo un certificado de asistencia.</li>
+<li>b) El título de Técnico Básico y el título de Graduado en ESO.</li>
+<li>c) El título de Técnico Superior directamente.</li>
+<li>d) Únicamente el acceso a la universidad.</li>
+</ul>
+<p><strong>2. En el nuevo Sistema de FP (LO 3/2022), los Ciclos Formativos (Básico, Medio y Superior) corresponden al:</strong></p>
+<ul>
+<li>a) Grado A.</li>
+<li>b) Grado B.</li>
+<li>c) Grado D.</li>
+<li>d) Grado E.</li>
+</ul>
+<p><strong>3. ¿Qué son los Cursos de Especialización (Grado E)?</strong></p>
+<ul>
+<li>a) Cursos de refuerzo de la ESO.</li>
+<li>b) Programas para especializarse en áreas avanzadas tras un Grado Medio o Superior.</li>
+<li>c) Permisos de conducir profesionales.</li>
+<li>d) Prácticas obligatorias de 1.º de FP Básica.</li>
+</ul>
+<p><strong>4. ¿Es posible acceder a un Ciclo Formativo de Grado Medio tras superar la FP Básica?</strong></p>
+<ul>
+<li>a) No, primero hay que hacer una prueba de acceso obligatoria.</li>
+<li>b) Sí, se tiene acceso directo con el título de Técnico Básico.</li>
+<li>c) Solo si eres mayor de 25 años.</li>
+<li>d) Solo si estudias primero Bachillerato.</li>
+</ul>
+<p><strong>5. ¿Qué significa que toda la nueva Formación Profesional tiene carácter Dual?</strong></p>
+<ul>
+<li>a) Que siempre se estudia en dos idiomas distintos.</li>
+<li>b) Que combina la formación en el centro educativo con un periodo obligatorio de formación en empresa u organismo equiparado.</li>
+<li>c) Que hay que estudiar dos ciclos a la vez.</li>
+<li>d) Que solo se puede hacer por internet.</li>
+</ul>
+<p><strong>6. ¿Para qué sirve el procedimiento de acreditación de competencias profesionales?</strong></p>
+<ul>
+<li>a) Para convalidar asignaturas de primaria.</li>
+<li>b) Para reconocer oficialmente la experiencia laboral adquirida trabajando, aunque no se tuviera título previo.</li>
+<li>c) Para pedir vacaciones en la empresa.</li>
+<li>d) Para crear una cuenta bancaria.</li>
+</ul>
+<p><strong>7. ¿Cuál es el portal oficial del Ministerio de Educación para consultar toda la oferta de Formación Profesional en España?</strong></p>
+<ul>
+<li>a) TodoFP (<code>todofp.es</code>).</li>
+<li>b) Wikipedia.</li>
+<li>c) Cualquier red social.</li>
+<li>d) Un foro anónimo de internet.</li>
+</ul>
+<p><strong>8. El programa europeo que permite realizar prácticas de FP en empresas de otros países de la Unión Europea se llama:</strong></p>
+<ul>
+<li>a) DAFO+.</li>
+<li>b) Erasmus+.</li>
+<li>c) SMART+.</li>
+<li>d) LPRL+.</li>
+</ul>
+<details class="solutions card border-success-subtle bg-success-subtle bg-opacity-10 p-3 my-3"><summary class="fw-bold text-success-emphasis">Ver soluciones del test (haz clic para desplegar)</summary><div class="solutions-body mt-2"><ol>
+<li><strong>b)</strong> Al completar la FP Básica se obtiene el título de Técnico Básico y el Graduado en ESO.</li>
+<li><strong>c)</strong> El Grado D agrupa los ciclos formativos de Grado Básico, Grado Medio y Grado Superior.</li>
+<li><strong>b)</strong> El Grado E equivale a cursos de especialización profesional tras titular en Grado Medio o Superior.</li>
+<li><strong>b)</strong> El título de Técnico Básico permite el acceso directo a Ciclos Formativos de Grado Medio.</li>
+<li><strong>b)</strong> La FP Dual une el aprendizaje en el centro con aprendizaje real en empresas u organismos equiparados.</li>
+<li><strong>b)</strong> Permite validar oficialmente competencias adquiridas mediante experiencia laboral o formación no formal.</li>
+<li><strong>a)</strong> TodoFP es el portal oficial de referencia para consultar títulos, módulos y salidas de FP.</li>
+<li><strong>b)</strong> Erasmus+ financia movilidades educativas y de prácticas en otros países europeos.</li>
+</ol></div></details>
+<hr>
+<h2>Resumen rápido de la unidad</h2>
+<ul>
+<li>Al superar la FP Básica consigues <strong>Técnico Básico + Graduado en ESO</strong>.</li>
+<li>El nuevo Sistema de FP se organiza en <strong>5 grados acumulables (A, B, C, D y E)</strong>, desde microformaciones hasta Cursos de Especialización.</li>
+<li>Tras la FP Básica puedes acceder directamente a <strong>Grado Medio</strong>, entrar al <strong>mercado laboral</strong>, cursar <strong>Bachillerato</strong> o realizar <strong>Certificados Profesionales</strong>.</li>
+<li>Toda la FP incluye <strong>formación en empresa (Dual)</strong> y fomenta el <strong>aprendizaje a lo largo de la vida</strong>.</li>
+<li>Consulta siempre <strong>fuentes oficiales</strong>: Orientación del centro, TodoFP, tu Consejería de Educación y el SEPE.</li>
+</ul>
+<hr>
+<h2>Glosario</h2>
+<ul>
+<li><strong>Acreditación de competencias:</strong> Procedimiento oficial para certificar lo que sabes hacer gracias a tu experiencia laboral o formación no reglada.</li>
+<li><strong>Certificado Profesional (Grado C):</strong> Acreditación oficial que valida las competencias necesarias para ejercer una ocupación concreta.</li>
+<li><strong>FP Dual:</strong> Modelo de formación que combina el aprendizaje en el centro educativo con la formación práctica en una empresa.</li>
+<li><strong>Grados A, B, C, D y E:</strong> Estructura escalonada y acumulable del nuevo Sistema de Formación Profesional en España.</li>
+<li><strong>Itinerario formativo:</strong> Camino de estudios y cursos que una persona elige para alcanzar una meta profesional.</li>
+<li><strong>TodoFP:</strong> Portal oficial del Ministerio de Educación dedicado a la información sobre la Formación Profesional.</li>
+</ul>
+<hr></div></article>
+<article id="ud04" class="unit-break card border-0 shadow-sm mb-4"><div class="card-body p-4"><h1>UD 4: Mercado laboral, derechos básicos y proyecto profesional</h1>
+<blockquote class="callout"><strong>Resultado de Aprendizaje 4 (RA 4):</strong> Diseña y desarrolla su propio itinerario académico y profesional en función de sus capacidades e intereses.</blockquote>
+<hr>
+<h2>¿Qué vas a aprender en esta unidad?</h2>
+<ol>
+<li>Las <strong>tres vías principales</strong> para trabajar: cuenta ajena, cuenta propia y empleo público.</li>
+<li>Tus <strong>derechos y deberes laborales básicos</strong> según el Estatuto de los Trabajadores.</li>
+<li>Qué debes mirar antes de firmar un <strong>contrato de trabajo</strong> y cómo entender lo básico de una <strong>nómina</strong> y la <strong>Seguridad Social</strong>.</li>
+<li>Cómo diseñar tu <strong>Proyecto Profesional Individualizado</strong> con un plan de acción paso a paso.</li>
+</ol>
+<hr>
+<h2>1. Formas de acceso al mercado laboral</h2>
+<p>No existe una única manera de ganarse la vida. Existen <strong>tres grandes vías</strong>:</p>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Vía laboral</th><th>¿Cómo funciona?</th><th>Ventajas principales</th><th>Retos o requisitos</th></tr></thead><tbody><tr><td><strong>Por cuenta ajena</strong> (asalariado)</td><td>Trabajas para una empresa a cambio de un salario, con contrato y horario definidos.</td><td>Sueldo estable cada mes, vacaciones pagadas y menor riesgo económico personal.</td><td>Dependes de las decisiones de la empresa y de encontrar quien te contrate.</td></tr><tr><td><strong>Por cuenta propia</strong> (autónomo / emprendedor)</td><td>Creas tu propio negocio o trabajas por tu cuenta ofreciendo productos o servicios.</td><td>Libertad para decidir, gestionar tu proyecto y crecer sin techo fijo.</td><td>Asumes riesgos económicos, debes darte de alta como autónomo y gestionar impuestos y clientes.</td></tr><tr><td><strong>Empleo público</strong> (funcionario o personal laboral)</td><td>Trabajas para una Administración (Ayuntamiento, Comunidad Autónoma, Estado, hospitales, colegios, etc.).</td><td>Alta estabilidad laboral y condiciones muy claras.</td><td>Hay que superar pruebas selectivas (<strong>oposiciones</strong> o bolsas de empleo público) que requieren preparación.</td></tr></tbody></table></div>
+<blockquote class="callout"><strong>Nota sobre emprendimiento:</strong> Emprender no es solo montar una gran empresa; también puede ser trabajar como autónomo (electricista, peluquero, diseñador, repartidor con vehículo propio) o montar una pequeña cooperativa con compañeros.</blockquote>
+<hr>
+<h2>2. Derechos y deberes laborales básicos</h2>
+<p>En España, la norma principal que regula la relación entre empresa y trabajador es el <strong>Estatuto de los Trabajadores</strong>, que se complementa con el <strong>Convenio Colectivo</strong> de cada sector (documento acordado entre empresas y sindicatos que puede <em>mejorar</em> lo mínimo que dice la ley, pero nunca empeorarlo).</p>
+<h3>Tus derechos básicos como persona trabajadora</h3>
+<ul>
+<li><strong>Trabajo efectivo y salario puntual:</strong> Cobrar al menos el <strong>Salario Mínimo Interprofesional (SMI)</strong> o lo que marque tu convenio.</li>
+<li><strong>Igualdad y no discriminación:</strong> Recibir el mismo trato sin importar sexo, edad, origen, religión o discapacidad.</li>
+<li><strong>Seguridad y salud en el trabajo:</strong> Trabajar en condiciones seguras, recibir formación en PRL y equipos de protección gratuitos.</li>
+<li><strong>Respeto a tu intimidad y dignidad:</strong> Protección frente al acoso laboral o cualquier trato humillante.</li>
+<li><strong>Descansos y vacaciones retribuidas:</strong> Mínimo <strong>30 días naturales</strong> de vacaciones pagadas al año (proporcionales al tiempo trabajado).</li>
+<li><strong>Derechos colectivos:</strong> Libertad para afiliarte a un sindicato, elegir representantes y participar en huelgas legales.</li>
+</ul>
+<h3>Tus deberes básicos como persona trabajadora</h3>
+<ul>
+<li><strong>Cumplir tus tareas con buena fe y diligencia:</strong> Hacer bien tu trabajo y cuidar el material y las instalaciones.</li>
+<li><strong>Seguir las medidas de prevención de riesgos laborales:</strong> Usar los EPI y respetar las normas de seguridad.</li>
+<li><strong>Cumplir las órdenes legítimas de la empresa:</strong> Seguir las instrucciones de tu encargado (siempre que sean legales y seguras).</li>
+<li><strong>No hacer competencia desleal:</strong> No perjudicar a tu empresa trabajando a la vez para la competencia en la misma actividad sin permiso.</li>
+<li><strong>Puntualidad y asistencia:</strong> Avisar y justificar siempre cualquier retraso o ausencia (por ejemplo, baja médica).</li>
+</ul>
+<blockquote class="callout"><strong>¡Ojo si eres menor de 18 años!</strong><br>La ley protege especialmente a los trabajadores menores de edad (16 y 17 años):<br>- Necesitan autorización de sus padres o tutores legales para firmar un contrato (salvo emancipados).<br>- <strong>No pueden hacer trabajos nocturnos</strong> (entre las 22:00 y las 06:00).<br>- <strong>No pueden hacer horas extraordinarias</strong>.<br>- <strong>No pueden realizar trabajos peligrosos o insalubres</strong>.<br>- Tienen descansos mayores (descanso mínimo de 30 minutos si la jornada diaria supera las 4 horas y media, y 2 días seguidos de descanso semanal).</blockquote>
+<hr>
+<h2>3. El contrato de trabajo, la nómina y la Seguridad Social</h2>
+<h3>Claves del contrato de trabajo</h3>
+<p>Antes de empezar a trabajar, revisa siempre tu contrato:</p>
+<ul>
+<li><strong>Edad mínima para trabajar:</strong> 16 años (con autorización hasta los 18).</li>
+<li><strong>Tipos más habituales tras la reforma laboral:</strong></li>
+<li class="subitem"><strong>Indefinido:</strong> No tiene fecha de fin (es la regla general).</li>
+<li class="subitem"><strong>Fijo-discontinuo:</strong> Indefinido para trabajos de temporada (hostelería en verano, campañas agrícolas, etc.).</li>
+<li class="subitem"><strong>Temporal (duración determinada):</strong> Solo por causas justificadas (sustituir a alguien de baja o picos puntuales de producción).</li>
+<li class="subitem"><strong>Formativo:</strong> <strong>Formación en alternancia</strong> (combinas estudio y trabajo) o <strong>obtención de práctica profesional</strong> (cuando ya tienes el título).</li>
+<li><strong>Periodo de prueba:</strong> Tiempo inicial (si figura por escrito en el contrato) en el que tanto la empresa como tú podéis terminar la relación sin preaviso ni indemnización. <strong>¡Siempre debe estar pagado y con alta en la Seguridad Social!</strong></li>
+</ul>
+<h3>Entender una nómina en 1 minuto</h3>
+<p>La <strong>nómina</strong> es el recibo mensual que te entrega la empresa y demuestra qué has cobrado y qué se ha descontado:</p>
+<pre class="schema"><code>  TOTAL DEVENGADO (Salario Bruto: salario base + complementos + pagas extra)
+        -
+  DEDUCCIONES (Cotizaciones a la Seguridad Social + Retención de IRPF)
+        =
+  LÍQUIDO A PERCIBIR (Salario Neto: el dinero real que llega a tu banco)</code></pre>
+<blockquote class="callout"><strong>Consejo práctico:</strong> Cuando negocies o leas una oferta, fíjate si la cantidad indicada es <strong>bruta</strong> (antes de descuentos) o <strong>neta</strong> (lo que realmente cobrarás en mano).</blockquote>
+<h3>¿Por qué es tan importante estar dado de alta en la Seguridad Social?</h3>
+<p>Trabajar «en negro» (sin contrato ni alta) parece cómodo al principio, pero te deja completamente desprotegido. Estar dado de alta en la <strong>Seguridad Social</strong> te garantiza:</p>
+<ul>
+<li>Asistencia sanitaria y prestación económica si sufres un <strong>accidente de trabajo</strong> o una enfermedad.</li>
+<li>Cobrar la prestación por <strong>desempleo (el paro)</strong> si pierdes el trabajo tras haber cotizado el tiempo necesario.</li>
+<li>Permisos retribuidos por <strong>nacimiento y cuidado de menor</strong>.</li>
+<li>Sumar años para tu futura <strong>pensión de jubilación</strong>.</li>
+</ul>
+<blockquote class="callout"><strong>Comprobación rápida:</strong> Puedes comprobar si tu empresa te ha dado de alta pidiendo tu <strong>Informe de Vida Laboral</strong> desde el portal <em>Import@ss</em> de la Seguridad Social (también llega un SMS oficial al darte de alta).</blockquote>
+<hr>
+<h2>4. Diseña tu Proyecto Profesional Individualizado</h2>
+<p>Ahora vamos a unir todo lo visto desde la UD 1 hasta la UD 4 en un documento personal: tu <strong>Proyecto Profesional Individualizado</strong>. Es tu «mapa de ruta» para los próximos 1 a 3 años.</p>
+<h3>Estructura de un Proyecto Profesional sencillo</h3>
+<ol>
+<li><strong>Quién soy (UD 1):</strong> Mis intereses, 3 fortalezas principales, 2 aspectos a mejorar y mi perfil de competencias.</li>
+<li><strong>Qué opciones conozco (UD 3 y 4):</strong> Estudios posibles tras la FP Básica y puestos de trabajo de mi sector (cuenta ajena, propia o pública).</li>
+<li><strong>Mi objetivo profesional (SMART):</strong></li>
+<li class="subitem"><em>A corto plazo (este curso):</em> Ejemplo: aprobar todos los módulos y aprovechar la formación en empresa.</li>
+<li class="subitem"><em>A medio plazo (1-2 años):</em> Ejemplo: cursar el Grado Medio de mi especialidad o conseguir mi primer contrato.</li>
+<li><strong>Mi Plan de Acción:</strong> Qué pasos concretos daré, cuándo y qué recursos necesito.</li>
+<li><strong>Plan B:</strong> Qué haré si surge algún imprevisto (no me dan plaza en mi primera opción, necesito trabajar antes, etc.).</li>
+</ol>
+<h3>Ejemplo de tabla de Plan de Acción</h3>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Paso concreto</th><th>¿Cuándo?</th><th>¿Qué necesito?</th><th>¿Cómo sabré que lo logré?</th></tr></thead><tbody><tr><td>Superar la formación en PRL (UD 6 y 7)</td><td>1.er trimestre</td><td>Asistir a clase y repasar esquemas</td><td>Aprobar el bloque de PRL</td></tr><tr><td>Preparar mi currículum Europass</td><td>2.º trimestre</td><td>Ordenador y ayuda de clase de IPE</td><td>Tener el CV en PDF revisado</td></tr><tr><td>Dar buena imagen en la formación en empresa</td><td>2.º / 3.er trimestre</td><td>Puntualidad, actitud y libreta de notas</td><td>Valoración positiva del tutor de empresa</td></tr><tr><td>Solicitar plaza en Grado Medio</td><td>Junio</td><td>Consultar fechas en Orientación</td><td>Presentar la solicitud en plazo</td></tr></tbody></table></div>
+<hr>
+<h2>Actividades prácticas</h2>
+<h3>Actividad 1: ¿Legal o ilegal? Analiza estos casos</h3>
+<p>Indica si las siguientes situaciones cumplen o incumplen la ley laboral y explica por qué:</p>
+<ol>
+<li>A Raúl (17 años) le ofrecen trabajar de camarero en turno de noche (de 23:00 a 04:00) los fines de semana.</li>
+<li>En el primer trabajo de Sofía, su jefe le dice: <em>«La primera semana es de prueba, así que no te doy de alta ni te la pago; si me gustas, ya te hago contrato la semana que viene»</em>.</li>
+<li>A Diego le dicen que su salario bruto es de 1.350 € al mes, pero en el banco recibe 1.210 € porque en su nómina aparecen deducciones de Seguridad Social e IRPF.</li>
+</ol>
+<h3>Actividad 2: Calcula el salario neto</h3>
+<p>Un trabajador tiene en su nómina los siguientes importes:</p>
+<ul>
+<li>Salario base: <code>1.150 €</code></li>
+<li>Plus de transporte: <code>80 €</code></li>
+<li>Cotización a la Seguridad Social: <code>80 €</code></li>
+<li>Retención de IRPF: <code>55 €</code></li>
+</ul>
+<p>Calcula:</p>
+<ol>
+<li>El <strong>Total Devengado (Salario Bruto)</strong>.</li>
+<li>El <strong>Total a Deducir</strong>.</li>
+<li>El <strong>Líquido a Percibir (Salario Neto)</strong> que recibirá en su cuenta bancaria.</li>
+</ol>
+<h3>Actividad 3: Redacta tu Proyecto Profesional Individualizado</h3>
+<p>Crea en una hoja o documento digital tu propio <strong>Proyecto Profesional</strong> siguiendo los 5 apartados del punto 4 de esta unidad, incluyendo una tabla de <strong>Plan de Acción con al menos 4 pasos concretos</strong> para este curso y el próximo.</p>
+<hr>
+<h2>Test de autoevaluación</h2>
+<p><strong>1. Trabajar para una empresa recibiendo un salario mensual a cambio de tu trabajo es trabajar:</strong></p>
+<ul>
+<li>a) Por cuenta propia.</li>
+<li>b) Por cuenta ajena.</li>
+<li>c) Como funcionario.</li>
+<li>d) Sin relación laboral.</li>
+</ul>
+<p><strong>2. ¿Qué norma puede mejorar las condiciones mínimas del Estatuto de los Trabajadores para un sector concreto (por ejemplo, hostelería o metal)?</strong></p>
+<ul>
+<li>a) El Convenio Colectivo.</li>
+<li>b) Un cartel del tablón de anuncios.</li>
+<li>c) El análisis DAFO.</li>
+<li>d) El catálogo de herramientas.</li>
+</ul>
+<p><strong>3. ¿Cuál de las siguientes afirmaciones sobre trabajadores menores de 18 años es CORRECTA?</strong></p>
+<ul>
+<li>a) Pueden hacer horas extraordinarias si ellos quieren.</li>
+<li>b) Pueden trabajar en turno de noche sin restricciones.</li>
+<li>c) Tienen prohibido hacer trabajos nocturnos, horas extra y tareas peligrosas.</li>
+<li>d) No tienen derecho a vacaciones.</li>
+</ul>
+<p><strong>4. Durante el periodo de prueba de un contrato de trabajo:</strong></p>
+<ul>
+<li>a) No hace falta cobrar ni estar dado de alta en la Seguridad Social.</li>
+<li>b) El trabajador debe cobrar y estar dado de alta desde el primer día.</li>
+<li>c) Solo la empresa puede terminar el contrato, nunca el trabajador.</li>
+<li>d) Dura siempre cinco años.</li>
+</ul>
+<p><strong>5. En una nómina, la cantidad real de dinero que ingresa el trabajador en su cuenta bancaria se llama:</strong></p>
+<ul>
+<li>a) Salario bruto o total devengado.</li>
+<li>b) Deductivo total.</li>
+<li>c) Salario neto o líquido a percibir.</li>
+<li>d) Cotización patronal.</li>
+</ul>
+<p><strong>6. ¿Para qué sirve el Informe de Vida Laboral?</strong></p>
+<ul>
+<li>a) Para consultar las notas del instituto.</li>
+<li>b) Para comprobar todos los periodos en los que has estado dado de alta y cotizando en la Seguridad Social.</li>
+<li>c) Para pedir una beca escolar.</li>
+<li>d) Para apuntarse a una red social.</li>
+</ul>
+<p><strong>7. ¿Cuál es el mínimo legal de vacaciones retribuidas al año en España por año completo trabajado?</strong></p>
+<ul>
+<li>a) 15 días naturales.</li>
+<li>b) 20 días naturales.</li>
+<li>c) 30 días naturales.</li>
+<li>d) 45 días naturales.</li>
+</ul>
+<p><strong>8. Un Proyecto Profesional Individualizado debe incluir siempre:</strong></p>
+<ul>
+<li>a) Solo deseos generales sin fechas.</li>
+<li>b) Autoconocimiento, opciones exploradas, objetivos concretos, un plan de acción y un plan B.</li>
+<li>c) Únicamente las notas de 1.º de la ESO.</li>
+<li>d) La dirección de todas las empresas del país.</li>
+</ul>
+<details class="solutions card border-success-subtle bg-success-subtle bg-opacity-10 p-3 my-3"><summary class="fw-bold text-success-emphasis">Ver soluciones del test (haz clic para desplegar)</summary><div class="solutions-body mt-2"><ol>
+<li><strong>b)</strong> El trabajador por cuenta ajena presta sus servicios para una empresa bajo su dirección a cambio de un salario.</li>
+<li><strong>a)</strong> El Convenio Colectivo regula condiciones específicas de un sector o empresa y siempre debe respetar o mejorar los mínimos legales.</li>
+<li><strong>c)</strong> La normativa protege a los menores prohibiendo trabajo nocturno, horas extra y actividades peligrosas.</li>
+<li><strong>b)</strong> El periodo de prueba es trabajo efectivo a todos los efectos: debe haber contrato, alta en Seguridad Social y salario desde el día 1.</li>
+<li><strong>c)</strong> El líquido a percibir (salario neto) es el salario bruto menos las deducciones de Seguridad Social e IRPF.</li>
+<li><strong>b)</strong> La Vida Laboral recoge oficialmente todas tus altas, bajas y días cotizados en la Seguridad Social.</li>
+<li><strong>c)</strong> El Estatuto de los Trabajadores fija un mínimo de 30 días naturales de vacaciones retribuidas al año.</li>
+<li><strong>b)</strong> Un buen proyecto profesional conecta quién eres con metas concretas, pasos fechados y alternativas.</li>
+</ol></div></details>
+<hr>
+<h2>Resumen rápido de la unidad</h2>
+<ul>
+<li>Puedes trabajar <strong>por cuenta ajena</strong> (empresa), <strong>por cuenta propia</strong> (autónomo/emprendedor) o en el <strong>empleo público</strong> (oposiciones/bolsas).</li>
+<li>Tus derechos y deberes están regulados por el <strong>Estatuto de los Trabajadores</strong> y tu <strong>Convenio Colectivo</strong>; los menores de 18 años tienen protección especial.</li>
+<li>Nunca trabajes sin <strong>contrato ni alta en la Seguridad Social</strong>, ni siquiera durante el periodo de prueba.</li>
+<li>En la <strong>nómina</strong>, el <strong>salario neto</strong> (lo que cobras en mano) es el <strong>salario bruto</strong> menos las deducciones (Seguridad Social e IRPF).</li>
+<li>Tu <strong>Proyecto Profesional Individualizado</strong> convierte tus intereses y objetivos en un <strong>Plan de Acción</strong> realista con fechas y Plan B.</li>
+</ul>
+<hr>
+<h2>Glosario</h2>
+<ul>
+<li><strong>Autónomo (cuenta propia):</strong> Persona que realiza una actividad económica de forma habitual por sí misma, sin depender de un empresario.</li>
+<li><strong>Convenio Colectivo:</strong> Acuerdo negociado entre representantes de trabajadores y empresas que regula condiciones laborales de un sector o empresa.</li>
+<li><strong>Estatuto de los Trabajadores:</strong> Ley básica que establece los derechos y deberes mínimos de las relaciones laborales en España.</li>
+<li><strong>IRPF:</strong> Impuesto sobre la Renta de las Personas Físicas; retención que se descuenta en la nómina según ingresos y situación personal.</li>
+<li><strong>Nómina:</strong> Documento mensual que justifica el pago del salario y detalla devengos y deducciones.</li>
+<li><strong>Oposición:</strong> Proceso selectivo público basado en igualdad, mérito y capacidad para acceder a un puesto en la Administración.</li>
+<li><strong>Periodo de prueba:</strong> Plazo inicial pactado por escrito en un contrato durante el cual cualquiera de las partes puede finalizarlo sin preaviso.</li>
+<li><strong>Salario Mínimo Interprofesional (SMI):</strong> Retribución mínima legal fijada cada año por el Gobierno para una jornada completa.</li>
+</ul>
+<hr></div></article>
+<article id="ud05" class="unit-break card border-0 shadow-sm mb-4"><div class="card-body p-4"><h1>UD 5: Búsqueda activa de empleo y herramientas digitales</h1>
+<blockquote class="callout"><strong>Resultado de Aprendizaje 5 (RA 5):</strong> Utiliza estrategias y herramientas digitales básicas de búsqueda de empleo.</blockquote>
+<hr>
+<h2>¿Qué vas a aprender en esta unidad?</h2>
+<ol>
+<li>Qué significa hacer una <strong>búsqueda activa de empleo</strong> y qué canales existen.</li>
+<li>Cómo cuidar tu <strong>identidad digital</strong> y tu correo electrónico profesional.</li>
+<li>Cómo redactar un <strong>Currículum Vitae (CV)</strong> claro, atractivo y sin errores (incluyendo <strong>Europass</strong>).</li>
+<li>Cómo escribir una <strong>carta de presentación / motivación</strong> breve y convincente.</li>
+<li>Cómo preparar y superar una <strong>entrevista de trabajo</strong> (presencial o por videollamada).</li>
+</ol>
+<hr>
+<h2>1. Buscar empleo es un trabajo: canales de búsqueda</h2>
+<p>«Buscar trabajo» no consiste en esperar a que alguien te llame por suerte. Consiste en <strong>organizarse, moverse por varios canales y llevar un registro</strong> de dónde te inscribes.</p>
+<h3>Principales canales para encontrar ofertas</h3>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Canal</th><th>¿Cómo funciona?</th><th>Ejemplos / consejos</th></tr></thead><tbody><tr><td><strong>Portales de empleo digitales</strong></td><td>Creas un perfil, subes tu CV y te inscribes a ofertas filtrando por localidad y sector.</td><td>InfoJobs, Indeed, JobToday, Portal «Empléate» (SEPE).</td></tr><tr><td><strong>Servicios Públicos de Empleo</strong></td><td>Te inscribes como demandante de empleo para acceder a ofertas, orientación y cursos gratuitos.</td><td>SEPE y servicio autonómico (Labora, SAE, SOC, Lanbide, etc.).</td></tr><tr><td><strong>Empresas de Trabajo Temporal (ETT)</strong></td><td>Contratan personal para cubrir picos de trabajo o sustituciones en otras empresas.</td><td>Útiles para ganar primera experiencia (Adecco, Randstad, Manpower, etc.).</td></tr><tr><td><strong>Red de contactos (<em>networking</em>)</strong></td><td>Avisar a familiares, conocidos, profesores y antiguos centros de prácticas de que buscas trabajo.</td><td>Muchas ofertas nunca se publican en internet (<em>mercado oculto</em>).</td></tr><tr><td><strong>Autocandidatura</strong></td><td>Enviar tu CV o entregarlo en persona a empresas de tu zona donde te gustaría trabajar aunque no hayan publicado oferta.</td><td>Busca la sección «Trabaja con nosotros» en sus webs o acude en horario tranquilo bien arreglado.</td></tr><tr><td><strong>Redes profesionales</strong></td><td>Perfiles enfocados al mundo laboral.</td><td>LinkedIn (muy útil para seguir empresas, ver ofertas y mostrar tu formación).</td></tr></tbody></table></div>
+<blockquote class="callout"><strong>Consejo organizativo:</strong> Lleva una pequeña tabla (en libreta o en hoja de cálculo) anotando: <strong>Fecha | Empresa | Puesto | Cómo envié el CV | Respuesta</strong>. Así, si te llaman por teléfono, sabrás al instante de qué puesto te hablan.</blockquote>
+<hr>
+<h2>2. Tu identidad digital y marca personal</h2>
+<p>Hoy en día, muchas empresas buscan tu nombre en Google o en redes sociales antes de llamarte a una entrevista. A todo el rastro que dejas en internet se le llama <strong>huella digital</strong> o <strong>identidad digital</strong>.</p>
+<h3>5 reglas rápidas de higiene digital para buscar empleo</h3>
+<ol>
+<li><strong>Correo electrónico serio:</strong> Usa un formato tipo <code>nombre.apellido@gmail.com</code>. Evita correos informales (<em>elcrack2009@...</em>, <em>princesita_loca@...</em>).</li>
+<li><strong>Revisa tus redes sociales públicas:</strong> Configura como privadas tus cuentas personales (Instagram, TikTok) o asegúrate de que no haya fotos o comentarios ofensivos visibles para desconocidos.</li>
+<li><strong>Búscate en Google:</strong> Escribe tu nombre y apellidos entre comillas para ver qué encuentra una empresa sobre ti.</li>
+<li><strong>Cuida tu foto y estado de WhatsApp:</strong> Si pones tu teléfono en el CV, recuerda que te pueden escribir por WhatsApp; usa una foto normal y respetuosa.</li>
+<li><strong>Seguridad frente a estafas de empleo:</strong> Desconfía siempre de ofertas que pidan <strong>pagar dinero por adelantado</strong>, te prometan sueldos desorbitados sin experiencia o te pidan enviar fotos de tu DNI y cuenta bancaria por WhatsApp antes de firmar nada.</li>
+</ol>
+<hr>
+<h2>3. El Currículum Vitae (CV) y Europass</h2>
+<p>El <strong>Currículum Vitae</strong> es tu «tarjeta de presentación» escrita. Una persona de selección suele dedicar <strong>entre 15 y 30 segundos</strong> a mirarlo la primera vez, así que debe ser <strong>claro, limpio y caber en 1 sola página</strong> (especialmente al principio de tu carrera).</p>
+<h3>Apartados esenciales de un buen CV</h3>
+<pre class="schema"><code>+-------------------------------------------------------------------+
+|  [FOTO opcional,       NOMBRE Y APELLIDOS                         |
+|   neutra y clara]      Puesto al que aspiras (ej. Auxiliar de...) |
+|                        Teléfono | Correo serio | Localidad        |
++-------------------------------------------------------------------+
+|  PERFIL PROFESIONAL (2-3 líneas sobre quién eres y qué aportas)   |
++-------------------------------------------------------------------+
+|  FORMACIÓN ACADÉMICA                                              |
+|  • Técnico Básico en [tu ciclo] — IES [Nombre] (2025 - Actualidad)|
+|  • Formación en PRL Nivel Básico (incluida en IPE)                |
++-------------------------------------------------------------------+
+|  EXPERIENCIA / FORMACIÓN EN EMPRESA                               |
+|  • Prácticas en [Empresa] — Tareas principales realizadas         |
+|  (Si no tienes aún: proyectos de taller, voluntariado o ayudas)   |
++-------------------------------------------------------------------+
+|  COMPETENCIAS, IDIOMAS E INFORMÁTICA                              |
+|  • Técnicas: manejo de herramientas/programas de tu especialidad  |
+|  • Personales: puntualidad, trabajo en equipo, iniciativa         |
+|  • Idiomas: Español (nativo), Inglés (básico/A2), lengua cooficial|
+|  • Otros datos: disponibilidad horaria, carnet de conducir/ciclom.|
++-------------------------------------------------------------------+</code></pre>
+<h3>¿Qué es Europass?</h3>
+<p><strong>Europass</strong> (<code>europass.europa.eu</code>) es la herramienta oficial y gratuita de la Unión Europea para crear currículums y cartas de motivación con un formato estándar reconocido en toda Europa.</p>
+<ul>
+<li>Permite guardar tu perfil y descargarlo en <strong>PDF</strong>.</li>
+<li>Ayuda a describir tus competencias digitales y de idiomas con niveles oficiales (A1, A2, B1, B2…).</li>
+</ul>
+<h3>Errores típicos en un CV que debes evitar</h3>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Error frecuente</th><th>Cómo hacerlo bien</th></tr></thead><tbody><tr><td>Faltas de ortografía</td><td>Pasa el corrector y pide a otra persona que lo lea antes de enviarlo.</td></tr><tr><td>Enviar el archivo en Word (<code>.docx</code>) con nombre <code>cv_nuevo_final2.docx</code></td><td>Exporta siempre en <strong>PDF</strong> con un nombre claro: <code>CV_Nombre_Apellido.pdf</code>.</td></tr><tr><td>Foto recortada de una fiesta o con filtro</td><td>Foto actual, fondo neutro, buena luz y expresión amable (o sin foto si la empresa no la pide).</td></tr><tr><td>Mentir sobre experiencia o idiomas</td><td>Sé honesto: destaca tus prácticas, tu formación real y tus ganas de aprender.</td></tr><tr><td>Poner los estudios en desorden</td><td>Usa siempre <strong>orden cronológico inverso</strong> (lo más reciente primero).</td></tr></tbody></table></div>
+<hr>
+<h2>4. La carta de presentación (o motivación)</h2>
+<p>La <strong>carta de presentación</strong> acompaña al CV (o va en el cuerpo del correo electrónico al enviarlo) y explica <strong>por qué te interesa esa empresa y qué puedes aportar</strong>. Debe ser breve (3 párrafos cortos).</p>
+<h3>Plantilla sencilla (3 párrafos)</h3>
+<blockquote class="callout"><strong>Asunto:</strong> Candidatura a puesto de [Nombre del puesto] — [Tu Nombre y Apellidos]<br><strong>Buenos días / Estimado equipo de selección:</strong><br><strong>Párrafo 1 (Motivo):</strong> Me pongo en contacto con ustedes porque he visto su oferta para el puesto de [puesto] (o porque conozco su empresa y me gustaría formar parte de su equipo). Actualmente estoy cursando / he finalizado el Ciclo Formativo de Grado Básico en [tu especialidad].<br><strong>Párrafo 2 (Qué aporto):</strong> Durante mi formación y prácticas en empresa he aprendido a [2 o 3 tareas concretas], además de contar con formación de nivel básico en Prevención de Riesgos Laborales. Me considero una persona puntual, responsable y con muchas ganas de seguir aprendiendo en un entorno profesional.<br><strong>Párrafo 3 (Cierre):</strong> Adjunto mi currículum vitae en formato PDF. Quedo a su disposición para ampliar cualquier información en una entrevista personal.<br><strong>Un cordial saludo,</strong><br>[Tu Nombre y Apellidos] · [Tu Teléfono]</blockquote>
+<hr>
+<h2>5. La entrevista de trabajo</h2>
+<p>Si te llaman a una entrevista, ¡buena noticia!: tu CV ya les ha gustado. Ahora quieren conocer tu <strong>actitud, educación y encaje en el equipo</strong>.</p>
+<h3>Antes, durante y después de la entrevista</h3>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Fase</th><th>Qué debes hacer</th></tr></thead><tbody><tr><td><strong>Antes</strong></td><td>• Infórmate sobre a qué se dedica la empresa.<br>• Repasa tu propio CV para saber explicarlo.<br>• Prepara ropa limpia, cómoda y acorde al puesto.<br>• Comprueba la ruta (o cámara, micrófono y conexión si es online) para llegar <strong>10 minutos antes</strong>.</td></tr><tr><td><strong>Durante</strong></td><td>• Saluda con educación, sonríe y mira a los ojos.<br>• Siéntate con postura abierta (sin cruzar brazos ni mirar el móvil; ponlo en silencio total).<br>• Responde con sinceridad, sin hablar mal de antiguos profesores o empresas.<br>• Haz 1 o 2 preguntas de interés al final (<em>«¿Cómo sería el día a día en el puesto?»</em>).</td></tr><tr><td><strong>Después</strong></td><td>• Despídete dando las gracias por su tiempo.<br>• Anota qué preguntas te resultaron más difíciles para mejorar en la siguiente.</td></tr></tbody></table></div>
+<h3>5 preguntas muy frecuentes en entrevistas (y cómo responderlas)</h3>
+<ol>
+<li><strong>«Háblame un poco de ti.»</strong></li>
+<li class="subitem"><em>Clave:</em> Resumen de 1 minuto centrado en tu formación actual, qué se te da bien y qué buscas (no cuentes toda tu vida personal).</li>
+<li><strong>«¿Por qué te interesa este puesto?»</strong></li>
+<li class="subitem"><em>Clave:</em> Relaciónalo con lo que estás estudiando y lo que te gusta hacer.</li>
+<li><strong>«¿Cuáles son tus puntos fuertes y un punto a mejorar?»</strong></li>
+<li class="subitem"><em>Clave:</em> Menciona 2 fortalezas reales y 1 aspecto a mejorar <strong>junto con lo que estás haciendo para corregirlo</strong> (<em>«Antes me costaba hablar en público, así que ahora me ofrezco a presentar los trabajos en clase»</em>).</li>
+<li><strong>«No tienes mucha experiencia laboral, ¿por qué deberíamos contratarte?»</strong></li>
+<li class="subitem"><em>Clave:</em> Destaca tu formación práctica en taller y en empresa, tu actitud responsable, puntualidad y rapidez para aprender sin malos hábitos.</li>
+<li><strong>«¿Qué haces cuando surge un problema o no sabes hacer algo?»</strong></li>
+<li class="subitem"><em>Clave:</em> Explicar que primero revisas bien las instrucciones y, si sigue habiendo dudas, preguntas con educación al encargado antes de estropear material o ponerte en riesgo.</li>
+</ol>
+<hr>
+<h2>Actividades prácticas</h2>
+<h3>Actividad 1: Auditoría de correo y archivo CV</h3>
+<p>Indica qué está mal en los siguientes casos y propón la versión correcta:</p>
+<ol>
+<li>Correo: <code>xX_diegopro2008_Xx@hotmail.com</code></li>
+<li>Nombre del archivo enviado: <code>curriculum mio 2026 sin terminar.docx</code></li>
+<li>Asunto del correo: <code>hola mando mi cv aver si ay trabajo</code></li>
+</ol>
+<h3>Actividad 2: Crea tu primer Currículum Vitae</h3>
+<p>Elabora tu propio <strong>Currículum Vitae en 1 página</strong> (puedes usar <strong>Europass</strong>, LibreOffice Writer o Canva) e inclúyelo en formato <strong>PDF</strong> bien nombrado. Debe contener:</p>
+<ul>
+<li>Datos de contacto profesionales.</li>
+<li>Un perfil profesional de 2–3 líneas.</li>
+<li>Tu formación de FP Básica (incluyendo PRL nivel básico).</li>
+<li>Prácticas, proyectos de taller o actividades destacadas.</li>
+<li>Competencias técnicas, personales, idiomas e informática.</li>
+</ul>
+<h3>Actividad 3: Simulacro de entrevista en parejas (<em>role-play</em>)</h3>
+<p>Por parejas, una persona hace de <strong>entrevistador/a</strong> de una empresa de vuestra familia profesional y la otra de <strong>candidato/a</strong>.</p>
+<ol>
+<li>Realizad una entrevista de 4 minutos usando las 5 preguntas frecuentes del apartado 5.</li>
+<li>Al terminar, el entrevistador da <strong>2 cosas que han salido muy bien</strong> y <strong>1 aspecto concreto a mejorar</strong> (postura, claridad, mirada o respuesta).</li>
+<li>Intercambiad los papeles.</li>
+</ol>
+<hr>
+<h2>Test de autoevaluación</h2>
+<p><strong>1. ¿Qué es la «autocandidatura»?</strong></p>
+<ul>
+<li>a) Esperar a que te llamen del SEPE.</li>
+<li>b) Enviar o entregar tu CV a empresas que te interesan aunque no hayan publicado ninguna oferta.</li>
+<li>c) Responder solo a ofertas de redes sociales.</li>
+<li>d) Crear tu propia empresa.</li>
+</ul>
+<p><strong>2. ¿Cuál es el formato y nombre más adecuado para enviar tu currículum por correo electrónico?</strong></p>
+<ul>
+<li>a) <code>CV_final_definitivo.docx</code></li>
+<li>b) <code>foto_curriculum.jpg</code></li>
+<li>c) <code>CV_Nombre_Apellido.pdf</code></li>
+<li>d) <code>documento1.txt</code></li>
+</ul>
+<p><strong>3. ¿En qué orden se recomienda escribir la formación académica y la experiencia en un CV?</strong></p>
+<ul>
+<li>a) Orden alfabético.</li>
+<li>b) Orden cronológico inverso (lo más reciente primero).</li>
+<li>c) Lo más antiguo primero.</li>
+<li>d) Sin fechas de ningún tipo.</li>
+</ul>
+<p><strong>4. ¿Qué es Europass?</strong></p>
+<ul>
+<li>a) Una empresa privada de trabajo temporal.</li>
+<li>b) La plataforma oficial gratuita de la Unión Europea para crear CV y acreditar competencias.</li>
+<li>c) Un tipo de contrato temporal.</li>
+<li>d) Un examen obligatorio de idiomas.</li>
+</ul>
+<p><strong>5. ¿Cuál de estas señales alerta de una posible estafa en una oferta de empleo por internet?</strong></p>
+<ul>
+<li>a) Piden enviar el CV en PDF.</li>
+<li>b) Realizan una entrevista presencial en la sede de la empresa.</li>
+<li>c) Te exigen pagar dinero por adelantado para «material» o «gestión» antes de empezar.</li>
+<li>d) Indican el horario y el tipo de contrato.</li>
+</ul>
+<p><strong>6. En una entrevista de trabajo, ¿qué conviene hacer si te preguntan por un punto débil o aspecto a mejorar?</strong></p>
+<ul>
+<li>a) Decir «no tengo ningún defecto, soy perfecto».</li>
+<li>b) Contar algo muy negativo y decir que nunca vas a cambiar.</li>
+<li>c) Reconocer un aspecto real a mejorar y explicar qué estás haciendo para superarlo.</li>
+<li>d) Negarte a contestar la pregunta.</li>
+</ul>
+<p><strong>7. ¿Con cuánta antelación es recomendable llegar a una entrevista presencial?</strong></p>
+<ul>
+<li>a) 1 hora antes para esperar en recepción.</li>
+<li>b) Unos 10 minutos antes de la hora acordada.</li>
+<li>c) 5 minutos tarde para parecer ocupado.</li>
+<li>d) Justo cuando te llamen por teléfono.</li>
+</ul>
+<p><strong>8. ¿Por qué es importante revisar la privacidad de tus redes sociales al buscar trabajo?</strong></p>
+<ul>
+<li>a) Porque es ilegal tener redes sociales si trabajas.</li>
+<li>b) Porque las empresas pueden consultar tu identidad digital pública para formarse una primera impresión.</li>
+<li>c) Porque si no, no funciona el correo electrónico.</li>
+<li>d) Porque Europass borra las redes sociales automáticamente.</li>
+</ul>
+<details class="solutions card border-success-subtle bg-success-subtle bg-opacity-10 p-3 my-3"><summary class="fw-bold text-success-emphasis">Ver soluciones del test (haz clic para desplegar)</summary><div class="solutions-body mt-2"><ol>
+<li><strong>b)</strong> La autocandidatura consiste en ofrecerte directamente a empresas donde te gustaría trabajar.</li>
+<li><strong>c)</strong> El formato PDF evita que se descuadre el diseño y un nombre claro facilita que la empresa encuentre tu archivo.</li>
+<li><strong>b)</strong> El orden cronológico inverso muestra primero tu formación y experiencia más actuales y relevantes.</li>
+<li><strong>b)</strong> Europass es la plataforma oficial europea gratuita para elaborar el CV y presentar competencias.</li>
+<li><strong>c)</strong> Ninguna oferta de empleo legítima te exige pagar dinero por adelantado para trabajar.</li>
+<li><strong>c)</strong> Mostrar autoconocimiento y ganas de mejora transmite madurez y honestidad.</li>
+<li><strong>b)</strong> Llegar unos 10 minutos antes demuestra puntualidad y organización sin resultar incómodo.</li>
+<li><strong>b)</strong> Tu huella digital forma parte de tu imagen profesional ante posibles empleadores.</li>
+</ol></div></details>
+<hr>
+<h2>Resumen rápido de la unidad</h2>
+<ul>
+<li>Combina varios <strong>canales de búsqueda</strong>: portales digitales, servicios públicos de empleo, ETT, red de contactos y autocandidatura.</li>
+<li>Cuida tu <strong>identidad digital</strong>: correo profesional, redes revisadas y atención ante posibles estafas.</li>
+<li>Tu <strong>Currículum Vitae</strong> (o <strong>Europass</strong>) debe caber en <strong>1 página</strong>, ir en <strong>PDF</strong>, sin faltas y en orden cronológico inverso.</li>
+<li>Acompaña el envío con una <strong>carta de motivación</strong> breve y personalizada.</li>
+<li>Prepara la <strong>entrevista</strong> informándote sobre la empresa, cuidando tu puntualidad y comunicación no verbal, y ensayando las preguntas habituales.</li>
+</ul>
+<hr>
+<h2>Glosario</h2>
+<ul>
+<li><strong>Autocandidatura:</strong> Envío espontáneo del CV a una empresa sin que exista una oferta pública abierta.</li>
+<li><strong>Carta de motivación / presentación:</strong> Escrito breve que acompaña al CV explicando por qué te interesa el puesto y qué puedes aportar.</li>
+<li><strong>Currículum Vitae (CV):</strong> Documento resumido que recoge tu formación, experiencia, competencias y datos de contacto para optar a un empleo.</li>
+<li><strong>ETT (Empresa de Trabajo Temporal):</strong> Empresa autorizada para contratar trabajadores y ponerlos a disposición temporal de otra empresa.</li>
+<li><strong>Europass:</strong> Plataforma gratuita de la Unión Europea para crear currículums y documentar competencias con formato oficial.</li>
+<li><strong>Identidad digital (huella digital):</strong> Imagen y rastro público que proyecta una persona en internet y redes sociales.</li>
+<li><strong>Mercado oculto de empleo:</strong> Ofertas de trabajo que las empresas cubren mediante contactos, recomendaciones o autocandidaturas sin llegar a publicarlas.</li>
+<li><strong>Networking:</strong> Creación y cuidado de una red de contactos profesionales que puede ayudarte a conocer oportunidades de empleo.</li>
+</ul>
+<hr></div></article>
+<article id="ud06" class="unit-break card border-0 shadow-sm mb-4"><div class="card-body p-4"><h1>UD 6: Prevención de Riesgos Laborales (I): Conceptos básicos, riesgos y protección</h1>
+<blockquote class="callout"><strong>Resultado de Aprendizaje 6 (RA 6 — Parte 1):</strong> Adquiere las competencias necesarias para el desempeño de las funciones de nivel básico en Prevención de Riesgos Laborales.</blockquote>
+<blockquote class="callout"><strong>Importante:</strong> Superar los contenidos de PRL (UD 6 y UD 7) es <strong>obligatorio antes de comenzar el periodo de formación en empresa</strong>.</blockquote>
+<hr>
+<h2>¿Qué vas a aprender en esta unidad?</h2>
+<ol>
+<li>La relación entre <strong>trabajo y salud</strong>, y qué significan peligro, riesgo y prevención.</li>
+<li>Tus <strong>derechos y obligaciones</strong> básicos según la Ley de Prevención de Riesgos Laborales (LPRL).</li>
+<li>Los principales <strong>daños derivados del trabajo</strong>: accidente de trabajo, incidente, enfermedad profesional y fatiga.</li>
+<li>Los <strong>cuatro grandes grupos de factores de riesgo</strong> laboral.</li>
+<li>Cómo controlar los riesgos: <strong>protección colectiva</strong>, <strong>EPI</strong> y <strong>señalización de seguridad</strong>.</li>
+</ol>
+<hr>
+<h2>1. Trabajo, salud y conceptos básicos de PRL</h2>
+<p>La Organización Mundial de la Salud (OMS) define la <strong>salud</strong> no solo como «no estar enfermo», sino como un estado completo de <strong>bienestar físico, mental y social</strong>.</p>
+<p>El trabajo influye en nuestra salud de dos maneras:</p>
+<ul>
+<li><strong>Positiva:</strong> Nos aporta ingresos, desarrollo personal, rutina y relaciones sociales.</li>
+<li><strong>Negativa (si las condiciones son malas):</strong> Puede causar accidentes, lesiones, enfermedades o estrés.</li>
+</ul>
+<h3>Cuatro términos clave que no debes confundir</h3>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Concepto</th><th>Significado sencillo</th><th>Ejemplo</th></tr></thead><tbody><tr><td><strong>Peligro</strong></td><td>Algo con capacidad de causar daño.</td><td>Un suelo mojado, un cable pelado, un producto tóxico.</td></tr><tr><td><strong>Riesgo laboral</strong></td><td>La <strong>posibilidad</strong> de que un trabajador sufra un daño al exponerse a ese peligro (se valora por su <strong>probabilidad</strong> y <strong>gravedad</strong>).</td><td>Posibilidad de resbalar y fracturarse un brazo al pasar por el suelo mojado.</td></tr><tr><td><strong>Prevención</strong></td><td>Medidas tomadas <strong>antes</strong> para evitar o reducir el riesgo en su origen.</td><td>Secar el suelo, arreglar la fuga de agua y colocar suelo antideslizante.</td></tr><tr><td><strong>Protección</strong></td><td>Medidas para <strong>reducir el daño</strong> si el riesgo no se ha podido eliminar del todo.</td><td>Llevar calzado de seguridad con suela antideslizante.</td></tr></tbody></table></div>
+<hr>
+<h2>2. Normativa básica: derechos y obligaciones en PRL</h2>
+<p>La ley principal en España es la <strong>Ley 31/1995 de Prevención de Riesgos Laborales (LPRL)</strong>. Establece que la seguridad es responsabilidad compartida:</p>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Obligaciones de la EMPRESA (tus derechos)</th><th>Obligaciones de la PERSONA TRABAJADORA</th></tr></thead><tbody><tr><td>• Evaluar los riesgos y planificar la prevención.<br>• Garantizar la seguridad y salud de toda la plantilla.<br>• <strong>Informar y formar</strong> sobre los riesgos del puesto.<br>• Entregar <strong>EPI gratuitos</strong> y adecuados.<br>• Organizar emergencias, primeros auxilios y vigilancia de la salud.<br>• Paralizar la actividad si hay <strong>riesgo grave e inminente</strong>.</td><td>• Usar correctamente máquinas, herramientas y sustancias.<br>• <strong>Utilizar y cuidar los EPI</strong> entregados por la empresa.<br>• <strong>No anular ni quitar</strong> dispositivos de seguridad de las máquinas.<br>• Informar de inmediato de cualquier situación de peligro o avería.<br>• Cooperar con la empresa y cumplir las normas de seguridad.</td></tr></tbody></table></div>
+<blockquote class="callout"><strong>Regla de oro:</strong> Si ves una situación de <strong>riesgo grave e inminente</strong> para tu vida o tu salud, tienes derecho a detener la tarea y avisar de inmediato a tu superior. Ningún trabajo vale un accidente grave.</blockquote>
+<hr>
+<h2>3. Daños derivados del trabajo</h2>
+<p>Cuando fallan las medidas preventivas, aparecen los daños laborales:</p>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Daño laboral</th><th>¿Qué es?</th><th>Ejemplos</th></tr></thead><tbody><tr><td><strong>Accidente de trabajo</strong></td><td>Toda lesión corporal que sufre el trabajador <strong>con ocasión o por consecuencia del trabajo</strong>. Aparece de forma <strong>súbita</strong> (de golpe).</td><td>Corte con una herramienta, caída desde una escalera, descarga eléctrica, quemadura.</td></tr><tr><td><strong>Accidente <em>in itinere</strong></em></td><td>Accidente de trabajo que ocurre <strong>al ir o volver entre el domicilio habitual y el centro de trabajo</strong> (por el trayecto y tiempo habituales).</td><td>Caída o accidente de tráfico yendo de casa al trabajo por la mañana.</td></tr><tr><td><strong>Incidente</strong> («casi accidente»)</td><td>Suceso anormal que <strong>no causa lesión</strong>, pero estuvo a punto de provocarla. ¡Siempre hay que avisar para que no se repita!</td><td>Se cae una caja pesada de una estantería justo al lado de un compañero sin golpearle.</td></tr><tr><td><strong>Enfermedad profesional</strong></td><td>Enfermedad que aparece <strong>poco a poco</strong> por la exposición repetida a un agente del trabajo, y figura en el cuadro oficial legal.</td><td>Sordera por ruido constante durante años, alergias por productos químicos, tendinitis repetitiva.</td></tr><tr><td><strong>Otras patologías</strong></td><td>Daños relacionados con la carga física o mental y la organización del trabajo.</td><td>Fatiga física o mental, estrés laboral, síndrome de estar quemado (<em>burnout</em>), acoso laboral (<em>mobbing</em>).</td></tr></tbody></table></div>
+<hr>
+<h2>4. Los cuatro grandes grupos de factores de riesgo</h2>
+<p>Para detectar peligros en cualquier taller, oficina, cocina, comercio o empresa, los riesgos se clasifican en <strong>cuatro bloques</strong>:</p>
+<h3>A) Riesgos ligados a las condiciones de seguridad</h3>
+<p>Son los que provocan principalmente <strong>accidentes de trabajo</strong>:</p>
+<ul>
+<li><strong>Lugares de trabajo:</strong> Suelos resbaladizos, pasillos bloqueados, falta de orden y limpieza, escaleras sin barandilla o en mal estado.</li>
+<li><strong>Equipos, máquinas y herramientas:</strong> Cortes, atrapamientos, golpes o proyección de partículas (virutas, chispas) por usar herramientas dañadas o sin resguardos.</li>
+<li><strong>Riesgo eléctrico:</strong> Contacto directo (tocar un cable pelado con tensión) o indirecto (tocar la carcasa metálica de una máquina averiada). <em>Regla básica: nunca manipules aparatos eléctricos con las manos mojadas ni tires del cable para desenchufar.</em></li>
+<li><strong>Incendios y explosiones:</strong> Acumulación de materiales inflamables cerca de fuentes de calor o sobrecargas eléctricas.</li>
+</ul>
+<h3>B) Riesgos ligados al medioambiente de trabajo (Higiene Industrial)</h3>
+<p>Son los que suelen causar <strong>enfermedades profesionales</strong>:</p>
+<ul>
+<li><strong>Agentes físicos:</strong></li>
+<li class="subitem"><strong>Ruido:</strong> Puede provocar pérdida de audición y fatiga (a partir de 80 dB hay que actuar; desde 85 dB es obligatorio usar protectores auditivos).</li>
+<li class="subitem"><strong>Vibraciones:</strong> Uso prolongado de herramientas vibrantes (taladros, lijadoras).</li>
+<li class="subitem"><strong>Temperatura y humedad:</strong> Golpes de calor o estrés térmico por frío.</li>
+<li class="subitem"><strong>Iluminación:</strong> Poca luz o deslumbramientos producen fatiga visual y errores.</li>
+<li class="subitem"><strong>Radiaciones:</strong> Ionizantes (rayos X) y no ionizantes (rayos UV del sol, soldadura, láser).</li>
+<li><strong>Agentes químicos:</strong> Gases, vapores, polvos o líquidos tóxicos, corrosivos o irritantes (lejías, disolventes, pinturas, barnices).</li>
+<li class="subitem"><em>Regla básica:</em> <strong>Nunca trasvases productos químicos a botellas de agua o refresco</strong>, lee siempre la <strong>etiqueta</strong> (pictogramas de peligro) y consulta la <strong>Ficha de Datos de Seguridad (FDS)</strong>.</li>
+<li><strong>Agentes biológicos:</strong> Virus, bacterias, hongos o parásitos (frecuentes en sanidad, limpieza, alimentación, agricultura o peluquería).</li>
+</ul>
+<h3>C) Riesgos ergonómicos y carga de trabajo</h3>
+<ul>
+<li><strong>Carga física:</strong> Posturas forzadas, movimientos repetitivos y <strong>manipulación manual de cargas</strong>.</li>
+<li class="subitem"><em>Cómo levantar un peso correctamente:</em> Pies separados, espalda recta, <strong>flexionar las rodillas</strong> (nunca doblar la espalda), carga pegada al cuerpo y no girar el tronco bruscamente.</li>
+<li><strong>Pantallas de Visualización de Datos (PVD / ordenadores):</strong> Pantalla a la altura de los ojos y a 40–60 cm, espalda apoyada en el respaldo, pies apoyados en el suelo y pausas breves para descansar la vista.</li>
+<li><strong>Carga mental:</strong> Exceso de información, prisa constante o mucha concentración sin pausas.</li>
+</ul>
+<h3>D) Riesgos psicosociales</h3>
+<p>Tienen que ver con la organización del trabajo y las relaciones humanas:</p>
+<ul>
+<li>Ritmos excesivos, monotonía, falta de claridad en las tareas, turnos rotativos mal organizados, falta de respeto o acoso laboral.</li>
+</ul>
+<hr>
+<h2>5. Principios preventivos: protección colectiva y EPI</h2>
+<p>La ley establece un orden estricto de actuación (los <strong>principios de la acción preventiva</strong>):</p>
+<pre class="schema"><code>  1. EVITAR EL RIESGO (eliminarlo si es posible)
+            |
+            v
+  2. EVALUAR Y COMBATIR EL RIESGO EN SU ORIGEN
+            |
+            v
+  3. ANTEPONER LA PROTECCIÓN COLECTIVA A LA INDIVIDUAL  &lt;-- ¡MUY IMPORTANTE!
+            |
+            v
+  4. USAR EQUIPOS DE PROTECCIÓN INDIVIDUAL (EPI) como último recurso o complemento</code></pre>
+<h3>Protección colectiva vs. Equipos de Protección Individual (EPI)</h3>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Medida</th><th>¿A quién protege?</th><th>Ejemplos</th></tr></thead><tbody><tr><td><strong>Protección colectiva</strong> <em>(siempre tiene prioridad)</em></td><td>A <strong>todas las personas</strong> expuestas al riesgo a la vez.</td><td>Barandillas, redes de seguridad, resguardos de máquinas, interruptores diferenciales, campanas extractoras de humos, ventilación general.</td></tr><tr><td><strong>EPI (Equipo de Protección Individual)</strong></td><td>Solo a la <strong>persona que lo lleva puesto</strong>.</td><td>Casco, gafas de seguridad, tapones/orejeras, mascarilla FFP2/FFP3, guantes de protección, calzado con puntera reforzada, arnés anticaídas.</td></tr></tbody></table></div>
+<h3>Requisitos clave de todo EPI</h3>
+<ul>
+<li>Debe llevar el <strong>marcado CE</strong> (garantía de que cumple las normas europeas de seguridad) e instrucciones en español.</li>
+<li>Es <strong>gratuito</strong> para el trabajador y normalmente de <strong>uso personal</strong>.</li>
+<li>Debe adaptarse a tu talla y al riesgo concreto (por ejemplo, unos guantes contra cortes no sirven necesariamente para electricidad o productos químicos).</li>
+</ul>
+<hr>
+<h2>6. Señalización de seguridad en el trabajo</h2>
+<p>La señalización <strong>no elimina el riesgo</strong>, pero avisa de peligros, prohíbe conductas peligrosas u obliga a usar protección. Los colores y formas están estandarizados en toda Europa:</p>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Tipo de señal</th><th>Color principal</th><th>Forma geométrica</th><th>Significado y ejemplos</th></tr></thead><tbody><tr><td><strong>Prohibición</strong></td><td><strong>Rojo</strong> (fondo blanco, borde y banda rojos)</td><td>Círculo</td><td>Prohíbe una conducta peligrosa: <em>Prohibido fumar, Prohibido el paso, Prohibido apagar con agua</em>.</td></tr><tr><td><strong>Advertencia (Peligro)</strong></td><td><strong>Amarillo</strong> (borde y dibujo negros)</td><td>Triángulo</td><td>Avisa de un peligro: <em>Riesgo eléctrico, Suelo resbaladizo, Sustancias inflamables, Cargas suspendidas</em>.</td></tr><tr><td><strong>Obligación</strong></td><td><strong>Azul</strong> (dibujo blanco)</td><td>Círculo</td><td>Obliga a una conducta o EPI: <em>Uso obligatorio de gafas, Uso obligatorio de casco, Uso obligatorio de guantes</em>.</td></tr><tr><td><strong>Salvamento o socorro</strong></td><td><strong>Verde</strong> (dibujo blanco)</td><td>Rectángulo o cuadrado</td><td>Indica salidas y auxilio: <em>Salida de emergencia, Botiquín, Ducha de seguridad, Punto de reunión</em>.</td></tr><tr><td><strong>Lucha contra incendios</strong></td><td><strong>Rojo</strong> (dibujo blanco)</td><td>Rectángulo o cuadrado</td><td>Localiza medios contra el fuego: <em>Extintor, Boca de incendio equipada (BIE), Pulsador de alarma</em>.</td></tr></tbody></table></div>
+<hr>
+<h2>Actividades prácticas</h2>
+<h3>Actividad 1: Inspector de seguridad en tu aula o taller</h3>
+<p>Haz un recorrido visual por tu aula, taller o centro educativo y anota en una tabla:</p>
+<ol>
+<li><strong>3 señales de seguridad</strong> que hayas visto (indica su color, forma, tipo y qué significa cada una).</li>
+<li><strong>2 medidas de protección colectiva</strong> presentes en el espacio.</li>
+<li><strong>2 posibles riesgos</strong> (aunque sean pequeños: un cable suelto, una mochila en el pasillo, falta de iluminación) y qué medida preventiva propones.</li>
+</ol>
+<h3>Actividad 2: Clasifica los riesgos y propón soluciones</h3>
+<p>Indica a qué grupo de riesgo pertenece cada caso (<strong>seguridad, medioambiental, ergonómico o psicosocial</strong>) y propón <strong>una medida de protección colectiva</strong> y <strong>un EPI</strong> (cuando corresponda):</p>
+<ol>
+<li>Trabajar 6 horas al día junto a una sierra eléctrica con un nivel de ruido de 90 dB.</li>
+<li>Limpiar un local usando un producto químico corrosivo en una habitación sin ventanas.</li>
+<li>Levantar cajas de 20 kg del suelo doblando la espalda rápidamente durante todo el turno.</li>
+<li>Subir a una plataforma a 3 metros de altura sin barandilla.</li>
+</ol>
+<h3>Actividad 3: Caso práctico — «El pequeño descuido»</h3>
+<blockquote class="callout">En un taller de prácticas, Javier ha terminado de usar un disolvente y, como le sobra un poco, lo guarda en una botella vacía de agua sin quitar la etiqueta original. Además, al enchufar una lijadora nota que el cable está un poco pelado, pero como tiene prisa sigue trabajando y no avisa a nadie.</blockquote>
+<p>Responde:</p>
+<ol>
+<li>Identifica <strong>dos incumplimientos graves</strong> de las obligaciones del trabajador en PRL.</li>
+<li>¿Qué dos accidentes o daños podrían ocurrir si nadie corrige esas situaciones?</li>
+<li>¿Cómo debería haber actuado Javier correctamente?</li>
+</ol>
+<hr>
+<h2>Test de autoevaluación</h2>
+<p><strong>1. Según la OMS, la salud es:</strong></p>
+<ul>
+<li>a) Simplemente no tener ninguna enfermedad física.</li>
+<li>b) Un estado completo de bienestar físico, mental y social.</li>
+<li>c) No haber tenido nunca un accidente de trabajo.</li>
+<li>d) Hacer deporte todos los días.</li>
+</ul>
+<p><strong>2. Un accidente que sufre un trabajador de camino directo desde su casa al trabajo se denomina:</strong></p>
+<ul>
+<li>a) Enfermedad profesional.</li>
+<li>b) Incidente leve.</li>
+<li>c) Accidente <em>in itinere</em>.</li>
+<li>d) Riesgo psicosocial.</li>
+</ul>
+<p><strong>3. ¿Qué es un «incidente» en Prevención de Riesgos Laborales?</strong></p>
+<ul>
+<li>a) Un accidente mortal.</li>
+<li>b) Un suceso que no llega a producir lesión, pero que podría haberla provocado («casi accidente»).</li>
+<li>c) Una enfermedad que aparece tras 10 años de trabajo.</li>
+<li>d) Una multa de la Inspección de Trabajo.</li>
+</ul>
+<p><strong>4. ¿Qué tipo de protección debe aplicarse SIEMPRE con prioridad según la Ley de PRL?</strong></p>
+<ul>
+<li>a) La protección individual (EPI).</li>
+<li>b) La protección colectiva.</li>
+<li>c) La señalización solamente.</li>
+<li>d) Ninguna, depende de lo que quiera cada persona.</li>
+</ul>
+<p><strong>5. ¿Quién debe pagar los Equipos de Protección Individual (EPI) obligatorios para un puesto de trabajo?</strong></p>
+<ul>
+<li>a) El trabajador con su propio dinero.</li>
+<li>b) La empresa, de forma gratuita para el trabajador.</li>
+<li>c) A medias entre la empresa y el trabajador.</li>
+<li>d) El ayuntamiento.</li>
+</ul>
+<p><strong>6. Una señal con forma de TRIÁNGULO y color AMARILLO indica:</strong></p>
+<ul>
+<li>a) Prohibición.</li>
+<li>b) Obligación.</li>
+<li>c) Advertencia de peligro.</li>
+<li>d) Salida de emergencia.</li>
+</ul>
+<p><strong>7. Una señal CIRCULAR de color AZUL con el dibujo blanco de unas gafas indica:</strong></p>
+<ul>
+<li>a) Prohibido llevar gafas.</li>
+<li>b) Uso obligatorio de protección ocular.</li>
+<li>c) Zona de descanso.</li>
+<li>d) Extintor cercano.</li>
+</ul>
+<p><strong>8. ¿Cuál es la postura correcta para levantar manualmente una carga pesada del suelo?</strong></p>
+<ul>
+<li>a) Doblar la espalda manteniendo las piernas totalmente estiradas.</li>
+<li>b) Flexionar las rodillas manteniendo la espalda recta y pegar la carga al cuerpo.</li>
+<li>c) Girar bruscamente la cintura al levantar el peso.</li>
+<li>d) Sujetar la carga lo más lejos posible del cuerpo.</li>
+</ul>
+<p><strong>9. ¿Qué norma básica debe respetarse siempre con los productos químicos peligrosos?</strong></p>
+<ul>
+<li>a) Guardarlos en botellas de refresco para ahorrar espacio.</li>
+<li>b) Mezclarlos todos para que limpien más rápido.</li>
+<li>c) Mantenerlos en su envase original etiquetado y consultar su Ficha de Datos de Seguridad.</li>
+<li>d) Olerlos directamente para saber qué producto es.</li>
+</ul>
+<p><strong>10. La señalización de seguridad en el centro de trabajo:</strong></p>
+<ul>
+<li>a) Elimina por sí sola el riesgo por completo.</li>
+<li>b) Sustituye a las barandillas y a los EPI.</li>
+<li>c) Avisa, prohíbe u obliga, pero NO elimina el riesgo por sí sola.</li>
+<li>d) Solo sirve para decorar el taller.</li>
+</ul>
+<details class="solutions card border-success-subtle bg-success-subtle bg-opacity-10 p-3 my-3"><summary class="fw-bold text-success-emphasis">Ver soluciones del test (haz clic para desplegar)</summary><div class="solutions-body mt-2"><ol>
+<li><strong>b)</strong> La salud abarca las dimensiones física, mental y social.</li>
+<li><strong>c)</strong> El accidente <em>in itinere</em> ocurre en el desplazamiento habitual entre el domicilio y el puesto de trabajo.</li>
+<li><strong>b)</strong> Los incidentes son avisos valiosos para corregir un peligro antes de que alguien se lesione.</li>
+<li><strong>b)</strong> La Ley de PRL obliga a anteponer siempre la protección colectiva frente a la individual.</li>
+<li><strong>b)</strong> La empresa está obligada a proporcionar los EPI adecuados de manera gratuita.</li>
+<li><strong>c)</strong> Triángulo amarillo con borde negro = señal de advertencia de peligro.</li>
+<li><strong>b)</strong> Círculo azul con pictograma blanco = señal de obligación.</li>
+<li><strong>b)</strong> Flexionar las rodillas y mantener la espalda recta y la carga pegada al cuerpo protege la columna lumbar.</li>
+<li><strong>c)</strong> Nunca se deben trasvasar productos químicos a envases de bebidas/alimentos; deben conservar su etiqueta original y su FDS.</li>
+<li><strong>c)</strong> La señalización complementa a las medidas preventivas y de protección, pero nunca elimina el riesgo por sí misma.</li>
+</ol></div></details>
+<hr>
+<h2>Resumen rápido de la unidad</h2>
+<ul>
+<li><strong>Peligro</strong> es la fuente que puede dañar; <strong>riesgo</strong> es la probabilidad y gravedad de sufrir ese daño.</li>
+<li>La <strong>LPRL (Ley 31/1995)</strong> obliga a la empresa a proteger, formar y dar EPI gratuitos, y al trabajador a usarlos y avisar de cualquier peligro.</li>
+<li>Los daños laborales incluyen <strong>accidentes de trabajo</strong> (y <em>in itinere</em>), <strong>incidentes</strong>, <strong>enfermedades profesionales</strong>, fatiga y estrés.</li>
+<li>Los riesgos se agrupan en <strong>seguridad</strong>, <strong>medioambientales</strong> (físicos, químicos, biológicos), <strong>ergonómicos</strong> y <strong>psicosociales</strong>.</li>
+<li>Prioridad legal: <strong>evitar el riesgo → combatirlo en origen → protección colectiva → EPI</strong>.</li>
+<li>Recuerda los 4 colores de señalización: <strong>Rojo</strong> (prohibición / incendios), <strong>Amarillo</strong> (peligro), <strong>Azul</strong> (obligación), <strong>Verde</strong> (salvamento).</li>
+</ul>
+<hr>
+<h2>Glosario</h2>
+<ul>
+<li><strong>Accidente de trabajo:</strong> Lesión corporal sufrida con ocasión o por consecuencia del trabajo por cuenta ajena.</li>
+<li><strong>Accidente <em>in itinere</em>:</strong> Accidente laboral que sucede al ir o volver entre la casa y el trabajo.</li>
+<li><strong>Enfermedad profesional:</strong> Patología contraída progresivamente por el trabajo que está reconocida en el cuadro oficial legal.</li>
+<li><strong>EPI (Equipo de Protección Individual):</strong> Cualquier equipo destinado a ser llevado por el trabajador para protegerle de uno o varios riesgos (casco, gafas, guantes, etc.).</li>
+<li><strong>Ergonomía:</strong> Disciplina que busca adaptar el puesto, herramientas y cargas de trabajo a las características físicas de la persona.</li>
+<li><strong>Ficha de Datos de Seguridad (FDS):</strong> Documento técnico que explica los riesgos de un producto químico, cómo usarlo con seguridad y cómo actuar en caso de accidente.</li>
+<li><strong>Incidente:</strong> Suceso no deseado que no produce daños personales, pero alerta de un riesgo existente.</li>
+<li><strong>LPRL:</strong> Ley 31/1995 de Prevención de Riesgos Laborales, norma marco de seguridad y salud laboral en España.</li>
+<li><strong>Protección colectiva:</strong> Medida técnica que protege simultáneamente a varios trabajadores expuestos a un riesgo (barandillas, extractores, resguardos).</li>
+</ul>
+<hr></div></article>
+<article id="ud07" class="unit-break card border-0 shadow-sm mb-4"><div class="card-body p-4"><h1>UD 7: Prevención de Riesgos Laborales (II): Gestión, emergencias y primeros auxilios</h1>
+<blockquote class="callout"><strong>Resultado de Aprendizaje 6 (RA 6 — Parte 2):</strong> Adquiere las competencias necesarias para el desempeño de las funciones de nivel básico en Prevención de Riesgos Laborales (gestión preventiva, emergencias y primeros auxilios).</blockquote>
+<hr>
+<h2>¿Qué vas a aprender en esta unidad?</h2>
+<ol>
+<li>Cómo se <strong>organiza la prevención</strong> en una empresa y qué <strong>funciones tiene el nivel básico en PRL</strong>.</li>
+<li>Qué organismos públicos vigilan y apoyan la seguridad laboral (<strong>INSST</strong> e <strong>Inspección de Trabajo</strong>).</li>
+<li>En qué consiste la <strong>vigilancia de la salud</strong> (reconocimientos médicos).</li>
+<li>Cómo actuar ante una <strong>emergencia, evacuación o incendio</strong> (clases de fuego y uso de extintores).</li>
+<li>Aplicar los <strong>primeros auxilios básicos</strong> siguiendo la conducta <strong>PAS</strong>, <strong>PLS</strong>, <strong>RCP</strong> y actuación ante atragantamientos, hemorragias y quemaduras.</li>
+</ol>
+<hr>
+<h2>1. Gestión y organización de la prevención en la empresa</h2>
+<p>Toda empresa debe integrar la prevención en su día a día mediante tres herramientas básicas:</p>
+<ol>
+<li><strong>Plan de Prevención:</strong> Documento que organiza quién hace qué en seguridad dentro de la empresa.</li>
+<li><strong>Evaluación de Riesgos:</strong> Estudio puesto por puesto para detectar peligros y medir si los riesgos son bajos, medios o altos.</li>
+<li><strong>Planificación de la Actividad Preventiva:</strong> Calendario con las medidas concretas, responsables y plazos para corregir cada riesgo detectado.</li>
+</ol>
+<h3>¿Cómo se organiza la prevención según el tamaño de la empresa?</h3>
+<ul>
+<li><strong>El propio empresario:</strong> En empresas muy pequeñas (hasta 10 trabajadores, o hasta 25 con un solo centro), si tiene formación básica y trabaja habitualmente allí.</li>
+<li><strong>Trabajadores designados:</strong> Empleados de la propia empresa con formación preventiva adecuada.</li>
+<li><strong>Servicio de Prevención Propio (SPP):</strong> Departamento interno dedicado exclusivamente a PRL (obligatorio en empresas de más de 500 trabajadores, o más de 250 si realizan actividades especialmente peligrosas).</li>
+<li><strong>Servicio de Prevención Ajeno (SPA):</strong> Empresa externa especializada contratada para gestionar la prevención (es la opción más frecuente en pymes).</li>
+</ul>
+<h3>Participación de los trabajadores</h3>
+<ul>
+<li><strong>Delegados de Prevención:</strong> Representantes de los trabajadores con funciones específicas en seguridad y salud.</li>
+<li><strong>Comité de Seguridad y Salud:</strong> Órgano paritario (mitad empresa, mitad delegados de prevención) obligatorio en centros con <strong>50 o más trabajadores</strong>.</li>
+</ul>
+<h3>¿Qué funciones puedes desempeñar con el Nivel Básico en PRL?</h3>
+<p>Al superar los contenidos de RA 6 de este módulo (conforme al RD 39/1997), adquieres las competencias del <strong>nivel básico de prevención</strong>, que son:</p>
+<ol>
+<li><strong>Promover comportamientos seguros</strong> y el uso correcto de equipos de trabajo y EPI.</li>
+<li><strong>Fomentar el interés y la cooperación</strong> de los compañeros en la prevención.</li>
+<li>Realizar <strong>evaluaciones elementales de riesgos</strong> y establecer medidas preventivas sencillas (orden, limpieza, señalización, mantenimiento general).</li>
+<li><strong>Actuar en casos de emergencia y primeros auxilios</strong>, gestionando las primeras intervenciones.</li>
+<li><strong>Cooperar con los servicios de prevención</strong> de la empresa.</li>
+</ol>
+<hr>
+<h2>2. Organismos públicos y vigilancia de la salud</h2>
+<h3>Organismos públicos de referencia en España</h3>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Organismo</th><th>Función principal</th></tr></thead><tbody><tr><td><strong>INSST</strong> <em>(Instituto Nacional de Seguridad y Salud en el Trabajo)</em></td><td>Órgano científico-técnico: investiga, elabora guías técnicas, asesora y forma en PRL (NO sanciona).</td></tr><tr><td><strong>ITSS</strong> <em>(Inspección de Trabajo y Seguridad Social)</em></td><td>Vigila que empresas y trabajadores cumplan la ley: realiza inspecciones, <strong>impone sanciones (multas)</strong> y puede <strong>paralizar trabajos</strong> con riesgo grave e inminente.</td></tr><tr><td><strong>Institutos Autonómicos de Seguridad y Salud</strong></td><td>Apoyo técnico, formación y campañas de prevención en cada comunidad autónoma (por ejemplo, INVASSAT en la Comunitat Valenciana, IRSST en Madrid, OSALAN en País Vasco, etc.).</td></tr></tbody></table></div>
+<h3>Vigilancia de la salud (reconocimientos médicos)</h3>
+<p>La empresa está obligada a ofrecer reconocimientos médicos periódicos relacionados con los riesgos del puesto:</p>
+<ul>
+<li><strong>Gratuitos</strong> para el trabajador y realizados preferiblemente en horario laboral.</li>
+<li><strong>Voluntarios</strong> por regla general (el trabajador puede aceptar o renunciar por escrito), <strong>salvo excepciones</strong> legales (cuando el trabajo pueda poner en peligro al propio trabajador o a terceros, o exista exposición a enfermedades profesionales específicas).</li>
+<li><strong>Confidenciales:</strong> La empresa <strong>NO recibe tu historial médico</strong>; solo recibe un informe de <strong>«Apto»</strong>, <strong>«Apto con limitaciones»</strong> o <strong>«No apto»</strong>.</li>
+</ul>
+<hr>
+<h2>3. Planes de emergencia, evacuación e incendios</h2>
+<h3>Niveles de emergencia</h3>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Nivel</th><th>Descripción</th><th>¿Quién actúa?</th></tr></thead><tbody><tr><td><strong>Conato de emergencia</strong></td><td>Incidente pequeño que se controla fácil y rápido con los medios del lugar (ej. papelera ardiendo).</td><td>Personal del propio local (con extintor).</td></tr><tr><td><strong>Emergencia parcial</strong></td><td>Afecta a una zona del centro; requiere equipos de emergencia internos y quizá evacuar esa zona.</td><td>Equipos de emergencia de la empresa (y avisar a ayuda externa si empeora).</td></tr><tr><td><strong>Emergencia general</strong></td><td>Afecta a todo el edificio o supera los medios propios; exige evacuación total.</td><td>Servicios externos (<strong>112</strong>: bomberos, policía, ambulancias).</td></tr></tbody></table></div>
+<h3>6 reglas de oro durante una evacuación</h3>
+<ol>
+<li><strong>Mantén la calma:</strong> No grites ni corras (el pánico provoca caídas y tapones).</li>
+<li><strong>Deja tus pertenencias:</strong> No pierdas segundos recogiendo mochilas, chaquetas ni el móvil.</li>
+<li><strong>Sigue las señales verdes de salida de emergencia</strong> y las indicaciones del equipo de evacuación.</li>
+<li><strong>Nunca uses el ascensor</strong> en caso de incendio o evacuación (puedes quedar atrapado por corte eléctrico o humo).</li>
+<li><strong>Si hay humo, agáchate</strong> (el aire más limpio está abajo) y tapa nariz y boca con un paño húmedo si puedes.</li>
+<li><strong>Ve al Punto de Reunión exterior</strong> y <strong>no vuelvas a entrar</strong> al edificio hasta que lo autoricen los responsables o bomberos.</li>
+</ol>
+<h3>El fuego y cómo usar un extintor</h3>
+<p>Para que haya fuego hacen falta 3 elementos (<strong>triángulo del fuego</strong>): <strong>Combustible</strong> (madera, papel, gasolina) + <strong>Comburente</strong> (oxígeno del aire) + <strong>Calor</strong> (chispa, llama). Si eliminas cualquiera de los tres, el fuego se apaga.</p>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Clase de fuego</th><th>Tipo de combustible</th><th>Ejemplos</th></tr></thead><tbody><tr><td><strong>Clase A</strong></td><td>Sólidos (dejan brasas)</td><td>Madera, papel, cartón, tela, plástico.</td></tr><tr><td><strong>Clase B</strong></td><td>Líquidos inflamables</td><td>Gasolina, alcohol, disolventes, pintura.</td></tr><tr><td><strong>Clase C</strong></td><td>Gases inflamables</td><td>Butano, propano, gas natural.</td></tr><tr><td><strong>Clase D</strong></td><td>Metales combustibles</td><td>Magnesio, aluminio en polvo, sodio.</td></tr><tr><td><strong>Clase F</strong></td><td>Aceites y grasas de cocina</td><td>Freidoras, sartenes con aceite ardiendo.</td></tr></tbody></table></div>
+<blockquote class="callout"><strong>¡Peligro mortal con agua!</strong> <strong>NUNCA eches agua</strong> sobre un fuego <strong>eléctrico</strong> (riesgo de electrocución) ni sobre <strong>aceite ardiendo en una sartén o freidora</strong> (el agua hierve al instante y proyecta una bola de fuego; hay que tapar con una tapa metálica o manta ignífuga y cortar el calor).</blockquote>
+<h4>Cómo usar un extintor portátil (solo en conatos y con salida a tu espalda)</h4>
+<ol>
+<li>Comprueba que es adecuado para ese tipo de fuego (el más común es el de <strong>polvo ABC</strong>; para cuadros eléctricos y ordenadores se prefiere el de <strong>CO₂</strong>).</li>
+<li><strong>Quita la anilla de seguridad</strong> tirando de ella.</li>
+<li>Haz una <strong>breve descarga de prueba</strong> al suelo para comprobar presión.</li>
+<li>Colócate a unos <strong>2–3 metros</strong>, <strong>de espaldas al viento</strong> y siempre con la <strong>puerta de salida detrás de ti</strong>.</li>
+<li>Apunta a la <strong>BASE de las llamas</strong> (no a la parte alta del humo) moviendo la boquilla en <strong>zigzag</strong>.</li>
+</ol>
+<hr>
+<h2>4. Primeros auxilios básicos</h2>
+<p>Los <strong>primeros auxilios</strong> son las primeras atenciones inmediatas que se prestan a una persona accidentada hasta que llegan los servicios sanitarios. Su objetivo es <strong>salvar la vida, evitar que las lesiones empeoren y calmar a la víctima</strong>.</p>
+<h3>Regla universal: la conducta P.A.S.</h3>
+<p>Siempre en este orden exacto:</p>
+<pre class="schema"><code>  [ P ] PROTEGER  --&gt; Asegura el lugar para que NO haya nuevos accidentes
+                      (corta la luz, señaliza tráfico, apártate del peligro).
+         |
+         v
+  [ A ] AVISAR    --&gt; Llama al 112 (teléfono único europeo de emergencias).
+                      Di: DÓNDE estás, QUÉ ha pasado, CUÁNTOS heridos hay
+                      y en qué ESTADO están. ¡No cuelgues primero!
+         |
+         v
+  [ S ] SOCORRER  --&gt; Evalúa a la víctima y aplica primeros auxilios básicos
+                      sin hacer nada que no sepas o pueda empeorar la lesión.</code></pre>
+<h3>Valoración primaria: consciencia y respiración</h3>
+<ol>
+<li><strong>¿Está consciente?</strong> Pregúntale en voz alta <em>«¿Estás bien?»</em> y sacúdele suavemente por los hombros.</li>
+<li class="subitem">Si responde: déjala en una posición cómoda, averigua qué le duele y acompáñala.</li>
+<li><strong>Si NO responde, comprueba si respira:</strong> Abre la vía aérea con la maniobra frente-mentón y observa el pecho durante <strong>máximo 10 segundos</strong> (<em>Ver, Oír, Sentir</em>).</li>
+</ol>
+<pre class="schema"><code>                       ¿LA VÍCTIMA RESPONDE?
+                        /                 \
+                      SÍ                   NO
+                      /                     \
+       Acompañar, valorar               Pedir ayuda / 112
+       heridas y vigilar                ¿RESPIRA CON NORMALIDAD?
+                                         /                   \
+                                       SÍ                     NO
+                                       /                       \
+                       POSICIÓN LATERAL DE              INICIAR RCP YA
+                       SEGURIDAD (PLS)                  (30 compresiones :
+                       y vigilar hasta 112               2 insuflaciones
+                                                         o solo compresiones
+                                                         100-120/min + DESA)</code></pre>
+<h3>Técnicas esenciales que salvan vidas</h3>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Situación</th><th>Qué debes hacer</th><th>Qué NO debes hacer</th></tr></thead><tbody><tr><td><strong>Inconsciente pero SÍ respira</strong></td><td>Colocar en <strong>Posición Lateral de Seguridad (PLS)</strong> (de lado, con la boca ligeramente hacia abajo para que no se ahogue con la lengua o el vómito) y vigilar su respiración.</td><td>Dejarla boca arriba sin vigilancia ni darle agua o comida.</td></tr><tr><td><strong>Inconsciente y NO respira (Parada)</strong></td><td>Llamar al <strong>112</strong>, pedir un <strong>DESA</strong> (desfibrilador) si hay uno cerca e iniciar <strong>RCP</strong>: manos entrelazadas en el centro del pecho, brazos rectos, comprimir fuerte (5–6 cm) a un ritmo de <strong>100–120 compresiones por minuto</strong>. Si estás formado, alterna <strong>30 compresiones y 2 ventilaciones</strong>; si no, haz <strong>compresiones continuas</strong> sin parar hasta que llegue el 112 o reaccione.</td><td>Detener la RCP antes de que lleguen los sanitarios o te releven.</td></tr><tr><td><strong>Atragantamiento</strong></td><td>• <strong>Obstrucción parcial (tose con fuerza):</strong> Anímala a seguir tosiendo.<br>• <strong>Obstrucción total (no puede hablar, toser ni respirar):</strong> Da <strong>5 golpes secos entre los omóplatos</strong> inclinándola hacia delante; si no sale, haz <strong>5 compresiones abdominales (Maniobra de Heimlich)</strong> alternando 5 y 5 hasta que expulse el objeto. Si pierde el conocimiento, inicia RCP y llama al 112.</td><td>Dar golpes en la espalda mientras tose con fuerza o darle agua para «bajarlo».</td></tr><tr><td><strong>Hemorragia externa</strong></td><td>Ponte guantes si hay, aplica <strong>presión directa y firme</strong> sobre la herida con gasas o un paño limpio y mantén la presión sin retirar la primera gasa (si se empapa, pon otra encima). Llama al 112 si es abundante.</td><td>Quitar objetos clavados (cuchillos, cristales) ni retirar el primer apósito empapado.</td></tr><tr><td><strong>Quemadura leve</strong></td><td>Enfriar inmediatamente con <strong>agua corriente fresca (no helada)</strong> durante <strong>10–20 minutos</strong>, quitar anillos/relojes antes de que se hinche y cubrir con gasa estéril húmeda.</td><td>Aplicar pasta de dientes, aceite, mantequilla, hielo directo o <strong>reventar las ampollas</strong>.</td></tr><tr><td><strong>Posible fractura o golpe en cuello/espalda</strong></td><td><strong>No mover</strong> a la persona (salvo peligro mortal inminente como fuego), inmovilizar si es una extremidad y llamar al 112.</td><td>Intentar «colocar el hueso en su sitio» ni sentar o levantar a alguien tras una caída grave.</td></tr></tbody></table></div>
+<hr>
+<h2>Actividades prácticas</h2>
+<h3>Actividad 1: ¿Qué harías tú en esta emergencia?</h3>
+<p>Describe paso a paso cómo actuarías en cada una de estas tres situaciones reales:</p>
+<ol>
+<li>Estás en el taller y un compañero se electrocuta al tocar un equipo averiado y queda tendido en el suelo cerca del cable. ¿Qué haces primero siguiendo el orden <strong>PAS</strong>?</li>
+<li>En la cocina del centro empieza a arder el aceite de una sartén. ¿Qué debes hacer y qué está totalmente prohibido hacer?</li>
+<li>Durante el recreo, un compañero se lleva las manos al cuello, no puede hablar ni toser y se está poniendo rojo. ¿Qué secuencia de actuación aplicas?</li>
+</ol>
+<h3>Actividad 2: Simulacro de llamada al 112</h3>
+<p>Por parejas, simulad una llamada telefónica al <strong>112</strong> por un accidente laboral ficticio (caída de una escalera con posible golpe en la espalda). El alumnado que llama debe dar con calma los <strong>4 datos esenciales</strong> (ubicación exacta, qué ocurrió, número de heridos y estado de consciencia/respiración) y recordar <strong>no colgar hasta que lo indique el operador</strong>.</p>
+<h3>Actividad 3: Comprueba tu centro educativo</h3>
+<p>Averigua y anota en tu cuaderno:</p>
+<ol>
+<li>Dónde está el <strong>extintor</strong> más cercano a tu aula y qué <strong>tipo</strong> es (polvo ABC o CO₂).</li>
+<li>Dónde está el <strong>botiquín</strong> más cercano y si el instituto dispone de <strong>DESA</strong>.</li>
+<li>Cuál es la <strong>ruta de evacuación</strong> y el <strong>Punto de Reunión</strong> exterior asignado a tu clase.</li>
+</ol>
+<hr>
+<h2>Test de autoevaluación</h2>
+<p><strong>1. ¿Qué organismo público tiene autoridad para inspeccionar empresas, poner multas y paralizar trabajos con riesgo grave e inminente?</strong></p>
+<ul>
+<li>a) El INSST.</li>
+<li>b) La Inspección de Trabajo y Seguridad Social (ITSS).</li>
+<li>c) El departamento de orientación.</li>
+<li>d) Europass.</li>
+</ul>
+<p><strong>2. Con respecto a los reconocimientos médicos de vigilancia de la salud, ¿qué información recibe la empresa?</strong></p>
+<ul>
+<li>a) Todo el historial médico detallado del trabajador.</li>
+<li>b) Únicamente la valoración de aptitud («Apto», «Apto con limitaciones» o «No apto»).</li>
+<li>c) Los resultados de análisis de sangre completos.</li>
+<li>d) Ninguna información de ningún tipo.</li>
+</ul>
+<p><strong>3. ¿Cuál de las siguientes SÍ es una función de nivel básico en Prevención de Riesgos Laborales?</strong></p>
+<ul>
+<li>a) Realizar operaciones quirúrgicas en la empresa.</li>
+<li>b) Promover comportamientos seguros, el uso de EPI y colaborar en emergencias y primeros auxilios.</li>
+<li>c) Imponer multas económicas a otras empresas.</li>
+<li>d) Sustituir a los bomberos en incendios generales.</li>
+</ul>
+<p><strong>4. Durante una evacuación por incendio en un edificio de varias plantas, debemos:</strong></p>
+<ul>
+<li>a) Usar el ascensor para bajar más rápido.</li>
+<li>b) Volver a clase a por la mochila antes de salir.</li>
+<li>c) Salir con calma por las escaleras siguiendo las señales verdes hasta el Punto de Reunión.</li>
+<li>d) Correr empujando a los demás.</li>
+</ul>
+<p><strong>5. Al utilizar un extintor portátil ante un conato de incendio, ¿hacia dónde debemos dirigir el chorro?</strong></p>
+<ul>
+<li>a) Hacia la parte más alta de las llamas.</li>
+<li>b) Hacia el techo de la habitación.</li>
+<li>c) Hacia la base de las llamas haciendo un movimiento en zigzag.</li>
+<li>d) Hacia el humo negro.</li>
+</ul>
+<p><strong>6. ¿Qué significa la sigla PAS en primeros auxilios y en qué orden se aplica?</strong></p>
+<ul>
+<li>a) Preguntar, Ayudar, Salir.</li>
+<li>b) Proteger, Avisar, Socorrer.</li>
+<li>c) Parar, Actuar, Sanar.</li>
+<li>d) Pedir ayuda, Acompañar, Sentar.</li>
+</ul>
+<p><strong>7. Si encontramos a una persona accidentada que está INCONSCIENTE pero RESPIRA CON NORMALIDAD, debemos:</strong></p>
+<ul>
+<li>a) Iniciar compresiones torácicas (RCP) inmediatamente.</li>
+<li>b) Darle un vaso de agua con azúcar.</li>
+<li>c) Colocarla en Posición Lateral de Seguridad (PLS) y vigilarla hasta que llegue el 112.</li>
+<li>d) Dejarla boca arriba y marcharnos.</li>
+</ul>
+<p><strong>8. ¿Cuál es el ritmo adecuado de las compresiones torácicas durante una RCP en adultos?</strong></p>
+<ul>
+<li>a) 30 a 40 compresiones por minuto.</li>
+<li>b) 100 a 120 compresiones por minuto.</li>
+<li>c) 200 compresiones por minuto.</li>
+<li>d) 10 compresiones por minuto.</li>
+</ul>
+<p><strong>9. Ante una quemadura leve por contacto con una superficie caliente, lo más adecuado es:</strong></p>
+<ul>
+<li>a) Aplicar pasta de dientes o aceite.</li>
+<li>b) Reventar las ampollas con una aguja.</li>
+<li>c) Enfriar con agua corriente fresca durante 10–20 minutos y cubrir con gasa estéril.</li>
+<li>d) Poner hielo directamente sobre la piel.</li>
+</ul>
+<p><strong>10. Ante una hemorragia externa abundante en un brazo (sin objetos clavados), la primera medida es:</strong></p>
+<ul>
+<li>a) Aplicar presión directa y firme sobre la herida con gasas o paño limpio.</li>
+<li>b) Quitar la gasa cada 10 segundos para mirar si sigue sangrando.</li>
+<li>c) Echar alcohol y dejarla al aire.</li>
+<li>d) Pedirle al herido que corra para bajar la tensión.</li>
+</ul>
+<details class="solutions card border-success-subtle bg-success-subtle bg-opacity-10 p-3 my-3"><summary class="fw-bold text-success-emphasis">Ver soluciones del test (haz clic para desplegar)</summary><div class="solutions-body mt-2"><ol>
+<li><strong>b)</strong> La ITSS es el organismo que vigila el cumplimiento de la ley y puede sancionar o paralizar actividades peligrosas; el INSST es técnico-asesor.</li>
+<li><strong>b)</strong> Los resultados clínicos son estrictamente confidenciales; la empresa solo conoce si la persona es apta o no para el puesto.</li>
+<li><strong>b)</strong> El nivel básico promueve hábitos seguros, realiza evaluaciones elementales y actúa en emergencias/primeros auxilios.</li>
+<li><strong>c)</strong> Nunca se debe usar el ascensor ni volver atrás; se evacúa por escaleras hasta el Punto de Reunión exterior.</li>
+<li><strong>c)</strong> Apuntar a la base de las llamas ataca el foco real del combustible donde se genera el fuego.</li>
+<li><strong>b)</strong> Primero Proteger (evitar más víctimas), luego Avisar (112) y por último Socorrer.</li>
+<li><strong>c)</strong> La PLS mantiene abierta la vía aérea y evita que la víctima se atragante si vomita mientras llega la ambulancia.</li>
+<li><strong>b)</strong> Las guías internacionales marcan un ritmo de 100–120 compresiones por minuto en el centro del pecho.</li>
+<li><strong>c)</strong> El agua corriente fresca calma el dolor y frena el daño térmico; nunca se deben aplicar remedios caseros ni reventar ampollas.</li>
+<li><strong>a)</strong> La presión directa continuada es la medida principal y más eficaz para frenar una hemorragia externa.</li>
+</ol></div></details>
+<hr>
+<h2>Resumen rápido de la unidad</h2>
+<ul>
+<li>La gestión preventiva se apoya en el <strong>Plan de Prevención</strong>, la <strong>Evaluación de Riesgos</strong> y la <strong>Planificación Preventiva</strong>.</li>
+<li>El <strong>INSST</strong> asesora y forma; la <strong>ITSS</strong> inspecciona y sanciona.</li>
+<li>Los reconocimientos médicos son <strong>gratuitos, confidenciales</strong> y voluntarios (salvo excepciones legales).</li>
+<li>En una <strong>evacuación</strong>: calma, sin recoger cosas, sin ascensor, seguir señales verdes y esperar en el <strong>Punto de Reunión</strong>.</li>
+<li>En un <strong>incendio</strong>: recuerda las clases de fuego (A, B, C, D, F), <strong>nunca eches agua</strong> a electricidad ni a aceite ardiendo, y apunta el extintor a la <strong>base de las llamas</strong>.</li>
+<li>En <strong>primeros auxilios</strong>: sigue siempre <strong>PAS</strong> (Proteger, Avisar al <strong>112</strong>, Socorrer), aplica <strong>PLS</strong> si respira inconsciente y <strong>RCP</strong> (100–120/min + DESA) si no respira.</li>
+</ul>
+<hr>
+<h2>Glosario</h2>
+<ul>
+<li><strong>Conato de emergencia:</strong> Situación de riesgo inicial (como un fuego pequeño) que puede controlarse rápidamente con medios locales.</li>
+<li><strong>Conducta PAS:</strong> Protocolo básico de actuación ante accidentes: Proteger, Avisar (112) y Socorrer.</li>
+<li><strong>DESA:</strong> Desfibrilador Externo Semiautomático; aparato que analiza el ritmo cardíaco y guía con voz para dar una descarga eléctrica si hace falta.</li>
+<li><strong>INSST:</strong> Instituto Nacional de Seguridad y Salud en el Trabajo (órgano técnico de asesoramiento en PRL).</li>
+<li><strong>ITSS:</strong> Inspección de Trabajo y Seguridad Social (organismo encargado de vigilar y sancionar el cumplimiento laboral y preventivo).</li>
+<li><strong>Maniobra de Heimlich:</strong> Compresiones abdominales aplicadas para expulsar un cuerpo extraño cuando hay atragantamiento total.</li>
+<li><strong>Posición Lateral de Seguridad (PLS):</strong> Postura de lado para víctimas inconscientes que sí respiran, evitando que se ahoguen.</li>
+<li><strong>RCP (Reanimación Cardiopulmonar):</strong> Maniobra de emergencia (compresiones torácicas y, si se domina, insuflaciones) para mantener la circulación sanguínea en una parada cardiorrespiratoria.</li>
+<li><strong>Vigilancia de la salud:</strong> Control médico periódico y confidencial de los trabajadores para detectar a tiempo problemas derivados del trabajo.</li>
+</ul>
+<hr></div></article>
+  </main>
+  <button id="back-to-top" class="btn btn-primary rounded-circle shadow no-print" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Volver arriba" style="width:44px;height:44px;">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+  <footer class="text-center text-body-secondary small py-4 border-top mt-4 no-print">
+    Módulo profesional <strong>3159 · Itinerario Personal para la Empleabilidad (IPE)</strong> — FP de Grado Básico (LO 3/2022 · RD 659/2023 · RD 498/2024)
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>// Modo oscuro / claro persistente
+(function initTheme() {
+  const saved = localStorage.getItem('ipe-theme') || 'light';
+  document.documentElement.setAttribute('data-bs-theme', saved);
+  const btn = document.getElementById('theme-toggle');
+  if (btn) btn.innerHTML = saved === 'dark' ? '<i class="bi bi-sun-fill"></i>' : '<i class="bi bi-moon-stars-fill"></i>';
+})();
+
+function toggleTheme() {
+  const cur = document.documentElement.getAttribute('data-bs-theme') || 'light';
+  const next = cur === 'dark' ? 'light' : 'dark';
+  document.documentElement.setAttribute('data-bs-theme', next);
+  localStorage.setItem('ipe-theme', next);
+  const btn = document.getElementById('theme-toggle');
+  if (btn) btn.innerHTML = next === 'dark' ? '<i class="bi bi-sun-fill"></i>' : '<i class="bi bi-moon-stars-fill"></i>';
+}
+
+function toggleAllSolutions(openState) {
+  document.querySelectorAll('details.solutions').forEach(d => { d.open = openState; });
+}
+
+function printDocument(includeSolutions) {
+  if (typeof includeSolutions === 'boolean') toggleAllSolutions(includeSolutions);
+  window.print();
+}
+
+// Barra de progreso de lectura + TOC activo + botón volver arriba
+window.addEventListener('scroll', () => {
+  const bar = document.getElementById('read-progress');
+  if (bar) {
+    const h = document.documentElement;
+    const pct = (h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight)) * 100;
+    bar.style.width = Math.min(100, Math.max(0, pct)) + '%';
+  }
+  const topBtn = document.getElementById('back-to-top');
+  if (topBtn) topBtn.classList.toggle('show', window.scrollY > 360);
+  const tocLinks = document.querySelectorAll('.toc-link');
+  if (tocLinks.length) {
+    let activeId = null;
+    document.querySelectorAll('.section-card[id]').forEach(sec => {
+      if (sec.getBoundingClientRect().top <= 130) activeId = sec.id;
+    });
+    tocLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + activeId));
+  }
+});
+
+// Respaldo ligero si Bootstrap JS no carga (modo 100 % sin conexión)
+(function offlineBootstrapFallback() {
+  if (typeof window.bootstrap !== 'undefined') return;
+  document.querySelectorAll('[data-bs-toggle="dropdown"]').forEach(btn => {
+    btn.addEventListener('click', e => {
+      e.preventDefault();
+      const menu = btn.nextElementSibling;
+      if (menu) menu.classList.toggle('show');
+    });
+  });
+  document.querySelectorAll('[data-bs-toggle="pill"]').forEach(tabBtn => {
+    tabBtn.addEventListener('click', () => {
+      const targetSel = tabBtn.getAttribute('data-bs-target');
+      const nav = tabBtn.closest('.nav');
+      if (nav) nav.querySelectorAll('.nav-link').forEach(b => b.classList.remove('active'));
+      tabBtn.classList.add('active');
+      const pane = document.querySelector(targetSel);
+      if (pane && pane.parentElement) {
+        pane.parentElement.querySelectorAll('.tab-pane').forEach(p => p.classList.remove('show', 'active'));
+        pane.classList.add('show', 'active');
+      }
+    });
+  });
+})();
+
+// Test interactivo autocorregible
+function checkInteractiveQuiz() {
+  const questions = document.querySelectorAll('.iq-card');
+  if (!questions.length) return;
+  let correct = 0;
+  let answered = 0;
+  questions.forEach(card => {
+    const ans = card.dataset.answer;
+    const fb = card.dataset.feedback || '';
+    const chosen = card.querySelector('input[type="radio"]:checked');
+    const fbBox = card.querySelector('.iq-feedback');
+    card.querySelectorAll('.quiz-option').forEach(lbl => lbl.classList.remove('opt-correct', 'opt-wrong'));
+    if (chosen) {
+      answered++;
+      const chosenLbl = chosen.closest('.quiz-option');
+      if (chosen.value === ans) {
+        correct++;
+        chosenLbl.classList.add('opt-correct');
+        fbBox.className = 'iq-feedback alert alert-success py-2 px-3 mt-2 mb-0 small';
+        fbBox.innerHTML = '<strong>¡Correcto!</strong> ' + fb;
+      } else {
+        chosenLbl.classList.add('opt-wrong');
+        const rightInput = card.querySelector('input[value="' + ans + '"]');
+        if (rightInput) rightInput.closest('.quiz-option').classList.add('opt-correct');
+        fbBox.className = 'iq-feedback alert alert-danger py-2 px-3 mt-2 mb-0 small';
+        fbBox.innerHTML = '<strong>Respuesta correcta: ' + ans + ')</strong> — ' + fb;
+      }
+      fbBox.classList.remove('d-none');
+    } else {
+      fbBox.className = 'iq-feedback alert alert-warning py-2 px-3 mt-2 mb-0 small';
+      fbBox.innerHTML = 'Sin responder. Selecciona una opción y vuelve a corregir.';
+      fbBox.classList.remove('d-none');
+    }
+  });
+  const total = questions.length;
+  const pct = Math.round((correct / total) * 100);
+  const res = document.getElementById('iq-result');
+  if (res) {
+    const tone = pct >= 80 ? 'success' : (pct >= 50 ? 'warning' : 'danger');
+    const msg = pct >= 80 ? '¡Excelente dominio de la unidad!' : (pct >= 50 ? 'Buen trabajo, repasa las preguntas marcadas.' : 'Conviene repasar el resumen antes de intentarlo de nuevo.');
+    res.className = 'alert alert-' + tone + ' mt-3 mb-0';
+    res.innerHTML = '<div class="d-flex justify-content-between align-items-center flex-wrap gap-2"><div><strong>Resultado: ' + correct + ' / ' + total + ' (' + pct + '%)</strong> — ' + msg + '</div><span class="badge text-bg-' + tone + ' fs-6">Nota: ' + (correct * 10 / total).toFixed(1) + '</span></div>';
+    res.classList.remove('d-none');
+  }
+}
+
+function resetInteractiveQuiz() {
+  document.querySelectorAll('.iq-card').forEach(card => {
+    card.querySelectorAll('input[type="radio"]').forEach(r => r.checked = false);
+    card.querySelectorAll('.quiz-option').forEach(l => l.classList.remove('opt-correct', 'opt-wrong'));
+    const fbBox = card.querySelector('.iq-feedback');
+    if (fbBox) fbBox.classList.add('d-none');
+  });
+  const res = document.getElementById('iq-result');
+  if (res) res.classList.add('d-none');
+}
+
+// Laboratorio interactivo UD 1: Calculadora RIASEC + Borrador DAFO guardado en localStorage
+function calcRiasec() {
+  const labels = {
+    R: ['Realista (Práctico)', 'Electricidad, mecánica, mantenimiento, informática de sistemas, cocina o jardinería.'],
+    I: ['Investigador (Analítico)', 'Soporte informático, diagnóstico de averías, laboratorio o control técnico.'],
+    A: ['Artístico (Creativo)', 'Peluquería y estética, cocina creativa, diseño gráfico, escaparatismo o carpintería.'],
+    S: ['Social (Personas)', 'Comercio, recepción, atención a clientes, hostelería o atención sociosanitaria.'],
+    E: ['Emprendedor (Iniciativa)', 'Ventas, encargado de tienda, gestión de proyectos o trabajo autónomo.'],
+    C: ['Convencional (Organizado)', 'Servicios administrativos, archivo digital, almacén o control de pedidos.']
+  };
+  const scores = Object.keys(labels).map(k => {
+    const el = document.getElementById('riasec-' + k);
+    return { key: k, val: el ? parseInt(el.value, 10) : 3 };
+  }).sort((a, b) => b.val - a.val);
+  const top1 = scores[0], top2 = scores[1];
+  const out = document.getElementById('riasec-result');
+  if (out) {
+    out.innerHTML =
+      '<div class="alert alert-primary mb-0">' +
+      '<h6 class="fw-bold mb-2"><i class="bi bi-compass-fill me-1"></i>Tus dos perfiles predominantes: ' + top1.key + ' + ' + top2.key + '</h6>' +
+      '<p class="mb-1"><strong>1.º ' + labels[top1.key][0] + ' (' + top1.val + '/5):</strong> ' + labels[top1.key][1] + '</p>' +
+      '<p class="mb-0"><strong>2.º ' + labels[top2.key][0] + ' (' + top2.val + '/5):</strong> ' + labels[top2.key][1] + '</p>' +
+      '</div>';
+  }
+}
+
+(function initDafoDraft() {
+  const fields = ['dafo-f', 'dafo-d', 'dafo-o', 'dafo-a'];
+  fields.forEach(id => {
+    const el = document.getElementById(id);
+    if (!el) return;
+    el.value = localStorage.getItem('ipe-' + id) || '';
+    el.addEventListener('input', () => localStorage.setItem('ipe-' + id, el.value));
+  });
+})();
+
+function clearDafoDraft() {
+  ['dafo-f', 'dafo-d', 'dafo-o', 'dafo-a'].forEach(id => {
+    localStorage.removeItem('ipe-' + id);
+    const el = document.getElementById(id);
+    if (el) el.value = '';
+  });
+}</script>
+</body>
+</html>

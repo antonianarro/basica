@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UD 6: Prevención de Riesgos Laborales (I): Conceptos básicos, riesgos y protección — IPE FP Básica</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../estilos.css">
+</head>
+<body>
+  <div id="read-progress" class="no-print"></div>
+  <nav class="navbar navbar-expand-lg navbar-dark ipe-navbar sticky-top shadow-sm no-print">
+    <div class="container-xl">
+      <div class="d-flex align-items-center">
+        
+        <button class="btn btn-sm btn-outline-light d-lg-none me-2" type="button" data-bs-toggle="offcanvas" data-bs-target="#ipeSidebarMenu" aria-controls="ipeSidebarMenu" title="Abrir índice y temario">
+          <i class="bi bi-list fs-5"></i>
+        </button>
+        <a class="navbar-brand fw-bold d-flex align-items-center gap-2 mb-0" href="../index.html">
+          <i class="bi bi-mortarboard-fill"></i>
+          <span>IPE · FP Básica</span>
+          <span class="badge bg-light text-primary d-none d-sm-inline">3159</span>
+        </a>
+      </div>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#ipeNav" aria-controls="ipeNav" aria-expanded="false" aria-label="Menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="ipeNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-1">
+          <li class="nav-item"><a class="nav-link text-white" href="../index.html"><i class="bi bi-house-door-fill me-1"></i>Inicio</a></li>
+          
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle text-white active" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            <i class="bi bi-journal-bookmark-fill me-1"></i>Unidades
+          </a>
+          <ul class="dropdown-menu dropdown-menu-end shadow">
+            <li><a class="dropdown-item" href="01-autoconocimiento-y-orientacion.html"><span class="badge text-bg-primary me-1">UD 1</span> Autoconocimiento y orientación profesional</a></li><li><a class="dropdown-item" href="02-habilidades-sociales-y-trabajo-en-equipo.html"><span class="badge text-bg-primary me-1">UD 2</span> Habilidades sociales, comunicación y trabajo en equipo</a></li><li><a class="dropdown-item" href="03-itinerarios-formativos-y-sistema-fp.html"><span class="badge text-bg-primary me-1">UD 3</span> Itinerarios formativos y el nuevo Sistema de FP</a></li><li><a class="dropdown-item" href="04-mercado-laboral-derechos-y-proyecto-profesional.html"><span class="badge text-bg-primary me-1">UD 4</span> Mercado laboral, derechos básicos y proyecto profesional</a></li><li><a class="dropdown-item" href="05-busqueda-activa-de-empleo-y-herramientas-digitales.html"><span class="badge text-bg-primary me-1">UD 5</span> Búsqueda activa de empleo y herramientas digitales</a></li><li><a class="dropdown-item active" href="06-prl-conceptos-basicos-y-riesgos-laborales.html"><span class="badge text-bg-light text-primary me-1">UD 6</span> Prevención de Riesgos Laborales (I): Conceptos básicos, riesgos y protección <i class="bi bi-check2 ms-1"></i></a></li><li><a class="dropdown-item" href="07-prl-gestion-emergencias-y-primeros-auxilios.html"><span class="badge text-bg-primary me-1">UD 7</span> Prevención de Riesgos Laborales (II): Gestión, emergencias y primeros auxilios</a></li>
+          </ul>
+        </li>
+          <li class="nav-item"><a class="nav-link text-white" href="../cuadernillo-completo.html"><i class="bi bi-book me-1"></i>Cuadernillo</a></li><li class="nav-item"><a class="nav-link text-white" href="../../diapositivas/ud06.html"><i class="bi bi-easel me-1"></i>Diapositivas</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            <i class="bi bi-download me-1"></i>Descargas
+          </a>
+          <ul class="dropdown-menu dropdown-menu-end shadow">
+            <li><h6 class="dropdown-header">Cuadernillos editables</h6></li>
+            <li><a class="dropdown-item" href="../../documentos/odt/IPE_FP_Basica_Completo.odt"><i class="bi bi-file-earmark-text text-success me-2"></i>LibreOffice (.odt)</a></li>
+            <li><a class="dropdown-item" href="../../documentos/docx/IPE_FP_Basica_Completo.docx"><i class="bi bi-file-earmark-word text-primary me-2"></i>Word (.docx)</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><h6 class="dropdown-header">Aules / Moodle</h6></li>
+            <li><a class="dropdown-item" href="../../documentos/aules-moodle/IPE_FP_Basica_Aules_Paquete_HTML.zip"><i class="bi bi-file-earmark-zip text-warning me-2"></i>Paquete HTML (.zip)</a></li>
+            <li><a class="dropdown-item" href="../../documentos/aules-moodle/IPE_FP_Basica_Preguntas_GIFT.txt"><i class="bi bi-ui-checks text-info me-2"></i>Banco 62 preguntas (GIFT)</a></li>
+          </ul>
+        </li>
+          <li class="nav-item ms-lg-2 mt-2 mt-lg-0 d-flex flex-wrap gap-1">
+            <button class="btn btn-sm btn-outline-light" onclick="printDocument(false)" title="Imprimir o guardar PDF sin soluciones">
+              <i class="bi bi-printer me-1"></i>PDF
+            </button>
+            <button class="btn btn-sm btn-light text-primary fw-semibold" onclick="printDocument(true)" title="Imprimir o guardar PDF con soluciones">
+              <i class="bi bi-file-earmark-check me-1"></i>PDF + Sol.
+            </button>
+            <button id="theme-toggle" class="btn btn-sm btn-outline-light" onclick="toggleTheme()" title="Cambiar modo claro/oscuro">
+              <i class="bi bi-moon-stars-fill"></i>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <div class="offcanvas offcanvas-start no-print" tabindex="-1" id="ipeSidebarMenu" aria-labelledby="ipeSidebarMenuLabel">
+    <div class="offcanvas-header border-bottom">
+      <h5 class="offcanvas-title fw-bold" id="ipeSidebarMenuLabel"><i class="bi bi-compass me-1 text-primary"></i>Navegación IPE</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
+    </div>
+    <div class="offcanvas-body">
+      
+                <div class="fw-bold text-uppercase small text-body-secondary mb-2">
+                  <i class="bi bi-list-nested me-1"></i>En esta unidad
+                </div>
+                <nav class="d-flex flex-column gap-1">
+                  <a class="toc-link" href="#qu-vas-a-aprender-en-esta-unidad">¿Qué vas a aprender en esta unidad?</a>
+<a class="toc-link" href="#1-trabajo-salud-y-conceptos-b-sicos-de-prl">1. Trabajo, salud y conceptos básicos de PRL</a>
+<a class="toc-link" href="#2-normativa-b-sica-derechos-y-obligaciones-en-pr">2. Normativa básica: derechos y obligaciones en PRL</a>
+<a class="toc-link" href="#3-da-os-derivados-del-trabajo">3. Daños derivados del trabajo</a>
+<a class="toc-link" href="#4-los-cuatro-grandes-grupos-de-factores-de-riesg">4. Los cuatro grandes grupos de factores de riesgo</a>
+<a class="toc-link" href="#5-principios-preventivos-protecci-n-colectiva-y-">5. Principios preventivos: protección colectiva y EPI</a>
+<a class="toc-link" href="#6-se-alizaci-n-de-seguridad-en-el-trabajo">6. Señalización de seguridad en el trabajo</a>
+<a class="toc-link" href="#actividades-pr-cticas">Actividades prácticas</a>
+<a class="toc-link" href="#test-de-autoevaluaci-n">Test de autoevaluación</a>
+<a class="toc-link" href="#resumen-r-pido-de-la-unidad">Resumen rápido de la unidad</a>
+<a class="toc-link" href="#glosario">Glosario</a>
+                </nav>
+                <hr class="my-3">
+                <div class="fw-bold text-uppercase small text-body-secondary mb-2">
+                  <i class="bi bi-collection me-1"></i>Todas las unidades
+                </div>
+                <nav class="d-flex flex-column gap-1">
+                  <a class="unit-mini-link" href="01-autoconocimiento-y-orientacion.html"><span class="badge text-bg-secondary">UD 1</span><span class="text-truncate">Autoconocimiento y orientación profesional</span></a><a class="unit-mini-link" href="02-habilidades-sociales-y-trabajo-en-equipo.html"><span class="badge text-bg-secondary">UD 2</span><span class="text-truncate">Habilidades sociales, comunicación y trabajo en equipo</span></a><a class="unit-mini-link" href="03-itinerarios-formativos-y-sistema-fp.html"><span class="badge text-bg-secondary">UD 3</span><span class="text-truncate">Itinerarios formativos y el nuevo Sistema de FP</span></a><a class="unit-mini-link" href="04-mercado-laboral-derechos-y-proyecto-profesional.html"><span class="badge text-bg-secondary">UD 4</span><span class="text-truncate">Mercado laboral, derechos básicos y proyecto profesional</span></a><a class="unit-mini-link" href="05-busqueda-activa-de-empleo-y-herramientas-digitales.html"><span class="badge text-bg-secondary">UD 5</span><span class="text-truncate">Búsqueda activa de empleo y herramientas digitales</span></a><a class="unit-mini-link current" href="06-prl-conceptos-basicos-y-riesgos-laborales.html"><span class="badge text-bg-primary">UD 6</span><span class="text-truncate">Prevención de Riesgos Laborales (I): Conceptos básicos, riesgos y protección</span></a><a class="unit-mini-link" href="07-prl-gestion-emergencias-y-primeros-auxilios.html"><span class="badge text-bg-secondary">UD 7</span><span class="text-truncate">Prevención de Riesgos Laborales (II): Gestión, emergencias y primeros auxilios</span></a>
+                </nav>
+                <hr class="my-3">
+                <div class="d-grid gap-2">
+                  <a class="btn btn-sm btn-outline-primary" href="../index.html"><i class="bi bi-house-door me-1"></i>Índice general</a>
+                  <a class="btn btn-sm btn-outline-secondary" href="../cuadernillo-completo.html"><i class="bi bi-journal-text me-1"></i>Cuadernillo completo</a>
+                </div>
+    </div>
+  </div>
+  <main class="container-xl py-4 fallback-wrap">
+    
+        
+        <nav aria-label="breadcrumb" class="mb-3 no-print">
+          <ol class="breadcrumb small mb-0">
+            <li class="breadcrumb-item"><a class="text-decoration-none" href="../index.html"><i class="bi bi-house-door me-1"></i>Inicio</a></li>
+            <li class="breadcrumb-item active" aria-current="page">UD 6: Prevención de Riesgos Laborales (I): Conceptos básicos, riesgos y protección</li>
+          </ol>
+        </nav>
+        
+        <header class="ipe-hero mb-4">
+          <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
+            <span class="badge bg-light text-primary fs-6">Unidad Didáctica 6</span>
+            <span class="badge bg-white bg-opacity-25 text-white">Módulo 3159 · FP Básica</span>
+          </div>
+          <h1 class="display-6 fw-bold mb-3">Prevención de Riesgos Laborales (I): Conceptos básicos, riesgos y protección</h1>
+          <div class="ipe-ra-box small">
+            <i class="bi bi-award-fill me-1"></i> Resultado de Aprendizaje 6 (RA 6 — Parte 1): Adquiere las competencias necesarias para el desempeño de las funciones de nivel básico en Prevención de Riesgos Laborales.
+          </div>
+          
+            <div class="d-flex flex-wrap gap-2 mt-3 no-print">
+              <a class="btn btn-sm btn-light text-primary fw-semibold" href="../../diapositivas/ud06.html"><i class="bi bi-easel2-fill me-1"></i>Diapositivas</a>
+              <a class="btn btn-sm btn-outline-light" href="../../documentos/odt/06-prl-conceptos-basicos-y-riesgos-laborales.odt"><i class="bi bi-file-earmark-text me-1"></i>LibreOffice (.odt)</a>
+              <a class="btn btn-sm btn-outline-light" href="../../documentos/docx/06-prl-conceptos-basicos-y-riesgos-laborales.docx"><i class="bi bi-file-earmark-word me-1"></i>Word (.docx)</a>
+            </div>
+        </header>
+        
+        <div class="row g-4">
+          <aside class="col-lg-3 toc-col d-none d-lg-block no-print">
+            <div class="card border-0 shadow-sm toc-sticky">
+              <div class="card-body p-3">
+                
+                <div class="fw-bold text-uppercase small text-body-secondary mb-2">
+                  <i class="bi bi-list-nested me-1"></i>En esta unidad
+                </div>
+                <nav class="d-flex flex-column gap-1">
+                  <a class="toc-link" href="#qu-vas-a-aprender-en-esta-unidad">¿Qué vas a aprender en esta unidad?</a>
+<a class="toc-link" href="#1-trabajo-salud-y-conceptos-b-sicos-de-prl">1. Trabajo, salud y conceptos básicos de PRL</a>
+<a class="toc-link" href="#2-normativa-b-sica-derechos-y-obligaciones-en-pr">2. Normativa básica: derechos y obligaciones en PRL</a>
+<a class="toc-link" href="#3-da-os-derivados-del-trabajo">3. Daños derivados del trabajo</a>
+<a class="toc-link" href="#4-los-cuatro-grandes-grupos-de-factores-de-riesg">4. Los cuatro grandes grupos de factores de riesgo</a>
+<a class="toc-link" href="#5-principios-preventivos-protecci-n-colectiva-y-">5. Principios preventivos: protección colectiva y EPI</a>
+<a class="toc-link" href="#6-se-alizaci-n-de-seguridad-en-el-trabajo">6. Señalización de seguridad en el trabajo</a>
+<a class="toc-link" href="#actividades-pr-cticas">Actividades prácticas</a>
+<a class="toc-link" href="#test-de-autoevaluaci-n">Test de autoevaluación</a>
+<a class="toc-link" href="#resumen-r-pido-de-la-unidad">Resumen rápido de la unidad</a>
+<a class="toc-link" href="#glosario">Glosario</a>
+                </nav>
+                <hr class="my-3">
+                <div class="fw-bold text-uppercase small text-body-secondary mb-2">
+                  <i class="bi bi-collection me-1"></i>Todas las unidades
+                </div>
+                <nav class="d-flex flex-column gap-1">
+                  <a class="unit-mini-link" href="01-autoconocimiento-y-orientacion.html"><span class="badge text-bg-secondary">UD 1</span><span class="text-truncate">Autoconocimiento y orientación profesional</span></a><a class="unit-mini-link" href="02-habilidades-sociales-y-trabajo-en-equipo.html"><span class="badge text-bg-secondary">UD 2</span><span class="text-truncate">Habilidades sociales, comunicación y trabajo en equipo</span></a><a class="unit-mini-link" href="03-itinerarios-formativos-y-sistema-fp.html"><span class="badge text-bg-secondary">UD 3</span><span class="text-truncate">Itinerarios formativos y el nuevo Sistema de FP</span></a><a class="unit-mini-link" href="04-mercado-laboral-derechos-y-proyecto-profesional.html"><span class="badge text-bg-secondary">UD 4</span><span class="text-truncate">Mercado laboral, derechos básicos y proyecto profesional</span></a><a class="unit-mini-link" href="05-busqueda-activa-de-empleo-y-herramientas-digitales.html"><span class="badge text-bg-secondary">UD 5</span><span class="text-truncate">Búsqueda activa de empleo y herramientas digitales</span></a><a class="unit-mini-link current" href="06-prl-conceptos-basicos-y-riesgos-laborales.html"><span class="badge text-bg-primary">UD 6</span><span class="text-truncate">Prevención de Riesgos Laborales (I): Conceptos básicos, riesgos y protección</span></a><a class="unit-mini-link" href="07-prl-gestion-emergencias-y-primeros-auxilios.html"><span class="badge text-bg-secondary">UD 7</span><span class="text-truncate">Prevención de Riesgos Laborales (II): Gestión, emergencias y primeros auxilios</span></a>
+                </nav>
+                <hr class="my-3">
+                <div class="d-grid gap-2">
+                  <a class="btn btn-sm btn-outline-primary" href="../index.html"><i class="bi bi-house-door me-1"></i>Índice general</a>
+                  <a class="btn btn-sm btn-outline-secondary" href="../cuadernillo-completo.html"><i class="bi bi-journal-text me-1"></i>Cuadernillo completo</a>
+                </div>
+              </div>
+            </div>
+          </aside>
+          <div class="col-lg-9 print-full-width">
+            <div class="alert alert-warning border-start border-4 border-warning shadow-sm mb-4"><blockquote class="callout"><strong>Importante:</strong> Superar los contenidos de PRL (UD 6 y UD 7) es <strong>obligatorio antes de comenzar el periodo de formación en empresa</strong>.</blockquote></div>
+<section id="qu-vas-a-aprender-en-esta-unidad" class="card border-0 shadow-sm mb-4 section-card "><div class="card-body p-4"><h2><i class="bi bi-bullseye text-primary"></i> <span>¿Qué vas a aprender en esta unidad?</span></h2><ol>
+<li>La relación entre <strong>trabajo y salud</strong>, y qué significan peligro, riesgo y prevención.</li>
+<li>Tus <strong>derechos y obligaciones</strong> básicos según la Ley de Prevención de Riesgos Laborales (LPRL).</li>
+<li>Los principales <strong>daños derivados del trabajo</strong>: accidente de trabajo, incidente, enfermedad profesional y fatiga.</li>
+<li>Los <strong>cuatro grandes grupos de factores de riesgo</strong> laboral.</li>
+<li>Cómo controlar los riesgos: <strong>protección colectiva</strong>, <strong>EPI</strong> y <strong>señalización de seguridad</strong>.</li>
+</ol></div></section>
+<section id="1-trabajo-salud-y-conceptos-b-sicos-de-prl" class="card border-0 shadow-sm mb-4 section-card "><div class="card-body p-4"><h2><i class="bi bi-bookmark-fill text-primary"></i> <span>1. Trabajo, salud y conceptos básicos de PRL</span></h2><p>La Organización Mundial de la Salud (OMS) define la <strong>salud</strong> no solo como «no estar enfermo», sino como un estado completo de <strong>bienestar físico, mental y social</strong>.</p>
+<p>El trabajo influye en nuestra salud de dos maneras:</p>
+<ul>
+<li><strong>Positiva:</strong> Nos aporta ingresos, desarrollo personal, rutina y relaciones sociales.</li>
+<li><strong>Negativa (si las condiciones son malas):</strong> Puede causar accidentes, lesiones, enfermedades o estrés.</li>
+</ul>
+<h3>Cuatro términos clave que no debes confundir</h3>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Concepto</th><th>Significado sencillo</th><th>Ejemplo</th></tr></thead><tbody><tr><td><strong>Peligro</strong></td><td>Algo con capacidad de causar daño.</td><td>Un suelo mojado, un cable pelado, un producto tóxico.</td></tr><tr><td><strong>Riesgo laboral</strong></td><td>La <strong>posibilidad</strong> de que un trabajador sufra un daño al exponerse a ese peligro (se valora por su <strong>probabilidad</strong> y <strong>gravedad</strong>).</td><td>Posibilidad de resbalar y fracturarse un brazo al pasar por el suelo mojado.</td></tr><tr><td><strong>Prevención</strong></td><td>Medidas tomadas <strong>antes</strong> para evitar o reducir el riesgo en su origen.</td><td>Secar el suelo, arreglar la fuga de agua y colocar suelo antideslizante.</td></tr><tr><td><strong>Protección</strong></td><td>Medidas para <strong>reducir el daño</strong> si el riesgo no se ha podido eliminar del todo.</td><td>Llevar calzado de seguridad con suela antideslizante.</td></tr></tbody></table></div></div></section>
+<section id="2-normativa-b-sica-derechos-y-obligaciones-en-pr" class="card border-0 shadow-sm mb-4 section-card "><div class="card-body p-4"><h2><i class="bi bi-bookmark-fill text-primary"></i> <span>2. Normativa básica: derechos y obligaciones en PRL</span></h2><p>La ley principal en España es la <strong>Ley 31/1995 de Prevención de Riesgos Laborales (LPRL)</strong>. Establece que la seguridad es responsabilidad compartida:</p>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Obligaciones de la EMPRESA (tus derechos)</th><th>Obligaciones de la PERSONA TRABAJADORA</th></tr></thead><tbody><tr><td>• Evaluar los riesgos y planificar la prevención.<br>• Garantizar la seguridad y salud de toda la plantilla.<br>• <strong>Informar y formar</strong> sobre los riesgos del puesto.<br>• Entregar <strong>EPI gratuitos</strong> y adecuados.<br>• Organizar emergencias, primeros auxilios y vigilancia de la salud.<br>• Paralizar la actividad si hay <strong>riesgo grave e inminente</strong>.</td><td>• Usar correctamente máquinas, herramientas y sustancias.<br>• <strong>Utilizar y cuidar los EPI</strong> entregados por la empresa.<br>• <strong>No anular ni quitar</strong> dispositivos de seguridad de las máquinas.<br>• Informar de inmediato de cualquier situación de peligro o avería.<br>• Cooperar con la empresa y cumplir las normas de seguridad.</td></tr></tbody></table></div>
+<blockquote class="callout"><strong>Regla de oro:</strong> Si ves una situación de <strong>riesgo grave e inminente</strong> para tu vida o tu salud, tienes derecho a detener la tarea y avisar de inmediato a tu superior. Ningún trabajo vale un accidente grave.</blockquote></div></section>
+<section id="3-da-os-derivados-del-trabajo" class="card border-0 shadow-sm mb-4 section-card "><div class="card-body p-4"><h2><i class="bi bi-bookmark-fill text-primary"></i> <span>3. Daños derivados del trabajo</span></h2><p>Cuando fallan las medidas preventivas, aparecen los daños laborales:</p>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Daño laboral</th><th>¿Qué es?</th><th>Ejemplos</th></tr></thead><tbody><tr><td><strong>Accidente de trabajo</strong></td><td>Toda lesión corporal que sufre el trabajador <strong>con ocasión o por consecuencia del trabajo</strong>. Aparece de forma <strong>súbita</strong> (de golpe).</td><td>Corte con una herramienta, caída desde una escalera, descarga eléctrica, quemadura.</td></tr><tr><td><strong>Accidente <em>in itinere</strong></em></td><td>Accidente de trabajo que ocurre <strong>al ir o volver entre el domicilio habitual y el centro de trabajo</strong> (por el trayecto y tiempo habituales).</td><td>Caída o accidente de tráfico yendo de casa al trabajo por la mañana.</td></tr><tr><td><strong>Incidente</strong> («casi accidente»)</td><td>Suceso anormal que <strong>no causa lesión</strong>, pero estuvo a punto de provocarla. ¡Siempre hay que avisar para que no se repita!</td><td>Se cae una caja pesada de una estantería justo al lado de un compañero sin golpearle.</td></tr><tr><td><strong>Enfermedad profesional</strong></td><td>Enfermedad que aparece <strong>poco a poco</strong> por la exposición repetida a un agente del trabajo, y figura en el cuadro oficial legal.</td><td>Sordera por ruido constante durante años, alergias por productos químicos, tendinitis repetitiva.</td></tr><tr><td><strong>Otras patologías</strong></td><td>Daños relacionados con la carga física o mental y la organización del trabajo.</td><td>Fatiga física o mental, estrés laboral, síndrome de estar quemado (<em>burnout</em>), acoso laboral (<em>mobbing</em>).</td></tr></tbody></table></div></div></section>
+<section id="4-los-cuatro-grandes-grupos-de-factores-de-riesg" class="card border-0 shadow-sm mb-4 section-card "><div class="card-body p-4"><h2><i class="bi bi-bookmark-fill text-primary"></i> <span>4. Los cuatro grandes grupos de factores de riesgo</span></h2><p>Para detectar peligros en cualquier taller, oficina, cocina, comercio o empresa, los riesgos se clasifican en <strong>cuatro bloques</strong>:</p>
+<h3>A) Riesgos ligados a las condiciones de seguridad</h3>
+<p>Son los que provocan principalmente <strong>accidentes de trabajo</strong>:</p>
+<ul>
+<li><strong>Lugares de trabajo:</strong> Suelos resbaladizos, pasillos bloqueados, falta de orden y limpieza, escaleras sin barandilla o en mal estado.</li>
+<li><strong>Equipos, máquinas y herramientas:</strong> Cortes, atrapamientos, golpes o proyección de partículas (virutas, chispas) por usar herramientas dañadas o sin resguardos.</li>
+<li><strong>Riesgo eléctrico:</strong> Contacto directo (tocar un cable pelado con tensión) o indirecto (tocar la carcasa metálica de una máquina averiada). <em>Regla básica: nunca manipules aparatos eléctricos con las manos mojadas ni tires del cable para desenchufar.</em></li>
+<li><strong>Incendios y explosiones:</strong> Acumulación de materiales inflamables cerca de fuentes de calor o sobrecargas eléctricas.</li>
+</ul>
+<h3>B) Riesgos ligados al medioambiente de trabajo (Higiene Industrial)</h3>
+<p>Son los que suelen causar <strong>enfermedades profesionales</strong>:</p>
+<ul>
+<li><strong>Agentes físicos:</strong></li>
+<li class="subitem"><strong>Ruido:</strong> Puede provocar pérdida de audición y fatiga (a partir de 80 dB hay que actuar; desde 85 dB es obligatorio usar protectores auditivos).</li>
+<li class="subitem"><strong>Vibraciones:</strong> Uso prolongado de herramientas vibrantes (taladros, lijadoras).</li>
+<li class="subitem"><strong>Temperatura y humedad:</strong> Golpes de calor o estrés térmico por frío.</li>
+<li class="subitem"><strong>Iluminación:</strong> Poca luz o deslumbramientos producen fatiga visual y errores.</li>
+<li class="subitem"><strong>Radiaciones:</strong> Ionizantes (rayos X) y no ionizantes (rayos UV del sol, soldadura, láser).</li>
+<li><strong>Agentes químicos:</strong> Gases, vapores, polvos o líquidos tóxicos, corrosivos o irritantes (lejías, disolventes, pinturas, barnices).</li>
+<li class="subitem"><em>Regla básica:</em> <strong>Nunca trasvases productos químicos a botellas de agua o refresco</strong>, lee siempre la <strong>etiqueta</strong> (pictogramas de peligro) y consulta la <strong>Ficha de Datos de Seguridad (FDS)</strong>.</li>
+<li><strong>Agentes biológicos:</strong> Virus, bacterias, hongos o parásitos (frecuentes en sanidad, limpieza, alimentación, agricultura o peluquería).</li>
+</ul>
+<h3>C) Riesgos ergonómicos y carga de trabajo</h3>
+<ul>
+<li><strong>Carga física:</strong> Posturas forzadas, movimientos repetitivos y <strong>manipulación manual de cargas</strong>.</li>
+<li class="subitem"><em>Cómo levantar un peso correctamente:</em> Pies separados, espalda recta, <strong>flexionar las rodillas</strong> (nunca doblar la espalda), carga pegada al cuerpo y no girar el tronco bruscamente.</li>
+<li><strong>Pantallas de Visualización de Datos (PVD / ordenadores):</strong> Pantalla a la altura de los ojos y a 40–60 cm, espalda apoyada en el respaldo, pies apoyados en el suelo y pausas breves para descansar la vista.</li>
+<li><strong>Carga mental:</strong> Exceso de información, prisa constante o mucha concentración sin pausas.</li>
+</ul>
+<h3>D) Riesgos psicosociales</h3>
+<p>Tienen que ver con la organización del trabajo y las relaciones humanas:</p>
+<ul>
+<li>Ritmos excesivos, monotonía, falta de claridad en las tareas, turnos rotativos mal organizados, falta de respeto o acoso laboral.</li>
+</ul></div></section>
+<section id="5-principios-preventivos-protecci-n-colectiva-y-" class="card border-0 shadow-sm mb-4 section-card "><div class="card-body p-4"><h2><i class="bi bi-bookmark-fill text-primary"></i> <span>5. Principios preventivos: protección colectiva y EPI</span></h2><p>La ley establece un orden estricto de actuación (los <strong>principios de la acción preventiva</strong>):</p>
+<pre class="schema"><code>  1. EVITAR EL RIESGO (eliminarlo si es posible)
+            |
+            v
+  2. EVALUAR Y COMBATIR EL RIESGO EN SU ORIGEN
+            |
+            v
+  3. ANTEPONER LA PROTECCIÓN COLECTIVA A LA INDIVIDUAL  &lt;-- ¡MUY IMPORTANTE!
+            |
+            v
+  4. USAR EQUIPOS DE PROTECCIÓN INDIVIDUAL (EPI) como último recurso o complemento</code></pre>
+<h3>Protección colectiva vs. Equipos de Protección Individual (EPI)</h3>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Medida</th><th>¿A quién protege?</th><th>Ejemplos</th></tr></thead><tbody><tr><td><strong>Protección colectiva</strong> <em>(siempre tiene prioridad)</em></td><td>A <strong>todas las personas</strong> expuestas al riesgo a la vez.</td><td>Barandillas, redes de seguridad, resguardos de máquinas, interruptores diferenciales, campanas extractoras de humos, ventilación general.</td></tr><tr><td><strong>EPI (Equipo de Protección Individual)</strong></td><td>Solo a la <strong>persona que lo lleva puesto</strong>.</td><td>Casco, gafas de seguridad, tapones/orejeras, mascarilla FFP2/FFP3, guantes de protección, calzado con puntera reforzada, arnés anticaídas.</td></tr></tbody></table></div>
+<h3>Requisitos clave de todo EPI</h3>
+<ul>
+<li>Debe llevar el <strong>marcado CE</strong> (garantía de que cumple las normas europeas de seguridad) e instrucciones en español.</li>
+<li>Es <strong>gratuito</strong> para el trabajador y normalmente de <strong>uso personal</strong>.</li>
+<li>Debe adaptarse a tu talla y al riesgo concreto (por ejemplo, unos guantes contra cortes no sirven necesariamente para electricidad o productos químicos).</li>
+</ul></div></section>
+<section id="6-se-alizaci-n-de-seguridad-en-el-trabajo" class="card border-0 shadow-sm mb-4 section-card "><div class="card-body p-4"><h2><i class="bi bi-bookmark-fill text-primary"></i> <span>6. Señalización de seguridad en el trabajo</span></h2><p>La señalización <strong>no elimina el riesgo</strong>, pero avisa de peligros, prohíbe conductas peligrosas u obliga a usar protección. Los colores y formas están estandarizados en toda Europa:</p>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Tipo de señal</th><th>Color principal</th><th>Forma geométrica</th><th>Significado y ejemplos</th></tr></thead><tbody><tr><td><strong>Prohibición</strong></td><td><strong>Rojo</strong> (fondo blanco, borde y banda rojos)</td><td>Círculo</td><td>Prohíbe una conducta peligrosa: <em>Prohibido fumar, Prohibido el paso, Prohibido apagar con agua</em>.</td></tr><tr><td><strong>Advertencia (Peligro)</strong></td><td><strong>Amarillo</strong> (borde y dibujo negros)</td><td>Triángulo</td><td>Avisa de un peligro: <em>Riesgo eléctrico, Suelo resbaladizo, Sustancias inflamables, Cargas suspendidas</em>.</td></tr><tr><td><strong>Obligación</strong></td><td><strong>Azul</strong> (dibujo blanco)</td><td>Círculo</td><td>Obliga a una conducta o EPI: <em>Uso obligatorio de gafas, Uso obligatorio de casco, Uso obligatorio de guantes</em>.</td></tr><tr><td><strong>Salvamento o socorro</strong></td><td><strong>Verde</strong> (dibujo blanco)</td><td>Rectángulo o cuadrado</td><td>Indica salidas y auxilio: <em>Salida de emergencia, Botiquín, Ducha de seguridad, Punto de reunión</em>.</td></tr><tr><td><strong>Lucha contra incendios</strong></td><td><strong>Rojo</strong> (dibujo blanco)</td><td>Rectángulo o cuadrado</td><td>Localiza medios contra el fuego: <em>Extintor, Boca de incendio equipada (BIE), Pulsador de alarma</em>.</td></tr></tbody></table></div></div></section>
+<section id="actividades-pr-cticas" class="card border-0 shadow-sm mb-4 section-card section-activities"><div class="card-body p-4"><h2><i class="bi bi-pencil-square text-success"></i> <span>Actividades prácticas</span></h2><h3>Actividad 1: Inspector de seguridad en tu aula o taller</h3>
+<p>Haz un recorrido visual por tu aula, taller o centro educativo y anota en una tabla:</p>
+<ol>
+<li><strong>3 señales de seguridad</strong> que hayas visto (indica su color, forma, tipo y qué significa cada una).</li>
+<li><strong>2 medidas de protección colectiva</strong> presentes en el espacio.</li>
+<li><strong>2 posibles riesgos</strong> (aunque sean pequeños: un cable suelto, una mochila en el pasillo, falta de iluminación) y qué medida preventiva propones.</li>
+</ol>
+<h3>Actividad 2: Clasifica los riesgos y propón soluciones</h3>
+<p>Indica a qué grupo de riesgo pertenece cada caso (<strong>seguridad, medioambiental, ergonómico o psicosocial</strong>) y propón <strong>una medida de protección colectiva</strong> y <strong>un EPI</strong> (cuando corresponda):</p>
+<ol>
+<li>Trabajar 6 horas al día junto a una sierra eléctrica con un nivel de ruido de 90 dB.</li>
+<li>Limpiar un local usando un producto químico corrosivo en una habitación sin ventanas.</li>
+<li>Levantar cajas de 20 kg del suelo doblando la espalda rápidamente durante todo el turno.</li>
+<li>Subir a una plataforma a 3 metros de altura sin barandilla.</li>
+</ol>
+<h3>Actividad 3: Caso práctico — «El pequeño descuido»</h3>
+<blockquote class="callout">En un taller de prácticas, Javier ha terminado de usar un disolvente y, como le sobra un poco, lo guarda en una botella vacía de agua sin quitar la etiqueta original. Además, al enchufar una lijadora nota que el cable está un poco pelado, pero como tiene prisa sigue trabajando y no avisa a nadie.</blockquote>
+<p>Responde:</p>
+<ol>
+<li>Identifica <strong>dos incumplimientos graves</strong> de las obligaciones del trabajador en PRL.</li>
+<li>¿Qué dos accidentes o daños podrían ocurrir si nadie corrige esas situaciones?</li>
+<li>¿Cómo debería haber actuado Javier correctamente?</li>
+</ol></div></section>
+<section id="test-de-autoevaluaci-n" class="card border-0 shadow-sm mb-4 section-card section-quiz"><div class="card-body p-4"><h2><i class="bi bi-ui-checks-grid text-indigo"></i> <span>Test de autoevaluación</span></h2><div class="interactive-only"><p class="text-body-secondary small mb-3"><i class="bi bi-lightning-charge-fill text-warning me-1"></i>Marca tus respuestas y pulsa <strong>Corregir test</strong> para obtener tu puntuación al instante.</p><div class="card border mb-3 iq-card" data-answer="b" data-feedback="La salud abarca las dimensiones física, mental y social."><div class="card-body"><p class="fw-semibold mb-2"><span class="badge text-bg-primary me-2">1</span>Según la OMS, la salud es:</p><div class="list-group list-group-flush border rounded"><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud6_q1_a"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud6_q1" id="ud6_q1_a" value="a"><span><strong>a)</strong> Simplemente no tener ninguna enfermedad física.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud6_q1_b"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud6_q1" id="ud6_q1_b" value="b"><span><strong>b)</strong> Un estado completo de bienestar físico, mental y social.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud6_q1_c"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud6_q1" id="ud6_q1_c" value="c"><span><strong>c)</strong> No haber tenido nunca un accidente de trabajo.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud6_q1_d"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud6_q1" id="ud6_q1_d" value="d"><span><strong>d)</strong> Hacer deporte todos los días.</span></label></div><div class="iq-feedback d-none"></div></div></div><div class="card border mb-3 iq-card" data-answer="c" data-feedback="El accidente in itinere ocurre en el desplazamiento habitual entre el domicilio y el puesto de trabajo."><div class="card-body"><p class="fw-semibold mb-2"><span class="badge text-bg-primary me-2">2</span>Un accidente que sufre un trabajador de camino directo desde su casa al trabajo se denomina:</p><div class="list-group list-group-flush border rounded"><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud6_q2_a"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud6_q2" id="ud6_q2_a" value="a"><span><strong>a)</strong> Enfermedad profesional.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud6_q2_b"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud6_q2" id="ud6_q2_b" value="b"><span><strong>b)</strong> Incidente leve.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud6_q2_c"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud6_q2" id="ud6_q2_c" value="c"><span><strong>c)</strong> Accidente <em>in itinere</em>.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud6_q2_d"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud6_q2" id="ud6_q2_d" value="d"><span><strong>d)</strong> Riesgo psicosocial.</span></label></div><div class="iq-feedback d-none"></div></div></div><div class="card border mb-3 iq-card" data-answer="b" data-feedback="Los incidentes son avisos valiosos para corregir un peligro antes de que alguien se lesione."><div class="card-body"><p class="fw-semibold mb-2"><span class="badge text-bg-primary me-2">3</span>¿Qué es un «incidente» en Prevención de Riesgos Laborales?</p><div class="list-group list-group-flush border rounded"><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud6_q3_a"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud6_q3" id="ud6_q3_a" value="a"><span><strong>a)</strong> Un accidente mortal.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud6_q3_b"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud6_q3" id="ud6_q3_b" value="b"><span><strong>b)</strong> Un suceso que no llega a producir lesión, pero que podría haberla provocado («casi accidente»).</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud6_q3_c"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud6_q3" id="ud6_q3_c" value="c"><span><strong>c)</strong> Una enfermedad que aparece tras 10 años de trabajo.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud6_q3_d"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud6_q3" id="ud6_q3_d" value="d"><span><strong>d)</strong> Una multa de la Inspección de Trabajo.</span></label></div><div class="iq-feedback d-none"></div></div></div><div class="card border mb-3 iq-card" data-answer="b" data-feedback="La Ley de PRL obliga a anteponer siempre la protección colectiva frente a la individual."><div class="card-body"><p class="fw-semibold mb-2"><span class="badge text-bg-primary me-2">4</span>¿Qué tipo de protección debe aplicarse SIEMPRE con prioridad según la Ley de PRL?</p><div class="list-group list-group-flush border rounded"><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud6_q4_a"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud6_q4" id="ud6_q4_a" value="a"><span><strong>a)</strong> La protección individual (EPI).</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud6_q4_b"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud6_q4" id="ud6_q4_b" value="b"><span><strong>b)</strong> La protección colectiva.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud6_q4_c"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud6_q4" id="ud6_q4_c" value="c"><span><strong>c)</strong> La señalización solamente.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud6_q4_d"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud6_q4" id="ud6_q4_d" value="d"><span><strong>d)</strong> Ninguna, depende de lo que quiera cada persona.</span></label></div><div class="iq-feedback d-none"></div></div></div><div class="card border mb-3 iq-card" data-answer="b" data-feedback="La empresa está obligada a proporcionar los EPI adecuados de manera gratuita."><div class="card-body"><p class="fw-semibold mb-2"><span class="badge text-bg-primary me-2">5</span>¿Quién debe pagar los Equipos de Protección Individual (EPI) obligatorios para un puesto de trabajo?</p><div class="list-group list-group-flush border rounded"><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud6_q5_a"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud6_q5" id="ud6_q5_a" value="a"><span><strong>a)</strong> El trabajador con su propio dinero.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud6_q5_b"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud6_q5" id="ud6_q5_b" value="b"><span><strong>b)</strong> La empresa, de forma gratuita para el trabajador.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud6_q5_c"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud6_q5" id="ud6_q5_c" value="c"><span><strong>c)</strong> A medias entre la empresa y el trabajador.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud6_q5_d"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud6_q5" id="ud6_q5_d" value="d"><span><strong>d)</strong> El ayuntamiento.</span></label></div><div class="iq-feedback d-none"></div></div></div><div class="card border mb-3 iq-card" data-answer="c" data-feedback="Triángulo amarillo con borde negro = señal de advertencia de peligro."><div class="card-body"><p class="fw-semibold mb-2"><span class="badge text-bg-primary me-2">6</span>Una señal con forma de TRIÁNGULO y color AMARILLO indica:</p><div class="list-group list-group-flush border rounded"><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud6_q6_a"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud6_q6" id="ud6_q6_a" value="a"><span><strong>a)</strong> Prohibición.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud6_q6_b"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud6_q6" id="ud6_q6_b" value="b"><span><strong>b)</strong> Obligación.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud6_q6_c"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud6_q6" id="ud6_q6_c" value="c"><span><strong>c)</strong> Advertencia de peligro.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud6_q6_d"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud6_q6" id="ud6_q6_d" value="d"><span><strong>d)</strong> Salida de emergencia.</span></label></div><div class="iq-feedback d-none"></div></div></div><div class="card border mb-3 iq-card" data-answer="b" data-feedback="Círculo azul con pictograma blanco = señal de obligación."><div class="card-body"><p class="fw-semibold mb-2"><span class="badge text-bg-primary me-2">7</span>Una señal CIRCULAR de color AZUL con el dibujo blanco de unas gafas indica:</p><div class="list-group list-group-flush border rounded"><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud6_q7_a"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud6_q7" id="ud6_q7_a" value="a"><span><strong>a)</strong> Prohibido llevar gafas.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud6_q7_b"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud6_q7" id="ud6_q7_b" value="b"><span><strong>b)</strong> Uso obligatorio de protección ocular.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud6_q7_c"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud6_q7" id="ud6_q7_c" value="c"><span><strong>c)</strong> Zona de descanso.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud6_q7_d"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud6_q7" id="ud6_q7_d" value="d"><span><strong>d)</strong> Extintor cercano.</span></label></div><div class="iq-feedback d-none"></div></div></div><div class="card border mb-3 iq-card" data-answer="b" data-feedback="Flexionar las rodillas y mantener la espalda recta y la carga pegada al cuerpo protege la columna lumbar."><div class="card-body"><p class="fw-semibold mb-2"><span class="badge text-bg-primary me-2">8</span>¿Cuál es la postura correcta para levantar manualmente una carga pesada del suelo?</p><div class="list-group list-group-flush border rounded"><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud6_q8_a"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud6_q8" id="ud6_q8_a" value="a"><span><strong>a)</strong> Doblar la espalda manteniendo las piernas totalmente estiradas.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud6_q8_b"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud6_q8" id="ud6_q8_b" value="b"><span><strong>b)</strong> Flexionar las rodillas manteniendo la espalda recta y pegar la carga al cuerpo.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud6_q8_c"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud6_q8" id="ud6_q8_c" value="c"><span><strong>c)</strong> Girar bruscamente la cintura al levantar el peso.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud6_q8_d"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud6_q8" id="ud6_q8_d" value="d"><span><strong>d)</strong> Sujetar la carga lo más lejos posible del cuerpo.</span></label></div><div class="iq-feedback d-none"></div></div></div><div class="card border mb-3 iq-card" data-answer="c" data-feedback="Nunca se deben trasvasar productos químicos a envases de bebidas/alimentos; deben conservar su etiqueta original y su FDS."><div class="card-body"><p class="fw-semibold mb-2"><span class="badge text-bg-primary me-2">9</span>¿Qué norma básica debe respetarse siempre con los productos químicos peligrosos?</p><div class="list-group list-group-flush border rounded"><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud6_q9_a"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud6_q9" id="ud6_q9_a" value="a"><span><strong>a)</strong> Guardarlos en botellas de refresco para ahorrar espacio.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud6_q9_b"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud6_q9" id="ud6_q9_b" value="b"><span><strong>b)</strong> Mezclarlos todos para que limpien más rápido.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud6_q9_c"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud6_q9" id="ud6_q9_c" value="c"><span><strong>c)</strong> Mantenerlos en su envase original etiquetado y consultar su Ficha de Datos de Seguridad.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud6_q9_d"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud6_q9" id="ud6_q9_d" value="d"><span><strong>d)</strong> Olerlos directamente para saber qué producto es.</span></label></div><div class="iq-feedback d-none"></div></div></div><div class="card border mb-3 iq-card" data-answer="c" data-feedback="La señalización complementa a las medidas preventivas y de protección, pero nunca elimina el riesgo por sí misma."><div class="card-body"><p class="fw-semibold mb-2"><span class="badge text-bg-primary me-2">10</span>La señalización de seguridad en el centro de trabajo:</p><div class="list-group list-group-flush border rounded"><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud6_q10_a"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud6_q10" id="ud6_q10_a" value="a"><span><strong>a)</strong> Elimina por sí sola el riesgo por completo.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud6_q10_b"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud6_q10" id="ud6_q10_b" value="b"><span><strong>b)</strong> Sustituye a las barandillas y a los EPI.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud6_q10_c"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud6_q10" id="ud6_q10_c" value="c"><span><strong>c)</strong> Avisa, prohíbe u obliga, pero NO elimina el riesgo por sí sola.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud6_q10_d"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud6_q10" id="ud6_q10_d" value="d"><span><strong>d)</strong> Solo sirve para decorar el taller.</span></label></div><div class="iq-feedback d-none"></div></div></div><div class="d-flex flex-wrap gap-2 mt-3"><button type="button" class="btn btn-primary" onclick="checkInteractiveQuiz()"><i class="bi bi-check2-circle me-1"></i>Corregir test</button><button type="button" class="btn btn-outline-secondary" onclick="resetInteractiveQuiz()"><i class="bi bi-arrow-counterclockwise me-1"></i>Reiniciar</button></div><div id="iq-result" class="d-none"></div></div><div class="d-none d-print-block"><p><strong>1. Según la OMS, la salud es:</strong></p>
+<ul>
+<li>a) Simplemente no tener ninguna enfermedad física.</li>
+<li>b) Un estado completo de bienestar físico, mental y social.</li>
+<li>c) No haber tenido nunca un accidente de trabajo.</li>
+<li>d) Hacer deporte todos los días.</li>
+</ul>
+<p><strong>2. Un accidente que sufre un trabajador de camino directo desde su casa al trabajo se denomina:</strong></p>
+<ul>
+<li>a) Enfermedad profesional.</li>
+<li>b) Incidente leve.</li>
+<li>c) Accidente <em>in itinere</em>.</li>
+<li>d) Riesgo psicosocial.</li>
+</ul>
+<p><strong>3. ¿Qué es un «incidente» en Prevención de Riesgos Laborales?</strong></p>
+<ul>
+<li>a) Un accidente mortal.</li>
+<li>b) Un suceso que no llega a producir lesión, pero que podría haberla provocado («casi accidente»).</li>
+<li>c) Una enfermedad que aparece tras 10 años de trabajo.</li>
+<li>d) Una multa de la Inspección de Trabajo.</li>
+</ul>
+<p><strong>4. ¿Qué tipo de protección debe aplicarse SIEMPRE con prioridad según la Ley de PRL?</strong></p>
+<ul>
+<li>a) La protección individual (EPI).</li>
+<li>b) La protección colectiva.</li>
+<li>c) La señalización solamente.</li>
+<li>d) Ninguna, depende de lo que quiera cada persona.</li>
+</ul>
+<p><strong>5. ¿Quién debe pagar los Equipos de Protección Individual (EPI) obligatorios para un puesto de trabajo?</strong></p>
+<ul>
+<li>a) El trabajador con su propio dinero.</li>
+<li>b) La empresa, de forma gratuita para el trabajador.</li>
+<li>c) A medias entre la empresa y el trabajador.</li>
+<li>d) El ayuntamiento.</li>
+</ul>
+<p><strong>6. Una señal con forma de TRIÁNGULO y color AMARILLO indica:</strong></p>
+<ul>
+<li>a) Prohibición.</li>
+<li>b) Obligación.</li>
+<li>c) Advertencia de peligro.</li>
+<li>d) Salida de emergencia.</li>
+</ul>
+<p><strong>7. Una señal CIRCULAR de color AZUL con el dibujo blanco de unas gafas indica:</strong></p>
+<ul>
+<li>a) Prohibido llevar gafas.</li>
+<li>b) Uso obligatorio de protección ocular.</li>
+<li>c) Zona de descanso.</li>
+<li>d) Extintor cercano.</li>
+</ul>
+<p><strong>8. ¿Cuál es la postura correcta para levantar manualmente una carga pesada del suelo?</strong></p>
+<ul>
+<li>a) Doblar la espalda manteniendo las piernas totalmente estiradas.</li>
+<li>b) Flexionar las rodillas manteniendo la espalda recta y pegar la carga al cuerpo.</li>
+<li>c) Girar bruscamente la cintura al levantar el peso.</li>
+<li>d) Sujetar la carga lo más lejos posible del cuerpo.</li>
+</ul>
+<p><strong>9. ¿Qué norma básica debe respetarse siempre con los productos químicos peligrosos?</strong></p>
+<ul>
+<li>a) Guardarlos en botellas de refresco para ahorrar espacio.</li>
+<li>b) Mezclarlos todos para que limpien más rápido.</li>
+<li>c) Mantenerlos en su envase original etiquetado y consultar su Ficha de Datos de Seguridad.</li>
+<li>d) Olerlos directamente para saber qué producto es.</li>
+</ul>
+<p><strong>10. La señalización de seguridad en el centro de trabajo:</strong></p>
+<ul>
+<li>a) Elimina por sí sola el riesgo por completo.</li>
+<li>b) Sustituye a las barandillas y a los EPI.</li>
+<li>c) Avisa, prohíbe u obliga, pero NO elimina el riesgo por sí sola.</li>
+<li>d) Solo sirve para decorar el taller.</li>
+</ul></div><details class="solutions card border-success-subtle bg-success-subtle bg-opacity-10 p-3 my-3"><summary class="fw-bold text-success-emphasis">Ver soluciones del test (haz clic para desplegar)</summary><div class="solutions-body mt-2"><ol>
+<li><strong>b)</strong> La salud abarca las dimensiones física, mental y social.</li>
+<li><strong>c)</strong> El accidente <em>in itinere</em> ocurre en el desplazamiento habitual entre el domicilio y el puesto de trabajo.</li>
+<li><strong>b)</strong> Los incidentes son avisos valiosos para corregir un peligro antes de que alguien se lesione.</li>
+<li><strong>b)</strong> La Ley de PRL obliga a anteponer siempre la protección colectiva frente a la individual.</li>
+<li><strong>b)</strong> La empresa está obligada a proporcionar los EPI adecuados de manera gratuita.</li>
+<li><strong>c)</strong> Triángulo amarillo con borde negro = señal de advertencia de peligro.</li>
+<li><strong>b)</strong> Círculo azul con pictograma blanco = señal de obligación.</li>
+<li><strong>b)</strong> Flexionar las rodillas y mantener la espalda recta y la carga pegada al cuerpo protege la columna lumbar.</li>
+<li><strong>c)</strong> Nunca se deben trasvasar productos químicos a envases de bebidas/alimentos; deben conservar su etiqueta original y su FDS.</li>
+<li><strong>c)</strong> La señalización complementa a las medidas preventivas y de protección, pero nunca elimina el riesgo por sí misma.</li>
+</ol></div></details></div></section>
+<section id="resumen-r-pido-de-la-unidad" class="card border-0 shadow-sm mb-4 section-card section-summary"><div class="card-body p-4"><h2><i class="bi bi-card-checklist text-primary"></i> <span>Resumen rápido de la unidad</span></h2><ul>
+<li><strong>Peligro</strong> es la fuente que puede dañar; <strong>riesgo</strong> es la probabilidad y gravedad de sufrir ese daño.</li>
+<li>La <strong>LPRL (Ley 31/1995)</strong> obliga a la empresa a proteger, formar y dar EPI gratuitos, y al trabajador a usarlos y avisar de cualquier peligro.</li>
+<li>Los daños laborales incluyen <strong>accidentes de trabajo</strong> (y <em>in itinere</em>), <strong>incidentes</strong>, <strong>enfermedades profesionales</strong>, fatiga y estrés.</li>
+<li>Los riesgos se agrupan en <strong>seguridad</strong>, <strong>medioambientales</strong> (físicos, químicos, biológicos), <strong>ergonómicos</strong> y <strong>psicosociales</strong>.</li>
+<li>Prioridad legal: <strong>evitar el riesgo → combatirlo en origen → protección colectiva → EPI</strong>.</li>
+<li>Recuerda los 4 colores de señalización: <strong>Rojo</strong> (prohibición / incendios), <strong>Amarillo</strong> (peligro), <strong>Azul</strong> (obligación), <strong>Verde</strong> (salvamento).</li>
+</ul></div></section>
+<section id="glosario" class="card border-0 shadow-sm mb-4 section-card section-glossary"><div class="card-body p-4"><h2><i class="bi bi-book-half text-warning"></i> <span>Glosario</span></h2><ul>
+<li><strong>Accidente de trabajo:</strong> Lesión corporal sufrida con ocasión o por consecuencia del trabajo por cuenta ajena.</li>
+<li><strong>Accidente <em>in itinere</em>:</strong> Accidente laboral que sucede al ir o volver entre la casa y el trabajo.</li>
+<li><strong>Enfermedad profesional:</strong> Patología contraída progresivamente por el trabajo que está reconocida en el cuadro oficial legal.</li>
+<li><strong>EPI (Equipo de Protección Individual):</strong> Cualquier equipo destinado a ser llevado por el trabajador para protegerle de uno o varios riesgos (casco, gafas, guantes, etc.).</li>
+<li><strong>Ergonomía:</strong> Disciplina que busca adaptar el puesto, herramientas y cargas de trabajo a las características físicas de la persona.</li>
+<li><strong>Ficha de Datos de Seguridad (FDS):</strong> Documento técnico que explica los riesgos de un producto químico, cómo usarlo con seguridad y cómo actuar en caso de accidente.</li>
+<li><strong>Incidente:</strong> Suceso no deseado que no produce daños personales, pero alerta de un riesgo existente.</li>
+<li><strong>LPRL:</strong> Ley 31/1995 de Prevención de Riesgos Laborales, norma marco de seguridad y salud laboral en España.</li>
+<li><strong>Protección colectiva:</strong> Medida técnica que protege simultáneamente a varios trabajadores expuestos a un riesgo (barandillas, extractores, resguardos).</li>
+</ul></div></section>
+            <nav class="d-flex justify-content-between align-items-center flex-wrap gap-2 mt-4 pt-3 border-top no-print">
+              <a class="btn btn-outline-primary" href="05-busqueda-activa-de-empleo-y-herramientas-digitales.html"><i class="bi bi-arrow-left me-1"></i>UD 5: Búsqueda activa de empleo y herramientas digitales</a>
+              <a class="btn btn-primary" href="07-prl-gestion-emergencias-y-primeros-auxilios.html">UD 7: Prevención de Riesgos Laborales (II): Gestión, emergencias y primeros auxilios<i class="bi bi-arrow-right ms-1"></i></a>
+            </nav>
+          </div>
+        </div>
+        
+  </main>
+  <button id="back-to-top" class="btn btn-primary rounded-circle shadow no-print" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Volver arriba" style="width:44px;height:44px;">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+  <footer class="text-center text-body-secondary small py-4 border-top mt-4 no-print">
+    Módulo profesional <strong>3159 · Itinerario Personal para la Empleabilidad (IPE)</strong> — FP de Grado Básico (LO 3/2022 · RD 659/2023 · RD 498/2024)
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>// Modo oscuro / claro persistente
+(function initTheme() {
+  const saved = localStorage.getItem('ipe-theme') || 'light';
+  document.documentElement.setAttribute('data-bs-theme', saved);
+  const btn = document.getElementById('theme-toggle');
+  if (btn) btn.innerHTML = saved === 'dark' ? '<i class="bi bi-sun-fill"></i>' : '<i class="bi bi-moon-stars-fill"></i>';
+})();
+
+function toggleTheme() {
+  const cur = document.documentElement.getAttribute('data-bs-theme') || 'light';
+  const next = cur === 'dark' ? 'light' : 'dark';
+  document.documentElement.setAttribute('data-bs-theme', next);
+  localStorage.setItem('ipe-theme', next);
+  const btn = document.getElementById('theme-toggle');
+  if (btn) btn.innerHTML = next === 'dark' ? '<i class="bi bi-sun-fill"></i>' : '<i class="bi bi-moon-stars-fill"></i>';
+}
+
+function toggleAllSolutions(openState) {
+  document.querySelectorAll('details.solutions').forEach(d => { d.open = openState; });
+}
+
+function printDocument(includeSolutions) {
+  if (typeof includeSolutions === 'boolean') toggleAllSolutions(includeSolutions);
+  window.print();
+}
+
+// Barra de progreso de lectura + TOC activo + botón volver arriba
+window.addEventListener('scroll', () => {
+  const bar = document.getElementById('read-progress');
+  if (bar) {
+    const h = document.documentElement;
+    const pct = (h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight)) * 100;
+    bar.style.width = Math.min(100, Math.max(0, pct)) + '%';
+  }
+  const topBtn = document.getElementById('back-to-top');
+  if (topBtn) topBtn.classList.toggle('show', window.scrollY > 360);
+  const tocLinks = document.querySelectorAll('.toc-link');
+  if (tocLinks.length) {
+    let activeId = null;
+    document.querySelectorAll('.section-card[id]').forEach(sec => {
+      if (sec.getBoundingClientRect().top <= 130) activeId = sec.id;
+    });
+    tocLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + activeId));
+  }
+});
+
+// Respaldo ligero si Bootstrap JS no carga (modo 100 % sin conexión)
+(function offlineBootstrapFallback() {
+  if (typeof window.bootstrap !== 'undefined') return;
+  document.querySelectorAll('[data-bs-toggle="dropdown"]').forEach(btn => {
+    btn.addEventListener('click', e => {
+      e.preventDefault();
+      const menu = btn.nextElementSibling;
+      if (menu) menu.classList.toggle('show');
+    });
+  });
+  document.querySelectorAll('[data-bs-toggle="pill"]').forEach(tabBtn => {
+    tabBtn.addEventListener('click', () => {
+      const targetSel = tabBtn.getAttribute('data-bs-target');
+      const nav = tabBtn.closest('.nav');
+      if (nav) nav.querySelectorAll('.nav-link').forEach(b => b.classList.remove('active'));
+      tabBtn.classList.add('active');
+      const pane = document.querySelector(targetSel);
+      if (pane && pane.parentElement) {
+        pane.parentElement.querySelectorAll('.tab-pane').forEach(p => p.classList.remove('show', 'active'));
+        pane.classList.add('show', 'active');
+      }
+    });
+  });
+})();
+
+// Test interactivo autocorregible
+function checkInteractiveQuiz() {
+  const questions = document.querySelectorAll('.iq-card');
+  if (!questions.length) return;
+  let correct = 0;
+  let answered = 0;
+  questions.forEach(card => {
+    const ans = card.dataset.answer;
+    const fb = card.dataset.feedback || '';
+    const chosen = card.querySelector('input[type="radio"]:checked');
+    const fbBox = card.querySelector('.iq-feedback');
+    card.querySelectorAll('.quiz-option').forEach(lbl => lbl.classList.remove('opt-correct', 'opt-wrong'));
+    if (chosen) {
+      answered++;
+      const chosenLbl = chosen.closest('.quiz-option');
+      if (chosen.value === ans) {
+        correct++;
+        chosenLbl.classList.add('opt-correct');
+        fbBox.className = 'iq-feedback alert alert-success py-2 px-3 mt-2 mb-0 small';
+        fbBox.innerHTML = '<strong>¡Correcto!</strong> ' + fb;
+      } else {
+        chosenLbl.classList.add('opt-wrong');
+        const rightInput = card.querySelector('input[value="' + ans + '"]');
+        if (rightInput) rightInput.closest('.quiz-option').classList.add('opt-correct');
+        fbBox.className = 'iq-feedback alert alert-danger py-2 px-3 mt-2 mb-0 small';
+        fbBox.innerHTML = '<strong>Respuesta correcta: ' + ans + ')</strong> — ' + fb;
+      }
+      fbBox.classList.remove('d-none');
+    } else {
+      fbBox.className = 'iq-feedback alert alert-warning py-2 px-3 mt-2 mb-0 small';
+      fbBox.innerHTML = 'Sin responder. Selecciona una opción y vuelve a corregir.';
+      fbBox.classList.remove('d-none');
+    }
+  });
+  const total = questions.length;
+  const pct = Math.round((correct / total) * 100);
+  const res = document.getElementById('iq-result');
+  if (res) {
+    const tone = pct >= 80 ? 'success' : (pct >= 50 ? 'warning' : 'danger');
+    const msg = pct >= 80 ? '¡Excelente dominio de la unidad!' : (pct >= 50 ? 'Buen trabajo, repasa las preguntas marcadas.' : 'Conviene repasar el resumen antes de intentarlo de nuevo.');
+    res.className = 'alert alert-' + tone + ' mt-3 mb-0';
+    res.innerHTML = '<div class="d-flex justify-content-between align-items-center flex-wrap gap-2"><div><strong>Resultado: ' + correct + ' / ' + total + ' (' + pct + '%)</strong> — ' + msg + '</div><span class="badge text-bg-' + tone + ' fs-6">Nota: ' + (correct * 10 / total).toFixed(1) + '</span></div>';
+    res.classList.remove('d-none');
+  }
+}
+
+function resetInteractiveQuiz() {
+  document.querySelectorAll('.iq-card').forEach(card => {
+    card.querySelectorAll('input[type="radio"]').forEach(r => r.checked = false);
+    card.querySelectorAll('.quiz-option').forEach(l => l.classList.remove('opt-correct', 'opt-wrong'));
+    const fbBox = card.querySelector('.iq-feedback');
+    if (fbBox) fbBox.classList.add('d-none');
+  });
+  const res = document.getElementById('iq-result');
+  if (res) res.classList.add('d-none');
+}
+
+// Laboratorio interactivo UD 1: Calculadora RIASEC + Borrador DAFO guardado en localStorage
+function calcRiasec() {
+  const labels = {
+    R: ['Realista (Práctico)', 'Electricidad, mecánica, mantenimiento, informática de sistemas, cocina o jardinería.'],
+    I: ['Investigador (Analítico)', 'Soporte informático, diagnóstico de averías, laboratorio o control técnico.'],
+    A: ['Artístico (Creativo)', 'Peluquería y estética, cocina creativa, diseño gráfico, escaparatismo o carpintería.'],
+    S: ['Social (Personas)', 'Comercio, recepción, atención a clientes, hostelería o atención sociosanitaria.'],
+    E: ['Emprendedor (Iniciativa)', 'Ventas, encargado de tienda, gestión de proyectos o trabajo autónomo.'],
+    C: ['Convencional (Organizado)', 'Servicios administrativos, archivo digital, almacén o control de pedidos.']
+  };
+  const scores = Object.keys(labels).map(k => {
+    const el = document.getElementById('riasec-' + k);
+    return { key: k, val: el ? parseInt(el.value, 10) : 3 };
+  }).sort((a, b) => b.val - a.val);
+  const top1 = scores[0], top2 = scores[1];
+  const out = document.getElementById('riasec-result');
+  if (out) {
+    out.innerHTML =
+      '<div class="alert alert-primary mb-0">' +
+      '<h6 class="fw-bold mb-2"><i class="bi bi-compass-fill me-1"></i>Tus dos perfiles predominantes: ' + top1.key + ' + ' + top2.key + '</h6>' +
+      '<p class="mb-1"><strong>1.º ' + labels[top1.key][0] + ' (' + top1.val + '/5):</strong> ' + labels[top1.key][1] + '</p>' +
+      '<p class="mb-0"><strong>2.º ' + labels[top2.key][0] + ' (' + top2.val + '/5):</strong> ' + labels[top2.key][1] + '</p>' +
+      '</div>';
+  }
+}
+
+(function initDafoDraft() {
+  const fields = ['dafo-f', 'dafo-d', 'dafo-o', 'dafo-a'];
+  fields.forEach(id => {
+    const el = document.getElementById(id);
+    if (!el) return;
+    el.value = localStorage.getItem('ipe-' + id) || '';
+    el.addEventListener('input', () => localStorage.setItem('ipe-' + id, el.value));
+  });
+})();
+
+function clearDafoDraft() {
+  ['dafo-f', 'dafo-d', 'dafo-o', 'dafo-a'].forEach(id => {
+    localStorage.removeItem('ipe-' + id);
+    const el = document.getElementById(id);
+    if (el) el.value = '';
+  });
+}</script>
+</body>
+</html>

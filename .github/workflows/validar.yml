@@ -1,0 +1,28 @@
+name: Validar generación de materiales
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configurar Python 3
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Ejecutar generador de materiales
+        run: python3 scripts/generar_materiales.py
+      - name: Comprobar archivos generados
+        run: |
+          test -f web/index.html
+          test -f web/cuadernillo-completo.html
+          test -f diapositivas/index.html
+          test -f documentos/odt/IPE_FP_Basica_Completo.odt
+          test -f documentos/docx/IPE_FP_Basica_Completo.docx
+          test -f documentos/aules-moodle/IPE_FP_Basica_Aules_Paquete_HTML.zip
+          test -f documentos/aules-moodle/IPE_FP_Basica_Preguntas_GIFT.txt

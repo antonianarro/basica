@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UD 2: Habilidades sociales, comunicación y trabajo en equipo — IPE FP Básica</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../estilos.css">
+</head>
+<body>
+  <div id="read-progress" class="no-print"></div>
+  <nav class="navbar navbar-expand-lg navbar-dark ipe-navbar sticky-top shadow-sm no-print">
+    <div class="container-xl">
+      <div class="d-flex align-items-center">
+        
+        <button class="btn btn-sm btn-outline-light d-lg-none me-2" type="button" data-bs-toggle="offcanvas" data-bs-target="#ipeSidebarMenu" aria-controls="ipeSidebarMenu" title="Abrir índice y temario">
+          <i class="bi bi-list fs-5"></i>
+        </button>
+        <a class="navbar-brand fw-bold d-flex align-items-center gap-2 mb-0" href="../index.html">
+          <i class="bi bi-mortarboard-fill"></i>
+          <span>IPE · FP Básica</span>
+          <span class="badge bg-light text-primary d-none d-sm-inline">3159</span>
+        </a>
+      </div>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#ipeNav" aria-controls="ipeNav" aria-expanded="false" aria-label="Menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="ipeNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-1">
+          <li class="nav-item"><a class="nav-link text-white" href="../index.html"><i class="bi bi-house-door-fill me-1"></i>Inicio</a></li>
+          
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle text-white active" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            <i class="bi bi-journal-bookmark-fill me-1"></i>Unidades
+          </a>
+          <ul class="dropdown-menu dropdown-menu-end shadow">
+            <li><a class="dropdown-item" href="01-autoconocimiento-y-orientacion.html"><span class="badge text-bg-primary me-1">UD 1</span> Autoconocimiento y orientación profesional</a></li><li><a class="dropdown-item active" href="02-habilidades-sociales-y-trabajo-en-equipo.html"><span class="badge text-bg-light text-primary me-1">UD 2</span> Habilidades sociales, comunicación y trabajo en equipo <i class="bi bi-check2 ms-1"></i></a></li><li><a class="dropdown-item" href="03-itinerarios-formativos-y-sistema-fp.html"><span class="badge text-bg-primary me-1">UD 3</span> Itinerarios formativos y el nuevo Sistema de FP</a></li><li><a class="dropdown-item" href="04-mercado-laboral-derechos-y-proyecto-profesional.html"><span class="badge text-bg-primary me-1">UD 4</span> Mercado laboral, derechos básicos y proyecto profesional</a></li><li><a class="dropdown-item" href="05-busqueda-activa-de-empleo-y-herramientas-digitales.html"><span class="badge text-bg-primary me-1">UD 5</span> Búsqueda activa de empleo y herramientas digitales</a></li><li><a class="dropdown-item" href="06-prl-conceptos-basicos-y-riesgos-laborales.html"><span class="badge text-bg-primary me-1">UD 6</span> Prevención de Riesgos Laborales (I): Conceptos básicos, riesgos y protección</a></li><li><a class="dropdown-item" href="07-prl-gestion-emergencias-y-primeros-auxilios.html"><span class="badge text-bg-primary me-1">UD 7</span> Prevención de Riesgos Laborales (II): Gestión, emergencias y primeros auxilios</a></li>
+          </ul>
+        </li>
+          <li class="nav-item"><a class="nav-link text-white" href="../cuadernillo-completo.html"><i class="bi bi-book me-1"></i>Cuadernillo</a></li><li class="nav-item"><a class="nav-link text-white" href="../../diapositivas/ud02.html"><i class="bi bi-easel me-1"></i>Diapositivas</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            <i class="bi bi-download me-1"></i>Descargas
+          </a>
+          <ul class="dropdown-menu dropdown-menu-end shadow">
+            <li><h6 class="dropdown-header">Cuadernillos editables</h6></li>
+            <li><a class="dropdown-item" href="../../documentos/odt/IPE_FP_Basica_Completo.odt"><i class="bi bi-file-earmark-text text-success me-2"></i>LibreOffice (.odt)</a></li>
+            <li><a class="dropdown-item" href="../../documentos/docx/IPE_FP_Basica_Completo.docx"><i class="bi bi-file-earmark-word text-primary me-2"></i>Word (.docx)</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><h6 class="dropdown-header">Aules / Moodle</h6></li>
+            <li><a class="dropdown-item" href="../../documentos/aules-moodle/IPE_FP_Basica_Aules_Paquete_HTML.zip"><i class="bi bi-file-earmark-zip text-warning me-2"></i>Paquete HTML (.zip)</a></li>
+            <li><a class="dropdown-item" href="../../documentos/aules-moodle/IPE_FP_Basica_Preguntas_GIFT.txt"><i class="bi bi-ui-checks text-info me-2"></i>Banco 62 preguntas (GIFT)</a></li>
+          </ul>
+        </li>
+          <li class="nav-item ms-lg-2 mt-2 mt-lg-0 d-flex flex-wrap gap-1">
+            <button class="btn btn-sm btn-outline-light" onclick="printDocument(false)" title="Imprimir o guardar PDF sin soluciones">
+              <i class="bi bi-printer me-1"></i>PDF
+            </button>
+            <button class="btn btn-sm btn-light text-primary fw-semibold" onclick="printDocument(true)" title="Imprimir o guardar PDF con soluciones">
+              <i class="bi bi-file-earmark-check me-1"></i>PDF + Sol.
+            </button>
+            <button id="theme-toggle" class="btn btn-sm btn-outline-light" onclick="toggleTheme()" title="Cambiar modo claro/oscuro">
+              <i class="bi bi-moon-stars-fill"></i>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <div class="offcanvas offcanvas-start no-print" tabindex="-1" id="ipeSidebarMenu" aria-labelledby="ipeSidebarMenuLabel">
+    <div class="offcanvas-header border-bottom">
+      <h5 class="offcanvas-title fw-bold" id="ipeSidebarMenuLabel"><i class="bi bi-compass me-1 text-primary"></i>Navegación IPE</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
+    </div>
+    <div class="offcanvas-body">
+      
+                <div class="fw-bold text-uppercase small text-body-secondary mb-2">
+                  <i class="bi bi-list-nested me-1"></i>En esta unidad
+                </div>
+                <nav class="d-flex flex-column gap-1">
+                  <a class="toc-link" href="#qu-vas-a-aprender-en-esta-unidad">¿Qué vas a aprender en esta unidad?</a>
+<a class="toc-link" href="#1-habilidades-sociales-e-inteligencia-emocional">1. Habilidades sociales e inteligencia emocional</a>
+<a class="toc-link" href="#2-la-comunicaci-n-eficaz-verbal-no-verbal-y-escu">2. La comunicación eficaz: verbal, no verbal y escucha activa</a>
+<a class="toc-link" href="#3-estilos-de-comunicaci-n-pasivo-agresivo-y-aser">3. Estilos de comunicación: pasivo, agresivo y asertivo</a>
+<a class="toc-link" href="#4-presentaciones-orales-y-comunicaci-n-escrita-e">4. Presentaciones orales y comunicación escrita en el trabajo</a>
+<a class="toc-link" href="#5-trabajo-en-equipo">5. Trabajo en equipo</a>
+<a class="toc-link" href="#6-gesti-n-positiva-de-conflictos">6. Gestión positiva de conflictos</a>
+<a class="toc-link" href="#actividades-pr-cticas">Actividades prácticas</a>
+<a class="toc-link" href="#test-de-autoevaluaci-n">Test de autoevaluación</a>
+<a class="toc-link" href="#resumen-r-pido-de-la-unidad">Resumen rápido de la unidad</a>
+<a class="toc-link" href="#glosario">Glosario</a>
+                </nav>
+                <hr class="my-3">
+                <div class="fw-bold text-uppercase small text-body-secondary mb-2">
+                  <i class="bi bi-collection me-1"></i>Todas las unidades
+                </div>
+                <nav class="d-flex flex-column gap-1">
+                  <a class="unit-mini-link" href="01-autoconocimiento-y-orientacion.html"><span class="badge text-bg-secondary">UD 1</span><span class="text-truncate">Autoconocimiento y orientación profesional</span></a><a class="unit-mini-link current" href="02-habilidades-sociales-y-trabajo-en-equipo.html"><span class="badge text-bg-primary">UD 2</span><span class="text-truncate">Habilidades sociales, comunicación y trabajo en equipo</span></a><a class="unit-mini-link" href="03-itinerarios-formativos-y-sistema-fp.html"><span class="badge text-bg-secondary">UD 3</span><span class="text-truncate">Itinerarios formativos y el nuevo Sistema de FP</span></a><a class="unit-mini-link" href="04-mercado-laboral-derechos-y-proyecto-profesional.html"><span class="badge text-bg-secondary">UD 4</span><span class="text-truncate">Mercado laboral, derechos básicos y proyecto profesional</span></a><a class="unit-mini-link" href="05-busqueda-activa-de-empleo-y-herramientas-digitales.html"><span class="badge text-bg-secondary">UD 5</span><span class="text-truncate">Búsqueda activa de empleo y herramientas digitales</span></a><a class="unit-mini-link" href="06-prl-conceptos-basicos-y-riesgos-laborales.html"><span class="badge text-bg-secondary">UD 6</span><span class="text-truncate">Prevención de Riesgos Laborales (I): Conceptos básicos, riesgos y protección</span></a><a class="unit-mini-link" href="07-prl-gestion-emergencias-y-primeros-auxilios.html"><span class="badge text-bg-secondary">UD 7</span><span class="text-truncate">Prevención de Riesgos Laborales (II): Gestión, emergencias y primeros auxilios</span></a>
+                </nav>
+                <hr class="my-3">
+                <div class="d-grid gap-2">
+                  <a class="btn btn-sm btn-outline-primary" href="../index.html"><i class="bi bi-house-door me-1"></i>Índice general</a>
+                  <a class="btn btn-sm btn-outline-secondary" href="../cuadernillo-completo.html"><i class="bi bi-journal-text me-1"></i>Cuadernillo completo</a>
+                </div>
+    </div>
+  </div>
+  <main class="container-xl py-4 fallback-wrap">
+    
+        
+        <nav aria-label="breadcrumb" class="mb-3 no-print">
+          <ol class="breadcrumb small mb-0">
+            <li class="breadcrumb-item"><a class="text-decoration-none" href="../index.html"><i class="bi bi-house-door me-1"></i>Inicio</a></li>
+            <li class="breadcrumb-item active" aria-current="page">UD 2: Habilidades sociales, comunicación y trabajo en equipo</li>
+          </ol>
+        </nav>
+        
+        <header class="ipe-hero mb-4">
+          <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
+            <span class="badge bg-light text-primary fs-6">Unidad Didáctica 2</span>
+            <span class="badge bg-white bg-opacity-25 text-white">Módulo 3159 · FP Básica</span>
+          </div>
+          <h1 class="display-6 fw-bold mb-3">Habilidades sociales, comunicación y trabajo en equipo</h1>
+          <div class="ipe-ra-box small">
+            <i class="bi bi-award-fill me-1"></i> Resultado de Aprendizaje 2 (RA 2): Desarrolla habilidades sociales concretas que se han demostrado como fundamentales a la hora de encontrar un empleo y mantenerlo.
+          </div>
+          
+            <div class="d-flex flex-wrap gap-2 mt-3 no-print">
+              <a class="btn btn-sm btn-light text-primary fw-semibold" href="../../diapositivas/ud02.html"><i class="bi bi-easel2-fill me-1"></i>Diapositivas</a>
+              <a class="btn btn-sm btn-outline-light" href="../../documentos/odt/02-habilidades-sociales-y-trabajo-en-equipo.odt"><i class="bi bi-file-earmark-text me-1"></i>LibreOffice (.odt)</a>
+              <a class="btn btn-sm btn-outline-light" href="../../documentos/docx/02-habilidades-sociales-y-trabajo-en-equipo.docx"><i class="bi bi-file-earmark-word me-1"></i>Word (.docx)</a>
+            </div>
+        </header>
+        
+        <div class="row g-4">
+          <aside class="col-lg-3 toc-col d-none d-lg-block no-print">
+            <div class="card border-0 shadow-sm toc-sticky">
+              <div class="card-body p-3">
+                
+                <div class="fw-bold text-uppercase small text-body-secondary mb-2">
+                  <i class="bi bi-list-nested me-1"></i>En esta unidad
+                </div>
+                <nav class="d-flex flex-column gap-1">
+                  <a class="toc-link" href="#qu-vas-a-aprender-en-esta-unidad">¿Qué vas a aprender en esta unidad?</a>
+<a class="toc-link" href="#1-habilidades-sociales-e-inteligencia-emocional">1. Habilidades sociales e inteligencia emocional</a>
+<a class="toc-link" href="#2-la-comunicaci-n-eficaz-verbal-no-verbal-y-escu">2. La comunicación eficaz: verbal, no verbal y escucha activa</a>
+<a class="toc-link" href="#3-estilos-de-comunicaci-n-pasivo-agresivo-y-aser">3. Estilos de comunicación: pasivo, agresivo y asertivo</a>
+<a class="toc-link" href="#4-presentaciones-orales-y-comunicaci-n-escrita-e">4. Presentaciones orales y comunicación escrita en el trabajo</a>
+<a class="toc-link" href="#5-trabajo-en-equipo">5. Trabajo en equipo</a>
+<a class="toc-link" href="#6-gesti-n-positiva-de-conflictos">6. Gestión positiva de conflictos</a>
+<a class="toc-link" href="#actividades-pr-cticas">Actividades prácticas</a>
+<a class="toc-link" href="#test-de-autoevaluaci-n">Test de autoevaluación</a>
+<a class="toc-link" href="#resumen-r-pido-de-la-unidad">Resumen rápido de la unidad</a>
+<a class="toc-link" href="#glosario">Glosario</a>
+                </nav>
+                <hr class="my-3">
+                <div class="fw-bold text-uppercase small text-body-secondary mb-2">
+                  <i class="bi bi-collection me-1"></i>Todas las unidades
+                </div>
+                <nav class="d-flex flex-column gap-1">
+                  <a class="unit-mini-link" href="01-autoconocimiento-y-orientacion.html"><span class="badge text-bg-secondary">UD 1</span><span class="text-truncate">Autoconocimiento y orientación profesional</span></a><a class="unit-mini-link current" href="02-habilidades-sociales-y-trabajo-en-equipo.html"><span class="badge text-bg-primary">UD 2</span><span class="text-truncate">Habilidades sociales, comunicación y trabajo en equipo</span></a><a class="unit-mini-link" href="03-itinerarios-formativos-y-sistema-fp.html"><span class="badge text-bg-secondary">UD 3</span><span class="text-truncate">Itinerarios formativos y el nuevo Sistema de FP</span></a><a class="unit-mini-link" href="04-mercado-laboral-derechos-y-proyecto-profesional.html"><span class="badge text-bg-secondary">UD 4</span><span class="text-truncate">Mercado laboral, derechos básicos y proyecto profesional</span></a><a class="unit-mini-link" href="05-busqueda-activa-de-empleo-y-herramientas-digitales.html"><span class="badge text-bg-secondary">UD 5</span><span class="text-truncate">Búsqueda activa de empleo y herramientas digitales</span></a><a class="unit-mini-link" href="06-prl-conceptos-basicos-y-riesgos-laborales.html"><span class="badge text-bg-secondary">UD 6</span><span class="text-truncate">Prevención de Riesgos Laborales (I): Conceptos básicos, riesgos y protección</span></a><a class="unit-mini-link" href="07-prl-gestion-emergencias-y-primeros-auxilios.html"><span class="badge text-bg-secondary">UD 7</span><span class="text-truncate">Prevención de Riesgos Laborales (II): Gestión, emergencias y primeros auxilios</span></a>
+                </nav>
+                <hr class="my-3">
+                <div class="d-grid gap-2">
+                  <a class="btn btn-sm btn-outline-primary" href="../index.html"><i class="bi bi-house-door me-1"></i>Índice general</a>
+                  <a class="btn btn-sm btn-outline-secondary" href="../cuadernillo-completo.html"><i class="bi bi-journal-text me-1"></i>Cuadernillo completo</a>
+                </div>
+              </div>
+            </div>
+          </aside>
+          <div class="col-lg-9 print-full-width">
+            <section id="qu-vas-a-aprender-en-esta-unidad" class="card border-0 shadow-sm mb-4 section-card "><div class="card-body p-4"><h2><i class="bi bi-bullseye text-primary"></i> <span>¿Qué vas a aprender en esta unidad?</span></h2><ol>
+<li>Qué son las <strong>habilidades sociales</strong> y la <strong>inteligencia emocional</strong> en el trabajo.</li>
+<li>Cómo funciona la <strong>comunicación</strong> (verbal, no verbal y escucha activa).</li>
+<li>Diferenciar los tres estilos de comunicación: <strong>pasivo, agresivo y asertivo</strong>.</li>
+<li>Aplicar pautas básicas para hacer buenas <strong>presentaciones orales y comunicaciones escritas</strong>.</li>
+<li>Claves del <strong>trabajo en equipo</strong> y cómo resolver <strong>conflictos</strong> de forma positiva.</li>
+</ol></div></section>
+<section id="1-habilidades-sociales-e-inteligencia-emocional" class="card border-0 shadow-sm mb-4 section-card "><div class="card-body p-4"><h2><i class="bi bi-bookmark-fill text-primary"></i> <span>1. Habilidades sociales e inteligencia emocional</span></h2><p>En casi cualquier oficio vas a relacionarte con otras personas: compañeros, encargados, clientes, proveedores o profesores. Las <strong>habilidades sociales</strong> son los comportamientos que nos permiten relacionarnos con respeto, eficacia y buen clima.</p>
+<p>Están muy unidas a la <strong>inteligencia emocional</strong>, que es la capacidad de reconocer, entender y gestionar tanto tus propias emociones como las de los demás.</p>
+<h3>Los 5 pilares de la inteligencia emocional en el trabajo</h3>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Pilar</th><th>¿Qué significa?</th><th>Ejemplo en el entorno laboral</th></tr></thead><tbody><tr><td><strong>Autoconciencia</strong></td><td>Darte cuenta de qué estás sintiendo en cada momento.</td><td>Notar que estás muy nervioso o enfadado antes de contestar mal a un cliente.</td></tr><tr><td><strong>Autorregulación</strong></td><td>Controlar tus impulsos y reaccionar con calma.</td><td>Respirar hondo y responder con educación aunque un compañero se haya equivocado.</td></tr><tr><td><strong>Automotivación</strong></td><td>Mantener el esfuerzo y una actitud positiva ante dificultades.</td><td>No tirar la toalla cuando una tarea nueva te cuesta al principio.</td></tr><tr><td><strong>Empatía</strong></td><td>Ponerte en el lugar del otro para entender cómo se siente.</td><td>Comprender que un cliente viene con prisa o que un compañero nuevo está perdido.</td></tr><tr><td><strong>Habilidades sociales</strong></td><td>Comunicarte bien, cooperar y resolver desacuerdos.</td><td>Pedir ayuda a tiempo, dar las gracias y trabajar coordinado con tu equipo.</td></tr></tbody></table></div></div></section>
+<section id="2-la-comunicaci-n-eficaz-verbal-no-verbal-y-escu" class="card border-0 shadow-sm mb-4 section-card "><div class="card-body p-4"><h2><i class="bi bi-bookmark-fill text-primary"></i> <span>2. La comunicación eficaz: verbal, no verbal y escucha activa</span></h2><p>Comunicar no es solo hablar; es conseguir que la otra persona <strong>entienda lo que quieres transmitir</strong> y entender también lo que ella te dice.</p>
+<pre class="schema"><code>  EMISOR ----------&gt; [ MENSAJE (palabras + gestos) ] ----------&gt; RECEPTOR
+    ^                                                               |
+    |                                                               |
+    +------------- RETROALIMENTACIÓN (feedback / respuesta) --------+</code></pre>
+<h3>Los tres canales de tu mensaje</h3>
+<ol>
+<li><strong>Comunicación verbal (lo que dices):</strong> Las palabras que eliges. En el trabajo deben ser claras, respetuosas y adaptadas a con quién hablas (no hablas igual a un amigo que a un cliente o a tu jefe).</li>
+<li><strong>Comunicación paraverbal (cómo lo dices):</strong> Tono de voz, volumen, ritmo y pausas. Un simple <em>«vale»</em> puede sonar amable o borde según el tono.</li>
+<li><strong>Comunicación no verbal (lo que dice tu cuerpo):</strong> Mirada, postura, expresión de la cara, gestos y distancia personal.</li>
+</ol>
+<blockquote class="callout"><strong>Fíjate bien:</strong> Si dices <em>«sí, te estoy escuchando»</em> mientras miras el móvil con los brazos cruzados, tu cuerpo contradice tus palabras y genera desconfianza.</blockquote>
+<h3>La escucha activa: oír no es escuchar</h3>
+<ul>
+<li><strong>Oír</strong> es simplemente percibir sonidos.</li>
+<li><strong>Escuchar activamente</strong> es prestar atención completa a la otra persona y demostrarle que la entiendes.</li>
+</ul>
+<p><strong>5 claves de la escucha activa:</strong></p>
+<ol>
+<li>Mira a la persona que habla y aparta distracciones (móvil, pantallas).</li>
+<li>No interrumpas ni termines sus frases.</li>
+<li>Asiente o usa señales breves (<em>«entiendo», «claro»</em>).</li>
+<li>Parafrasea para comprobar que lo has entendido (<em>«Entonces, ¿quieres que primero revise el pedido y luego avise al encargado?»</em>).</li>
+<li>Pregunta si algo no queda claro; preguntar a tiempo evita errores caros.</li>
+</ol></div></section>
+<section id="3-estilos-de-comunicaci-n-pasivo-agresivo-y-aser" class="card border-0 shadow-sm mb-4 section-card "><div class="card-body p-4"><h2><i class="bi bi-bookmark-fill text-primary"></i> <span>3. Estilos de comunicación: pasivo, agresivo y asertivo</span></h2><p>Ante una situación incómoda (una injusticia, un error, una crítica o tener que decir «no»), las personas suelen reaccionar con uno de estos tres estilos:</p>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Estilo</th><th>Actitud</th><th>Cómo habla / actúa</th><th>Consecuencias</th></tr></thead><tbody><tr><td><strong>Pasivo</strong></td><td>«Tú ganas, yo pierdo»</td><td>Calla, agacha la cabeza, dice que sí a todo por miedo a molestar.</td><td>Se acumula frustración, otros se aprovechan y baja la autoestima.</td></tr><tr><td><strong>Agresivo</strong></td><td>«Yo gano, tú pierdes»</td><td>Grita, interrumpe, acusa, falta al respeto o impone su opinión.</td><td>Crea enemigos, mal ambiente laboral y problemas disciplinarios.</td></tr><tr><td><strong>Asertivo</strong></td><td>«Yo gano, tú ganas»</td><td>Expresa sus ideas, límites y derechos con claridad, calma y respeto.</td><td>Genera confianza, resuelve problemas y mejora el ambiente.</td></tr></tbody></table></div>
+<h3>Ejemplo práctico de los tres estilos</h3>
+<blockquote class="callout"><strong>Situación:</strong> Un compañero siempre deja las herramientas desordenadas y al final acabas recogiéndolas tú para que no os riña el encargado.</blockquote>
+<ul>
+<li><strong>Respuesta pasiva:</strong> <em>(No dices nada, las recoges enfadado por dentro y te quejas a sus espaldas).</em></li>
+<li><strong>Respuesta agresiva:</strong> <em>«¡Eres un vago y un desastre! ¡Siempre igual, recoge tus porquerías ahora mismo!»</em></li>
+<li><strong>Respuesta asertiva:</strong> <em>«Oye, cuando las herramientas se quedan fuera al terminar, yo tardo quince minutos más en recogerlo todo. Me gustaría que a partir de hoy cada uno guarde lo que usa al acabar su turno. ¿Te parece bien?»</em></li>
+</ul>
+<h3>Técnicas sencillas de asertividad</h3>
+<ol>
+<li><strong>Mensajes «YO»:</strong> Habla desde cómo te afecta la situación en lugar de atacar (<em>«Yo necesito…»</em>, <em>«Cuando pasa esto, me siento…»</em>) en vez de <em>«Tú siempre…»</em>.</li>
+<li><strong>Disco rayado:</strong> Repetir tu postura con calma y respeto sin enfadarte ni ceder cuando alguien insiste demasiado (<em>«Entiendo que tengas prisa, pero sin autorización del encargado no puedo entregar este material»</em>).</li>
+<li><strong>Banco de niebla:</strong> Dar la razón en la parte que sea cierta ante una crítica, sin entrar al trapo ni perder la calma (<em>«Es verdad que hoy he tardado un poco más, estoy revisando cada paso para no cometer fallos»</em>).</li>
+<li><strong>Saber decir «no» con educación:</strong> Negarse sin dar mil excusas falsas (<em>«Ahora mismo no puedo quedarme más tiempo porque tengo clase; mañana a primera hora lo termino»</em>).</li>
+</ol></div></section>
+<section id="4-presentaciones-orales-y-comunicaci-n-escrita-e" class="card border-0 shadow-sm mb-4 section-card "><div class="card-body p-4"><h2><i class="bi bi-bookmark-fill text-primary"></i> <span>4. Presentaciones orales y comunicación escrita en el trabajo</span></h2><h3>Cómo hablar en público o exponer un trabajo sin bloquearte</h3>
+<ul>
+<li><strong>Prepara un guion corto:</strong> No memorices un texto largo palabra por palabra; apunta 4 o 5 ideas clave.</li>
+<li><strong>Estructura en 3 partes:</strong> 1. <strong>Inicio:</strong> Saluda y di de qué vas a hablar. 2. <strong>Desarrollo:</strong> Explica las ideas principales en orden, con ejemplos. 3. <strong>Cierre:</strong> Haz un resumen breve y da las gracias.</li>
+<li><strong>Cuida el cuerpo y la voz:</strong> Habla despacio, mira a varias personas (no solo al suelo o a la pantalla) y respira antes de empezar.</li>
+</ul>
+<h3>Cómo escribir mensajes y correos profesionales</h3>
+<p>En el trabajo también te valoran por cómo escribes un correo electrónico, un parte de trabajo o un mensaje de WhatsApp laboral:</p>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Bien hecho</th><th>Evitar siempre</th></tr></thead><tbody><tr><td>Asunto claro: <em>«Confirmación horario prácticas — Ana López»</em></td><td>Dejar el asunto vacío o poner <em>«Hola»</em></td></tr><tr><td>Saludo formal o cordial: <em>«Buenos días, Marta:»</em></td><td>Empezar sin saludo: <em>«Oye dime a qué hora entro»</em></td></tr><tr><td>Texto breve, ordenado en párrafos y sin faltas</td><td>Escribir todo en MAYÚSCULAS (parece que gritas) o abreviaturas tipo <em>«xq», «k», «tmb»</em></td></tr><tr><td>Despedida y firma: <em>«Un saludo, Ana López»</em></td><td>Enviar el mensaje sin revisar ni firmar</td></tr></tbody></table></div></div></section>
+<section id="5-trabajo-en-equipo" class="card border-0 shadow-sm mb-4 section-card "><div class="card-body p-4"><h2><i class="bi bi-bookmark-fill text-primary"></i> <span>5. Trabajo en equipo</span></h2><p>Un <strong>grupo</strong> son varias personas que coinciden en el mismo sitio (por ejemplo, gente esperando el autobús). Un <strong>equipo</strong> es un grupo de personas organizadas que <strong>colaboran para lograr un objetivo común</strong>.</p>
+<h3>Las 5 «C» del trabajo en equipo</h3>
+<ol>
+<li><strong>Complementariedad:</strong> Cada miembro aporta algo distinto y necesario.</li>
+<li><strong>Coordinación:</strong> Repartir tareas y saber quién hace qué y cuándo.</li>
+<li><strong>Comunicación:</strong> Compartir información y avisar si surge un problema.</li>
+<li><strong>Confianza:</strong> Confiar en que cada persona cumplirá con su parte.</li>
+<li><strong>Compromiso:</strong> Esforzarse por el resultado de todos, no solo por lo propio.</li>
+</ol>
+<h3>Ventajas del trabajo en equipo</h3>
+<ul>
+<li>Se combinan ideas y habilidades distintas.</li>
+<li>Se reparte la carga de trabajo y se aprende de los compañeros.</li>
+<li>Aumenta la motivación y se resuelven problemas más rápido.</li>
+</ul>
+<h3>Reglas de oro para ser un buen compañero de equipo</h3>
+<ul>
+<li>Cumple tu parte a tiempo (y avisa cuanto antes si no llegas).</li>
+<li>Escucha las ideas de los demás aunque sean distintas a las tuyas.</li>
+<li>Ayuda cuando termines tu tarea si ves a un compañero saturado.</li>
+<li>Reconoce los méritos ajenos y asume tus propios errores.</li>
+</ul></div></section>
+<section id="6-gesti-n-positiva-de-conflictos" class="card border-0 shadow-sm mb-4 section-card "><div class="card-body p-4"><h2><i class="bi bi-bookmark-fill text-primary"></i> <span>6. Gestión positiva de conflictos</span></h2><p>Un <strong>conflicto</strong> aparece cuando dos o más personas tienen intereses, opiniones o necesidades que chocan. <strong>Tener conflictos es normal</strong>; lo que marca la diferencia es cómo los resolvemos.</p>
+<h3>Pasos para resolver un conflicto de forma constructiva</h3>
+<pre class="schema"><code>  1. PARAR Y CALMARSE        (No hablar en caliente)
+            |
+            v
+  2. ESCUCHAR AMBAS PARTES   (Entender qué ocurrió realmente)
+            |
+            v
+  3. DEFINIR EL PROBLEMA     (Atacar al problema, NO a la persona)
+            |
+            v
+  4. BUSCAR SOLUCIONES       (Proponer opciones donde todos cedan algo)
+            |
+            v
+  5. ACORDAR Y CUMPLIR       (Concretar qué hará cada uno a partir de ahora)</code></pre>
+<h3>Actitudes ante un conflicto</h3>
+<ul>
+<li><strong>Evitación:</strong> Hacer como que no pasa nada (el problema suele crecer).</li>
+<li><strong>Competición:</strong> Querer imponerse a toda costa (uno gana y el otro pierde).</li>
+<li><strong>Negociación / Colaboración (la más recomendable):</strong> Hablar con asertividad para llegar a un acuerdo justo y duradero.</li>
+<li><strong>Mediación:</strong> Pedir ayuda a una tercera persona neutral (por ejemplo, el tutor o el encargado) cuando las partes no consiguen entenderse solas.</li>
+</ul></div></section>
+<section id="actividades-pr-cticas" class="card border-0 shadow-sm mb-4 section-card section-activities"><div class="card-body p-4"><h2><i class="bi bi-pencil-square text-success"></i> <span>Actividades prácticas</span></h2><h3>Actividad 1: Transforma la frase en asertiva</h3>
+<p>Reescribe las siguientes respuestas usando comunicación <strong>asertiva</strong> (mensajes «YO» y respeto):</p>
+<ol>
+<li><em>(Agresiva)</em> «¡Me tienes harto, nunca me dejas hablar en las reuniones del equipo!»</li>
+<li><em>(Pasiva)</em> «Bueno… supongo que si quieres te hago yo toda la presentación, no pasa nada…»</li>
+<li><em>(Agresiva)</em> «¡Este cliente es un pesado, que se espere!»</li>
+</ol>
+<h3>Actividad 2: Redacta un correo profesional</h3>
+<p>Imagina que mañana tienes una cita médica a las 10:00 y llegarás una hora más tarde a tu centro de prácticas. Redacta un correo electrónico dirigido a tu tutor de empresa (<strong>Carlos Ruiz</strong>) avisando con antelación, indicando que llevarás justificante y ofreciendo recuperar el tiempo si es necesario. Incluye <strong>Asunto, Saludo, Cuerpo, Despedida y Firma</strong>.</p>
+<h3>Actividad 3: Caso práctico — «Conflicto en el proyecto de clase»</h3>
+<blockquote class="callout">En un equipo de 3 personas (Nadia, Hugo y Samir) tienen que preparar un trabajo práctico para el viernes. Nadia siente que está haciendo casi todo sola; Hugo dice que no sabía exactamente qué parte le tocaba porque nadie le explicó bien; y Samir se ha enfadado porque Nadia le corrigió delante de toda la clase con mal tono.</blockquote>
+<p>Responde:</p>
+<ol>
+<li>¿Qué falló respecto a las <strong>5 «C» del trabajo en equipo</strong>?</li>
+<li>¿Qué error de comunicación cometió Nadia? ¿Cómo podría haberlo hecho mejor?</li>
+<li>Aplica los <strong>5 pasos de resolución de conflictos</strong> para proponer una solución justa para los tres.</li>
+</ol></div></section>
+<section id="test-de-autoevaluaci-n" class="card border-0 shadow-sm mb-4 section-card section-quiz"><div class="card-body p-4"><h2><i class="bi bi-ui-checks-grid text-indigo"></i> <span>Test de autoevaluación</span></h2><div class="interactive-only"><p class="text-body-secondary small mb-3"><i class="bi bi-lightning-charge-fill text-warning me-1"></i>Marca tus respuestas y pulsa <strong>Corregir test</strong> para obtener tu puntuación al instante.</p><div class="card border mb-3 iq-card" data-answer="b" data-feedback="La empatía es la capacidad de comprender los sentimientos y puntos de vista ajenos."><div class="card-body"><p class="fw-semibold mb-2"><span class="badge text-bg-primary me-2">1</span>Ponerse en el lugar de otra persona para comprender cómo se siente y por qué actúa así se llama:</p><div class="list-group list-group-flush border rounded"><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud2_q1_a"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud2_q1" id="ud2_q1_a" value="a"><span><strong>a)</strong> Autorregulación.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud2_q1_b"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud2_q1" id="ud2_q1_b" value="b"><span><strong>b)</strong> Empatía.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud2_q1_c"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud2_q1" id="ud2_q1_c" value="c"><span><strong>c)</strong> Asertividad.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud2_q1_d"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud2_q1" id="ud2_q1_d" value="d"><span><strong>d)</strong> Mediación.</span></label></div><div class="iq-feedback d-none"></div></div></div><div class="card border mb-3 iq-card" data-answer="c" data-feedback="La postura, los gestos y la mirada comunican sin palabras (comunicación no verbal)."><div class="card-body"><p class="fw-semibold mb-2"><span class="badge text-bg-primary me-2">2</span>¿Qué elemento forma parte de la comunicación NO verbal?</p><div class="list-group list-group-flush border rounded"><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud2_q2_a"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud2_q2" id="ud2_q2_a" value="a"><span><strong>a)</strong> Escribir un correo electrónico.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud2_q2_b"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud2_q2" id="ud2_q2_b" value="b"><span><strong>b)</strong> El vocabulario técnico.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud2_q2_c"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud2_q2" id="ud2_q2_c" value="c"><span><strong>c)</strong> La postura corporal, la mirada y los gestos.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud2_q2_d"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud2_q2" id="ud2_q2_d" value="d"><span><strong>d)</strong> Leer un manual en voz alta.</span></label></div><div class="iq-feedback d-none"></div></div></div><div class="card border mb-3 iq-card" data-answer="c" data-feedback="El estilo pasivo prioriza evitar el conflicto a costa de los propios derechos y necesidades."><div class="card-body"><p class="fw-semibold mb-2"><span class="badge text-bg-primary me-2">3</span>Si un compañero te pide algo injusto y tú dices «sí» por miedo a que se enfade, estás usando un estilo:</p><div class="list-group list-group-flush border rounded"><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud2_q3_a"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud2_q3" id="ud2_q3_a" value="a"><span><strong>a)</strong> Asertivo.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud2_q3_b"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud2_q3" id="ud2_q3_b" value="b"><span><strong>b)</strong> Agresivo.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud2_q3_c"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud2_q3" id="ud2_q3_c" value="c"><span><strong>c)</strong> Pasivo.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud2_q3_d"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud2_q3" id="ud2_q3_d" value="d"><span><strong>d)</strong> Mediador.</span></label></div><div class="iq-feedback d-none"></div></div></div><div class="card border mb-3 iq-card" data-answer="c" data-feedback="Parafrasear o resumir lo escuchado demuestra atención y evita malentendidos."><div class="card-body"><p class="fw-semibold mb-2"><span class="badge text-bg-primary me-2">4</span>¿Cuál de las siguientes conductas es propia de la escucha activa?</p><div class="list-group list-group-flush border rounded"><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud2_q4_a"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud2_q4" id="ud2_q4_a" value="a"><span><strong>a)</strong> Mirar el reloj y pensar en lo que vas a contestar mientras el otro habla.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud2_q4_b"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud2_q4" id="ud2_q4_b" value="b"><span><strong>b)</strong> Interrumpir para contar una anécdota tuya.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud2_q4_c"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud2_q4" id="ud2_q4_c" value="c"><span><strong>c)</strong> Repetir con tus palabras lo esencial para confirmar que lo has entendido bien.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud2_q4_d"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud2_q4" id="ud2_q4_d" value="d"><span><strong>d)</strong> Decir «sí, sí» mirando el teléfono móvil.</span></label></div><div class="iq-feedback d-none"></div></div></div><div class="card border mb-3 iq-card" data-answer="b" data-feedback="El disco rayado mantiene firme un límite de forma serena y educada."><div class="card-body"><p class="fw-semibold mb-2"><span class="badge text-bg-primary me-2">5</span>La técnica asertiva del «disco rayado» consiste en:</p><div class="list-group list-group-flush border rounded"><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud2_q5_a"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud2_q5" id="ud2_q5_a" value="a"><span><strong>a)</strong> Hablar cada vez más alto hasta que el otro se calle.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud2_q5_b"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud2_q5" id="ud2_q5_b" value="b"><span><strong>b)</strong> Repetir tu postura con calma y respeto sin ceder ante presiones ni enfadarte.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud2_q5_c"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud2_q5" id="ud2_q5_c" value="c"><span><strong>c)</strong> Cambiar de tema rápidamente para evitar hablar.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud2_q5_d"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud2_q5" id="ud2_q5_d" value="d"><span><strong>d)</strong> Dar siempre la razón a todo el mundo.</span></label></div><div class="iq-feedback d-none"></div></div></div><div class="card border mb-3 iq-card" data-answer="b" data-feedback="En comunicación escrita digital, las mayúsculas sostenidas equivalen a gritar."><div class="card-body"><p class="fw-semibold mb-2"><span class="badge text-bg-primary me-2">6</span>En un correo electrónico profesional, escribir todo el mensaje en MAYÚSCULAS:</p><div class="list-group list-group-flush border rounded"><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud2_q6_a"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud2_q6" id="ud2_q6_a" value="a"><span><strong>a)</strong> Es recomendable porque se lee mejor.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud2_q6_b"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud2_q6" id="ud2_q6_b" value="b"><span><strong>b)</strong> Se interpreta como si estuvieras gritando y debe evitarse.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud2_q6_c"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud2_q6" id="ud2_q6_c" value="c"><span><strong>c)</strong> Es obligatorio en el saludo.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud2_q6_d"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud2_q6" id="ud2_q6_d" value="d"><span><strong>d)</strong> Solo se usa para los jefes.</span></label></div><div class="iq-feedback d-none"></div></div></div><div class="card border mb-3 iq-card" data-answer="b" data-feedback="La cooperación coordinada hacia una meta compartida define a un equipo."><div class="card-body"><p class="fw-semibold mb-2"><span class="badge text-bg-primary me-2">7</span>¿Qué diferencia principalmente a un equipo de un simple grupo de personas?</p><div class="list-group list-group-flush border rounded"><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud2_q7_a"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud2_q7" id="ud2_q7_a" value="a"><span><strong>a)</strong> Que en un equipo todos tienen la misma edad.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud2_q7_b"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud2_q7" id="ud2_q7_b" value="b"><span><strong>b)</strong> Que un equipo se coordina y colabora para lograr un objetivo común.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud2_q7_c"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud2_q7" id="ud2_q7_c" value="c"><span><strong>c)</strong> Que un equipo nunca tiene conflictos.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud2_q7_d"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud2_q7" id="ud2_q7_d" value="d"><span><strong>d)</strong> Que un grupo siempre tiene más de 10 personas.</span></label></div><div class="iq-feedback d-none"></div></div></div><div class="card border mb-3 iq-card" data-answer="c" data-feedback="Bajar la tensión emocional primero permite escuchar y dialogar de forma constructiva."><div class="card-body"><p class="fw-semibold mb-2"><span class="badge text-bg-primary me-2">8</span>¿Cuál es el primer paso recomendable para gestionar bien un conflicto?</p><div class="list-group list-group-flush border rounded"><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud2_q8_a"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud2_q8" id="ud2_q8_a" value="a"><span><strong>a)</strong> Buscar culpables delante de todos.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud2_q8_b"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud2_q8" id="ud2_q8_b" value="b"><span><strong>b)</strong> Contárselo a otros compañeros por redes sociales.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud2_q8_c"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud2_q8" id="ud2_q8_c" value="c"><span><strong>c)</strong> Parar y calmarse para no reaccionar en caliente.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="ud2_q8_d"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud2_q8" id="ud2_q8_d" value="d"><span><strong>d)</strong> Ignorar a la otra persona durante una semana.</span></label></div><div class="iq-feedback d-none"></div></div></div><div class="d-flex flex-wrap gap-2 mt-3"><button type="button" class="btn btn-primary" onclick="checkInteractiveQuiz()"><i class="bi bi-check2-circle me-1"></i>Corregir test</button><button type="button" class="btn btn-outline-secondary" onclick="resetInteractiveQuiz()"><i class="bi bi-arrow-counterclockwise me-1"></i>Reiniciar</button></div><div id="iq-result" class="d-none"></div></div><div class="d-none d-print-block"><p><strong>1. Ponerse en el lugar de otra persona para comprender cómo se siente y por qué actúa así se llama:</strong></p>
+<ul>
+<li>a) Autorregulación.</li>
+<li>b) Empatía.</li>
+<li>c) Asertividad.</li>
+<li>d) Mediación.</li>
+</ul>
+<p><strong>2. ¿Qué elemento forma parte de la comunicación NO verbal?</strong></p>
+<ul>
+<li>a) Escribir un correo electrónico.</li>
+<li>b) El vocabulario técnico.</li>
+<li>c) La postura corporal, la mirada y los gestos.</li>
+<li>d) Leer un manual en voz alta.</li>
+</ul>
+<p><strong>3. Si un compañero te pide algo injusto y tú dices «sí» por miedo a que se enfade, estás usando un estilo:</strong></p>
+<ul>
+<li>a) Asertivo.</li>
+<li>b) Agresivo.</li>
+<li>c) Pasivo.</li>
+<li>d) Mediador.</li>
+</ul>
+<p><strong>4. ¿Cuál de las siguientes conductas es propia de la escucha activa?</strong></p>
+<ul>
+<li>a) Mirar el reloj y pensar en lo que vas a contestar mientras el otro habla.</li>
+<li>b) Interrumpir para contar una anécdota tuya.</li>
+<li>c) Repetir con tus palabras lo esencial para confirmar que lo has entendido bien.</li>
+<li>d) Decir «sí, sí» mirando el teléfono móvil.</li>
+</ul>
+<p><strong>5. La técnica asertiva del «disco rayado» consiste en:</strong></p>
+<ul>
+<li>a) Hablar cada vez más alto hasta que el otro se calle.</li>
+<li>b) Repetir tu postura con calma y respeto sin ceder ante presiones ni enfadarte.</li>
+<li>c) Cambiar de tema rápidamente para evitar hablar.</li>
+<li>d) Dar siempre la razón a todo el mundo.</li>
+</ul>
+<p><strong>6. En un correo electrónico profesional, escribir todo el mensaje en MAYÚSCULAS:</strong></p>
+<ul>
+<li>a) Es recomendable porque se lee mejor.</li>
+<li>b) Se interpreta como si estuvieras gritando y debe evitarse.</li>
+<li>c) Es obligatorio en el saludo.</li>
+<li>d) Solo se usa para los jefes.</li>
+</ul>
+<p><strong>7. ¿Qué diferencia principalmente a un equipo de un simple grupo de personas?</strong></p>
+<ul>
+<li>a) Que en un equipo todos tienen la misma edad.</li>
+<li>b) Que un equipo se coordina y colabora para lograr un objetivo común.</li>
+<li>c) Que un equipo nunca tiene conflictos.</li>
+<li>d) Que un grupo siempre tiene más de 10 personas.</li>
+</ul>
+<p><strong>8. ¿Cuál es el primer paso recomendable para gestionar bien un conflicto?</strong></p>
+<ul>
+<li>a) Buscar culpables delante de todos.</li>
+<li>b) Contárselo a otros compañeros por redes sociales.</li>
+<li>c) Parar y calmarse para no reaccionar en caliente.</li>
+<li>d) Ignorar a la otra persona durante una semana.</li>
+</ul></div><details class="solutions card border-success-subtle bg-success-subtle bg-opacity-10 p-3 my-3"><summary class="fw-bold text-success-emphasis">Ver soluciones del test (haz clic para desplegar)</summary><div class="solutions-body mt-2"><ol>
+<li><strong>b)</strong> La empatía es la capacidad de comprender los sentimientos y puntos de vista ajenos.</li>
+<li><strong>c)</strong> La postura, los gestos y la mirada comunican sin palabras (comunicación no verbal).</li>
+<li><strong>c)</strong> El estilo pasivo prioriza evitar el conflicto a costa de los propios derechos y necesidades.</li>
+<li><strong>c)</strong> Parafrasear o resumir lo escuchado demuestra atención y evita malentendidos.</li>
+<li><strong>b)</strong> El disco rayado mantiene firme un límite de forma serena y educada.</li>
+<li><strong>b)</strong> En comunicación escrita digital, las mayúsculas sostenidas equivalen a gritar.</li>
+<li><strong>b)</strong> La cooperación coordinada hacia una meta compartida define a un equipo.</li>
+<li><strong>c)</strong> Bajar la tensión emocional primero permite escuchar y dialogar de forma constructiva.</li>
+</ol></div></details></div></section>
+<section id="resumen-r-pido-de-la-unidad" class="card border-0 shadow-sm mb-4 section-card section-summary"><div class="card-body p-4"><h2><i class="bi bi-card-checklist text-primary"></i> <span>Resumen rápido de la unidad</span></h2><ul>
+<li>La <strong>inteligencia emocional</strong> (autoconciencia, autorregulación, automotivación, empatía y habilidades sociales) es clave para mantener un empleo.</li>
+<li>Comunicar bien exige coherencia entre <strong>palabras, tono de voz y lenguaje corporal</strong>, además de practicar la <strong>escucha activa</strong>.</li>
+<li>El estilo <strong>asertivo</strong> («yo gano, tú ganas») defiende tus derechos con respeto, evitando la sumisión (pasivo) y la falta de respeto (agresivo).</li>
+<li>En presentaciones y correos laborales hay que ser <strong>claro, ordenado y educado</strong>.</li>
+<li>El <strong>trabajo en equipo</strong> se apoya en las <strong>5 «C»</strong>: complementariedad, coordinación, comunicación, confianza y compromiso.</li>
+<li>Los <strong>conflictos</strong> se resuelven mejor en frío, escuchando a ambas partes y buscando soluciones centradas en el problema, no en atacar a la persona.</li>
+</ul></div></section>
+<section id="glosario" class="card border-0 shadow-sm mb-4 section-card section-glossary"><div class="card-body p-4"><h2><i class="bi bi-book-half text-warning"></i> <span>Glosario</span></h2><ul>
+<li><strong>Asertividad:</strong> Habilidad para expresar opiniones, deseos y límites de forma clara, honesta y respetuosa.</li>
+<li><strong>Comunicación no verbal:</strong> Mensajes transmitidos sin palabras mediante gestos, postura, mirada y expresión facial.</li>
+<li><strong>Empatía:</strong> Capacidad de ponerse en el lugar de otra persona y comprender sus emociones y perspectiva.</li>
+<li><strong>Escucha activa:</strong> Atención plena y consciente hacia quien habla, mostrando comprensión y confirmando el mensaje.</li>
+<li><strong>Feedback (retroalimentación):</strong> Respuesta que devuelve el receptor al emisor y permite saber si el mensaje se entendió bien.</li>
+<li><strong>Inteligencia emocional:</strong> Capacidad de identificar, comprender y gestionar las emociones propias y ajenas.</li>
+<li><strong>Mediación:</strong> Intervención de una persona neutral que ayuda a dos partes enfrentadas a dialogar y alcanzar un acuerdo.</li>
+<li><strong>Mensaje «YO»:</strong> Forma asertiva de expresarse hablando desde la propia experiencia o necesidad en lugar de acusar al otro.</li>
+</ul></div></section>
+            <nav class="d-flex justify-content-between align-items-center flex-wrap gap-2 mt-4 pt-3 border-top no-print">
+              <a class="btn btn-outline-primary" href="01-autoconocimiento-y-orientacion.html"><i class="bi bi-arrow-left me-1"></i>UD 1: Autoconocimiento y orientación profesional</a>
+              <a class="btn btn-primary" href="03-itinerarios-formativos-y-sistema-fp.html">UD 3: Itinerarios formativos y el nuevo Sistema de FP<i class="bi bi-arrow-right ms-1"></i></a>
+            </nav>
+          </div>
+        </div>
+        
+  </main>
+  <button id="back-to-top" class="btn btn-primary rounded-circle shadow no-print" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Volver arriba" style="width:44px;height:44px;">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+  <footer class="text-center text-body-secondary small py-4 border-top mt-4 no-print">
+    Módulo profesional <strong>3159 · Itinerario Personal para la Empleabilidad (IPE)</strong> — FP de Grado Básico (LO 3/2022 · RD 659/2023 · RD 498/2024)
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>// Modo oscuro / claro persistente
+(function initTheme() {
+  const saved = localStorage.getItem('ipe-theme') || 'light';
+  document.documentElement.setAttribute('data-bs-theme', saved);
+  const btn = document.getElementById('theme-toggle');
+  if (btn) btn.innerHTML = saved === 'dark' ? '<i class="bi bi-sun-fill"></i>' : '<i class="bi bi-moon-stars-fill"></i>';
+})();
+
+function toggleTheme() {
+  const cur = document.documentElement.getAttribute('data-bs-theme') || 'light';
+  const next = cur === 'dark' ? 'light' : 'dark';
+  document.documentElement.setAttribute('data-bs-theme', next);
+  localStorage.setItem('ipe-theme', next);
+  const btn = document.getElementById('theme-toggle');
+  if (btn) btn.innerHTML = next === 'dark' ? '<i class="bi bi-sun-fill"></i>' : '<i class="bi bi-moon-stars-fill"></i>';
+}
+
+function toggleAllSolutions(openState) {
+  document.querySelectorAll('details.solutions').forEach(d => { d.open = openState; });
+}
+
+function printDocument(includeSolutions) {
+  if (typeof includeSolutions === 'boolean') toggleAllSolutions(includeSolutions);
+  window.print();
+}
+
+// Barra de progreso de lectura + TOC activo + botón volver arriba
+window.addEventListener('scroll', () => {
+  const bar = document.getElementById('read-progress');
+  if (bar) {
+    const h = document.documentElement;
+    const pct = (h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight)) * 100;
+    bar.style.width = Math.min(100, Math.max(0, pct)) + '%';
+  }
+  const topBtn = document.getElementById('back-to-top');
+  if (topBtn) topBtn.classList.toggle('show', window.scrollY > 360);
+  const tocLinks = document.querySelectorAll('.toc-link');
+  if (tocLinks.length) {
+    let activeId = null;
+    document.querySelectorAll('.section-card[id]').forEach(sec => {
+      if (sec.getBoundingClientRect().top <= 130) activeId = sec.id;
+    });
+    tocLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + activeId));
+  }
+});
+
+// Respaldo ligero si Bootstrap JS no carga (modo 100 % sin conexión)
+(function offlineBootstrapFallback() {
+  if (typeof window.bootstrap !== 'undefined') return;
+  document.querySelectorAll('[data-bs-toggle="dropdown"]').forEach(btn => {
+    btn.addEventListener('click', e => {
+      e.preventDefault();
+      const menu = btn.nextElementSibling;
+      if (menu) menu.classList.toggle('show');
+    });
+  });
+  document.querySelectorAll('[data-bs-toggle="pill"]').forEach(tabBtn => {
+    tabBtn.addEventListener('click', () => {
+      const targetSel = tabBtn.getAttribute('data-bs-target');
+      const nav = tabBtn.closest('.nav');
+      if (nav) nav.querySelectorAll('.nav-link').forEach(b => b.classList.remove('active'));
+      tabBtn.classList.add('active');
+      const pane = document.querySelector(targetSel);
+      if (pane && pane.parentElement) {
+        pane.parentElement.querySelectorAll('.tab-pane').forEach(p => p.classList.remove('show', 'active'));
+        pane.classList.add('show', 'active');
+      }
+    });
+  });
+})();
+
+// Test interactivo autocorregible
+function checkInteractiveQuiz() {
+  const questions = document.querySelectorAll('.iq-card');
+  if (!questions.length) return;
+  let correct = 0;
+  let answered = 0;
+  questions.forEach(card => {
+    const ans = card.dataset.answer;
+    const fb = card.dataset.feedback || '';
+    const chosen = card.querySelector('input[type="radio"]:checked');
+    const fbBox = card.querySelector('.iq-feedback');
+    card.querySelectorAll('.quiz-option').forEach(lbl => lbl.classList.remove('opt-correct', 'opt-wrong'));
+    if (chosen) {
+      answered++;
+      const chosenLbl = chosen.closest('.quiz-option');
+      if (chosen.value === ans) {
+        correct++;
+        chosenLbl.classList.add('opt-correct');
+        fbBox.className = 'iq-feedback alert alert-success py-2 px-3 mt-2 mb-0 small';
+        fbBox.innerHTML = '<strong>¡Correcto!</strong> ' + fb;
+      } else {
+        chosenLbl.classList.add('opt-wrong');
+        const rightInput = card.querySelector('input[value="' + ans + '"]');
+        if (rightInput) rightInput.closest('.quiz-option').classList.add('opt-correct');
+        fbBox.className = 'iq-feedback alert alert-danger py-2 px-3 mt-2 mb-0 small';
+        fbBox.innerHTML = '<strong>Respuesta correcta: ' + ans + ')</strong> — ' + fb;
+      }
+      fbBox.classList.remove('d-none');
+    } else {
+      fbBox.className = 'iq-feedback alert alert-warning py-2 px-3 mt-2 mb-0 small';
+      fbBox.innerHTML = 'Sin responder. Selecciona una opción y vuelve a corregir.';
+      fbBox.classList.remove('d-none');
+    }
+  });
+  const total = questions.length;
+  const pct = Math.round((correct / total) * 100);
+  const res = document.getElementById('iq-result');
+  if (res) {
+    const tone = pct >= 80 ? 'success' : (pct >= 50 ? 'warning' : 'danger');
+    const msg = pct >= 80 ? '¡Excelente dominio de la unidad!' : (pct >= 50 ? 'Buen trabajo, repasa las preguntas marcadas.' : 'Conviene repasar el resumen antes de intentarlo de nuevo.');
+    res.className = 'alert alert-' + tone + ' mt-3 mb-0';
+    res.innerHTML = '<div class="d-flex justify-content-between align-items-center flex-wrap gap-2"><div><strong>Resultado: ' + correct + ' / ' + total + ' (' + pct + '%)</strong> — ' + msg + '</div><span class="badge text-bg-' + tone + ' fs-6">Nota: ' + (correct * 10 / total).toFixed(1) + '</span></div>';
+    res.classList.remove('d-none');
+  }
+}
+
+function resetInteractiveQuiz() {
+  document.querySelectorAll('.iq-card').forEach(card => {
+    card.querySelectorAll('input[type="radio"]').forEach(r => r.checked = false);
+    card.querySelectorAll('.quiz-option').forEach(l => l.classList.remove('opt-correct', 'opt-wrong'));
+    const fbBox = card.querySelector('.iq-feedback');
+    if (fbBox) fbBox.classList.add('d-none');
+  });
+  const res = document.getElementById('iq-result');
+  if (res) res.classList.add('d-none');
+}
+
+// Laboratorio interactivo UD 1: Calculadora RIASEC + Borrador DAFO guardado en localStorage
+function calcRiasec() {
+  const labels = {
+    R: ['Realista (Práctico)', 'Electricidad, mecánica, mantenimiento, informática de sistemas, cocina o jardinería.'],
+    I: ['Investigador (Analítico)', 'Soporte informático, diagnóstico de averías, laboratorio o control técnico.'],
+    A: ['Artístico (Creativo)', 'Peluquería y estética, cocina creativa, diseño gráfico, escaparatismo o carpintería.'],
+    S: ['Social (Personas)', 'Comercio, recepción, atención a clientes, hostelería o atención sociosanitaria.'],
+    E: ['Emprendedor (Iniciativa)', 'Ventas, encargado de tienda, gestión de proyectos o trabajo autónomo.'],
+    C: ['Convencional (Organizado)', 'Servicios administrativos, archivo digital, almacén o control de pedidos.']
+  };
+  const scores = Object.keys(labels).map(k => {
+    const el = document.getElementById('riasec-' + k);
+    return { key: k, val: el ? parseInt(el.value, 10) : 3 };
+  }).sort((a, b) => b.val - a.val);
+  const top1 = scores[0], top2 = scores[1];
+  const out = document.getElementById('riasec-result');
+  if (out) {
+    out.innerHTML =
+      '<div class="alert alert-primary mb-0">' +
+      '<h6 class="fw-bold mb-2"><i class="bi bi-compass-fill me-1"></i>Tus dos perfiles predominantes: ' + top1.key + ' + ' + top2.key + '</h6>' +
+      '<p class="mb-1"><strong>1.º ' + labels[top1.key][0] + ' (' + top1.val + '/5):</strong> ' + labels[top1.key][1] + '</p>' +
+      '<p class="mb-0"><strong>2.º ' + labels[top2.key][0] + ' (' + top2.val + '/5):</strong> ' + labels[top2.key][1] + '</p>' +
+      '</div>';
+  }
+}
+
+(function initDafoDraft() {
+  const fields = ['dafo-f', 'dafo-d', 'dafo-o', 'dafo-a'];
+  fields.forEach(id => {
+    const el = document.getElementById(id);
+    if (!el) return;
+    el.value = localStorage.getItem('ipe-' + id) || '';
+    el.addEventListener('input', () => localStorage.setItem('ipe-' + id, el.value));
+  });
+})();
+
+function clearDafoDraft() {
+  ['dafo-f', 'dafo-d', 'dafo-o', 'dafo-a'].forEach(id => {
+    localStorage.removeItem('ipe-' + id);
+    const el = document.getElementById(id);
+    if (el) el.value = '';
+  });
+}</script>
+</body>
+</html>
