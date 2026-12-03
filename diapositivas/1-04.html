@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diapositivas 1.º FP Básica · Tema 4: Emergencias y primeros auxilios</title>
+  <link rel="stylesheet" href="slides.css">
+</head>
+<body>
+  <header class="deck-bar">
+    <div><strong>1.º FP Básica · Tema 4: Emergencias y primeros auxilios</strong></div>
+    <div style="display:flex;gap:0.45rem;align-items:center;">
+      <a href="index.html">Todos los temas</a>
+      <a href="../web/unidades/1-04-emergencias-y-primeros-auxilios.html">Apuntes</a>
+      <button onclick="prevSlide()">←</button>
+      <span id="counter" style="min-width:56px;text-align:center;">1 / 15</span>
+      <button onclick="nextSlide()">→</button>
+      <button onclick="toggleFullscreen()">Pantalla completa (F)</button>
+      <button onclick="window.print()">Imprimir / PDF</button>
+    </div>
+  </header>
+  <div class="progress"><div class="progress-fill" id="progress-fill"></div></div>
+  <main class="stage">
+    <section class="slide title-slide active">
+              <span class="tag">IPE · 1.º FP Básica · Tema 4</span>
+              <h1>Emergencias y primeros auxilios</h1>
+              <p>Resultado de Aprendizaje 3 (RA 3 — Parte 2 · 1.er trimestre): Aplica protocolos básicos de emergencia, evacuación y primeros auxilios ante accidentes laborales. | Evaluación: 9,50 % aula / 0,50 % empresa (10,00 % del curso).</p>
+              <p style="margin-top:2rem;font-size:0.95rem;opacity:0.8;">Usa las flechas ← → o Espacio para avanzar · Pulsa F para pantalla completa</p>
+            </section><section class="slide"><h2>¿Qué vas a aprender en este tema?</h2><ol>
+<li>Distinguir los <strong>niveles de emergencia</strong> y seguir correctamente un <strong>plan de evacuación</strong>.</li>
+<li>Conocer las <strong>clases de fuego</strong>, qué está prohibido usar en ciertos incendios y cómo manejar un <strong>extintor portátil</strong>.</li>
+<li>Aplicar la regla de oro de los primeros auxilios: la <strong>conducta P.A.S.</strong> (Proteger, Avisar, Socorrer).</li>
+<li>Saber qué hacer ante una víctima inconsciente (<strong>PLS</strong> o <strong>RCP</strong>), un <strong>atragantamiento</strong>, una <strong>hemorragia</strong> o una <strong>quemadura</strong>.</li>
+<li>Conocer el contenido básico del <strong>botiquín</strong> y cómo localizar emergencias y botiquín en tu empresa.</li>
+</ol></section><section class="slide"><h2>1. Planes de emergencia y evacuación</h2><p>Todas las empresas y centros educativos tienen un <strong>Plan de Emergencia y Evacuación</strong> para que nadie improvise si ocurre un incendio, una fuga de gas o un accidente grave.</p>
+<h3>Tres niveles de emergencia</h3>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Nivel</th><th>¿Qué ha ocurrido?</th><th>¿Quién interviene?</th></tr></thead><tbody><tr><td><strong>1. Conato de emergencia</strong></td><td>Fuego o incidente pequeño que se controla rápido en el mismo sitio (ej. papelera ardiendo).</td><td>El propio personal del local usando un extintor o cortando la corriente.</td></tr><tr><td><strong>2. Emergencia parcial</strong></td><td>Afecta a una zona o planta concreta del edificio; requiere evacuar esa parte.</td><td>Los equipos de emergencia internos del centro (y se avisa al 112 si empeora).</td></tr><tr><td><strong>3. Emergencia general</strong></td><td>Afecta a todo el edificio o supera los medios de la empresa; exige <strong>evacuación total</strong>.</td><td>Los servicios externos (<strong>112</strong>: bomberos, ambulancias, policía).</td></tr></tbody></table></div>
+<h3>6 reglas de oro en cualquier evacuación</h3>
+<ol>
+<li><strong>Mantén la calma:</strong> No grites ni corras (el pánico provoca caídas y tapones en las puertas).</li>
+<li><strong>No recojas pertenencias:</strong> Deja mochila, chaqueta y herramientas; cada segundo cuenta.</li>
+<li><strong>Sigue las señales verdes</strong> de salida de emergencia y obedece al responsable de evacuación.</li>
+<li><strong>NUNCA uses el ascensor:</strong> Puede cortarse la luz o llenarse el hueco de humo.</li>
+<li><strong>Si hay humo, agáchate:</strong> El aire más limpio y fresco está pegado al suelo.</li>
+<li><strong>Ve al Punto de Reunión exterior</strong> y <strong>no vuelvas a entrar</strong> al edificio hasta que lo autoricen los bomberos o responsables.</li>
+</ol></section><section class="slide"><h2>2. El fuego, clases de incendios y uso del extintor</h2><p>Para que empiece un fuego hacen falta tres cosas (<strong>triángulo del fuego</strong>): <strong>Combustible</strong> (papel, gasolina, grasa), <strong>Comburente</strong> (oxígeno del aire) y <strong>Calor</strong> (chispa o llama). Si quitas uno de los tres, el fuego se apaga.</p>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Clase de fuego</th><th>Tipo de combustible</th><th>Ejemplos en FP Básica</th></tr></thead><tbody><tr><td><strong>Clase A</strong></td><td>Sólidos (dejan brasas)</td><td>Madera, cartón, papel, telas, plásticos.</td></tr><tr><td><strong>Clase B</strong></td><td>Líquidos inflamables</td><td>Disolventes, gasolina, alcohol, pinturas.</td></tr><tr><td><strong>Clase C</strong></td><td>Gases inflamables</td><td>Butano, propano, gas natural.</td></tr><tr><td><strong>Clase D</strong></td><td>Metales combustibles</td><td>Magnesio, aluminio en polvo, sodio.</td></tr><tr><td><strong>Clase F</strong></td><td>Aceites y grasas de cocina</td><td>Sartén o freidora ardiendo.</td></tr></tbody></table></div>
+<blockquote class="callout"><strong>¡PELIGRO MORTAL CON EL AGUA!</strong><br>- <strong>NUNCA eches agua</strong> a un fuego <strong>eléctrico</strong> (riesgo de electrocución).<br>- <strong>NUNCA eches agua</strong> a <strong>aceite ardiendo en cocina</strong>: el agua hierve al instante bajo el aceite y provoca una enorme bola de fuego. En cocina hay que <strong>apagar el fuego/extractor y tapar con tapa metálica o manta ignífuga</strong>.</blockquote>
+<h3>Cómo usar un extintor portátil (solo en conatos y con la salida detrás de ti)</h3>
+<ol>
+<li>Comprueba el tipo de extintor: el de <strong>polvo ABC</strong> sirve para casi todo; para cuadros eléctricos y ordenadores se prefiere el de <strong>CO₂</strong> (no estropea los equipos ni conduce electricidad).</li>
+<li><strong>Tira de la anilla</strong> de seguridad para romper el precinto.</li>
+<li>Haz una <strong>breve descarga de prueba</strong> al suelo.</li>
+<li>Colócate a unos <strong>2–3 metros</strong>, siempre con la <strong>puerta de salida a tu espalda</strong> (nunca te quedes encerrado).</li>
+<li>Apunta a la <strong>BASE de las llamas</strong> (no arriba al humo) moviendo la boquilla en <strong>zigzag</strong>.</li>
+</ol></section><section class="slide"><h2>3. Primeros auxilios básicos: conducta P.A.S. y actuaciones clave</h2><p>Los <strong>primeros auxilios</strong> son las primeras ayudas que prestamos a un herido antes de que lleguen los sanitarios. Su objetivo es <strong>salvar la vida, no empeorar las lesiones y tranquilizar a la persona</strong>.</p></section><section class="slide"><h2>3. Primeros auxilios básicos: conducta P.A.S. y actuaciones clave — La conducta universal P.A.S. (siempre en este orden)</h2><pre class="schema"><code>  [ P ] PROTEGER  --&gt; Asegura la zona antes de tocar a nadie
+                      (corta la corriente, apaga la máquina, aparta tráfico).
+          |
+          v
+  [ A ] AVISAR    --&gt; Llama al 112 (teléfono único europeo gratuito).
+                      Di claramente: DÓNDE estás, QUÉ ha pasado, CUÁNTOS heridos
+                      y su ESTADO. ¡No cuelgues hasta que te lo digan!
+          |
+          v
+  [ S ] SOCORRER  --&gt; Comprueba consciencia y respiración; aplica ayuda básica
+                      sin hacer maniobras que no sepas.</code></pre></section><section class="slide"><h2>3. Primeros auxilios básicos: conducta P.A.S. y actuaciones clave — ¿Cómo actuar si alguien está en el suelo? (Consciencia y respiración)</h2><pre class="schema"><code>                       ¿RESPONDE AL HABLARLE Y TOCAR HOMBROS?
+                         /                               \
+                       SÍ                                 NO
+                       /                                   \
+       Déjale en postura cómoda,                Pide ayuda / Llama al 112
+       busca heridas y acompáñale.              Abre vía aérea y mira pecho (máx. 10 s):
+                                                  ¿RESPIRA CON NORMALIDAD?
+                                                  /                      \
+                                                SÍ                        NO
+                                                /                          \
+                                POSICIÓN LATERAL DE              INICIAR RCP INMEDIATAMENTE
+                                SEGURIDAD (PLS)                  (100-120 compresiones/min
+                                (de lado y vigilar)               en centro del pecho + DESA)</code></pre></section><section class="slide"><h2>3. Primeros auxilios básicos: conducta P.A.S. y actuaciones clave — Guía rápida de lesiones más frecuentes</h2><div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Emergencia</th><th>Qué DEBES hacer</th><th>Qué NO debes hacer jamás</th></tr></thead><tbody><tr><td><strong>Inconsciente y SÍ respira</strong></td><td>Colocar en <strong>Posición Lateral de Seguridad (PLS)</strong> (tumbado de lado para que no se ahogue con su lengua o vómito) y vigilar respiración.</td><td>Dejarle boca arriba sin vigilancia ni darle agua.</td></tr><tr><td><strong>Parada (inconsciente y NO respira)</strong></td><td>Llamar al <strong>112</strong>, pedir un <strong>DESA</strong> (desfibrilador) si hay uno cerca e iniciar <strong>RCP</strong>: manos entrelazadas en el centro del pecho, brazos rectos, comprimir 5–6 cm a <strong>100–120 por minuto</strong> (30 compresiones : 2 insuflaciones si estás formado, o <strong>compresiones continuas</strong> sin parar).</td><td>Parar las compresiones antes de que llegue el 112 o alguien te releve.</td></tr><tr><td><strong>Atragantamiento</strong></td><td>• <strong>Si tose con fuerza:</strong> anímale a seguir tosiendo.<br>• <strong>Si NO puede hablar ni toser (asfixia total):</strong> inclínale hacia delante y da <strong>5 golpes secos en la espalda</strong> (entre los omóplatos); si no sale, haz <strong>5 compresiones abdominales (Maniobra de Heimlich)</strong> alternando 5 y 5.</td><td>Dar golpes en la espalda si tose fuerte ni darle agua o pan.</td></tr><tr><td><strong>Hemorragia externa</strong></td><td>Ponte guantes si hay, aplica <strong>presión directa y firme</strong> con gasas o un paño limpio. Si se empapa, <strong>pon otra gasa encima</strong> sin quitar la primera.</td><td>Quitar objetos clavados (cuchillos, cristales) ni retirar el primer apósito.</td></tr><tr><td><strong>Quemadura leve</strong></td><td>Enfriar con <strong>agua corriente fresca (no helada)</strong> durante <strong>10–20 minutos</strong>, quitar anillos/relojes antes de que se hinche y cubrir con gasa húmeda estéril.</td><td>Echar pasta de dientes, aceite, mantequilla, hielo directo ni <strong>pinchar ampollas</strong>.</td></tr><tr><td><strong>Golpe fuerte en espalda/cuello</strong></td><td><strong>No mover</strong> a la persona (salvo peligro mortal como fuego) y esperar al 112.</td><td>Sentar o levantar al herido o intentar «colocar» un hueso roto.</td></tr></tbody></table></div></section><section class="slide"><h2>4. El botiquín del taller y la empresa</h2><p>Todo centro de trabajo debe contar con un <strong>botiquín</strong> bien señalizado (cruz blanca sobre fondo verde), limpio y revisado (sin medicamentos caducados). Su contenido básico incluye: <strong>guantes desechables, gasas estériles, vendas, esparadrapo, tiritas, suero fisiológico, antiséptico (clorhexidina o povidona), tijeras de punta roma y pinzas</strong>. <em>(No debe guardar pastillas ni medicamentos sin control sanitario).</em></p>
+<h3>En tu estancia en empresa (Dualización — CE 3.c y 3.d: 0,50 %)</h3>
+<p>El tutor de empresa confirmará mediante su <strong>registro</strong> que has completado dos comprobaciones esenciales al incorporarte:</p>
+<ol>
+<li><strong>Conocer el plan de evacuación y los itinerarios reales (0,25 %):</strong> salida de emergencia más cercana y Punto de Reunión exterior.</li>
+<li><strong>Ubicar el botiquín y conocer las normas de aviso interno (0,25 %):</strong> a quién avisar primero dentro de la empresa ante un accidente y dónde está el botiquín (y el DESA si hubiera).</li>
+</ol></section><section class="slide"><h2>Actividades prácticas — Actividad 1: Estudio de casos — «¿Qué haces en los primeros 30 segundos?»</h2><p>Explica paso a paso cómo actuarías en cada situación:</p>
+<ol>
+<li>En el taller de <strong>Electricidad</strong>, un compañero toca una máquina averiada, sufre una descarga y sigue en contacto con el cable tirado en el suelo. Aplica la conducta <strong>P.A.S.</strong> en orden estricto.</li>
+<li>En el taller de <strong>Cocina</strong>, arde el aceite dentro de una freidora pequeña. ¿Qué clase de fuego es, qué está prohibido usar y cómo se apaga?</li>
+<li>En la cafetería del instituto, una compañera se lleva las manos al cuello, no emite ningún sonido y se está poniendo azulada. ¿Qué secuencia aplicas?</li>
+</ol></section><section class="slide"><h2>Actividades prácticas — Actividad 2: Simulacro guiado de llamada al 112 y práctica PAS / PLS / RCP (Con rúbrica)</h2><p>En grupos de 3 (víctima, socorrista y evaluador):</p>
+<ol>
+<li>Simulad que un compañero cae de una escalera en el taller, está inconsciente pero <strong>sí respira</strong>.</li>
+<li>El socorrista realiza la secuencia <strong>Proteger → Avisar al 112 (dando los 4 datos sin colgar) → Valorar consciencia/respiración → Colocar en PLS</strong> (o simula compresiones RCP a ritmo 100–120/min en un segundo caso).</li>
+<li>El evaluador comprueba si se respetó el orden PAS, no se movió bruscamente la espalda si había sospecha de caída y los datos al 112 fueron completos.</li>
+</ol></section><section class="slide"><h2>Actividades prácticas — Actividad 3: Registro de emergencias y botiquín (Aula y Empresa · Dualización CE 3.c y 3.d)</h2><p>Rellena primero los datos de tu <strong>taller del instituto</strong> y, cuando te incorpores a la empresa, cumplimenta los de tu <strong>centro de trabajo</strong>:</p>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Elemento de emergencia</th><th>En mi centro educativo (aula/taller)</th><th>En mi empresa (Dualización)</th></tr></thead><tbody><tr><td><strong>Salida de emergencia más cercana</strong></td><td></td><td></td></tr><tr><td><strong>Punto de Reunión exterior</strong></td><td></td><td></td></tr><tr><td><strong>Extintor más próximo y tipo (ABC / CO₂)</strong></td><td></td><td></td></tr><tr><td><strong>Ubicación exacta del botiquín</strong></td><td></td><td></td></tr><tr><td><strong>Persona/teléfono de aviso interno ante accidente</strong></td><td></td><td></td></tr></tbody></table></div>
+<p><em>Registro revisado por el tutor de empresa (CE 3.c y 3.d):</em> Fecha: __________ · Firma tutor/a: _______________</p>
+<details class="solutions card border-success-subtle bg-success-subtle bg-opacity-10 p-3 my-3"><summary class="fw-bold text-success-emphasis">Pauta de corrección y criterios de logro (docente)</summary><div class="solutions-body mt-2"><ul>
+<li><strong>Actividad 1:</strong> 1) P: cortar corriente del diferencial/cuadro antes de tocarle (o apartar cable con objeto aislante seco); A: avisar al profesor/112; S: valorar consciencia/respiración y aplicar PLS o RCP; 2) Fuego Clase F; prohibido agua y extintor inadecuado que proyecte aceite; cortar calor y tapar con tapa metálica o manta ignífuga; 3) Obstrucción total: 5 golpes interescapulares alternando con 5 compresiones abdominales (Heimlich); si pierde conciencia, 112 + RCP.</li>
+<li><strong>Actividad 2:</strong> Rúbrica de práctica simulada: verifica orden PAS, datos completos al 112 (qué, dónde, cuántos, estado, no colgar primero), comprobación de respiración ≤10 s y posición correcta en PLS/RCP.</li>
+<li><strong>Actividad 3 (Dualizada):</strong> Se verifica que el registro esté cumplimentado y visado por el tutor (0,50 %).</li>
+</ul></div></details></section><section class="slide"><h2>Test de autoevaluación</h2><p><strong>1. ¿Cómo se llama un incendio pequeño, como una papelera ardiendo, que puede apagarse rápido con un extintor del propio local?</strong></p>
+<ul>
+<li>a) Emergencia general.</li>
+<li>b) Conato de emergencia.</li>
+<li>c) Accidente <em>in itinere</em>.</li>
+<li>d) Riesgo psicosocial.</li>
+</ul>
+<p><strong>2. Durante una evacuación por incendio en un edificio con varias plantas, ¿qué NO debes hacer NUNCA?</strong></p>
+<ul>
+<li>a) Mantener la calma y caminar rápido sin correr.</li>
+<li>b) Seguir las señales verdes hacia la salida.</li>
+<li>c) Utilizar el ascensor o volver a por tu mochila.</li>
+<li>d) Esperar en el Punto de Reunión exterior.</li>
+</ul>
+<p><strong>3. ¿Qué tipo de fuego corresponde a aceites y grasas de cocina (freidoras, sartenes)?</strong></p>
+<ul>
+<li>a) Clase A.</li>
+<li>b) Clase C.</li>
+<li>c) Clase F.</li>
+<li>d) Clase D.</li>
+</ul>
+<p><strong>4. ¿Qué ocurre si echas agua sobre una sartén con aceite ardiendo?</strong></p>
+<ul>
+<li>a) Se apaga al instante sin peligro.</li>
+<li>b) El agua se evapora violentamente y proyecta una gran llamarada (peligro mortal).</li>
+<li>c) Se convierte en espuma de CO₂.</li>
+<li>d) No pasa nada.</li>
+</ul>
+<p><strong>5. Al usar un extintor portátil ante un conato de fuego, debes colocarte con la puerta de salida detrás de ti y apuntar:</strong></p>
+<ul>
+<li>a) A lo más alto del humo negro.</li>
+<li>b) Al techo de la habitación.</li>
+<li>c) A la base de las llamas moviendo en zigzag.</li>
+<li>d) A la ventana cerrada.</li>
+</ul>
+<p><strong>6. En primeros auxilios, la conducta P.A.S. significa y se aplica en este orden:</strong></p>
+<ul>
+<li>a) Preguntar, Ayudar, Salir.</li>
+<li>b) Proteger, Avisar, Socorrer.</li>
+<li>c) Parar, Actuar, Sentar.</li>
+<li>d) Prevenir, Acompañar, Salvar.</li>
+</ul>
+<p><strong>7. Si una persona está INCONSCIENTE pero RESPIRA CON NORMALIDAD (sin sospecha de golpe en columna), debes:</strong></p>
+<ul>
+<li>a) Colocarla en Posición Lateral de Seguridad (PLS) y vigilarla hasta que llegue el 112.</li>
+<li>b) Empezar a darle compresiones torácicas (RCP) con fuerza.</li>
+<li>c) Darle agua fría para que despierte.</li>
+<li>d) Dejarla boca arriba y marcharte.</li>
+</ul>
+<p><strong>8. Si una víctima NO responde y NO respira, ¿a qué ritmo se realizan las compresiones torácicas en la RCP?</strong></p>
+<ul>
+<li>a) 20 compresiones por minuto.</li>
+<li>b) 100 a 120 compresiones por minuto en el centro del pecho.</li>
+<li>c) 200 compresiones por minuto.</li>
+<li>d) 10 compresiones por minuto.</li>
+</ul>
+<p><strong>9. Ante un atragantamiento TOTAL en el que la persona no puede toser ni hablar, se debe alternar:</strong></p>
+<ul>
+<li>a) Darle agua y tumbarla en el suelo.</li>
+<li>b) 5 golpes en la espalda (entre los omóplatos) y 5 compresiones abdominales (Maniobra de Heimlich).</li>
+<li>c) Ponerle hielo en la frente.</li>
+<li>d) Esperar sentado 20 minutos.</li>
+</ul>
+<p><strong>10. Ante una quemadura leve por contacto con una plancha o tubo caliente, la actuación correcta es:</strong></p>
+<ul>
+<li>a) Aplicar pasta de dientes, aceite o mantequilla.</li>
+<li>b) Enfriar con agua corriente fresca durante 10–20 minutos y cubrir con gasa estéril húmeda sin pinchar ampollas.</li>
+<li>c) Poner hielo directo pegado a la piel y reventar las ampollas.</li>
+<li>d) Echar alcohol de farmacia encima.</li>
+</ul>
+<details class="solutions card border-success-subtle bg-success-subtle bg-opacity-10 p-3 my-3"><summary class="fw-bold text-success-emphasis">Ver soluciones del test (haz clic para desplegar)</summary><div class="solutions-body mt-2"><ol>
+<li><strong>b)</strong> Un conato es la emergencia inicial controlable con los medios locales (como un extintor).</li>
+<li><strong>c)</strong> El ascensor puede fallar o llenarse de humo y volver atrás hace perder segundos vitales.</li>
+<li><strong>c)</strong> La clase F corresponde específicamente a aceites y grasas vegetales o animales en cocina.</li>
+<li><strong>b)</strong> El agua pesa más que el aceite, baja al fondo, hierve al instante y lanza aceite ardiendo al aire.</li>
+<li><strong>c)</strong> Apuntar a la base ataca el foco donde arde el combustible, manteniendo siempre vía de escape detrás.</li>
+<li><strong>b)</strong> Primero Proteger (evitar más heridos), después Avisar al 112 y por último Socorrer.</li>
+<li><strong>a)</strong> La PLS evita que la lengua o un vómito bloqueen la respiración mientras llegan los sanitarios.</li>
+<li><strong>b)</strong> Las guías de reanimación recomiendan 100–120 compresiones/min de 5–6 cm en el centro del pecho.</li>
+<li><strong>b)</strong> Alternar 5 golpes interescapulares y 5 compresiones de Heimlich busca expulsar el objeto de la vía aérea.</li>
+<li><strong>b)</strong> El agua fresca corriente detiene el daño térmico y calma el dolor; nunca deben aplicarse remedios caseros.</li>
+</ol></div></details></section><section class="slide"><h2>Resumen rápido del tema</h2><ul>
+<li>En una <strong>evacuación</strong>: mantén la calma, deja tus cosas, sigue las <strong>señales verdes</strong>, <strong>no uses el ascensor</strong>, agáchate si hay humo y ve al <strong>Punto de Reunión</strong>.</li>
+<li><strong>Nunca eches agua</strong> sobre fuegos eléctricos ni sobre aceite ardiendo; usa el extintor apuntando a la <strong>base de las llamas</strong> con la salida detrás.</li>
+<li>Ante cualquier accidente aplica <strong>P.A.S.</strong> (<strong>Proteger → Avisar al 112 → Socorrer</strong>).</li>
+<li>Inconsciente que <strong>sí respira → PLS</strong>; inconsciente que <strong>no respira → RCP (100–120/min) + DESA</strong>.</li>
+<li>En empresa, ubica desde el primer día la <strong>salida de evacuación</strong>, el <strong>botiquín</strong> y el <strong>aviso interno</strong>.</li>
+</ul></section><section class="slide"><h2>Glosario</h2><ul>
+<li><strong>Botiquín:</strong> Caja o armario señalizado con material básico de cura y primeros auxilios (sin fármacos sin prescripción).</li>
+<li><strong>Conato de emergencia:</strong> Emergencia pequeña que puede resolverse rápido con medios propios del local.</li>
+<li><strong>Conducta P.A.S.:</strong> Regla de actuación ante accidentes: Proteger, Avisar (112) y Socorrer.</li>
+<li><strong>DESA:</strong> Desfibrilador Externo Semiautomático que guía con voz para dar una descarga si el corazón está en parada.</li>
+<li><strong>Maniobra de Heimlich:</strong> Compresiones abdominales para desobstruir la vía aérea en atragantamientos totales.</li>
+<li><strong>PLS (Posición Lateral de Seguridad):</strong> Postura de lado para víctimas inconscientes que respiran con normalidad.</li>
+<li><strong>Punto de Reunión:</strong> Zona exterior segura donde se concentra el personal tras evacuar para comprobar que no falta nadie.</li>
+<li><strong>RCP (Reanimación Cardiopulmonar):</strong> Compresiones torácicas (100–120/min) y ventilaciones de rescate para mantener la circulación en una parada cardiorrespiratoria.</li>
+</ul></section>
+  </main>
+  <script>const slides = Array.from(document.querySelectorAll('.slide'));
+let current = 0;
+const counter = document.getElementById('counter');
+const fill = document.getElementById('progress-fill');
+
+function showSlide(idx) {
+  current = Math.max(0, Math.min(slides.length - 1, idx));
+  slides.forEach((s, i) => s.classList.toggle('active', i === current));
+  if (counter) counter.textContent = (current + 1) + ' / ' + slides.length;
+  if (fill) fill.style.width = (((current + 1) / slides.length) * 100) + '%';
+}
+function nextSlide() { showSlide(current + 1); }
+function prevSlide() { showSlide(current - 1); }
+function toggleFullscreen() {
+  if (!document.fullscreenElement) document.documentElement.requestFullscreen();
+  else document.exitFullscreen();
+}
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'ArrowRight' || e.key === ' ' || e.key === 'PageDown') { e.preventDefault(); nextSlide(); }
+  else if (e.key === 'ArrowLeft' || e.key === 'PageUp') { e.preventDefault(); prevSlide(); }
+  else if (e.key === 'Home') { showSlide(0); }
+  else if (e.key === 'End') { showSlide(slides.length - 1); }
+  else if (e.key.toLowerCase() === 'f') { toggleFullscreen(); }
+});
+showSlide(0);</script>
+</body>
+</html>

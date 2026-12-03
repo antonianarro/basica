@@ -1,0 +1,434 @@
+// Banco de preguntas IPE - 2.º FP Básica
+// Importar en Aules / Moodle: Banco de preguntas -> Importar -> Formato GIFT
+
+$CATEGORY: IPE_2_FPB/T01_01_estatuto_trabajadores_y_derechos_laborales
+
+::2FPB_T01_P01::¿Cuál es la norma básica que fija los derechos y deberes mínimos de los trabajadores por cuenta ajena en España? {
+  ~El Código de Circulación.
+  =El Estatuto de los Trabajadores (ET). #El Estatuto de los Trabajadores regula las relaciones laborales por cuenta ajena en España.
+  ~El Reglamento de Europass.
+  ~La Ley de Seguridad Ciudadana.
+}
+
+::2FPB_T01_P02::Trabajar como electricista o peluquero creando tu propio negocio y facturando directamente a clientes es trabajar\: {
+  ~Por cuenta ajena.
+  =Por cuenta propia (autónomo). #El trabajo por cuenta propia implica actividad autónoma asumiendo gestión y riesgo propios.
+  ~Como funcionario público.
+  ~Sin actividad económica.
+}
+
+::2FPB_T01_P03::¿Qué tipo de contrato se utiliza de forma habitual para actividades fijas de temporada (como hostelería en verano o campañas agrícolas)? {
+  =Contrato fijo-discontinuo. #El fijo-discontinuo protege trabajos estables pero intermitentes o estacionales.
+  ~Contrato sin alta en Seguridad Social.
+  ~Contrato verbal sin derechos.
+  ~Contrato indefinido solo de noche.
+}
+
+::2FPB_T01_P04::Durante el periodo de prueba de un contrato de trabajo\: {
+  ~No se cobra salario hasta que termina el mes.
+  ~La empresa no está obligada a darte de alta en la Seguridad Social.
+  =Debes estar dado de alta en la Seguridad Social y cobrar tu salario desde el primer día. #Desde el primer minuto del periodo de prueba son obligatorios contrato, salario y alta en SS.
+  ~Solo la empresa puede terminar el contrato, el trabajador nunca.
+}
+
+::2FPB_T01_P05::¿Para qué sirve el portal Import@ss y el Informe de Vida Laboral? {
+  ~Para consultar las notas del instituto.
+  =Para comprobar oficialmente si estás dado de alta y cuánto tiempo llevas cotizado en la Seguridad Social. #Import@ss permite ver en tiempo real altas, bajas y cotizaciones acumuladas.
+  ~Para pedir una tarjeta de autobús.
+  ~Para diseñar un currículum gráfico.
+}
+
+::2FPB_T01_P06::¿Cuál de las siguientes afirmaciones sobre trabajadores menores de 18 años (16 y 17 años) es CORRECTA? {
+  ~Pueden hacer horas extraordinarias si la empresa tiene mucho trabajo.
+  ~Pueden trabajar en turno de noche entre las 22\:00 y las 06\:00.
+  =Tienen prohibido hacer horario nocturno, horas extra y trabajos peligrosos o insalubres. #La ley protege especialmente a los menores de 18 años frente a nocturnidad, horas extra y riesgos.
+  ~No tienen derecho a descanso semanal.
+}
+
+::2FPB_T01_P07::¿Qué es el derecho a la «desconexión digital»? {
+  ~Apagar el ordenador de la empresa antes de terminar tu turno.
+  =El derecho a no responder mensajes, llamadas ni correos laborales fuera de tu jornada de trabajo. #Protege el descanso efectivo y la conciliación fuera del horario laboral.
+  ~No usar internet durante las prácticas.
+  ~Borrar todas tus redes sociales al firmar el contrato.
+}
+
+::2FPB_T01_P08::¿Qué ocurre si un contrato de trabajo pacta condiciones inferiores a los mínimos legales del Estatuto de los Trabajadores? {
+  ~El contrato anula a la ley.
+  =Esas cláusulas no son válidas porque nunca se pueden empeorar los mínimos legales. #El principio de jerarquía normativa impide pactar condiciones peores que los mínimos legales.
+  ~El trabajador tiene que pagar una multa.
+  ~Solo vale si se firmó en papel azul.
+}
+
+::2FPB_T01_P09::Tratar de forma humillante y repetida a un compañero para aislarlo o hacer que deje su puesto constituye\: {
+  ~Una técnica de motivación.
+  =Acoso laboral (mobbing), que vulnera el derecho a la dignidad e integridad. #El acoso laboral atenta contra derechos fundamentales y la salud psicosocial.
+  ~Una orden legítima de la empresa.
+  ~Un deber laboral básico.
+}
+
+::2FPB_T01_P10::¿Cuál es un deber básico de toda persona trabajadora según el Estatuto de los Trabajadores? {
+  ~Comprar sus propios EPI de su sueldo.
+  ~Trabajar para la competencia en el mismo horario sin permiso.
+  =Cumplir su trabajo con buena fe, respetar las normas de PRL y justificar retrasos o faltas. #Diligencia, buena fe, prevención, no competencia desleal y justificación de ausencias son deberes del art. 5 ET.
+  ~Aceptar órdenes ilegales que pongan en riesgo su vida.
+}
+
+$CATEGORY: IPE_2_FPB/T02_02_representacion_y_negociacion_colectiva
+
+::2FPB_T02_P01::El derecho de sindicación significa que\: {
+  ~Estás obligado a afiliarte a un sindicato antes de trabajar.
+  =Puedes afiliarte libremente al sindicato que elijas o no afiliarte, sin sufrir represalias por ello. #La libertad sindical incluye afiliarse libremente o no hacerlo, con plena protección legal.
+  ~Solo pueden sindicarse los jefes de la empresa.
+  ~Los sindicatos están prohibidos en FP Básica.
+}
+
+::2FPB_T02_P02::Durante una huelga legal convocada por los trabajadores\: {
+  ~La empresa puede despedir inmediatamente a quien participe.
+  ~El trabajador cobra el doble esos días.
+  =El contrato queda suspendido (no se cobra esos días), pero se mantiene el puesto y no se puede despedir por hacer huelga. #La huelga legal suspende el contrato temporalmente sin retribución esos días, pero protege el empleo.
+  ~Hay que trabajar el doble de horas al día siguiente gratis.
+}
+
+::2FPB_T02_P03::En una empresa de 120 trabajadores, el órgano que representa a toda la plantilla se llama\: {
+  =Comité de Empresa. #A partir de 50 trabajadores corresponde elegir un Comité de Empresa.
+  ~Delegado único de clase.
+  ~Servicio de Prevención Ajeno.
+  ~Junta de vecinos.
+}
+
+::2FPB_T02_P04::¿A partir de cuántos trabajadores suele haber Delegados de Personal elegidos en una empresa? {
+  =Entre 6 y 49 trabajadores (siendo obligatorio desde 11 y voluntario de 6 a 10). #Entre 6 y 49 trabajadores la representación unitaria corresponde a Delegados de Personal.
+  ~Únicamente en empresas de más de 5.000 trabajadores.
+  ~Solo en los institutos públicos.
+  ~Nunca en empresas privadas.
+}
+
+::2FPB_T02_P05::¿Qué es un Convenio Colectivo? {
+  ~Una charla informal entre amigos.
+  =El acuerdo escrito entre representantes de trabajadores y empresas que regula y mejora las condiciones de un sector o empresa. #Es fruto de la negociación colectiva y tiene fuerza obligatoria para empresas y plantilla de su ámbito.
+  ~Una lista de herramientas del taller.
+  ~Un tipo de factura bancaria.
+}
+
+::2FPB_T02_P06::Si el Estatuto de los Trabajadores fija 30 días de vacaciones al año y el Convenio Colectivo de tu sector fija 32 días, ¿cuántos días te corresponden? {
+  ~30 días, porque la ley siempre da menos.
+  =32 días, porque se aplica la condición más favorable del Convenio. #El convenio mejora el mínimo legal y resulta obligatorio aplicarlo.
+  ~15 días solamente.
+  ~Ninguno durante el primer año.
+}
+
+::2FPB_T02_P07::¿Puede un contrato individual de trabajo pactar un salario más bajo que el fijado en el Convenio Colectivo aplicable? {
+  ~Sí, si el trabajador es joven.
+  =No, un contrato nunca puede empeorar lo establecido en el Convenio Colectivo ni en el Estatuto. #Por jerarquía normativa, el contrato individual no puede fijar condiciones inferiores al convenio.
+  ~Sí, durante los primeros 5 años.
+  ~Solo si se firma en verano.
+}
+
+::2FPB_T02_P08::¿Qué apartado del Convenio Colectivo debes mirar para saber cuánto deberías cobrar como mínimo según tu puesto? {
+  ~El índice de señales de incendio.
+  =La clasificación profesional y las tablas salariales. #La categoría/grupo profesional enlazada con las tablas salariales marca el sueldo mínimo del puesto.
+  ~La portada del instituto.
+  ~El mapa de carreteras.
+}
+
+::2FPB_T02_P09::En servicios esenciales para la comunidad (sanidad, transporte público, emergencias), cuando hay huelga se establecen\: {
+  ~Vacaciones pagadas para todos.
+  =Servicios mínimos obligatorios. #La ley garantiza servicios mínimos esenciales sin anular el derecho de huelga.
+  ~Multas automáticas a los usuarios.
+  ~Cierre definitivo de los hospitales.
+}
+
+::2FPB_T02_P10::¿Qué se entiende por «negociación colectiva»? {
+  ~Comprar herramientas entre varios compañeros.
+  =El proceso de diálogo y acuerdo entre representantes de los trabajadores y empresarios para fijar condiciones de trabajo. #Es el mecanismo democrático para regular salarios, jornadas y mejoras de forma colectiva.
+  ~Hacer una entrevista de trabajo en grupo.
+  ~Repartir las tareas de limpieza en casa.
+}
+
+$CATEGORY: IPE_2_FPB/T03_03_jornada_laboral_y_nomina
+
+::2FPB_T03_P01::Según el Estatuto de los Trabajadores, la jornada ordinaria máxima en cómputo anual es de\: {
+  ~60 horas semanales.
+  =40 horas semanales de promedio anual. #El límite general del ET es de 40 horas semanales de promedio anual.
+  ~20 horas semanales obligatorias para todo el mundo.
+  ~14 horas diarias sin descanso.
+}
+
+::2FPB_T03_P02::¿Cuántas horas deben pasar como mínimo entre el final de una jornada de trabajo y el inicio de la siguiente? {
+  ~6 horas.
+  ~8 horas.
+  =12 horas. #Entre el fin de una jornada y el comienzo de la siguiente debe haber al menos 12 horas.
+  ~24 horas.
+}
+
+::2FPB_T03_P03::Si un trabajador mayor de edad hace una jornada diaria continua de 7 horas sin partir, ¿qué descanso mínimo obligatorio tiene dentro de la jornada? {
+  ~Ninguno.
+  =15 minutos como mínimo (y 30 min en menores de 18 años si supera 4,5 horas). #Al superar 6 horas seguidas corresponde mínimo 15 min (y 30 min para menores si supera 4,5 h).
+  ~2 horas siempre.
+  ~5 minutos solamente.
+}
+
+::2FPB_T03_P04::¿Cuál es el mínimo legal de vacaciones retribuidas al año en España por año completo trabajado? {
+  ~15 días naturales.
+  ~20 días naturales.
+  =30 días naturales. #El mínimo legal del ET es de 30 días naturales por año completo (o parte proporcional).
+  ~45 días naturales.
+}
+
+::2FPB_T03_P05::¿Se pueden cambiar las vacaciones anuales por dinero mientras sigues trabajando en la empresa? {
+  ~Sí, siempre que quieras.
+  =No, deben disfrutarse como descanso (solo se pagan las no disfrutadas al terminar el contrato en el finiquito). #El descanso anual es irrenunciable mientras dure el contrato; solo se liquida económicamente si finaliza la relación laboral sin haberlo disfrutado.
+  ~Sí, en agosto.
+  ~Depende de si tienes coche propio.
+}
+
+::2FPB_T03_P06::En una nómina, los «Devengos» representan\: {
+  ~El dinero que te quita Hacienda.
+  =Todas las cantidades brutas que suman a favor del trabajador (salario base, complementos, pagas extra). #La suma de los devengos constituye el salario bruto del mes.
+  ~Las multas por llegar tarde.
+  ~El saldo total de la empresa.
+}
+
+::2FPB_T03_P07::¿Qué dos grandes deducciones aparecen casi siempre en la nómina de un trabajador por cuenta ajena? {
+  ~IVA y factura de la luz.
+  =Cotizaciones a la Seguridad Social y retención de IRPF. #Las deducciones legales principales son Seguridad Social y retención a cuenta del IRPF.
+  ~Alquiler del local y gasolina.
+  ~Préstamo personal y seguro del coche.
+}
+
+::2FPB_T03_P08::Si tu nómina marca un Total Devengado de 1.350 € y un Total a Deducir de 140 €, ¿cuál es tu Salario Neto (líquido a percibir)? {
+  ~1.490 €.
+  ~1.350 €.
+  =1.210 €. #Líquido a percibir \= Devengos (1.350 €) − Deducciones (140 €) \= 1.210 €.
+  ~140 €.
+}
+
+::2FPB_T03_P09::¿Qué significa tener las «pagas extras prorrateadas» en 12 mensualidades? {
+  ~Que no cobras pagas extras nunca.
+  =Que las dos pagas extraordinarias se dividen entre 12 y se cobran un poco cada mes en la nómina ordinaria. #El total anual es el mismo, pero repartido mes a mes en lugar de recibir dos pagas extra aparte.
+  ~Que cobras el doble en diciembre y nada en verano.
+  ~Que las paga el ayuntamiento.
+}
+
+::2FPB_T03_P10::¿Qué obligación tiene toda empresa respecto al horario diario de su plantilla? {
+  =Llevar un registro diario de jornada (entrada y salida) de cada trabajador. #El registro diario de jornada es obligatorio para controlar horarios y evitar horas extra impagadas.
+  ~Dejar que nadie apunte sus horas.
+  ~Borrar los horarios cada viernes.
+  ~Contar únicamente las horas de los lunes.
+}
+
+$CATEGORY: IPE_2_FPB/T04_04_busqueda_de_empleo_como_proceso
+
+::2FPB_T04_P01::¿Por qué se dice que «buscar empleo es un trabajo»? {
+  ~Porque hay que pagar dinero para enviar currículums.
+  =Porque requiere fijar objetivos, planificar tiempo semanal, usar varios canales y llevar seguimiento. #La búsqueda organizada multiplica las oportunidades frente al envío improvisado.
+  ~Porque solo consiste en esperar a que te llame un amigo.
+  ~Porque dura exactamente 8 horas seguidas todos los domingos.
+}
+
+::2FPB_T04_P02::¿Cuál debe ser la PRIMERA fase al iniciar un proceso de búsqueda de empleo? {
+  ~Enviar el mismo CV a mil empresas distintas sin leer qué hacen.
+  =Definir tu objetivo profesional (qué puestos buscas, dónde y con qué perfil). #Sin objetivo profesional definido es imposible adaptar el CV ni elegir bien las ofertas.
+  ~Comprar ropa antes de saber de qué quieres trabajar.
+  ~Borrar tu correo electrónico.
+}
+
+::2FPB_T04_P03::¿Para qué sirve llevar una tabla o agenda de registro de candidaturas? {
+  =Para saber al instante qué puesto ofrecía la empresa cuando te llamen por teléfono y controlar tus avances. #Evita situaciones incómodas al recibir llamadas y permite analizar qué canales funcionan mejor.
+  ~Para enseñársela al médico en el reconocimiento.
+  ~Para sustituir al título de FP Básica.
+  ~No sirve para nada práctico.
+}
+
+::2FPB_T04_P04::¿Qué dos partes forman el mercado de trabajo? {
+  ~Los institutos y los bancos.
+  =Las empresas que ofrecen empleo y las personas que buscan empleo. #Demanda y oferta laboral interactúan en el mercado de trabajo.
+  ~Únicamente las tiendas del centro comercial.
+  ~Solo el empleo público.
+}
+
+::2FPB_T04_P05::Cuando un departamento de RR. HH. hace un primer filtrado rápido de currículums, suele dedicar a cada uno\: {
+  ~Entre 2 y 3 horas leyendo cada hoja.
+  =Entre 15 y 30 segundos mirando claridad, formación, experiencia/prácticas y datos básicos. #Por eso la presentación limpia y la síntesis en 1 página son esenciales.
+  ~Todo el fin de semana.
+  ~Solo mira el color del fondo.
+}
+
+::2FPB_T04_P06::¿Qué es lo más recomendable si una empresa te llama por teléfono y te pilla en un sitio muy ruidoso o conduciendo? {
+  ~Colgar sin decir nada.
+  =Saludar con educación, decir que estás en un lugar con ruido y preguntar si puedes devolver la llamada en 5 minutos desde un sitio tranquilo. #Mostrar calma y profesionalidad en la primera llamada da muy buena imagen.
+  ~Gritar mientras pasa un camión.
+  ~Contestar enfadado.
+}
+
+::2FPB_T04_P07::¿Qué organismo público gestiona tu inscripción como demandante de empleo para acceder a ofertas, cursos y orientación gratuita? {
+  =El SEPE y el servicio autonómico de empleo de tu comunidad. #Inscribirse como demandante da acceso oficial a intermediación laboral y formación gratuita.
+  ~La Dirección General de Tráfico.
+  ~Una tienda de telefonía.
+  ~Europass.
+}
+
+::2FPB_T04_P08::¿Cuál es un error típico en la fase de seguimiento tras enviar un CV? {
+  ~Guardar una copia de la oferta a la que te inscribiste.
+  ~Revisar la carpeta de correo no deseado (spam) por si llegó una respuesta.
+  =No volver a mirar el correo ni contestar llamadas de números desconocidos durante días. #Estar localizable y revisar correo/spam es clave durante procesos abiertos.
+  ~Anotar qué preguntas te costaron en una entrevista para mejorarlas.
+}
+
+::2FPB_T04_P09::Para un puesto de entrada tras la FP Básica, las empresas suelen valorar muchísimo junto a la formación técnica\: {
+  ~Tener 20 años de experiencia directiva.
+  =Puntualidad, actitud responsable, buena comunicación y ganas de aprender. #En perfiles junior la actitud y fiabilidad marcan la diferencia en la selección.
+  ~Haber faltado mucho sin avisar.
+  ~Tener muchos seguidores en TikTok.
+}
+
+::2FPB_T04_P10::¿Qué ventaja tiene conocer cómo selecciona personal la empresa donde haces las prácticas? {
+  =Te permite adaptar tu CV y preparar mejor futuras entrevistas reales del mismo sector. #Entender el criterio real del empleador permite alinear tu candidatura con lo que buscan.
+  ~Ninguna, cada empresa elige al azar con un sorteo.
+  ~Sirve para evitar tener que hacer un currículum.
+  ~Te exime de cumplir las normas de PRL.
+}
+
+$CATEGORY: IPE_2_FPB/T05_05_canales_y_tecnicas_de_busqueda
+
+::2FPB_T05_P01::¿Qué es el «mercado oculto de empleo»? {
+  ~Trabajar de noche sin luces.
+  =Las ofertas que no se publican en internet y se cubren mediante contactos, recomendaciones o autocandidaturas. #Gran parte de las vacantes en pymes no llega a los portales públicos.
+  ~Solo las oposiciones del Estado.
+  ~Únicamente los anuncios de televisión.
+}
+
+::2FPB_T05_P02::¿Qué es una Empresa de Trabajo Temporal (ETT)? {
+  ~Una empresa ilegal que no paga salario.
+  =Una empresa autorizada para contratar trabajadores y ponerlos a disposición temporal de otra empresa. #Las ETT actúan como intermediarias legales para necesidades temporales y son una puerta frecuente al primer empleo.
+  ~Un organismo público del ayuntamiento.
+  ~Una red social de vídeos.
+}
+
+::2FPB_T05_P03::Cuando trabajas contratado a través de una ETT en otra empresa, tienes derecho a cobrar\: {
+  ~La mitad del salario mínimo.
+  =Exactamente lo mismo que corresponda según el convenio colectivo de la empresa donde trabajas. #La ley garantiza igualdad retributiva respecto al convenio de la empresa usuaria.
+  ~Solo propinas.
+  ~Nada durante las dos primeras semanas.
+}
+
+::2FPB_T05_P04::¿En qué consiste la técnica de la «autocandidatura»? {
+  ~Esperar sentado a que te llame el SEPE.
+  =Enviar o entregar tu currículum directamente a empresas donde te gustaría trabajar aunque no hayan publicado oferta. #Demuestra iniciativa propia y accede al mercado oculto de ofertas no publicadas.
+  ~Presentarte a unas oposiciones de juez.
+  ~Copiar la carta de presentación de otro compañero.
+}
+
+::2FPB_T05_P05::Si vas a entregar tu CV en mano a un comercio o restaurante, ¿qué es lo más recomendable? {
+  ~Ir en pijama a la hora de más clientes.
+  =Acudir en un horario tranquilo, bien arreglado, saludar con educación y entregarlo al encargado o responsable. #Elegir una hora tranquila facilita que te atiendan bien y causes buena impresión.
+  ~Dejarlo tirado encima de una mesa sin decir nada.
+  ~Mandar a un amigo a que lo entregue por ti.
+}
+
+::2FPB_T05_P06::¿Para qué sirve principalmente la red profesional LinkedIn? {
+  ~Para subir memes y bailes.
+  =Para mostrar tu formación, seguir empresas de tu sector, ver ofertas y crear red de contactos profesionales. #LinkedIn es la principal red profesional digital para conectar con empresas y sectores.
+  ~Para pagar impuestos de autónomos.
+  ~Para sustituir al DNI electrónico.
+}
+
+::2FPB_T05_P07::Al leer una oferta de empleo real, si cumples todos los requisitos obligatorios pero te falta alguno «valorable», ¿qué conviene hacer? {
+  ~Descartarla al instante sin intentarlo.
+  =Inscribirte igualmente destacando tus puntos fuertes, prácticas y ganas de aprender. #Lo «valorable» no excluye la candidatura; mostrar actitud y encaje puede darte la entrevista.
+  ~Mentir poniendo títulos que no tienes.
+  ~Llamar para discutir sobre la oferta.
+}
+
+::2FPB_T05_P08::¿Cuál de estas señales delata casi siempre una ESTAFA de empleo por internet? {
+  ~Indicar el convenio colectivo aplicable.
+  ~Pedir que envíes el CV en PDF.
+  =Exigir dinero por adelantado (Bizum/transferencia) para «material» o pedir foto del DNI antes de ninguna entrevista real. #Ningún empleo legítimo cobra al candidato por trabajar ni pide datos bancarios/DNI sin garantías.
+  ~Citar al candidato a una entrevista presencial en la sede de la empresa.
+}
+
+::2FPB_T05_P09::¿Qué es el networking? {
+  =Crear y cuidar una red de contactos profesionales que puedan avisarte de oportunidades laborales. #Mantener contacto respetuoso con entorno educativo y laboral multiplica las referencias.
+  ~Arreglar cables de internet únicamente.
+  ~Trabajar sin contrato con familiares.
+  ~Hacer horas extra gratis.
+}
+
+::2FPB_T05_P10::¿Qué ventaja tiene analizar los perfiles reales de los puestos de tu empresa de prácticas? {
+  =Te ayuda a saber qué formación, carnets o competencias necesitas reforzar para optar a esos puestos en el futuro. #Conocer los requisitos reales orienta tu formación posterior (Grado Medio, carnets, idiomas).
+  ~Sirve para evitar tener que hacer entrevistas.
+  ~No aporta ninguna información útil.
+  ~Permite cobrar sin fichar.
+}
+
+$CATEGORY: IPE_2_FPB/T06_06_herramientas_para_la_insercion_laboral
+
+::2FPB_T06_P01::¿Cuál es el formato y nombre más profesional para enviar tu currículum por correo electrónico? {
+  ~curriculum_nuevo2_sin_acabar.docx
+  =CV_Nombre_Apellido.pdf #El PDF mantiene el diseño intacto en cualquier dispositivo y el nombre identifica rápidamente al candidato.
+  ~foto_cv.jpg
+  ~texto1.txt
+}
+
+::2FPB_T06_P02::¿Qué extensión máxima es la más recomendable para el CV de un titulado reciente de FP Básica? {
+  =1 sola página clara, ordenada y sin paja. #Los técnicos de selección dedican pocos segundos al primer vistazo; 1 página bien estructurada es lo ideal.
+  ~5 páginas contando desde educación infantil.
+  ~Media servilleta.
+  ~10 páginas con letra gigante.
+}
+
+::2FPB_T06_P03::¿En qué orden se colocan los estudios y prácticas dentro de un Currículum Vitae? {
+  ~Orden alfabético.
+  =Orden cronológico inverso (lo más reciente primero). #Mostrar primero lo más actual resalta inmediatamente tu titulación de FPB y tus prácticas recientes.
+  ~Lo más antiguo primero.
+  ~Desordenados según quepan.
+}
+
+::2FPB_T06_P04::¿Qué dirección de correo electrónico es la más adecuada para buscar trabajo? {
+  ~el_crack_2008@hotmail.com
+  =laura.garcia.lopez@gmail.com #Un correo con nombre y apellidos transmite seriedad y madurez profesional.
+  ~odio_madrugar99@gmail.com
+  ~princesita_vip@yahoo.es
+}
+
+::2FPB_T06_P05::¿Para qué sirve la plataforma oficial Europass? {
+  ~Para comprar billetes de avión baratos.
+  =Para crear gratuitamente currículums y cartas de motivación con formato oficial europeo en PDF. #Europass ofrece plantillas europeas gratuitas muy valoradas y estructuradas por competencias.
+  ~Para pagar multas de tráfico.
+  ~Para jugar online en clase.
+}
+
+::2FPB_T06_P06::En un CV, el apartado de «Perfil profesional» al principio debe\: {
+  =Resumir en 2–3 líneas quién eres, qué formación/prácticas tienes y qué puesto buscas. #Un buen extracto inicial engancha al reclutador y adapta el CV al puesto concreto.
+  ~Contar toda tu vida personal desde los 5 años.
+  ~Incluir tus contraseñas de redes sociales.
+  ~Copiar la biografía de un famoso.
+}
+
+::2FPB_T06_P07::¿Cuál es el objetivo principal de la «carta de presentación»? {
+  ~Repetir exactamente la misma lista de fechas del CV pero más larga.
+  =Explicar brevemente por qué te interesa esa empresa y qué puedes aportar al puesto. #Personaliza tu candidatura y demuestra interés real por la empresa concreta.
+  ~Pedir vacaciones antes de empezar.
+  ~Criticar a tu anterior centro de prácticas.
+}
+
+::2FPB_T06_P08::Si te citan a una entrevista presencial a las 10\:00, ¿a qué hora conviene llegar? {
+  ~A las 10\:15 para no parecer desesperado.
+  ~A las 08\:30 a esperar dos horas.
+  =Unos 10 minutos antes (09\:50), con el móvil en silencio total. #Llegar unos 10 minutos antes muestra puntualidad sin generar esperas incómodas.
+  ~A las 11\:00 sin avisar.
+}
+
+::2FPB_T06_P09::En una entrevista, si te preguntan «¿Cuál es tu mayor defecto o aspecto a mejorar?», la mejor estrategia es\: {
+  ~Decir «no tengo ningún defecto, soy perfecto».
+  =Reconocer un aspecto real a mejorar y explicar qué medidas concretas estás tomando para corregirlo. #Transmite autoconocimiento, honestidad y capacidad de mejora continua.
+  ~Contar algo muy negativo y decir que nunca cambiarás.
+  ~Quedarte en silencio mirando el suelo.
+}
+
+::2FPB_T06_P10::Si la entrevista de trabajo es por videollamada desde casa, debes cuidar especialmente\: {
+  ~Hacerla desde la cama con la televisión encendida detrás.
+  =Probar antes cámara/micrófono/conexión, elegir fondo ordenado y neutro, buena luz y vestir igual que en presencial. #Una entrevista online sigue siendo una entrevista profesional en todos sus detalles.
+  ~Apagar la cámara todo el tiempo sin avisar.
+  ~Comer durante la conversación.
+}

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diapositivas 2.º FP Básica · Tema 3: La jornada laboral y la nómina</title>
+  <link rel="stylesheet" href="slides.css">
+</head>
+<body>
+  <header class="deck-bar">
+    <div><strong>2.º FP Básica · Tema 3: La jornada laboral y la nómina</strong></div>
+    <div style="display:flex;gap:0.45rem;align-items:center;">
+      <a href="index.html">Todos los temas</a>
+      <a href="../web/unidades/2-03-jornada-laboral-y-nomina.html">Apuntes</a>
+      <button onclick="prevSlide()">←</button>
+      <span id="counter" style="min-width:56px;text-align:center;">1 / 12</span>
+      <button onclick="nextSlide()">→</button>
+      <button onclick="toggleFullscreen()">Pantalla completa (F)</button>
+      <button onclick="window.print()">Imprimir / PDF</button>
+    </div>
+  </header>
+  <div class="progress"><div class="progress-fill" id="progress-fill"></div></div>
+  <main class="stage">
+    <section class="slide title-slide active">
+              <span class="tag">IPE · 2.º FP Básica · Tema 3</span>
+              <h1>La jornada laboral y la nómina</h1>
+              <p>Resultado de Aprendizaje 9 (RA 9 — Parte 3 · 1.er trimestre): Comprende la regulación básica de la jornada laboral, descansos, permisos y estructura de la nómina, interpretando documentos reales de la empresa. | Evaluación: 9,00 % aula / 3,50 % empresa (12,50 % del curso).</p>
+              <p style="margin-top:2rem;font-size:0.95rem;opacity:0.8;">Usa las flechas ← → o Espacio para avanzar · Pulsa F para pantalla completa</p>
+            </section><section class="slide"><h2>¿Qué vas a aprender en este tema?</h2><ol>
+<li>Conocer los límites legales de la <strong>jornada laboral</strong>, los <strong>descansos obligatorios</strong>, los <strong>permisos retribuidos</strong> y las <strong>vacaciones</strong>.</li>
+<li>Saber cómo funcionan las <strong>horas extraordinarias</strong> (y cuándo están prohibidas).</li>
+<li>Entender todas las partes de una <strong>nómina</strong>: <strong>encabezado, devengos (salario bruto), deducciones y líquido a percibir (salario neto)</strong>.</li>
+<li>Calcular paso a paso el <strong>salario neto</strong> de un supuesto práctico sencillo.</li>
+<li>Interpretar tu <strong>horario real y una nómina o contrato modelo</strong> en tu empresa (el criterio de mayor peso dualizado en 2.º curso).</li>
+</ol></section><section class="slide"><h2>1. Jornada laboral, horarios, descansos y vacaciones</h2><p>La <strong>jornada laboral</strong> es el tiempo diario, semanal o anual que dedicas a trabajar. La empresa debe llevar un <strong>registro diario de jornada</strong> (fichaje de entrada y salida).</p>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Concepto</th><th>Mínimo / límite en el Estatuto de los Trabajadores</th><th>Particularidades importantes</th></tr></thead><tbody><tr><td><strong>Jornada ordinaria máxima</strong></td><td><strong>40 horas semanales</strong> de promedio anual (máx. <strong>9 h diarias</strong> salvo pacto distinto en convenio).</td><td>En menores de 18 años: <strong>máximo 8 horas diarias</strong> (incluyendo formación).</td></tr><tr><td><strong>Descanso en jornada continua</strong></td><td><strong>15 minutos</strong> si la jornada seguida supera las <strong>6 horas</strong>.</td><td>En menores de 18 años: <strong>30 minutos</strong> si supera las <strong>4 h y media</strong>.</td></tr><tr><td><strong>Descanso entre jornadas</strong></td><td>Mínimo <strong>12 horas</strong> entre el final de un turno y el inicio del siguiente.</td><td>Garantiza el sueño y recuperación diarios.</td></tr><tr><td><strong>Descanso semanal</strong></td><td><strong>1 día y medio seguido</strong> (normalmente sábado tarde + domingo).</td><td>En menores de 18 años: <strong>2 días seguidos</strong>.</td></tr><tr><td><strong>Horas extraordinarias</strong></td><td>Máximo <strong>80 horas al año</strong> (voluntarias, salvo fuerza mayor); se pagan o se compensan con descanso.</td><td><strong>Prohibidas</strong> para menores de 18 años y trabajadores nocturnos.</td></tr><tr><td><strong>Vacaciones retribuidas</strong></td><td>Mínimo <strong>30 días naturales al año</strong> (2,5 días por cada mes trabajado).</td><td><strong>No se pueden cambiar por dinero</strong> (salvo si acaba el contrato sin haberlas disfrutado).</td></tr></tbody></table></div>
+<blockquote class="callout"><strong>Permisos retribuidos habituales (cobrando igual):</strong> 15 días naturales por matrimonio/pareja de hecho registrada; días por fallecimiento, accidente o enfermedad grave/hospitalización de familiares cercanos; 1 día por traslado de domicilio habitual; y tiempo indispensable para deberes públicos o exámenes oficiales. <em>(Consulta siempre tu convenio para ver los días exactos).</em></blockquote></section><section class="slide"><h2>2. Estructura básica de la nómina y cálculo sencillo</h2><p>La <strong>nómina</strong> (recibo de salarios) es el documento mensual obligatorio que justifica cuánto has ganado y qué descuentos se han hecho para la Seguridad Social y Hacienda.</p>
+<pre class="schema"><code>  1. ENCABEZAMIENTO        (Datos empresa + trabajador + categoría + periodo)
+          +
+  2. DEVENGOS              (Lo que sumas = SALARIO BRUTO:
+                            Salario Base + Complementos + Pagas extra)
+          -
+  3. DEDUCCIONES           (Lo que se descuenta por ley:
+                            Cotizaciones a la Seguridad Social + Retención IRPF)
+          =
+  4. LÍQUIDO A PERCIBIR    (SALARIO NETO: el dinero real que llega a tu banco)</code></pre></section><section class="slide"><h2>2. Estructura básica de la nómina y cálculo sencillo — Ejemplo práctico desglosado de nómina sencilla (cifras ficticias de ejemplo)</h2><p>Imagina un trabajador recién titulado con <strong>categoría de Auxiliar</strong> en un mes normal:</p>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Bloque de la nómina</th><th>Concepto</th><th>Importe ejemplo</th><th>Explicación sencilla</th></tr></thead><tbody><tr><td><strong>DEVENGOS (Suman)</strong></td><td>Salario base</td><td>1.150,00 €</td><td>Sueldo fijo según tu categoría en convenio.</td></tr><tr><td></td><td>Plus de transporte / actividad</td><td>90,00 €</td><td>Complemento según convenio o gastos.</td></tr><tr><td></td><td>Prorrata de pagas extra <em>(si van repartidas cada mes)</em></td><td>191,67 €</td><td>Dos pagas extra repartidas en 12 meses.</td></tr><tr><td><strong>→ TOTAL DEVENGADO</strong></td><td><strong>Salario Bruto</strong></td><td><strong>1.431,67 €</strong></td><td>Todo lo generado antes de descuentos.</td></tr><tr><td><strong>DEDUCCIONES (Restan)</strong></td><td>Cotización a Seguridad Social <em>(contingencias comunes, desempleo, FP, MEI… ~6,47 % aprox.)</em></td><td>− 92,63 €</td><td>Tu aportación para sanidad, paro, baja y pensión.</td></tr><tr><td></td><td>Retención de <strong>IRPF</strong> <em>(ejemplo 4 % según salario y situación familiar)</em></td><td>− 57,27 €</td><td>Adelanto del impuesto de la renta a Hacienda.</td></tr><tr><td><strong>→ TOTAL A DEDUCIR</strong></td><td>Suma de descuentos</td><td><strong>− 149,90 €</strong></td><td>Dinero que ingresa la empresa a SS y Hacienda por ti.</td></tr><tr><td><strong>LÍQUIDO A PERCIBIR</strong></td><td><strong>Salario Neto (en mano / banco)</strong></td><td><strong>1.281,77 €</strong></td><td><strong>Total Devengado (1.431,67 €) − Deducciones (149,90 €)</strong>.</td></tr></tbody></table></div>
+<blockquote class="callout"><strong>Ejemplo en FP Básica (Comercio / Mantenimiento):</strong> Cuando vayas a una entrevista y te digan <em>«el sueldo son 1.400 €»</em>, pregunta siempre con educación si son <strong>brutos</strong> (antes de descuentos) o <strong>netos</strong> (lo que entra en tu cuenta). Además, recuerda que tener <strong>14 pagas</strong> (12 meses + junio y diciembre) o <strong>12 pagas prorrateadas</strong> da el mismo dinero al año, pero cambia lo que cobras cada mes.</blockquote></section><section class="slide"><h2>2. Estructura básica de la nómina y cálculo sencillo — En tu estancia en empresa (Dualización — CE 9.d: 3,50 %)</h2><p>Este es el criterio con <strong>mayor porcentaje dualizado en todo 2.º curso (3,50 %)</strong>. Durante tu estancia en empresa deberás:</p>
+<ol>
+<li>Identificar tu <strong>jornada real, horario de entrada/salida y pausas</strong> en el centro.</li>
+<li>Analizar una <strong>nómina modelo o contrato tipo</strong> facilitado por la empresa (sin datos personales sensibles de terceros) con la <strong>ficha de análisis de jornada y nómina visada por el tutor</strong>.</li>
+</ol></section><section class="slide"><h2>Actividades prácticas — Actividad 1: Supuestos prácticos de jornada y descansos</h2><p>Resuelve estos tres casos según el Estatuto de los Trabajadores:</p>
+<ol>
+<li><strong>Andrea (18 años, Electricidad)</strong> termina su turno un martes a las <strong>22:00</strong> y su encargado le pide volver el miércoles a las <strong>07:00</strong> de la mañana. ¿Es legal? ¿Por qué?</li>
+<li><strong>Lucas (17 años, Cocina)</strong> trabaja los sábados una jornada continua de <strong>5 horas seguidas</strong> sin parar. ¿Tiene derecho a descanso dentro de esa jornada? ¿De cuántos minutos?</li>
+<li><strong>Sofía (Servicios Administrativos)</strong> termina un contrato temporal de <strong>6 meses</strong> sin haber disfrutado ni un solo día de vacaciones. ¿Cuántos días de vacaciones generó y qué ocurre con ellos al acabar el contrato?</li>
+</ol></section><section class="slide"><h2>Actividades prácticas — Actividad 2: Calcula el salario neto paso a paso</h2><p>Calcula el <strong>Total Devengado (Bruto)</strong>, el <strong>Total a Deducir</strong> y el <strong>Líquido a Percibir (Neto)</strong> de estas dos nóminas de ejemplo:</p>
+<ul>
+<li><strong>Nómina A (12 pagas prorrateadas):</strong> Salario base <code>1.200 €</code> + Plus convenio <code>80 €</code> + Prorrata pagas extra <code>200 €</code>. Descuentos: Seguridad Social <code>96,20 €</code> e IRPF <code>60,00 €</code>.</li>
+<li><strong>Nómina B (14 pagas, mes normal):</strong> Salario base <code>1.180 €</code> + Plus nocturnidad <code>110 €</code>. Descuentos: Seguridad Social <code>83,50 €</code> e IRPF <code>51,60 €</code>.</li>
+</ul></section><section class="slide"><h2>Actividades prácticas — Actividad 3: Ficha de análisis de jornada y nómina en empresa (Dualización · CE 9.d)</h2><p>Cumplimenta esta ficha en tu empresa con la ayuda del tutor de empresa (usando un modelo anónimo o tus propios datos horarios):</p>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Aspecto analizado en la empresa</th><th>Dato observado</th></tr></thead><tbody><tr><td><strong>Horario diario y descanso en jornada</strong></td><td></td></tr><tr><td><strong>Cómo se registra la jornada (fichaje / hoja / app)</strong></td><td></td></tr><tr><td><strong>Tipo de pagas del sector (12 prorrateadas o 14 pagas)</strong></td><td></td></tr><tr><td><strong>3 conceptos que aparecen en una nómina modelo de la empresa</strong></td><td>1. _________________ · 2. _________________ · 3. _________________</td></tr><tr><td><strong>Diferencia observada entre Total Devengado y Líquido a Percibir</strong></td><td></td></tr></tbody></table></div>
+<p><em>Ficha visada por el tutor de empresa (CE 9.d · 3,50 %):</em> Fecha: __________ · Firma tutor/a: _______________</p>
+<details class="solutions card border-success-subtle bg-success-subtle bg-opacity-10 p-3 my-3"><summary class="fw-bold text-success-emphasis">Pauta de corrección y criterios de logro (docente)</summary><div class="solutions-body mt-2"><ul>
+<li><strong>Actividad 1:</strong> 1) Ilegal: entre las 22:00 y las 07:00 pasan solo 9 horas, y el descanso mínimo entre jornadas es de 12 horas; 2) Sí, por ser menor de 18 años y superar las 4,5 horas continuas, tiene derecho a 30 minutos; 3) 2,5 días × 6 meses = 15 días naturales, que al finalizar el contrato se le deben abonar en el finiquito.</li>
+<li><strong>Actividad 2:</strong> Nómina A: Bruto = <code>1.480,00 €</code>; Deducciones = <code>156,20 €</code>; Neto = <code>1.323,80 €</code>. Nómina B: Bruto = <code>1.290,00 €</code>; Deducciones = <code>135,10 €</code>; Neto = <code>1.154,90 €</code>.</li>
+<li><strong>Actividad 3 (Dualizada):</strong> Identifica horario real, método de registro obligatorio de jornada y estructura básica de una nómina o contrato modelo visado por el tutor (3,50 %).</li>
+</ul></div></details></section><section class="slide"><h2>Test de autoevaluación</h2><p><strong>1. Según el Estatuto de los Trabajadores, la jornada ordinaria máxima en cómputo anual es de:</strong></p>
+<ul>
+<li>a) 60 horas semanales.</li>
+<li>b) 40 horas semanales de promedio anual.</li>
+<li>c) 20 horas semanales obligatorias para todo el mundo.</li>
+<li>d) 14 horas diarias sin descanso.</li>
+</ul>
+<p><strong>2. ¿Cuántas horas deben pasar como mínimo entre el final de una jornada de trabajo y el inicio de la siguiente?</strong></p>
+<ul>
+<li>a) 6 horas.</li>
+<li>b) 8 horas.</li>
+<li>c) 12 horas.</li>
+<li>d) 24 horas.</li>
+</ul>
+<p><strong>3. Si un trabajador mayor de edad hace una jornada diaria continua de 7 horas sin partir, ¿qué descanso mínimo obligatorio tiene dentro de la jornada?</strong></p>
+<ul>
+<li>a) Ninguno.</li>
+<li>b) 15 minutos como mínimo (y 30 min en menores de 18 años si supera 4,5 horas).</li>
+<li>c) 2 horas siempre.</li>
+<li>d) 5 minutos solamente.</li>
+</ul>
+<p><strong>4. ¿Cuál es el mínimo legal de vacaciones retribuidas al año en España por año completo trabajado?</strong></p>
+<ul>
+<li>a) 15 días naturales.</li>
+<li>b) 20 días naturales.</li>
+<li>c) 30 días naturales.</li>
+<li>d) 45 días naturales.</li>
+</ul>
+<p><strong>5. ¿Se pueden cambiar las vacaciones anuales por dinero mientras sigues trabajando en la empresa?</strong></p>
+<ul>
+<li>a) Sí, siempre que quieras.</li>
+<li>b) No, deben disfrutarse como descanso (solo se pagan las no disfrutadas al terminar el contrato en el finiquito).</li>
+<li>c) Sí, en agosto.</li>
+<li>d) Depende de si tienes coche propio.</li>
+</ul>
+<p><strong>6. En una nómina, los «Devengos» representan:</strong></p>
+<ul>
+<li>a) El dinero que te quita Hacienda.</li>
+<li>b) Todas las cantidades brutas que suman a favor del trabajador (salario base, complementos, pagas extra).</li>
+<li>c) Las multas por llegar tarde.</li>
+<li>d) El saldo total de la empresa.</li>
+</ul>
+<p><strong>7. ¿Qué dos grandes deducciones aparecen casi siempre en la nómina de un trabajador por cuenta ajena?</strong></p>
+<ul>
+<li>a) IVA y factura de la luz.</li>
+<li>b) Cotizaciones a la Seguridad Social y retención de IRPF.</li>
+<li>c) Alquiler del local y gasolina.</li>
+<li>d) Préstamo personal y seguro del coche.</li>
+</ul>
+<p><strong>8. Si tu nómina marca un Total Devengado de 1.350 € y un Total a Deducir de 140 €, ¿cuál es tu Salario Neto (líquido a percibir)?</strong></p>
+<ul>
+<li>a) 1.490 €.</li>
+<li>b) 1.350 €.</li>
+<li>c) 1.210 €.</li>
+<li>d) 140 €.</li>
+</ul>
+<p><strong>9. ¿Qué significa tener las «pagas extras prorrateadas» en 12 mensualidades?</strong></p>
+<ul>
+<li>a) Que no cobras pagas extras nunca.</li>
+<li>b) Que las dos pagas extraordinarias se dividen entre 12 y se cobran un poco cada mes en la nómina ordinaria.</li>
+<li>c) Que cobras el doble en diciembre y nada en verano.</li>
+<li>d) Que las paga el ayuntamiento.</li>
+</ul>
+<p><strong>10. ¿Qué obligación tiene toda empresa respecto al horario diario de su plantilla?</strong></p>
+<ul>
+<li>a) Llevar un registro diario de jornada (entrada y salida) de cada trabajador.</li>
+<li>b) Dejar que nadie apunte sus horas.</li>
+<li>c) Borrar los horarios cada viernes.</li>
+<li>d) Contar únicamente las horas de los lunes.</li>
+</ul>
+<details class="solutions card border-success-subtle bg-success-subtle bg-opacity-10 p-3 my-3"><summary class="fw-bold text-success-emphasis">Ver soluciones del test (haz clic para desplegar)</summary><div class="solutions-body mt-2"><ol>
+<li><strong>b)</strong> El límite general del ET es de 40 horas semanales de promedio anual.</li>
+<li><strong>c)</strong> Entre el fin de una jornada y el comienzo de la siguiente debe haber al menos 12 horas.</li>
+<li><strong>b)</strong> Al superar 6 horas seguidas corresponde mínimo 15 min (y 30 min para menores si supera 4,5 h).</li>
+<li><strong>c)</strong> El mínimo legal del ET es de 30 días naturales por año completo (o parte proporcional).</li>
+<li><strong>b)</strong> El descanso anual es irrenunciable mientras dure el contrato; solo se liquida económicamente si finaliza la relación laboral sin haberlo disfrutado.</li>
+<li><strong>b)</strong> La suma de los devengos constituye el salario bruto del mes.</li>
+<li><strong>b)</strong> Las deducciones legales principales son Seguridad Social y retención a cuenta del IRPF.</li>
+<li><strong>c)</strong> Líquido a percibir = Devengos (1.350 €) − Deducciones (140 €) = 1.210 €.</li>
+<li><strong>b)</strong> El total anual es el mismo, pero repartido mes a mes en lugar de recibir dos pagas extra aparte.</li>
+<li><strong>a)</strong> El registro diario de jornada es obligatorio para controlar horarios y evitar horas extra impagadas.</li>
+</ol></div></details></section><section class="slide"><h2>Resumen rápido del tema</h2><ul>
+<li>La <strong>jornada ordinaria máxima</strong> es de <strong>40 h semanales</strong> en promedio anual, con <strong>12 h entre jornadas</strong>, <strong>1,5 días</strong> de descanso semanal (2 días en menores) y <strong>30 días naturales</strong> de vacaciones al año.</li>
+<li>Los menores de 18 años tienen <strong>jornada máxima de 8 h/día</strong>, descanso de <strong>30 min</strong> desde 4,5 h y prohibidas las <strong>horas extra</strong>.</li>
+<li>En la <strong>nómina</strong>: <strong>Total Devengado (Bruto) − Deducciones (Seguridad Social + IRPF) = Líquido a Percibir (Neto)</strong>.</li>
+<li>En tu estancia en empresa identificarás tu <strong>jornada real</strong> y analizarás una <strong>nómina o contrato modelo</strong> con tu tutor.</li>
+</ul></section><section class="slide"><h2>Glosario</h2><ul>
+<li><strong>Deducciones:</strong> Cantidades descontadas del salario bruto en la nómina (principalmente Seguridad Social e IRPF).</li>
+<li><strong>Devengos:</strong> Suma de todos los conceptos salariales y no salariales que generan el salario bruto mensual.</li>
+<li><strong>Finiquito:</strong> Documento que liquida las cantidades pendientes al terminar un contrato (días trabajados, parte proporcional de pagas extra y vacaciones no disfrutadas).</li>
+<li><strong>IRPF:</strong> Impuesto sobre la Renta de las Personas Físicas; retención que adelanta el trabajador a Hacienda en cada nómina.</li>
+<li><strong>Líquido a percibir (Salario Neto):</strong> Dinero real que recibe el trabajador en su cuenta tras restar las deducciones al salario bruto.</li>
+<li><strong>Pagas extra prorrateadas:</strong> Sistema en el que el importe de las pagas extraordinarias se reparte mes a mes dentro de las 12 nóminas.</li>
+<li><strong>Registro de jornada:</strong> Control diario obligatorio de la hora de entrada y salida de cada persona trabajadora.</li>
+</ul></section>
+  </main>
+  <script>const slides = Array.from(document.querySelectorAll('.slide'));
+let current = 0;
+const counter = document.getElementById('counter');
+const fill = document.getElementById('progress-fill');
+
+function showSlide(idx) {
+  current = Math.max(0, Math.min(slides.length - 1, idx));
+  slides.forEach((s, i) => s.classList.toggle('active', i === current));
+  if (counter) counter.textContent = (current + 1) + ' / ' + slides.length;
+  if (fill) fill.style.width = (((current + 1) / slides.length) * 100) + '%';
+}
+function nextSlide() { showSlide(current + 1); }
+function prevSlide() { showSlide(current - 1); }
+function toggleFullscreen() {
+  if (!document.fullscreenElement) document.documentElement.requestFullscreen();
+  else document.exitFullscreen();
+}
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'ArrowRight' || e.key === ' ' || e.key === 'PageDown') { e.preventDefault(); nextSlide(); }
+  else if (e.key === 'ArrowLeft' || e.key === 'PageUp') { e.preventDefault(); prevSlide(); }
+  else if (e.key === 'Home') { showSlide(0); }
+  else if (e.key === 'End') { showSlide(slides.length - 1); }
+  else if (e.key.toLowerCase() === 'f') { toggleFullscreen(); }
+});
+showSlide(0);</script>
+</body>
+</html>

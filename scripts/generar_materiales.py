@@ -35,8 +35,12 @@ AULES_DIR = DOCS_DIR / "aules-moodle"
 
 @dataclass
 class UnitDoc:
+    course: int          # 1 o 2
+    course_slug: str     # "primero" o "segundo"
+    course_label: str    # "1.º FP Básica" o "2.º FP Básica"
     num: int
-    slug: str
+    slug: str            # ej. "1-01-trabajo-salud-y-prl"
+    file_stem: str       # ej. "01-trabajo-salud-y-prl"
     title: str
     short_title: str
     ra_text: str
@@ -45,34 +49,48 @@ class UnitDoc:
     blocks: List[Block]
 
 
+COURSE_META = [
+    (1, "primero", "1.º FP Básica", "1.º Curso · Prevención y Orientación Profesional (RA 1–RA 7)"),
+    (2, "segundo", "2.º FP Básica", "2.º Curso · Empleabilidad y Relaciones Laborales (RA 8–RA 9)"),
+]
+
+
 def load_units() -> List[UnitDoc]:
     units: List[UnitDoc] = []
-    for idx, md_path in enumerate(sorted(UNIDADES_DIR.glob("*.md")), start=1):
-        md_text = md_path.read_text(encoding="utf-8")
-        blocks = parse_markdown(md_text, strip_nav=True)
-        title = md_path.stem
-        ra_text = ""
-        for b in blocks:
-            if b.kind == "heading" and b.level == 1:
-                title = inline_to_plain(b.text)
-                break
-        for b in blocks:
-            if b.kind == "quote" and "Resultado de Aprendizaje" in b.text:
-                ra_text = inline_to_plain(b.text)
-                break
-        short_title = re.sub(r"^UD\s+\d+:\s*", "", title)
-        units.append(
-            UnitDoc(
-                num=idx,
-                slug=md_path.stem,
-                title=title,
-                short_title=short_title,
-                ra_text=ra_text,
-                md_path=md_path,
-                md_text=md_text,
-                blocks=blocks,
+    for course_num, c_slug, c_label, _ in COURSE_META:
+        c_dir = UNIDADES_DIR / c_slug
+        if not c_dir.is_dir():
+            continue
+        for idx, md_path in enumerate(sorted(c_dir.glob("*.md")), start=1):
+            md_text = md_path.read_text(encoding="utf-8")
+            blocks = parse_markdown(md_text, strip_nav=True)
+            title = md_path.stem
+            ra_text = ""
+            for b in blocks:
+                if b.kind == "heading" and b.level == 1:
+                    title = inline_to_plain(b.text)
+                    break
+            for b in blocks:
+                if b.kind == "quote" and "Resultado de Aprendizaje" in b.text:
+                    ra_text = inline_to_plain(b.text)
+                    break
+            short_title = re.sub(r"^(UD|Tema)\s+\d+:\s*", "", title)
+            units.append(
+                UnitDoc(
+                    course=course_num,
+                    course_slug=c_slug,
+                    course_label=c_label,
+                    num=idx,
+                    slug=f"{course_num}-{md_path.stem}",
+                    file_stem=md_path.stem,
+                    title=title,
+                    short_title=short_title,
+                    ra_text=ra_text,
+                    md_path=md_path,
+                    md_text=md_text,
+                    blocks=blocks,
+                )
             )
-        )
     return units
 
 
@@ -491,29 +509,41 @@ def slugify_id(text: str) -> str:
     return s[:48] or "sec"
 
 
-def build_unit_dropdown_items(units: List[UnitDoc], prefix: str, active_num: int = 0) -> str:
-    items = []
-    for u in units:
-        is_act = u.num == active_num
-        cls = "dropdown-item active" if is_act else "dropdown-item"
-        badge = "badge text-bg-light text-primary me-1" if is_act else "badge text-bg-primary me-1"
-        check = ' <i class="bi bi-check2 ms-1"></i>' if is_act else ""
-        items.append(
-            f'<li><a class="{cls}" href="{prefix}{u.slug}.html"><span class="{badge}">UD {u.num}</span> {html.escape(u.short_title)}{check}</a></li>'
-        )
+def build_unit_dropdown_items(units: List[UnitDoc], prefix: str, active_slug: str = "") -> str:
+    items: List[str] = []
+    for c_num, _, c_label, _ in COURSE_META:
+        c_units = [u for u in units if u.course == c_num]
+        if not c_units:
+            continue
+        items.append(f'<li><h6 class="dropdown-header">{html.escape(c_label)}</h6></li>')
+        for u in c_units:
+            is_act = u.slug == active_slug
+            cls = "dropdown-item active" if is_act else "dropdown-item"
+            badge = "badge text-bg-light text-primary me-1" if is_act else ("badge text-bg-primary me-1" if c_num == 1 else "badge text-bg-success me-1")
+            check = ' <i class="bi bi-check2 ms-1"></i>' if is_act else ""
+            items.append(
+                f'<li><a class="{cls}" href="{prefix}{u.slug}.html"><span class="{badge}">{u.course}.º · T{u.num}</span> {html.escape(u.short_title)}{check}</a></li>'
+            )
     return "".join(items)
 
 
-def build_unit_mini_nav(units: List[UnitDoc], prefix: str, active_num: int = 0) -> str:
-    links = []
-    for u in units:
-        cls = "unit-mini-link current" if u.num == active_num else "unit-mini-link"
-        links.append(
-            f'<a class="{cls}" href="{prefix}{u.slug}.html">'
-            f'<span class="badge {"text-bg-primary" if u.num == active_num else "text-bg-secondary"}">UD {u.num}</span>'
-            f'<span class="text-truncate">{html.escape(u.short_title)}</span></a>'
-        )
-    return "".join(links)
+def build_unit_mini_nav(units: List[UnitDoc], prefix: str, active_slug: str = "") -> str:
+    parts: List[str] = []
+    for c_num, _, c_label, _ in COURSE_META:
+        c_units = [u for u in units if u.course == c_num]
+        if not c_units:
+            continue
+        parts.append(f'<div class="small fw-bold text-body-secondary mt-2 mb-1">{html.escape(c_label)}</div>')
+        for u in c_units:
+            is_act = u.slug == active_slug
+            cls = "unit-mini-link current" if is_act else "unit-mini-link"
+            b_cls = "text-bg-primary" if is_act else ("text-bg-secondary" if c_num == 1 else "text-bg-success")
+            parts.append(
+                f'<a class="{cls}" href="{prefix}{u.slug}.html">'
+                f'<span class="badge {b_cls}">T{u.num}</span>'
+                f'<span class="text-truncate">{html.escape(u.short_title)}</span></a>'
+            )
+    return "".join(parts)
 
 
 def build_downloads_dropdown(docs_prefix: str) -> str:
@@ -523,13 +553,19 @@ def build_downloads_dropdown(docs_prefix: str) -> str:
             <i class="bi bi-download me-1"></i>Descargas
           </a>
           <ul class="dropdown-menu dropdown-menu-end shadow">
-            <li><h6 class="dropdown-header">Cuadernillos editables</h6></li>
-            <li><a class="dropdown-item" href="{docs_prefix}odt/IPE_FP_Basica_Completo.odt"><i class="bi bi-file-earmark-text text-success me-2"></i>LibreOffice (.odt)</a></li>
-            <li><a class="dropdown-item" href="{docs_prefix}docx/IPE_FP_Basica_Completo.docx"><i class="bi bi-file-earmark-word text-primary me-2"></i>Word (.docx)</a></li>
+            <li><h6 class="dropdown-header">1.º FP Básica (8 temas)</h6></li>
+            <li><a class="dropdown-item" href="{docs_prefix}odt/primero/IPE_1_FPB_Completo.odt"><i class="bi bi-file-earmark-text text-success me-2"></i>1.º LibreOffice (.odt)</a></li>
+            <li><a class="dropdown-item" href="{docs_prefix}docx/primero/IPE_1_FPB_Completo.docx"><i class="bi bi-file-earmark-word text-primary me-2"></i>1.º Word (.docx)</a></li>
+            <li><a class="dropdown-item" href="{docs_prefix}aules-moodle/IPE_1_FPB_Preguntas_GIFT.txt"><i class="bi bi-ui-checks text-info me-2"></i>1.º Banco GIFT (80 preg.)</a></li>
             <li><hr class="dropdown-divider"></li>
-            <li><h6 class="dropdown-header">Aules / Moodle</h6></li>
+            <li><h6 class="dropdown-header">2.º FP Básica (6 temas)</h6></li>
+            <li><a class="dropdown-item" href="{docs_prefix}odt/segundo/IPE_2_FPB_Completo.odt"><i class="bi bi-file-earmark-text text-success me-2"></i>2.º LibreOffice (.odt)</a></li>
+            <li><a class="dropdown-item" href="{docs_prefix}docx/segundo/IPE_2_FPB_Completo.docx"><i class="bi bi-file-earmark-word text-primary me-2"></i>2.º Word (.docx)</a></li>
+            <li><a class="dropdown-item" href="{docs_prefix}aules-moodle/IPE_2_FPB_Preguntas_GIFT.txt"><i class="bi bi-ui-checks text-info me-2"></i>2.º Banco GIFT (60 preg.)</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><h6 class="dropdown-header">Aules / Moodle (Completo)</h6></li>
             <li><a class="dropdown-item" href="{docs_prefix}aules-moodle/IPE_FP_Basica_Aules_Paquete_HTML.zip"><i class="bi bi-file-earmark-zip text-warning me-2"></i>Paquete HTML (.zip)</a></li>
-            <li><a class="dropdown-item" href="{docs_prefix}aules-moodle/IPE_FP_Basica_Preguntas_GIFT.txt"><i class="bi bi-ui-checks text-info me-2"></i>Banco 62 preguntas (GIFT)</a></li>
+            <li><a class="dropdown-item" href="{docs_prefix}aules-moodle/IPE_FP_Basica_Preguntas_GIFT.txt"><i class="bi bi-ui-checks-grid text-info me-2"></i>Banco completo GIFT (140 preg.)</a></li>
           </ul>
         </li>"""
 
@@ -672,10 +708,10 @@ def render_interactive_quiz_html(u: UnitDoc) -> str:
     for qnum, qtext, opts, corr, fb in questions:
         opts_html = []
         for letter, opt_txt in opts:
-            oid = f"ud{u.num}_q{qnum}_{letter}"
+            oid = f"c{u.course}_t{u.num}_q{qnum}_{letter}"
             opts_html.append(
                 f'<label class="list-group-item quiz-option d-flex align-items-start gap-2" for="{oid}">'
-                f'<input class="form-check-input mt-1 flex-shrink-0" type="radio" name="ud{u.num}_q{qnum}" id="{oid}" value="{letter}">'
+                f'<input class="form-check-input mt-1 flex-shrink-0" type="radio" name="c{u.course}_t{u.num}_q{qnum}" id="{oid}" value="{letter}">'
                 f'<span><strong>{letter})</strong> {inline_to_html(opt_txt, "strip")}</span></label>'
             )
         cards.append(
@@ -864,29 +900,90 @@ def render_unit_sections_bootstrap(u: UnitDoc, include_cross_links: bool) -> Tup
             f"{body}</div></section>"
         )
 
-        # Insert interactive RIASEC + DAFO lab right before "Actividades prácticas" in UD 1
-        if u.num == 1 and "expectativas de futuro" in lower:
+        # Insert interactive RIASEC + DAFO lab right before "Actividades prácticas" in 1.º Tema 5
+        if u.course == 1 and u.num == 5 and "dafo" in lower:
             toc_links.append('<a class="toc-link" href="#lab-autoconocimiento">Laboratorio interactivo</a>')
             cards_html.append(render_ud1_interactive_lab())
 
     return "\n".join(toc_links), "\n".join(cards_html)
 
 
+def _render_booklet_file(
+    units_subset: List[UnitDoc],
+    out_path: pathlib.Path,
+    page_title: str,
+    cover_badge: str,
+    cover_title: str,
+    cover_subtitle: str,
+    all_units: List[UnitDoc],
+    include_cross_links: bool,
+) -> None:
+    toc_items = "\n".join(
+        f'<li class="mb-1"><a class="text-decoration-none" href="#u{u.slug}"><strong>{html.escape(u.course_label)} · Tema {u.num}:</strong> {html.escape(u.short_title)}</a></li>'
+        for u in units_subset
+    )
+    sections_html_list: List[str] = [
+        f"""<section class="cover card border-0 shadow-sm mb-4">
+          <div class="card-body py-5">
+            <span class="badge text-bg-primary mb-3 fs-6">{html.escape(cover_badge)}</span>
+            <h1 class="display-5 fw-bold text-primary mb-2">{html.escape(cover_title)}</h1>
+            <p class="lead text-body-secondary mb-1">{html.escape(cover_subtitle)}</p>
+            <p class="small text-body-secondary mb-4">LO 3/2022 · Real Decreto 659/2023 · Real Decreto 498/2024</p>
+            <div class="d-flex justify-content-center flex-wrap gap-2 no-print">
+              <button class="btn btn-primary btn-lg" onclick="printDocument(false)"><i class="bi bi-printer me-1"></i>Guardar PDF (alumnado, sin soluciones)</button>
+              <button class="btn btn-outline-primary btn-lg" onclick="printDocument(true)"><i class="bi bi-file-earmark-check me-1"></i>Guardar PDF (docente, con soluciones)</button>
+            </div>
+          </div>
+        </section>
+        <section class="card border-0 shadow-sm mb-4">
+          <div class="card-body p-4">
+            <h2 class="h4 fw-bold mb-3">Índice del cuadernillo</h2>
+            <ol class="mb-3">{toc_items}</ol>
+            <blockquote class="callout mb-0"><strong>Nota sobre PRL (1.º curso, Temas 1 a 4):</strong> Los contenidos de Prevención de Riesgos Laborales (70 % de 1.º) habilitan para funciones de nivel básico y deben superarse antes de iniciar la formación en empresa.</blockquote>
+          </div>
+        </section>"""
+    ]
+    for u in units_subset:
+        u_html = blocks_to_html(u.blocks, link_rewrite="strip")
+        sections_html_list.append(
+            f'<article id="u{u.slug}" class="unit-break card border-0 shadow-sm mb-4"><div class="card-body p-4">{u_html}</div></article>'
+        )
+
+    booklet_extra_nav = '<li class="nav-item"><a class="nav-link text-white active" href="cuadernillo-completo.html"><i class="bi bi-book me-1"></i>Cuadernillos</a></li>'
+    if include_cross_links:
+        booklet_extra_nav += '<li class="nav-item"><a class="nav-link text-white" href="../diapositivas/index.html"><i class="bi bi-easel me-1"></i>Diapositivas</a></li>'
+        booklet_extra_nav += build_downloads_dropdown("../documentos/")
+
+    booklet_html = render_web_page(
+        title=page_title,
+        body_html="\n".join(sections_html_list),
+        css_href="estilos.css",
+        home_href="index.html",
+        extra_nav=booklet_extra_nav,
+        units_dropdown_html=build_unit_dropdown_items(all_units, prefix="unidades/"),
+        use_wide_layout=False,
+        offcanvas_body='<div class="fw-bold text-uppercase small text-body-secondary mb-2">Temario completo</div>' + build_unit_mini_nav(all_units, prefix="unidades/"),
+    )
+    out_path.write_text(booklet_html, encoding="utf-8")
+
+
 def generate_web(units: List[UnitDoc], target_dir: pathlib.Path, include_cross_links: bool = True) -> None:
     u_dir = target_dir / "unidades"
     u_dir.mkdir(parents=True, exist_ok=True)
+    for old_html in u_dir.glob("*.html"):
+        old_html.unlink()
     (target_dir / "estilos.css").write_text(WEB_CSS, encoding="utf-8")
 
     # Individual unit pages with Bootstrap 5 Hero + Sticky Sidebar + Interactive Quiz
     for idx, u in enumerate(units):
         toc_html, sections_html = render_unit_sections_bootstrap(u, include_cross_links=include_cross_links)
         prev_btn = (
-            f'<a class="btn btn-outline-primary" href="{units[idx - 1].slug}.html"><i class="bi bi-arrow-left me-1"></i>UD {units[idx - 1].num}: {html.escape(units[idx - 1].short_title)}</a>'
+            f'<a class="btn btn-outline-primary" href="{units[idx - 1].slug}.html"><i class="bi bi-arrow-left me-1"></i>{html.escape(units[idx - 1].course_label)} · T{units[idx - 1].num}: {html.escape(units[idx - 1].short_title)}</a>'
             if idx > 0
             else "<span></span>"
         )
         next_btn = (
-            f'<a class="btn btn-primary" href="{units[idx + 1].slug}.html">UD {units[idx + 1].num}: {html.escape(units[idx + 1].short_title)}<i class="bi bi-arrow-right ms-1"></i></a>'
+            f'<a class="btn btn-primary" href="{units[idx + 1].slug}.html">{html.escape(units[idx + 1].course_label)} · T{units[idx + 1].num}: {html.escape(units[idx + 1].short_title)}<i class="bi bi-arrow-right ms-1"></i></a>'
             if idx + 1 < len(units)
             else '<a class="btn btn-success" href="../index.html"><i class="bi bi-check-circle me-1"></i>Volver al índice</a>'
         )
@@ -894,16 +991,16 @@ def generate_web(units: List[UnitDoc], target_dir: pathlib.Path, include_cross_l
         if include_cross_links:
             quick_links = f"""
             <div class="d-flex flex-wrap gap-2 mt-3 no-print">
-              <a class="btn btn-sm btn-light text-primary fw-semibold" href="../../diapositivas/ud{u.num:02d}.html"><i class="bi bi-easel2-fill me-1"></i>Diapositivas</a>
-              <a class="btn btn-sm btn-outline-light" href="../../documentos/odt/{u.slug}.odt"><i class="bi bi-file-earmark-text me-1"></i>LibreOffice (.odt)</a>
-              <a class="btn btn-sm btn-outline-light" href="../../documentos/docx/{u.slug}.docx"><i class="bi bi-file-earmark-word me-1"></i>Word (.docx)</a>
+              <a class="btn btn-sm btn-light text-primary fw-semibold" href="../../diapositivas/{u.course}-{u.num:02d}.html"><i class="bi bi-easel2-fill me-1"></i>Diapositivas</a>
+              <a class="btn btn-sm btn-outline-light" href="../../documentos/odt/{u.course_slug}/{u.file_stem}.odt"><i class="bi bi-file-earmark-text me-1"></i>LibreOffice (.odt)</a>
+              <a class="btn btn-sm btn-outline-light" href="../../documentos/docx/{u.course_slug}/{u.file_stem}.docx"><i class="bi bi-file-earmark-word me-1"></i>Word (.docx)</a>
             </div>"""
 
         hero_html = f"""
         <header class="ipe-hero mb-4">
           <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
-            <span class="badge bg-light text-primary fs-6">Unidad Didáctica {u.num}</span>
-            <span class="badge bg-white bg-opacity-25 text-white">Módulo 3159 · FP Básica</span>
+            <span class="badge bg-light text-primary fs-6">{html.escape(u.course_label)} · Tema {u.num}</span>
+            <span class="badge bg-white bg-opacity-25 text-white">Módulo IPE · Dualizado</span>
           </div>
           <h1 class="display-6 fw-bold mb-3">{html.escape(u.short_title)}</h1>
           <div class="ipe-ra-box small">
@@ -913,17 +1010,17 @@ def generate_web(units: List[UnitDoc], target_dir: pathlib.Path, include_cross_l
         </header>
         """
 
-        mini_units_nav = build_unit_mini_nav(units, prefix="", active_num=u.num)
+        mini_units_nav = build_unit_mini_nav(units, prefix="", active_slug=u.slug)
         sidebar_inner = f"""
                 <div class="fw-bold text-uppercase small text-body-secondary mb-2">
-                  <i class="bi bi-list-nested me-1"></i>En esta unidad
+                  <i class="bi bi-list-nested me-1"></i>En este tema
                 </div>
                 <nav class="d-flex flex-column gap-1">
                   {toc_html}
                 </nav>
                 <hr class="my-3">
                 <div class="fw-bold text-uppercase small text-body-secondary mb-2">
-                  <i class="bi bi-collection me-1"></i>Todas las unidades
+                  <i class="bi bi-collection me-1"></i>Temario 1.º y 2.º
                 </div>
                 <nav class="d-flex flex-column gap-1">
                   {mini_units_nav}
@@ -931,14 +1028,15 @@ def generate_web(units: List[UnitDoc], target_dir: pathlib.Path, include_cross_l
                 <hr class="my-3">
                 <div class="d-grid gap-2">
                   <a class="btn btn-sm btn-outline-primary" href="../index.html"><i class="bi bi-house-door me-1"></i>Índice general</a>
-                  <a class="btn btn-sm btn-outline-secondary" href="../cuadernillo-completo.html"><i class="bi bi-journal-text me-1"></i>Cuadernillo completo</a>
+                  <a class="btn btn-sm btn-outline-secondary" href="../cuadernillo-{u.course}-{u.course_slug}.html"><i class="bi bi-journal-text me-1"></i>Cuadernillo {html.escape(u.course_label)}</a>
                 </div>"""
 
         breadcrumb_html = f"""
         <nav aria-label="breadcrumb" class="mb-3 no-print">
           <ol class="breadcrumb small mb-0">
             <li class="breadcrumb-item"><a class="text-decoration-none" href="../index.html"><i class="bi bi-house-door me-1"></i>Inicio</a></li>
-            <li class="breadcrumb-item active" aria-current="page">UD {u.num}: {html.escape(u.short_title)}</li>
+            <li class="breadcrumb-item">{html.escape(u.course_label)}</li>
+            <li class="breadcrumb-item active" aria-current="page">Tema {u.num}: {html.escape(u.short_title)}</li>
           </ol>
         </nav>"""
 
@@ -963,106 +1061,106 @@ def generate_web(units: List[UnitDoc], target_dir: pathlib.Path, include_cross_l
         </div>
         """
 
-        extra_nav = '<li class="nav-item"><a class="nav-link text-white" href="../cuadernillo-completo.html"><i class="bi bi-book me-1"></i>Cuadernillo</a></li>'
+        extra_nav = f'<li class="nav-item"><a class="nav-link text-white" href="../cuadernillo-{u.course}-{u.course_slug}.html"><i class="bi bi-book me-1"></i>Cuadernillo {u.course}.º</a></li>'
         if include_cross_links:
-            extra_nav += f'<li class="nav-item"><a class="nav-link text-white" href="../../diapositivas/ud{u.num:02d}.html"><i class="bi bi-easel me-1"></i>Diapositivas</a></li>'
+            extra_nav += f'<li class="nav-item"><a class="nav-link text-white" href="../../diapositivas/{u.course}-{u.num:02d}.html"><i class="bi bi-easel me-1"></i>Diapositivas</a></li>'
             extra_nav += build_downloads_dropdown("../../documentos/")
 
         page_html = render_web_page(
-            title=u.title,
+            title=f"{u.course_label} · {u.title}",
             body_html=body,
             css_href="../estilos.css",
             home_href="../index.html",
             extra_nav=extra_nav,
-            units_dropdown_html=build_unit_dropdown_items(units, prefix="", active_num=u.num),
+            units_dropdown_html=build_unit_dropdown_items(units, prefix="", active_slug=u.slug),
             active_nav="units",
             offcanvas_body=sidebar_inner,
         )
         (u_dir / f"{u.slug}.html").write_text(page_html, encoding="utf-8")
 
-    # Complete printable booklet (cuadernillo-completo.html)
-    toc_items = "\n".join(
-        f'<li class="mb-1"><a class="text-decoration-none" href="#ud{u.num:02d}"><strong>UD {u.num}:</strong> {html.escape(u.short_title)}</a></li>'
-        for u in units
+    # Printable booklets: 1.º curso, 2.º curso, y completo
+    c1_units = [u for u in units if u.course == 1]
+    c2_units = [u for u in units if u.course == 2]
+    _render_booklet_file(
+        c1_units,
+        target_dir / "cuadernillo-1-primero.html",
+        "Cuadernillo 1.º FP Básica — IPE",
+        "1.º Curso FP Básica · Dualización 5 % empresa / 95 % aula",
+        "IPE 1.º — Prevención y Orientación Profesional",
+        "8 temas completos (RA 1 a RA 7), fichas dualizadas, tests y glosarios",
+        units,
+        include_cross_links,
     )
-    sections_html_list: List[str] = [
-        f"""<section class="cover card border-0 shadow-sm mb-4">
-          <div class="card-body py-5">
-            <span class="badge text-bg-primary mb-3 fs-6">Formación Profesional de Grado Básico · Código 3159</span>
-            <h1 class="display-5 fw-bold text-primary mb-2">Itinerario Personal para la Empleabilidad (IPE)</h1>
-            <p class="lead text-body-secondary mb-1">Apuntes completos, actividades prácticas, cuestionarios tipo test y glosarios (RA 1 a RA 6)</p>
-            <p class="small text-body-secondary mb-4">LO 3/2022 · Real Decreto 659/2023 · Real Decreto 498/2024</p>
-            <div class="d-flex justify-content-center flex-wrap gap-2 no-print">
-              <button class="btn btn-primary btn-lg" onclick="printDocument(false)"><i class="bi bi-printer me-1"></i>Guardar PDF (alumnado, sin soluciones)</button>
-              <button class="btn btn-outline-primary btn-lg" onclick="printDocument(true)"><i class="bi bi-file-earmark-check me-1"></i>Guardar PDF (docente, con soluciones)</button>
-            </div>
-          </div>
-        </section>
-        <section class="card border-0 shadow-sm mb-4">
-          <div class="card-body p-4">
-            <h2 class="h4 fw-bold mb-3">Índice general del cuadernillo</h2>
-            <ol class="mb-3">{toc_items}</ol>
-            <blockquote class="callout mb-0"><strong>Nota sobre PRL (UD 6 y UD 7):</strong> Los contenidos de Prevención de Riesgos Laborales habilitan para las funciones de nivel básico y deben superarse obligatoriamente antes de iniciar la formación en empresa.</blockquote>
-          </div>
-        </section>"""
-    ]
-    for u in units:
-        u_html = blocks_to_html(u.blocks, link_rewrite="strip")
-        sections_html_list.append(
-            f'<article id="ud{u.num:02d}" class="unit-break card border-0 shadow-sm mb-4"><div class="card-body p-4">{u_html}</div></article>'
-        )
-
-    booklet_extra_nav = '<li class="nav-item"><a class="nav-link text-white active" href="cuadernillo-completo.html"><i class="bi bi-book me-1"></i>Cuadernillo</a></li>'
-    if include_cross_links:
-        booklet_extra_nav += '<li class="nav-item"><a class="nav-link text-white" href="../diapositivas/index.html"><i class="bi bi-easel me-1"></i>Diapositivas</a></li>'
-        booklet_extra_nav += build_downloads_dropdown("../documentos/")
-
-    booklet_html = render_web_page(
-        title="Cuadernillo completo — IPE FP Básica",
-        body_html="\n".join(sections_html_list),
-        css_href="estilos.css",
-        home_href="index.html",
-        extra_nav=booklet_extra_nav,
-        units_dropdown_html=build_unit_dropdown_items(units, prefix="unidades/"),
-        use_wide_layout=False,
-        offcanvas_body='<div class="fw-bold text-uppercase small text-body-secondary mb-2">Unidades</div>' + build_unit_mini_nav(units, prefix="unidades/"),
+    _render_booklet_file(
+        c2_units,
+        target_dir / "cuadernillo-2-segundo.html",
+        "Cuadernillo 2.º FP Básica — IPE",
+        "2.º Curso FP Básica · Dualización 10 % empresa / 90 % aula",
+        "IPE 2.º — Empleabilidad y Relaciones Laborales",
+        "6 temas completos (RA 9 y RA 8), fichas dualizadas, tests y glosarios",
+        units,
+        include_cross_links,
     )
-    (target_dir / "cuadernillo-completo.html").write_text(booklet_html, encoding="utf-8")
+    _render_booklet_file(
+        units,
+        target_dir / "cuadernillo-completo.html",
+        "Cuadernillo completo 1.º y 2.º — IPE FP Básica",
+        "Formación Profesional de Grado Básico · 1.º y 2.º Curso",
+        "Itinerario Personal para la Empleabilidad (IPE)",
+        "Temario completo de 1.º (8 temas) y 2.º (6 temas), actividades dualizadas, tests y glosarios",
+        units,
+        include_cross_links,
+    )
 
-    # Modern Bootstrap 5 Index page (index.html)
-    unit_icons = [
+    # Modern Bootstrap 5 Index page (index.html) con secciones para 1.º y 2.º
+    c1_icons = [
+        "bi-shield-plus",
+        "bi-exclamation-triangle-fill",
+        "bi-shield-check",
+        "bi-heart-pulse-fill",
         "bi-person-check-fill",
         "bi-people-fill",
         "bi-signpost-split-fill",
-        "bi-briefcase-fill",
-        "bi-search",
-        "bi-shield-check",
-        "bi-heart-pulse-fill",
+        "bi-compass-fill",
     ]
-    cards_html: List[str] = []
-    for idx, u in enumerate(units):
-        ic = unit_icons[idx % len(unit_icons)]
-        slide_a = f'<a class="btn btn-sm btn-outline-secondary" href="../diapositivas/ud{u.num:02d}.html"><i class="bi bi-easel"></i> Diapos</a>' if include_cross_links else ""
-        odt_a = f'<a class="btn btn-sm btn-outline-secondary" href="../documentos/odt/{u.slug}.odt">ODT</a>' if include_cross_links else ""
-        docx_a = f'<a class="btn btn-sm btn-outline-secondary" href="../documentos/docx/{u.slug}.docx">DOCX</a>' if include_cross_links else ""
-        cards_html.append(
-            f"""<div class="col">
-              <article class="card h-100 border-0 shadow-sm unit-card">
-                <div class="card-body d-flex flex-column">
-                  <div class="d-flex justify-content-between align-items-center mb-2">
-                    <span class="badge text-bg-primary">UD {u.num}</span>
-                    <i class="bi {ic} fs-4 text-primary opacity-75"></i>
-                  </div>
-                  <h3 class="h5 fw-bold mb-2">{html.escape(u.short_title)}</h3>
-                  <p class="small text-body-secondary flex-grow-1 mb-3">{html.escape(u.ra_text)}</p>
-                  <div class="d-flex flex-wrap gap-1 pt-2 border-top">
-                    <a class="btn btn-sm btn-primary" href="unidades/{u.slug}.html"><i class="bi bi-book-half me-1"></i>Abrir tema</a>
-                    {slide_a}{odt_a}{docx_a}
-                  </div>
-                </div>
-              </article>
-            </div>"""
-        )
+    c2_icons = [
+        "bi-file-earmark-ruled-fill",
+        "bi-megaphone-fill",
+        "bi-cash-coin",
+        "bi-diagram-3-fill",
+        "bi-search",
+        "bi-briefcase-fill",
+    ]
+
+    def _course_cards_html(c_units: List[UnitDoc], icons: List[str], badge_cls: str) -> str:
+        cards: List[str] = []
+        for idx, u in enumerate(c_units):
+            ic = icons[idx % len(icons)]
+            slide_a = f'<a class="btn btn-sm btn-outline-secondary" href="../diapositivas/{u.course}-{u.num:02d}.html"><i class="bi bi-easel"></i> Diapos</a>' if include_cross_links else ""
+            odt_a = f'<a class="btn btn-sm btn-outline-secondary" href="../documentos/odt/{u.course_slug}/{u.file_stem}.odt">ODT</a>' if include_cross_links else ""
+            docx_a = f'<a class="btn btn-sm btn-outline-secondary" href="../documentos/docx/{u.course_slug}/{u.file_stem}.docx">DOCX</a>' if include_cross_links else ""
+            cards.append(
+                f"""<div class="col">
+                  <article class="card h-100 border-0 shadow-sm unit-card">
+                    <div class="card-body d-flex flex-column">
+                      <div class="d-flex justify-content-between align-items-center mb-2">
+                        <span class="badge {badge_cls}">{u.course}.º · Tema {u.num}</span>
+                        <i class="bi {ic} fs-4 text-primary opacity-75"></i>
+                      </div>
+                      <h3 class="h5 fw-bold mb-2">{html.escape(u.short_title)}</h3>
+                      <p class="small text-body-secondary flex-grow-1 mb-3">{html.escape(u.ra_text)}</p>
+                      <div class="d-flex flex-wrap gap-1 pt-2 border-top">
+                        <a class="btn btn-sm btn-primary" href="unidades/{u.slug}.html"><i class="bi bi-book-half me-1"></i>Abrir tema</a>
+                        {slide_a}{odt_a}{docx_a}
+                      </div>
+                    </div>
+                  </article>
+                </div>"""
+            )
+        return "".join(cards)
+
+    c1_cards = _course_cards_html(c1_units, c1_icons, "text-bg-primary")
+    c2_cards = _course_cards_html(c2_units, c2_icons, "text-bg-success")
 
     extra_resources = ""
     if include_cross_links:
@@ -1072,27 +1170,39 @@ def generate_web(units: List[UnitDoc], target_dir: pathlib.Path, include_cross_l
           <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-3">
             <div class="col"><div class="card h-100 border-0 shadow-sm"><div class="card-body d-flex flex-column">
               <span class="badge text-bg-danger align-self-start mb-2">PDF / Impresión</span>
-              <h3 class="h6 fw-bold">Cuadernillo completo</h3>
-              <p class="small text-body-secondary flex-grow-1">Las 7 unidades juntas con portada, índice y saltos de página para Guardar como PDF.</p>
-              <a class="btn btn-sm btn-outline-primary" href="cuadernillo-completo.html">Abrir cuadernillo</a>
+              <h3 class="h6 fw-bold">Cuadernillos por curso</h3>
+              <p class="small text-body-secondary flex-grow-1">Imprime o guarda en PDF (alumnado o docente con soluciones) por curso o completo.</p>
+              <div class="d-flex flex-wrap gap-1">
+                <a class="btn btn-sm btn-outline-primary flex-fill" href="cuadernillo-1-primero.html">PDF 1.º</a>
+                <a class="btn btn-sm btn-outline-success flex-fill" href="cuadernillo-2-segundo.html">PDF 2.º</a>
+              </div>
             </div></div></div>
             <div class="col"><div class="card h-100 border-0 shadow-sm"><div class="card-body d-flex flex-column">
               <span class="badge text-bg-info align-self-start mb-2">Proyector / Aula</span>
               <h3 class="h6 fw-bold">Diapositivas 16:9</h3>
-              <p class="small text-body-secondary flex-grow-1">Presentación interactiva por cada unidad para explicar en clase (teclas ← → y F).</p>
+              <p class="small text-body-secondary flex-grow-1">Presentación interactiva para cada uno de los 14 temas (teclas ← → y F).</p>
               <a class="btn btn-sm btn-outline-primary" href="../diapositivas/index.html">Abrir diapositivas</a>
             </div></div></div>
             <div class="col"><div class="card h-100 border-0 shadow-sm"><div class="card-body d-flex flex-column">
               <span class="badge text-bg-success align-self-start mb-2">LibreOffice / Word</span>
               <h3 class="h6 fw-bold">Documentos editables</h3>
-              <p class="small text-body-secondary flex-grow-1">Archivos .odt y .docx completos para personalizar en LliureX o Word.</p>
-              <div class="d-flex gap-1"><a class="btn btn-sm btn-outline-success flex-fill" href="../documentos/odt/IPE_FP_Basica_Completo.odt">.ODT</a><a class="btn btn-sm btn-outline-primary flex-fill" href="../documentos/docx/IPE_FP_Basica_Completo.docx">.DOCX</a></div>
+              <p class="small text-body-secondary flex-grow-1">Archivos .odt y .docx completos para 1.º y 2.º curso en LliureX o Word.</p>
+              <div class="d-flex flex-wrap gap-1">
+                <a class="btn btn-sm btn-outline-success flex-fill" href="../documentos/odt/primero/IPE_1_FPB_Completo.odt">1.º ODT</a>
+                <a class="btn btn-sm btn-outline-success flex-fill" href="../documentos/odt/segundo/IPE_2_FPB_Completo.odt">2.º ODT</a>
+                <a class="btn btn-sm btn-outline-primary flex-fill" href="../documentos/docx/primero/IPE_1_FPB_Completo.docx">1.º DOCX</a>
+                <a class="btn btn-sm btn-outline-primary flex-fill" href="../documentos/docx/segundo/IPE_2_FPB_Completo.docx">2.º DOCX</a>
+              </div>
             </div></div></div>
             <div class="col"><div class="card h-100 border-0 shadow-sm"><div class="card-body d-flex flex-column">
               <span class="badge text-bg-warning align-self-start mb-2">Aules / Moodle</span>
-              <h3 class="h6 fw-bold">Paquete aula virtual</h3>
-              <p class="small text-body-secondary flex-grow-1">Paquete HTML .zip y banco de preguntas tipo test en formato GIFT importable.</p>
-              <div class="d-flex gap-1"><a class="btn btn-sm btn-outline-dark flex-fill" href="../documentos/aules-moodle/IPE_FP_Basica_Aules_Paquete_HTML.zip">.ZIP</a><a class="btn btn-sm btn-outline-dark flex-fill" href="../documentos/aules-moodle/IPE_FP_Basica_Preguntas_GIFT.txt">GIFT</a></div>
+              <h3 class="h6 fw-bold">Paquete y bancos GIFT</h3>
+              <p class="small text-body-secondary flex-grow-1">Paquete HTML .zip y 140 preguntas tipo test en formato GIFT (80 de 1.º + 60 de 2.º).</p>
+              <div class="d-flex flex-wrap gap-1">
+                <a class="btn btn-sm btn-outline-dark flex-fill" href="../documentos/aules-moodle/IPE_FP_Basica_Aules_Paquete_HTML.zip">.ZIP</a>
+                <a class="btn btn-sm btn-outline-dark flex-fill" href="../documentos/aules-moodle/IPE_1_FPB_Preguntas_GIFT.txt">GIFT 1.º</a>
+                <a class="btn btn-sm btn-outline-dark flex-fill" href="../documentos/aules-moodle/IPE_2_FPB_Preguntas_GIFT.txt">GIFT 2.º</a>
+              </div>
             </div></div></div>
           </div>
         </section>
@@ -1100,23 +1210,53 @@ def generate_web(units: List[UnitDoc], target_dir: pathlib.Path, include_cross_l
 
     index_body = f"""
     <header class="ipe-hero mb-4">
-      <span class="badge bg-light text-primary mb-2 fs-6">Módulo profesional 3159 · FP de Grado Básico</span>
+      <span class="badge bg-light text-primary mb-2 fs-6">FP de Grado Básico · Dualizado (1.º y 2.º Curso)</span>
       <h1 class="display-5 fw-bold mb-2">Itinerario Personal para la Empleabilidad (IPE)</h1>
-      <p class="lead mb-3 opacity-90">Apuntes interactivos, actividades prácticas, cuestionarios autocorregibles y glosarios adaptados al nuevo Sistema de FP (LO 3/2022, RD 659/2023 y RD 498/2024).</p>
+      <p class="lead mb-3 opacity-90">Apuntes adaptados por curso, fichas para la estancia en empresa, cuestionarios autocorregibles y glosarios (LO 3/2022, RD 659/2023 y RD 498/2024).</p>
       <div class="d-flex flex-wrap gap-2">
-        <a class="btn btn-light text-primary fw-semibold" href="unidades/{units[0].slug}.html"><i class="bi bi-play-circle-fill me-1"></i>Empezar por la UD 1</a>
-        <a class="btn btn-outline-light" href="cuadernillo-completo.html"><i class="bi bi-file-earmark-pdf me-1"></i>Cuadernillo completo (PDF)</a>
+        <a class="btn btn-light text-primary fw-semibold" href="unidades/{c1_units[0].slug}.html"><i class="bi bi-play-circle-fill me-1"></i>Empezar 1.º Curso (Tema 1)</a>
+        <a class="btn btn-light text-success fw-semibold" href="unidades/{c2_units[0].slug}.html"><i class="bi bi-play-circle-fill me-1"></i>Empezar 2.º Curso (Tema 1)</a>
+        <a class="btn btn-outline-light" href="cuadernillo-1-primero.html"><i class="bi bi-file-earmark-pdf me-1"></i>PDF 1.º</a>
+        <a class="btn btn-outline-light" href="cuadernillo-2-segundo.html"><i class="bi bi-file-earmark-pdf me-1"></i>PDF 2.º</a>
       </div>
     </header>
     <div class="alert alert-info border-0 shadow-sm d-flex align-items-center gap-2 mb-4">
       <i class="bi bi-info-circle-fill fs-5"></i>
-      <div><strong>Importante sobre PRL (UD 6 y UD 7):</strong> Deben superarse antes de iniciar el periodo de formación en empresa y habilitan para funciones de nivel básico en Prevención de Riesgos Laborales.</div>
+      <div><strong>Distribución dualizada por cursos:</strong> <strong>1.º curso</strong> (8 temas · RA1–RA7 · 5 % empresa / 95 % aula, con PRL en 1T) y <strong>2.º curso</strong> (6 temas · RA9 en 1T y RA8 en 2T–3T · 10 % empresa / 90 % aula).</div>
     </div>
-    <h2 class="h4 fw-bold mb-3"><i class="bi bi-journal-bookmark-fill text-primary me-2"></i>Unidades Didácticas</h2>
-    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">{''.join(cards_html)}</div>
+
+    <ul class="nav nav-pills mb-4" id="courseTabs" role="tablist">
+      <li class="nav-item" role="presentation">
+        <button class="nav-link active fw-semibold" data-bs-toggle="pill" data-bs-target="#tab-primero" type="button" role="tab">
+          <i class="bi bi-1-circle-fill me-1"></i>1.º Curso — Prevención y Orientación (8 temas)
+        </button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link fw-semibold" data-bs-toggle="pill" data-bs-target="#tab-segundo" type="button" role="tab">
+          <i class="bi bi-2-circle-fill me-1"></i>2.º Curso — Empleabilidad y RRLL (6 temas)
+        </button>
+      </li>
+    </ul>
+
+    <div class="tab-content">
+      <div class="tab-pane fade show active" id="tab-primero" role="tabpanel">
+        <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-3">
+          <h2 class="h4 fw-bold mb-0"><i class="bi bi-shield-check text-primary me-2"></i>1.º FP Básica · RA 1 a RA 7 (5 % empresa / 95 % aula)</h2>
+          <a class="btn btn-sm btn-outline-primary" href="cuadernillo-1-primero.html"><i class="bi bi-printer me-1"></i>Cuadernillo 1.º (PDF)</a>
+        </div>
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">{c1_cards}</div>
+      </div>
+      <div class="tab-pane fade" id="tab-segundo" role="tabpanel">
+        <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-3">
+          <h2 class="h4 fw-bold mb-0"><i class="bi bi-briefcase-fill text-success me-2"></i>2.º FP Básica · RA 9 (1T) y RA 8 (2T–3T) (10 % empresa / 90 % aula)</h2>
+          <a class="btn btn-sm btn-outline-success" href="cuadernillo-2-segundo.html"><i class="bi bi-printer me-1"></i>Cuadernillo 2.º (PDF)</a>
+        </div>
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">{c2_cards}</div>
+      </div>
+    </div>
     {extra_resources}
     """
-    index_extra_nav = '<li class="nav-item"><a class="nav-link text-white" href="cuadernillo-completo.html"><i class="bi bi-book me-1"></i>Cuadernillo</a></li>'
+    index_extra_nav = '<li class="nav-item"><a class="nav-link text-white" href="cuadernillo-completo.html"><i class="bi bi-book me-1"></i>Cuadernillos</a></li>'
     if include_cross_links:
         index_extra_nav += '<li class="nav-item"><a class="nav-link text-white" href="../diapositivas/index.html"><i class="bi bi-easel me-1"></i>Diapositivas</a></li>'
         index_extra_nav += build_downloads_dropdown("../documentos/")
@@ -1129,7 +1269,7 @@ def generate_web(units: List[UnitDoc], target_dir: pathlib.Path, include_cross_l
         extra_nav=index_extra_nav,
         units_dropdown_html=build_unit_dropdown_items(units, prefix="unidades/"),
         active_nav="home",
-        offcanvas_body='<div class="fw-bold text-uppercase small text-body-secondary mb-2">Unidades Didácticas</div>' + build_unit_mini_nav(units, prefix="unidades/"),
+        offcanvas_body='<div class="fw-bold text-uppercase small text-body-secondary mb-2">Temario 1.º y 2.º</div>' + build_unit_mini_nav(units, prefix="unidades/"),
     )
     (target_dir / "index.html").write_text(index_html, encoding="utf-8")
 
@@ -1357,13 +1497,15 @@ def split_unit_into_slides(u: UnitDoc) -> List[Tuple[str, str]]:
 
 def generate_slides(units: List[UnitDoc]) -> None:
     SLIDES_DIR.mkdir(parents=True, exist_ok=True)
+    for old_slide in SLIDES_DIR.glob("*.html"):
+        old_slide.unlink()
     (SLIDES_DIR / "slides.css").write_text(SLIDES_CSS, encoding="utf-8")
 
     for u in units:
         slide_pairs = split_unit_into_slides(u)
         slides_html: List[str] = [
             f"""<section class="slide title-slide active">
-              <span class="tag">IPE · FP Grado Básico · Unidad Didáctica {u.num}</span>
+              <span class="tag">IPE · {html.escape(u.course_label)} · Tema {u.num}</span>
               <h1>{html.escape(u.short_title)}</h1>
               <p>{html.escape(u.ra_text)}</p>
               <p style="margin-top:2rem;font-size:0.95rem;opacity:0.8;">Usa las flechas ← → o Espacio para avanzar · Pulsa F para pantalla completa</p>
@@ -1377,14 +1519,14 @@ def generate_slides(units: List[UnitDoc]) -> None:
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Diapositivas UD {u.num}: {html.escape(u.short_title)}</title>
+  <title>Diapositivas {html.escape(u.course_label)} · Tema {u.num}: {html.escape(u.short_title)}</title>
   <link rel="stylesheet" href="slides.css">
 </head>
 <body>
   <header class="deck-bar">
-    <div><strong>UD {u.num}: {html.escape(u.short_title)}</strong></div>
+    <div><strong>{html.escape(u.course_label)} · Tema {u.num}: {html.escape(u.short_title)}</strong></div>
     <div style="display:flex;gap:0.45rem;align-items:center;">
-      <a href="index.html">Todas las UD</a>
+      <a href="index.html">Todos los temas</a>
       <a href="../web/unidades/{u.slug}.html">Apuntes</a>
       <button onclick="prevSlide()">←</button>
       <span id="counter" style="min-width:56px;text-align:center;">1 / {len(slides_html)}</span>
@@ -1401,46 +1543,57 @@ def generate_slides(units: List[UnitDoc]) -> None:
 </body>
 </html>
 """
-        (SLIDES_DIR / f"ud{u.num:02d}.html").write_text(deck_html, encoding="utf-8")
+        (SLIDES_DIR / f"{u.course}-{u.num:02d}.html").write_text(deck_html, encoding="utf-8")
 
-    # Slides index page (Bootstrap 5)
-    cards = []
-    for u in units:
-        n_slides = len(split_unit_into_slides(u)) + 1
-        cards.append(
-            f"""<div class="col">
-              <article class="card h-100 border-0 shadow-sm unit-card">
-                <div class="card-body d-flex flex-column">
-                  <span class="badge text-bg-info align-self-start mb-2">UD {u.num} · {n_slides} diapositivas</span>
-                  <h3 class="h5 fw-bold mb-2">{html.escape(u.short_title)}</h3>
-                  <p class="small text-body-secondary flex-grow-1 mb-3">{html.escape(u.ra_text)}</p>
-                  <div class="d-flex flex-wrap gap-2 pt-2 border-top">
-                    <a class="btn btn-sm btn-primary" href="ud{u.num:02d}.html"><i class="bi bi-play-fill me-1"></i>Proyectar</a>
-                    <a class="btn btn-sm btn-outline-secondary" href="../web/unidades/{u.slug}.html">Ver apuntes</a>
-                  </div>
-                </div>
-              </article>
-            </div>"""
+    # Slides index page (Bootstrap 5) agrupada por cursos
+    course_sections: List[str] = []
+    for c_num, _, c_label, c_desc in COURSE_META:
+        c_units = [u for u in units if u.course == c_num]
+        if not c_units:
+            continue
+        cards = []
+        b_cls = "text-bg-primary" if c_num == 1 else "text-bg-success"
+        for u in c_units:
+            n_slides = len(split_unit_into_slides(u)) + 1
+            cards.append(
+                f"""<div class="col">
+                  <article class="card h-100 border-0 shadow-sm unit-card">
+                    <div class="card-body d-flex flex-column">
+                      <span class="badge {b_cls} align-self-start mb-2">{html.escape(u.course_label)} · Tema {u.num} · {n_slides} diapos</span>
+                      <h3 class="h5 fw-bold mb-2">{html.escape(u.short_title)}</h3>
+                      <p class="small text-body-secondary flex-grow-1 mb-3">{html.escape(u.ra_text)}</p>
+                      <div class="d-flex flex-wrap gap-2 pt-2 border-top">
+                        <a class="btn btn-sm btn-primary" href="{u.course}-{u.num:02d}.html"><i class="bi bi-play-fill me-1"></i>Proyectar</a>
+                        <a class="btn btn-sm btn-outline-secondary" href="../web/unidades/{u.slug}.html">Ver apuntes</a>
+                      </div>
+                    </div>
+                  </article>
+                </div>"""
+            )
+        course_sections.append(
+            f'<section class="mb-5"><h2 class="h4 fw-bold mb-3">{html.escape(c_desc)}</h2>'
+            f'<div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">{"".join(cards)}</div></section>'
         )
+
     idx_html = render_web_page(
         title="Diapositivas de clase",
         body_html=(
             '<header class="ipe-hero mb-4">'
             '<span class="badge bg-light text-primary mb-2">Proyector · Pizarra digital · 16:9</span>'
-            '<h1 class="display-6 fw-bold mb-2">Diapositivas para clase — IPE FP Básica</h1>'
+            '<h1 class="display-6 fw-bold mb-2">Diapositivas para clase — IPE FP Básica (1.º y 2.º)</h1>'
             '<p class="mb-0 opacity-90">Presentaciones listas para usar sin internet. Navega con <code>←</code>, <code>→</code>, <code>Espacio</code> y <code>F</code> (pantalla completa).</p>'
             '</header>'
-            f'<div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">{"".join(cards)}</div>'
+            + "".join(course_sections)
         ),
         css_href="../web/estilos.css",
         home_href="../web/index.html",
         extra_nav=(
-            '<li class="nav-item"><a class="nav-link text-white" href="../web/cuadernillo-completo.html"><i class="bi bi-book me-1"></i>Cuadernillo</a></li>'
+            '<li class="nav-item"><a class="nav-link text-white" href="../web/cuadernillo-completo.html"><i class="bi bi-book me-1"></i>Cuadernillos</a></li>'
             '<li class="nav-item"><a class="nav-link text-white active" href="index.html"><i class="bi bi-easel me-1"></i>Diapositivas</a></li>'
             + build_downloads_dropdown("../documentos/")
         ),
         units_dropdown_html=build_unit_dropdown_items(units, prefix="../web/unidades/"),
-        offcanvas_body='<div class="fw-bold text-uppercase small text-body-secondary mb-2">Ir a una unidad</div>' + build_unit_mini_nav(units, prefix="../web/unidades/"),
+        offcanvas_body='<div class="fw-bold text-uppercase small text-body-secondary mb-2">Temario 1.º y 2.º</div>' + build_unit_mini_nav(units, prefix="../web/unidades/"),
     )
     (SLIDES_DIR / "index.html").write_text(idx_html, encoding="utf-8")
 
@@ -1566,8 +1719,15 @@ def blocks_to_odt_xml(blocks: List[Block], page_break_first_h1: bool = False) ->
             inner = "<text:line-break/>".join(xml_escape(ln).replace(" ", "<text:s/>") for ln in lines)
             out.append(f'<text:p text:style-name="Code">{inner}</text:p>')
         elif b.kind == "list":
-            for idx, (indent, txt) in enumerate(b.items, start=1):
-                prefix = f"{idx}. " if b.ordered and indent == 0 else ("   ◦ " if indent > 0 else "• ")
+            ord_idx = 0
+            for indent, txt in b.items:
+                if b.ordered and indent == 0:
+                    ord_idx += 1
+                    prefix = f"{ord_idx}. "
+                elif indent > 0:
+                    prefix = "   ◦ "
+                else:
+                    prefix = "• "
                 out.append(f'<text:p text:style-name="ListItem">{xml_escape(prefix)}{odt_runs_xml(txt)}</text:p>')
         elif b.kind == "table" and b.rows:
             tbl_idx += 1
@@ -1624,14 +1784,31 @@ def write_odt(path: pathlib.Path, body_xml: str) -> None:
 
 def generate_odt(units: List[UnitDoc]) -> None:
     ODT_DIR.mkdir(parents=True, exist_ok=True)
+    for old_odt in ODT_DIR.glob("*.odt"):
+        old_odt.unlink()
     all_parts: List[str] = [
-        '<text:h text:style-name="H1" text:outline-level="1">Itinerario Personal para la Empleabilidad (IPE) — FP Básica</text:h>',
-        '<text:p text:style-name="Body">Módulo profesional 3159 · Ciclos Formativos de Grado Básico (LO 3/2022, RD 659/2023 y RD 498/2024).</text:p>',
+        '<text:h text:style-name="H1" text:outline-level="1">Itinerario Personal para la Empleabilidad (IPE) — FP Básica (1.º y 2.º)</text:h>',
+        '<text:p text:style-name="Body">Ciclos Formativos de Grado Básico (LO 3/2022, RD 659/2023 y RD 498/2024).</text:p>',
     ]
-    for u in units:
-        u_xml = blocks_to_odt_xml(u.blocks, page_break_first_h1=False)
-        write_odt(ODT_DIR / f"{u.slug}.odt", u_xml)
-        all_parts.append(blocks_to_odt_xml(u.blocks, page_break_first_h1=True))
+    for c_num, c_slug, c_label, c_desc in COURSE_META:
+        c_units = [u for u in units if u.course == c_num]
+        if not c_units:
+            continue
+        c_dir = ODT_DIR / c_slug
+        c_dir.mkdir(parents=True, exist_ok=True)
+        for old_odt in c_dir.glob("*.odt"):
+            old_odt.unlink()
+        c_parts: List[str] = [
+            f'<text:h text:style-name="H1" text:outline-level="1">{xml_escape(c_desc)}</text:h>',
+            f'<text:p text:style-name="Body">{xml_escape(c_label)} · LO 3/2022, RD 659/2023 y RD 498/2024.</text:p>',
+        ]
+        for u in c_units:
+            u_xml = blocks_to_odt_xml(u.blocks, page_break_first_h1=False)
+            write_odt(c_dir / f"{u.file_stem}.odt", u_xml)
+            u_break = blocks_to_odt_xml(u.blocks, page_break_first_h1=True)
+            c_parts.append(u_break)
+            all_parts.append(u_break)
+        write_odt(c_dir / f"IPE_{c_num}_FPB_Completo.odt", "\n".join(c_parts))
     write_odt(ODT_DIR / "IPE_FP_Basica_Completo.odt", "\n".join(all_parts))
 
 
@@ -1711,9 +1888,16 @@ def blocks_to_docx_xml(blocks: List[Block], page_break_first_h1: bool = False) -
             )
             out.append(f'<w:p><w:pPr><w:pStyle w:val="Code"/></w:pPr>{runs}</w:p>')
         elif b.kind == "list":
-            for idx, (indent, txt) in enumerate(b.items, start=1):
+            ord_idx = 0
+            for indent, txt in b.items:
                 left = 420 + indent * 320
-                prefix = f"{idx}. " if b.ordered and indent == 0 else ("◦ " if indent > 0 else "• ")
+                if b.ordered and indent == 0:
+                    ord_idx += 1
+                    prefix = f"{ord_idx}. "
+                elif indent > 0:
+                    prefix = "◦ "
+                else:
+                    prefix = "• "
                 out.append(
                     f'<w:p><w:pPr><w:ind w:left="{left}" w:hanging="220"/><w:spacing w:after="60"/></w:pPr>'
                     f'<w:r><w:t xml:space="preserve">{xml_escape(prefix)}</w:t></w:r>{docx_runs_xml(txt)}</w:p>'
@@ -1768,13 +1952,30 @@ def write_docx(path: pathlib.Path, body_xml: str) -> None:
 
 def generate_docx(units: List[UnitDoc]) -> None:
     DOCX_DIR.mkdir(parents=True, exist_ok=True)
+    for old_docx in DOCX_DIR.glob("*.docx"):
+        old_docx.unlink()
     all_parts: List[str] = [
-        '<w:p><w:pPr><w:pStyle w:val="Heading1"/></w:pPr><w:r><w:t>Itinerario Personal para la Empleabilidad (IPE) — FP Básica</w:t></w:r></w:p>',
-        '<w:p><w:r><w:t>Módulo profesional 3159 · Ciclos Formativos de Grado Básico (LO 3/2022, RD 659/2023 y RD 498/2024).</w:t></w:r></w:p>',
+        '<w:p><w:pPr><w:pStyle w:val="Heading1"/></w:pPr><w:r><w:t>Itinerario Personal para la Empleabilidad (IPE) — FP Básica (1.º y 2.º)</w:t></w:r></w:p>',
+        '<w:p><w:r><w:t>Ciclos Formativos de Grado Básico (LO 3/2022, RD 659/2023 y RD 498/2024).</w:t></w:r></w:p>',
     ]
-    for u in units:
-        write_docx(DOCX_DIR / f"{u.slug}.docx", blocks_to_docx_xml(u.blocks, page_break_first_h1=False))
-        all_parts.append(blocks_to_docx_xml(u.blocks, page_break_first_h1=True))
+    for c_num, c_slug, c_label, c_desc in COURSE_META:
+        c_units = [u for u in units if u.course == c_num]
+        if not c_units:
+            continue
+        c_dir = DOCX_DIR / c_slug
+        c_dir.mkdir(parents=True, exist_ok=True)
+        for old_docx in c_dir.glob("*.docx"):
+            old_docx.unlink()
+        c_parts: List[str] = [
+            f'<w:p><w:pPr><w:pStyle w:val="Heading1"/></w:pPr><w:r><w:t>{xml_escape(c_desc)}</w:t></w:r></w:p>',
+            f'<w:p><w:r><w:t>{xml_escape(c_label)} · LO 3/2022, RD 659/2023 y RD 498/2024.</w:t></w:r></w:p>',
+        ]
+        for u in c_units:
+            write_docx(c_dir / f"{u.file_stem}.docx", blocks_to_docx_xml(u.blocks, page_break_first_h1=False))
+            u_break = blocks_to_docx_xml(u.blocks, page_break_first_h1=True)
+            c_parts.append(u_break)
+            all_parts.append(u_break)
+        write_docx(c_dir / f"IPE_{c_num}_FPB_Completo.docx", "\n".join(c_parts))
     write_docx(DOCX_DIR / "IPE_FP_Basica_Completo.docx", "\n".join(all_parts))
 
 
@@ -1804,7 +2005,8 @@ def extract_gift_for_unit(u: UnitDoc) -> Tuple[int, str]:
 
     # Parse questions + options
     q_blocks = re.split(r"(?=^\*\*\d+\.\s)", section, flags=re.M)
-    gift_lines: List[str] = [f"$CATEGORY: IPE_FP_Basica/UD{u.num:02d}_{re.sub(r'[^A-Za-z0-9_]+', '_', u.slug)}\n"]
+    cat_slug = re.sub(r"[^A-Za-z0-9_]+", "_", u.file_stem)
+    gift_lines: List[str] = [f"$CATEGORY: IPE_{u.course}_FPB/T{u.num:02d}_{cat_slug}\n"]
     count = 0
     for qb in q_blocks:
         m_q = re.match(r"^\*\*(\d+)\.\s+(.*?)\*\*\s*$", qb.split("\n")[0].strip())
@@ -1817,7 +2019,7 @@ def extract_gift_for_unit(u: UnitDoc) -> Tuple[int, str]:
             continue
         correct_letter, feedback = answers[qnum]
         count += 1
-        gift_lines.append(f"::UD{u.num:02d}_P{qnum:02d}::{gift_escape(qtext)} {{")
+        gift_lines.append(f"::{u.course}FPB_T{u.num:02d}_P{qnum:02d}::{gift_escape(qtext)} {{")
         for letter, opt_txt in opts:
             prefix = "=" if letter.lower() == correct_letter else "~"
             fb = f" #{gift_escape(feedback)}" if letter.lower() == correct_letter and feedback else ""
@@ -1845,18 +2047,26 @@ def generate_aules_moodle(units: List[UnitDoc]) -> int:
             f.rmdir()
     tmp_pkg.rmdir()
 
-    # 2. GIFT question bank for Aules/Moodle Quizzes
+    # 2. GIFT question banks for Aules/Moodle Quizzes (completo + por curso)
     total_q = 0
-    gift_parts = [
-        "// Banco de preguntas IPE - FP de Grado Básico (módulo 3159)\n"
+    gift_all: List[str] = [
+        "// Banco de preguntas completo IPE - FP de Grado Básico (1.º y 2.º curso)\n"
         "// Importar en Aules / Moodle: Banco de preguntas -> Importar -> Formato GIFT\n"
     ]
-    for u in units:
-        n_q, g_txt = extract_gift_for_unit(u)
-        total_q += n_q
-        gift_parts.append(g_txt)
+    for c_num, _, c_label, _ in COURSE_META:
+        c_units = [u for u in units if u.course == c_num]
+        c_gift = [
+            f"// Banco de preguntas IPE - {c_label}\n"
+            "// Importar en Aules / Moodle: Banco de preguntas -> Importar -> Formato GIFT\n"
+        ]
+        for u in c_units:
+            n_q, g_txt = extract_gift_for_unit(u)
+            total_q += n_q
+            c_gift.append(g_txt)
+            gift_all.append(g_txt)
+        (AULES_DIR / f"IPE_{c_num}_FPB_Preguntas_GIFT.txt").write_text("\n".join(c_gift), encoding="utf-8")
 
-    (AULES_DIR / "IPE_FP_Basica_Preguntas_GIFT.txt").write_text("\n".join(gift_parts), encoding="utf-8")
+    (AULES_DIR / "IPE_FP_Basica_Preguntas_GIFT.txt").write_text("\n".join(gift_all), encoding="utf-8")
     return total_q
 
 

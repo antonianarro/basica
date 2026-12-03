@@ -1,0 +1,578 @@
+// Banco de preguntas IPE - 1.º FP Básica
+// Importar en Aules / Moodle: Banco de preguntas -> Importar -> Formato GIFT
+
+$CATEGORY: IPE_1_FPB/T01_01_trabajo_salud_y_prl
+
+::1FPB_T01_P01::Según la OMS, la salud es\: {
+  ~Únicamente no estar resfriado ni tener fiebre.
+  =Un estado completo de bienestar físico, mental y social. #La OMS define la salud de forma integral\: física, mental y social.
+  ~Tener un contrato indefinido.
+  ~Hacer ejercicio una vez al mes.
+}
+
+::1FPB_T01_P02::Un cable pelado tirado por el suelo del taller de informática es un\: {
+  =Peligro. #El cable pelado en sí mismo es la fuente capaz de dañar, es decir, el peligro.
+  ~Accidente in itinere.
+  ~Incidente resuelto.
+  ~Equipo de protección individual.
+}
+
+::1FPB_T01_P03::¿Qué es el «riesgo laboral»? {
+  ~Una multa de la Inspección de Trabajo.
+  =La posibilidad de que un trabajador sufra un daño derivado del trabajo. #El riesgo mide la posibilidad de sufrir un daño al exponerse a un peligro.
+  ~El sueldo que aparece en la nómina.
+  ~Un tipo de botiquín.
+}
+
+::1FPB_T01_P04::Si te caes en bicicleta por el trayecto habitual de tu casa al centro de trabajo para entrar a tu turno, se considera\: {
+  ~Enfermedad común sin relación laboral.
+  ~Incidente leve.
+  =Accidente in itinere (accidente de trabajo). #El accidente in itinere protege al trabajador en el desplazamiento habitual entre domicilio y trabajo.
+  ~Falta injustificada.
+}
+
+::1FPB_T01_P05::¿Qué diferencia a un «incidente» de un «accidente de trabajo»? {
+  ~El incidente siempre ocurre en casa y el accidente en la calle.
+  =El incidente no llega a causar ninguna lesión, aunque estuvo a punto de provocarla. #En el incidente («casi accidente») no hay lesión personal, pero avisa de un fallo real que hay que corregir.
+  ~El incidente solo ocurre en oficinas.
+  ~No hay ninguna diferencia; significan lo mismo.
+}
+
+::1FPB_T01_P06::Una sordera que aparece lentamente tras años trabajando en un taller muy ruidoso sin protección es un ejemplo de\: {
+  ~Accidente in itinere.
+  ~Incidente.
+  =Enfermedad profesional. #Aparece de forma lenta y progresiva por exposición continuada a un agente del trabajo y figura en el cuadro oficial.
+  ~Riesgo eléctrico.
+}
+
+::1FPB_T01_P07::¿Cuál es la ley marco que regula la Prevención de Riesgos Laborales en España? {
+  =La Ley 31/1995 (LPRL). #La Ley 31/1995 de Prevención de Riesgos Laborales (LPRL) es la norma principal en España.
+  ~La Ley de Tráfico.
+  ~El Reglamento de Europass.
+  ~La Ley de Deporte Escolar.
+}
+
+::1FPB_T01_P08::¿Quién debe pagar los Equipos de Protección Individual (guantes, gafas, calzado de seguridad) necesarios en el puesto? {
+  ~El alumno o trabajador de su bolsillo.
+  =La empresa, de forma gratuita para quien trabaja. #La empresa debe proporcionar gratuitamente los EPI adecuados al puesto.
+  ~A medias entre el trabajador y el instituto.
+  ~Nadie; cada uno lleva lo que tenga por casa.
+}
+
+::1FPB_T01_P09::¿Cuál de las siguientes SÍ es una obligación de la persona trabajadora en PRL? {
+  ~Reparar por su cuenta instalaciones de alta tensión sin permiso.
+  ~Quitar las protecciones de la máquina para ir más rápido.
+  =Usar y cuidar los EPI y avisar de inmediato de cualquier peligro o avería. #Usar los EPI, respetar los dispositivos de seguridad y comunicar averías/peligros son deberes clave del trabajador.
+  ~Ocultar los incidentes para no molestar al encargado.
+}
+
+::1FPB_T01_P10::Ante una situación de riesgo grave e inminente para tu vida o tu salud en el puesto\: {
+  ~Debes continuar trabajando en silencio hasta que termine la jornada.
+  =Tienes derecho a detener la actividad y avisar inmediatamente. #Ningún trabajo está por encima de tu vida o salud; la LPRL reconoce el derecho a interrumpir la tarea ante riesgo grave e inminente.
+  ~Debes grabar un vídeo para redes sociales antes de apartarte.
+  ~Solo puedes parar si trabajas en una oficina.
+}
+
+$CATEGORY: IPE_1_FPB/T02_02_riesgos_laborales_y_evaluacion
+
+::1FPB_T02_P01::¿Cuál de los siguientes es un factor de riesgo ligado a las condiciones de SEGURIDAD? {
+  ~El exceso de trabajo mental.
+  =Un suelo con aceite o una escalera sin barandilla. #Las caídas por suelos resbaladizos o falta de barandillas son riesgos de seguridad (producen accidentes).
+  ~El ruido continuo de una máquina.
+  ~La mala relación entre compañeros.
+}
+
+::1FPB_T02_P02::¿A partir de qué nivel de ruido es OBLIGATORIO el uso de protectores auditivos en el puesto de trabajo? {
+  ~20 dB.
+  ~50 dB.
+  =85 dB. #Desde 80 dB deben tomarse medidas/entregarse protectores; desde 85 dB su uso es obligatorio.
+  ~150 dB.
+}
+
+::1FPB_T02_P03::Con respecto a los productos químicos (disolventes, lejías, tintes), ¿qué está totalmente prohibido hacer? {
+  ~Leer la etiqueta del envase.
+  ~Consultar la Ficha de Datos de Seguridad (FDS).
+  =Trasvasarlos a botellas de agua o refrescos. #Guardar productos químicos en envases de bebida es causa frecuente de intoxicaciones graves por confusión.
+  ~Usar ventilación mientras se aplican.
+}
+
+::1FPB_T02_P04::¿Qué dos tipos de contacto eléctrico pueden ocurrir en un taller? {
+  ~Contacto visual y contacto sonoro.
+  =Contacto directo (cable con tensión) e indirecto (carcasa metálica con fallo). #Directo al tocar partes activas con corriente; indirecto al tocar partes metálicas que quedaron bajo tensión por una avería.
+  ~Contacto leve y contacto in itinere.
+  ~Contacto frío y contacto caliente.
+}
+
+::1FPB_T02_P05::¿Cuál es la forma correcta de levantar una caja pesada del suelo? {
+  ~Doblar mucho la espalda manteniendo las piernas totalmente rectas.
+  =Flexionar las rodillas manteniendo la espalda recta y pegar la caja al cuerpo. #Flexionar piernas y mantener la espalda recta evita lesiones graves en la columna lumbar.
+  ~Sujetar la caja con los brazos estirados lo más lejos posible.
+  ~Girar la cintura rápidamente mientras se levanta.
+}
+
+::1FPB_T02_P06::En un puesto con ordenador (PVD), la parte superior de la pantalla debe quedar aproximadamente\: {
+  ~En el suelo para mirar hacia abajo.
+  =A la altura de los ojos (o ligeramente por debajo) y a 40–60 cm. #Colocar el monitor a la altura visual y 40–60 cm previene dolor cervical y fatiga ocular.
+  ~Pegada a 10 cm de la cara.
+  ~Detrás de la silla.
+}
+
+::1FPB_T02_P07::Los riesgos relacionados con turnos mal organizados, exceso de prisas, monotonía o acoso pertenecen al grupo de\: {
+  =Riesgos psicosociales. #Los factores psicosociales dependen de la organización del trabajo y las relaciones humanas.
+  ~Riesgos eléctricos.
+  ~Riesgos biológicos.
+  ~Riesgos de incendio.
+}
+
+::1FPB_T02_P08::¿Qué dos variables combina la Evaluación de Riesgos para medir la importancia de un riesgo? {
+  ~Edad y salario.
+  =Probabilidad de que ocurra y gravedad del daño. #Riesgo \= Probabilidad × Gravedad (severidad del posible daño).
+  ~Número de ventanas y color de la pared.
+  ~Distancia al metro y horario de comida.
+}
+
+::1FPB_T02_P09::Si en la tabla de evaluación un peligro tiene probabilidad ALTA y gravedad EXTREMADAMENTE DAÑINA, el riesgo es\: {
+  ~Trivial (no hace falta hacer nada).
+  ~Tolerable.
+  =Intolerable (hay que parar y corregir antes de trabajar). #Un riesgo intolerable impide empezar o continuar la tarea hasta que se elimine o controle.
+  ~Inexistente.
+}
+
+::1FPB_T02_P10::¿Qué documento técnico explica en detalle los riesgos de un producto químico y qué hacer si entra en los ojos o se derrama? {
+  ~El Convenio Colectivo.
+  =La Ficha de Datos de Seguridad (FDS). #La Ficha de Datos de Seguridad (FDS) acompaña a cada producto químico peligroso en la empresa.
+  ~El Currículum Vitae.
+  ~La nómina mensual.
+}
+
+$CATEGORY: IPE_1_FPB/T03_03_prevencion_proteccion_y_senalizacion
+
+::1FPB_T03_P01::¿Qué medida tiene SIEMPRE prioridad legal según los principios de la acción preventiva? {
+  ~Repartir EPI baratos a cada persona.
+  ~Colocar un cartel avisando del peligro.
+  =Eliminar el riesgo y aplicar protección colectiva antes que individual. #La LPRL ordena evitar/combatir en origen y anteponer la protección colectiva a la individual.
+  ~Pedir a cada trabajador que tenga cuidado por su cuenta.
+}
+
+::1FPB_T03_P02::Una barandilla en una plataforma elevada o una campana extractora de humos en cocina es un ejemplo de\: {
+  ~Equipo de Protección Individual (EPI).
+  =Protección colectiva. #Protege simultáneamente a todas las personas expuestas en ese espacio.
+  ~Señal de prohibición.
+  ~Enfermedad profesional.
+}
+
+::1FPB_T03_P03::¿Qué garantía obligatoria debe llevar impresa todo EPI comercializado en Europa? {
+  ~Las siglas VIP.
+  =El marcado CE. #El marcado CE certifica que el EPI cumple los requisitos europeos de seguridad y salud.
+  ~El escudo de la empresa.
+  ~El precio en euros.
+}
+
+::1FPB_T03_P04::Una bata normal de tela cuyo único fin es no mancharse la ropa de calle\: {
+  ~Es un EPI obligatorio contra incendios.
+  =No se considera un EPI porque no protege de ningún riesgo específico. #La ropa corriente o uniformes sin protección específica frente a riesgos no son EPI.
+  ~Sustituye al calzado de seguridad.
+  ~Sirve como protección colectiva.
+}
+
+::1FPB_T03_P05::Una señal con forma de TRIÁNGULO y color AMARILLO significa\: {
+  ~Uso obligatorio de un equipo.
+  ~Prohibición de paso.
+  =Advertencia de un peligro. #Triángulo amarillo \= advertencia de peligro.
+  ~Salida de emergencia.
+}
+
+::1FPB_T03_P06::Una señal CIRCULAR de color AZUL con un dibujo blanco de unos auriculares indica\: {
+  ~Prohibido escuchar música.
+  =Uso obligatorio de protección auditiva. #Círculo azul \= obligación (en este caso, protección auditiva).
+  ~Peligro por ruido sin obligación.
+  ~Punto de reunión exterior.
+}
+
+::1FPB_T03_P07::¿De qué color y forma son las señales que indican dónde está un EXTINTOR? {
+  ~Triángulo amarillo.
+  ~Círculo azul.
+  =Rectángulo o cuadrado rojo con pictograma blanco. #Los equipos de lucha contra incendios (extintor, BIE, alarma) usan rectángulo/cuadrado rojo.
+  ~Rectángulo verde.
+}
+
+::1FPB_T03_P08::Una señal RECTANGULAR VERDE con una flecha blanca y una figura corriendo señala\: {
+  ~Prohibido correr en el pasillo.
+  =Ruta hacia la salida de emergencia. #Las señales verdes rectangulares/cuadradas indican salvamento, evacuación o auxilio.
+  ~Zona de productos inflamables.
+  ~Uso obligatorio de casco.
+}
+
+::1FPB_T03_P09::En la etiqueta de un producto químico, un rombo con borde rojo y el dibujo de una mano quemándose por gotas de un tubo de ensayo indica que el producto es\: {
+  ~Inofensivo y bebible.
+  =Corrosivo. #El pictograma de corrosivo advierte de quemaduras graves en piel y ojos o daños en metales.
+  ~Refrescante.
+  ~Solo para uso alimentario.
+}
+
+::1FPB_T03_P10::Si un EPI (por ejemplo, tus gafas de seguridad o guantes) se rompe o se agrieta durante las prácticas\: {
+  ~Debes seguir usándolo roto hasta fin de curso.
+  ~Debes tirarlo y trabajar sin protección.
+  =Debes avisar inmediatamente para que te entreguen uno nuevo en buen estado. #Un EPI dañado pierde su eficacia; el trabajador debe informar y la empresa reponerlo gratuitamente.
+  ~Debes pegarlo con cinta adhesiva y no decir nada.
+}
+
+$CATEGORY: IPE_1_FPB/T04_04_emergencias_y_primeros_auxilios
+
+::1FPB_T04_P01::¿Cómo se llama un incendio pequeño, como una papelera ardiendo, que puede apagarse rápido con un extintor del propio local? {
+  ~Emergencia general.
+  =Conato de emergencia. #Un conato es la emergencia inicial controlable con los medios locales (como un extintor).
+  ~Accidente in itinere.
+  ~Riesgo psicosocial.
+}
+
+::1FPB_T04_P02::Durante una evacuación por incendio en un edificio con varias plantas, ¿qué NO debes hacer NUNCA? {
+  ~Mantener la calma y caminar rápido sin correr.
+  ~Seguir las señales verdes hacia la salida.
+  =Utilizar el ascensor o volver a por tu mochila. #El ascensor puede fallar o llenarse de humo y volver atrás hace perder segundos vitales.
+  ~Esperar en el Punto de Reunión exterior.
+}
+
+::1FPB_T04_P03::¿Qué tipo de fuego corresponde a aceites y grasas de cocina (freidoras, sartenes)? {
+  ~Clase A.
+  ~Clase C.
+  =Clase F. #La clase F corresponde específicamente a aceites y grasas vegetales o animales en cocina.
+  ~Clase D.
+}
+
+::1FPB_T04_P04::¿Qué ocurre si echas agua sobre una sartén con aceite ardiendo? {
+  ~Se apaga al instante sin peligro.
+  =El agua se evapora violentamente y proyecta una gran llamarada (peligro mortal). #El agua pesa más que el aceite, baja al fondo, hierve al instante y lanza aceite ardiendo al aire.
+  ~Se convierte en espuma de CO₂.
+  ~No pasa nada.
+}
+
+::1FPB_T04_P05::Al usar un extintor portátil ante un conato de fuego, debes colocarte con la puerta de salida detrás de ti y apuntar\: {
+  ~A lo más alto del humo negro.
+  ~Al techo de la habitación.
+  =A la base de las llamas moviendo en zigzag. #Apuntar a la base ataca el foco donde arde el combustible, manteniendo siempre vía de escape detrás.
+  ~A la ventana cerrada.
+}
+
+::1FPB_T04_P06::En primeros auxilios, la conducta P.A.S. significa y se aplica en este orden\: {
+  ~Preguntar, Ayudar, Salir.
+  =Proteger, Avisar, Socorrer. #Primero Proteger (evitar más heridos), después Avisar al 112 y por último Socorrer.
+  ~Parar, Actuar, Sentar.
+  ~Prevenir, Acompañar, Salvar.
+}
+
+::1FPB_T04_P07::Si una persona está INCONSCIENTE pero RESPIRA CON NORMALIDAD (sin sospecha de golpe en columna), debes\: {
+  =Colocarla en Posición Lateral de Seguridad (PLS) y vigilarla hasta que llegue el 112. #La PLS evita que la lengua o un vómito bloqueen la respiración mientras llegan los sanitarios.
+  ~Empezar a darle compresiones torácicas (RCP) con fuerza.
+  ~Darle agua fría para que despierte.
+  ~Dejarla boca arriba y marcharte.
+}
+
+::1FPB_T04_P08::Si una víctima NO responde y NO respira, ¿a qué ritmo se realizan las compresiones torácicas en la RCP? {
+  ~20 compresiones por minuto.
+  =100 a 120 compresiones por minuto en el centro del pecho. #Las guías de reanimación recomiendan 100–120 compresiones/min de 5–6 cm en el centro del pecho.
+  ~200 compresiones por minuto.
+  ~10 compresiones por minuto.
+}
+
+::1FPB_T04_P09::Ante un atragantamiento TOTAL en el que la persona no puede toser ni hablar, se debe alternar\: {
+  ~Darle agua y tumbarla en el suelo.
+  =5 golpes en la espalda (entre los omóplatos) y 5 compresiones abdominales (Maniobra de Heimlich). #Alternar 5 golpes interescapulares y 5 compresiones de Heimlich busca expulsar el objeto de la vía aérea.
+  ~Ponerle hielo en la frente.
+  ~Esperar sentado 20 minutos.
+}
+
+::1FPB_T04_P10::Ante una quemadura leve por contacto con una plancha o tubo caliente, la actuación correcta es\: {
+  ~Aplicar pasta de dientes, aceite o mantequilla.
+  =Enfriar con agua corriente fresca durante 10–20 minutos y cubrir con gasa estéril húmeda sin pinchar ampollas. #El agua fresca corriente detiene el daño térmico y calma el dolor; nunca deben aplicarse remedios caseros.
+  ~Poner hielo directo pegado a la piel y reventar las ampollas.
+  ~Echar alcohol de farmacia encima.
+}
+
+$CATEGORY: IPE_1_FPB/T05_05_autoconocimiento_y_potencial_profesional
+
+::1FPB_T05_P01::¿Qué analiza el modelo RIASEC de John Holland? {
+  ~Los tipos de extintores de un taller.
+  =Seis grandes áreas de intereses profesionales para orientarte hacia oficios afines. #RIASEC clasifica los intereses profesionales en Realista, Investigador, Artístico, Social, Emprendedor y Convencional.
+  ~Las deducciones de una nómina.
+  ~Los grados de incapacidad laboral.
+}
+
+::1FPB_T05_P02::Si trabajas duro en un proyecto de taller porque te encanta arreglar equipos y aprender cómo funcionan, tu motivación es principalmente\: {
+  ~Extrínseca.
+  =Intrínseca. #Nace del disfrute y el interés propio por aprender o hacer la tarea.
+  ~Colectiva.
+  ~Pasiva.
+}
+
+::1FPB_T05_P03::¿Cuál de las siguientes opciones es una competencia PERSONAL (soft skill)? {
+  ~Soldar un tubo de cobre.
+  ~Instalar Windows en un portátil.
+  =Ser puntual, ordenado, responsable y constante. #La puntualidad, el orden y la responsabilidad son actitudes y competencias personales clave en cualquier oficio.
+  ~Conocer los ingredientes de una salsa.
+}
+
+::1FPB_T05_P04::¿Cómo puede demostrar competencias ante una empresa un alumno de 1.º de FP Básica sin experiencia laboral previa? {
+  ~Inventándose contratos falsos.
+  =Destacando proyectos del taller, deportes de equipo, ayuda en casa o voluntariado. #La experiencia vital, escolar, deportiva o familiar demuestra competencias reales muy valoradas.
+  ~Diciendo que no sabe hacer nada todavía.
+  ~Entregando una hoja en blanco.
+}
+
+::1FPB_T05_P05::La diferencia entre autoconcepto y autoestima es\: {
+  =El autoconcepto describe cómo te ves y la autoestima cuánto te valoras y aprecias. #Autoconcepto \= descripción cognitiva; autoestima \= valoración emocional de uno mismo.
+  ~Son palabras totalmente opuestas.
+  ~La autoestima solo sirve para redes sociales.
+  ~El autoconcepto nunca cambia.
+}
+
+::1FPB_T05_P06::¿Qué frase refleja una «mentalidad de crecimiento» ante un fallo? {
+  ~«Soy un desastre, dejo el ciclo mañana.»
+  ~«El profesor me tiene manía.»
+  =«Todavía no me sale bien, voy a preguntar en qué fallé para practicarlo.» #Asume que las capacidades se entrenan practicando y pidiendo ayuda a tiempo.
+  ~«Prefiero no intentarlo para no equivocarme.»
+}
+
+::1FPB_T05_P07::En un análisis DAFO personal, «me distraigo fácilmente con el móvil al estudiar» es una\: {
+  ~Fortaleza.
+  ~Oportunidad.
+  =Debilidad. #Es un aspecto negativo interno que depende de tus propios hábitos.
+  ~Amenaza.
+}
+
+::1FPB_T05_P08::En un análisis DAFO personal, «que en mi comarca haya muchas empresas buscando aprendices de mi sector» es una\: {
+  ~Debilidad.
+  =Oportunidad. #Es una ventaja externa del entorno que puedes aprovechar.
+  ~Amenaza.
+  ~Fortaleza.
+}
+
+::1FPB_T05_P09::¿Para qué sirve la estrategia CAME después del DAFO? {
+  =Para convertir el análisis en acciones concretas (Corregir, Afrontar, Mantener, Explotar). #CAME traduce cada cuadrante del DAFO en pasos prácticos.
+  ~Para calcular el IRPF de la nómina.
+  ~Para pedir una baja médica.
+  ~Para hacer un simulacro de incendio.
+}
+
+::1FPB_T05_P10::¿Cuál de estos objetivos está bien formulado con el método SMART? {
+  ~«Quiero ser millonario algún día.»
+  ~«Voy a estudiar más en general.»
+  =«Voy a entregar el 100 % de las prácticas de taller antes del viernes 12 de junio dedicando 25 minutos al día.» #Es específico, medible (100 %), alcanzable (25 min/día), relevante y con fecha límite.
+  ~«Me gustaría trabajar de algo bonito.»
+}
+
+$CATEGORY: IPE_1_FPB/T06_06_habilidades_sociales_y_empleabilidad
+
+::1FPB_T06_P01::Controlar tus impulsos para responder con calma cuando algo te molesta en el trabajo se llama\: {
+  =Autorregulación emocional. #La autorregulación permite frenar reacciones impulsivas y elegir una respuesta profesional.
+  ~Estilo agresivo.
+  ~Riesgo eléctrico.
+  ~Evitación.
+}
+
+::1FPB_T06_P02::¿Qué demuestra que estás practicando la «escucha activa»? {
+  ~Mirar el móvil mientras el encargado explica la tarea.
+  ~Interrumpir para contar tu propia historia.
+  =Prestar atención, no interrumpir y confirmar con tus palabras lo que has entendido. #Parafrasear y atender plenamente confirma que el mensaje se comprendió bien y evita errores.
+  ~Mirar al techo pensando en el recreo.
+}
+
+::1FPB_T06_P03::Si un compañero te pide hacer siempre su parte del trabajo y tú dices «sí» por miedo a que se enfade, estás usando un estilo\: {
+  ~Asertivo.
+  =Pasivo. #Ceder contra tu voluntad por miedo al conflicto es propio del estilo pasivo.
+  ~Agresivo.
+  ~Empático.
+}
+
+::1FPB_T06_P04::¿Qué caracteriza al estilo de comunicación ASERTIVO? {
+  ~Imponer tus ideas gritando.
+  ~Callarte siempre para evitar problemas.
+  =Defender tus derechos y opiniones con claridad, calma y respeto hacia los demás. #La asertividad busca el equilibrio «yo gano, tú ganas» desde el respeto mutuo.
+  ~Hablar mal a espaldas del equipo.
+}
+
+::1FPB_T06_P05::En la técnica del «Mensaje YO», ¿cómo conviene empezar una queja constructiva? {
+  ~«Tú siempre lo haces todo fatal…»
+  =«Cuando queda el material sin recoger, yo tardo más en cerrar; necesito que lo guardemos entre todos…» #Describe el hecho y cómo te afecta sin atacar personalmente al otro.
+  ~«¡Eres un desastre!»
+  ~No decir nada y marcharse.
+}
+
+::1FPB_T06_P06::Al escribir un correo electrónico profesional a tu empresa de prácticas, es un ERROR grave\: {
+  ~Poner un asunto claro con tu nombre.
+  ~Saludar con educación al principio.
+  =Escribir todo el texto en MAYÚSCULAS o usando abreviaturas de chat (xq, k). #Las mayúsculas equivalen a gritar y el lenguaje de chat resta seriedad profesional.
+  ~Firmar con tu nombre y apellidos al final.
+}
+
+::1FPB_T06_P07::¿Cuál de las siguientes NO es una de las 5 «C» del trabajo en equipo? {
+  ~Coordinación.
+  ~Confianza.
+  =Competición destructiva. #Las 5 «C» son Complementariedad, Coordinación, Comunicación, Confianza y Compromiso.
+  ~Compromiso.
+}
+
+::1FPB_T06_P08::¿Qué diferencia a un equipo de un simple grupo de personas? {
+  ~Que los equipos siempre llevan uniforme azul.
+  =Que un equipo se organiza y colabora para lograr un objetivo común. #Colaboración coordinada hacia una meta compartida define al verdadero equipo.
+  ~Que en un equipo nunca existen desacuerdos.
+  ~Que un grupo siempre es más pequeño.
+}
+
+::1FPB_T06_P09::Ante un conflicto con un compañero de taller, ¿cuál debe ser el primer paso? {
+  ~Contarlo en un grupo de WhatsApp para buscar apoyos.
+  =Parar, respirar y calmarse para no hablar en caliente. #Bajar la activación emocional primero permite dialogar de forma útil.
+  ~Gritar más fuerte para tener razón.
+  ~Negarte a hablar durante todo el trimestre.
+}
+
+::1FPB_T06_P10::Mostrar «flexibilidad laboral» en tu estancia en empresa significa\: {
+  ~Llegar cada día a la hora que te apetezca.
+  =Adaptarte con buena actitud si cambian las tareas, los ritmos o surge un imprevisto. #La adaptabilidad ante cambios cotidianos es una competencia social muy valorada por los tutores.
+  ~Cambiar las normas de seguridad a tu gusto.
+  ~No usar los EPI cuando hace calor.
+}
+
+$CATEGORY: IPE_1_FPB/T07_07_entorno_profesional_e_itinerarios
+
+::1FPB_T07_P01::Al superar todos los módulos de un Ciclo Formativo de Grado Básico se obtienen automáticamente\: {
+  ~Solo un certificado de asistencia.
+  =El título de Técnico Básico y el título de Graduado en ESO. #Al titular en FP Básica obtienes el Técnico Básico de tu especialidad y el Graduado en ESO.
+  ~El título de Técnico Superior directamente.
+  ~Un título universitario.
+}
+
+::1FPB_T07_P02::En el nuevo Sistema de FP (LO 3/2022), los Ciclos Formativos (Básico, Medio y Superior) pertenecen al\: {
+  ~Grado A.
+  ~Grado B.
+  =Grado D. #Grado D agrupa los ciclos formativos (Básico, Medio y Superior).
+  ~Grado E.
+}
+
+::1FPB_T07_P03::¿Qué son los Cursos de Especialización (Grado E)? {
+  ~Clases de repaso de Primaria.
+  =Programas avanzados de especialización tras terminar un Grado Medio o Superior. #El Grado E equivale a los «másteres de FP» para especializarse tras Grado Medio o Superior.
+  ~Permisos de conducir camiones.
+  ~Un examen obligatorio tras la ESO.
+}
+
+::1FPB_T07_P04::Para pasar de FP Básica a un Ciclo Formativo de Grado Medio\: {
+  ~Hay que aprobar primero una prueba de acceso obligatoria.
+  =Se accede de forma directa con el título de Técnico Básico. #El título de Técnico Básico da acceso directo a Grado Medio.
+  ~Hay que esperar a cumplir 25 años.
+  ~Es obligatorio cursar antes Bachillerato.
+}
+
+::1FPB_T07_P05::¿Qué título obtenido en FP Básica te permite cursar Bachillerato si lo deseas? {
+  ~El carnet de manipular cargas.
+  =El título de Graduado en ESO. #El título de Graduado en ESO abre el acceso a Bachillerato además de a Grado Medio.
+  ~El certificado de un simulacro de incendio.
+  ~Ninguno; desde FP Básica nunca se puede ir a Bachillerato.
+}
+
+::1FPB_T07_P06::¿Qué es el «aprendizaje a lo largo de la vida» (formación permanente)? {
+  ~Repetir el mismo curso toda la vida.
+  =Seguir actualizándote con cursos, certificados o nuevos ciclos para adaptarte a los cambios del trabajo. #La tecnología y los oficios evolucionan, por lo que actualizarse mejora la estabilidad laboral.
+  ~Estudiar únicamente hasta los 16 años.
+  ~Memorizar un libro sin practicar.
+}
+
+::1FPB_T07_P07::¿Para qué sirve el procedimiento oficial de acreditación de competencias profesionales? {
+  =Para reconocer de forma oficial lo que has aprendido trabajando, aunque no tuvieras título previo. #Permite validar oficialmente competencias adquiridas con la experiencia laboral.
+  ~Para pedir vacaciones pagadas.
+  ~Para borrar multas de tráfico.
+  ~Para abrir una cuenta en redes sociales.
+}
+
+::1FPB_T07_P08::¿Cuál es el portal web oficial del Ministerio de Educación para consultar todos los ciclos de FP en España? {
+  =TodoFP (todofp.es). #TodoFP es el portal oficial de referencia en España sobre Formación Profesional.
+  ~Wikipedia.
+  ~Un foro anónimo de internet.
+  ~Una tienda online.
+}
+
+::1FPB_T07_P09::¿Qué programa europeo concede becas para realizar parte de las prácticas de FP en otro país de la Unión Europea? {
+  ~DAFO+.
+  =Erasmus+. #Erasmus+ financia movilidades formativas y prácticas en Europa.
+  ~LPRL+.
+  ~SMART+.
+}
+
+::1FPB_T07_P10::Si quieres saber si hay cursos gratuitos para desempleados o trabajadores y qué ocupaciones tienen más demanda en tu comunidad\: {
+  ~Preguntas en una tienda de ropa.
+  =Consultas el SEPE (sepe.es) y el servicio autonómico de empleo. #El SEPE y los servicios autonómicos de empleo ofrecen formación para el empleo y orientación oficial.
+  ~Lees comentarios aleatorios en TikTok.
+  ~No existe ningún organismo oficial para eso.
+}
+
+$CATEGORY: IPE_1_FPB/T08_08_mi_itinerario_academico_y_profesional
+
+::1FPB_T08_P01::A la hora de elegir qué hacer después de la FP Básica, el error más frecuente que debes evitar es\: {
+  ~Consultar en el departamento de orientación.
+  =Elegir un ciclo solo porque se apuntan tus amigos, sin mirar si encaja contigo. #Elegir por imitación al grupo suele provocar abandonos; la decisión debe partir de tus propios intereses y capacidades.
+  ~Comparar ventajas e inconvenientes.
+  ~Apuntar las fechas de matrícula.
+}
+
+::1FPB_T08_P02::¿Cuál es una ventaja clara de continuar con un Ciclo de Grado Medio tras la FP Básica? {
+  ~No hace falta asistir a clase ni hacer prácticas.
+  =Aumentas tu cualificación técnica, accedes de forma directa y mejoras tus futuras condiciones laborales. #El acceso directo a Grado Medio consolida tu cualificación profesional y mejora tu empleabilidad futura.
+  ~Te dan automáticamente el título universitario en un mes.
+  ~Cobras un sueldo fijo del instituto sin trabajar.
+}
+
+::1FPB_T08_P03::¿Para qué sirve incluir un «Plan B» en tu Proyecto Profesional? {
+  ~Para no esforzarse en el Plan A.
+  =Para tener una alternativa realista preparada si no consigues plaza o cambian tus circunstancias. #El Plan B aporta seguridad y evita bloqueos ante imprevistos de plazas, notas o economía familiar.
+  ~Para cambiar de opinión cada mañana.
+  ~Solo sirve si quieres estudiar Medicina.
+}
+
+::1FPB_T08_P04::¿Qué cuatro filtros ayudan a tomar una buena decisión vocacional? {
+  ~Suerte, horóscopo, moda y color del uniforme.
+  =Intereses, capacidades, situación personal/recursos y salidas reales del sector. #Unir deseos, capacidades, realidad personal y demanda real garantiza decisiones viables.
+  ~Lo que diga un desconocido en redes sociales.
+  ~Únicamente la distancia al centro comercial.
+}
+
+::1FPB_T08_P05::Si una persona necesita ingresos económicos urgentes tras titular en FP Básica, pero no quiere estancarse profesionalmente, una buena opción es\: {
+  ~Abandonar para siempre cualquier aprendizaje.
+  =Trabajar y compaginarlo con FP online, matrícula parcial o Certificados Profesionales. #Compatibilizar empleo y formación modular/online permite ingresar dinero sin renunciar a mejorar cualificación.
+  ~No buscar ni trabajo ni estudios.
+  ~Falsificar un título de Grado Superior.
+}
+
+::1FPB_T08_P06::En un Plan de Acción del Proyecto Profesional, cada paso debe indicar\: {
+  ~Solo una frase bonita sin fecha.
+  =Qué acción harás, cuándo (plazo), qué recursos necesitas y cómo comprobarás el resultado. #Concretar acción, fecha, recursos e indicador de logro hace que el plan se pueda ejecutar.
+  ~El nombre de todos tus compañeros de clase.
+  ~El menú de la cafetería.
+}
+
+::1FPB_T08_P07::¿Cuál de estos pasos pertenece a un buen Plan de Acción para acceder a Grado Medio? {
+  ~Esperar a octubre a ver si sobran plazas sin haber echado solicitud.
+  =Consultar en primavera el calendario oficial de admisión y becas y presentar la solicitud en plazo. #Cumplir los plazos oficiales de admisión y becas es decisivo para no quedarse fuera.
+  ~No revisar las notas hasta septiembre.
+  ~Tirar el resguardo de matrícula.
+}
+
+::1FPB_T08_P08::¿Qué conecta tu Proyecto Profesional (Tema 8) con tu DAFO (Tema 5)? {
+  ~No tienen ninguna relación.
+  =Las fortalezas, debilidades, oportunidades y amenazas del DAFO sirven para elegir un itinerario realista que potencie lo mejor de ti. #Tu Proyecto Profesional parte del autoconocimiento previo para tomar decisiones coherentes.
+  ~El DAFO solo se usa en matemáticas.
+  ~El Proyecto Profesional borra tus debilidades sin hacer nada.
+}
+
+::1FPB_T08_P09::Si decides estudiar Bachillerato al terminar tu FP Básica, ¿qué debes tener especialmente en cuenta? {
+  ~Que es igual de práctico que un taller de FP.
+  =Que tiene una carga mucho mayor de materias teóricas generales y está orientado sobre todo a estudios superiores. #Bachillerato exige mayor estudio teórico general respecto al enfoque práctico de la FP.
+  ~Que dura 3 meses.
+  ~Que no requiere haber aprobado la FP Básica.
+}
+
+::1FPB_T08_P10::¿Qué hace que un Proyecto Profesional sea realmente útil y no quede guardado en un cajón? {
+  ~Escribirlo con letra muy grande.
+  =Revisarlo periódicamente en tutoría, cumplir los plazos y actualizarlo cuando cambian tus metas o entorno. #Un proyecto profesional es un documento vivo que se sigue, evalúa y ajusta con el tiempo.
+  ~Copiar exactamente el proyecto de tu compañero de mesa.
+  ~No incluir ningún objetivo medible.
+}

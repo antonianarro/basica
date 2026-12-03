@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>1.º FP Básica · Tema 4: Emergencias y primeros auxilios — IPE FP Básica</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../estilos.css">
+</head>
+<body>
+  <div id="read-progress" class="no-print"></div>
+  <nav class="navbar navbar-expand-lg navbar-dark ipe-navbar sticky-top shadow-sm no-print">
+    <div class="container-xl">
+      <div class="d-flex align-items-center">
+        
+        <button class="btn btn-sm btn-outline-light d-lg-none me-2" type="button" data-bs-toggle="offcanvas" data-bs-target="#ipeSidebarMenu" aria-controls="ipeSidebarMenu" title="Abrir índice y temario">
+          <i class="bi bi-list fs-5"></i>
+        </button>
+        <a class="navbar-brand fw-bold d-flex align-items-center gap-2 mb-0" href="../index.html">
+          <i class="bi bi-mortarboard-fill"></i>
+          <span>IPE · FP Básica</span>
+          <span class="badge bg-light text-primary d-none d-sm-inline">3159</span>
+        </a>
+      </div>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#ipeNav" aria-controls="ipeNav" aria-expanded="false" aria-label="Menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="ipeNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-1">
+          <li class="nav-item"><a class="nav-link text-white" href="../index.html"><i class="bi bi-house-door-fill me-1"></i>Inicio</a></li>
+          
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle text-white active" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            <i class="bi bi-journal-bookmark-fill me-1"></i>Unidades
+          </a>
+          <ul class="dropdown-menu dropdown-menu-end shadow">
+            <li><h6 class="dropdown-header">1.º FP Básica</h6></li><li><a class="dropdown-item" href="1-01-trabajo-salud-y-prl.html"><span class="badge text-bg-primary me-1">1.º · T1</span> Trabajo, salud y prevención de riesgos laborales</a></li><li><a class="dropdown-item" href="1-02-riesgos-laborales-y-evaluacion.html"><span class="badge text-bg-primary me-1">1.º · T2</span> Los riesgos laborales y su evaluación</a></li><li><a class="dropdown-item" href="1-03-prevencion-proteccion-y-senalizacion.html"><span class="badge text-bg-primary me-1">1.º · T3</span> Prevención y protección frente a los riesgos laborales</a></li><li><a class="dropdown-item active" href="1-04-emergencias-y-primeros-auxilios.html"><span class="badge text-bg-light text-primary me-1">1.º · T4</span> Emergencias y primeros auxilios <i class="bi bi-check2 ms-1"></i></a></li><li><a class="dropdown-item" href="1-05-autoconocimiento-y-potencial-profesional.html"><span class="badge text-bg-primary me-1">1.º · T5</span> Autoconocimiento y potencial profesional</a></li><li><a class="dropdown-item" href="1-06-habilidades-sociales-y-empleabilidad.html"><span class="badge text-bg-primary me-1">1.º · T6</span> Habilidades sociales y empleabilidad</a></li><li><a class="dropdown-item" href="1-07-entorno-profesional-e-itinerarios.html"><span class="badge text-bg-primary me-1">1.º · T7</span> El entorno profesional y los itinerarios académicos</a></li><li><a class="dropdown-item" href="1-08-mi-itinerario-academico-y-profesional.html"><span class="badge text-bg-primary me-1">1.º · T8</span> Mi itinerario académico y profesional</a></li><li><h6 class="dropdown-header">2.º FP Básica</h6></li><li><a class="dropdown-item" href="2-01-estatuto-trabajadores-y-derechos-laborales.html"><span class="badge text-bg-success me-1">2.º · T1</span> El Estatuto de los Trabajadores y los derechos laborales</a></li><li><a class="dropdown-item" href="2-02-representacion-y-negociacion-colectiva.html"><span class="badge text-bg-success me-1">2.º · T2</span> Representación de los trabajadores y negociación colectiva</a></li><li><a class="dropdown-item" href="2-03-jornada-laboral-y-nomina.html"><span class="badge text-bg-success me-1">2.º · T3</span> La jornada laboral y la nómina</a></li><li><a class="dropdown-item" href="2-04-busqueda-de-empleo-como-proceso.html"><span class="badge text-bg-success me-1">2.º · T4</span> La búsqueda de empleo como proceso</a></li><li><a class="dropdown-item" href="2-05-canales-y-tecnicas-de-busqueda.html"><span class="badge text-bg-success me-1">2.º · T5</span> Canales y técnicas de búsqueda de empleo</a></li><li><a class="dropdown-item" href="2-06-herramientas-para-la-insercion-laboral.html"><span class="badge text-bg-success me-1">2.º · T6</span> Herramientas para la inserción laboral</a></li>
+          </ul>
+        </li>
+          <li class="nav-item"><a class="nav-link text-white" href="../cuadernillo-1-primero.html"><i class="bi bi-book me-1"></i>Cuadernillo 1.º</a></li><li class="nav-item"><a class="nav-link text-white" href="../../diapositivas/1-04.html"><i class="bi bi-easel me-1"></i>Diapositivas</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            <i class="bi bi-download me-1"></i>Descargas
+          </a>
+          <ul class="dropdown-menu dropdown-menu-end shadow">
+            <li><h6 class="dropdown-header">1.º FP Básica (8 temas)</h6></li>
+            <li><a class="dropdown-item" href="../../documentos/odt/primero/IPE_1_FPB_Completo.odt"><i class="bi bi-file-earmark-text text-success me-2"></i>1.º LibreOffice (.odt)</a></li>
+            <li><a class="dropdown-item" href="../../documentos/docx/primero/IPE_1_FPB_Completo.docx"><i class="bi bi-file-earmark-word text-primary me-2"></i>1.º Word (.docx)</a></li>
+            <li><a class="dropdown-item" href="../../documentos/aules-moodle/IPE_1_FPB_Preguntas_GIFT.txt"><i class="bi bi-ui-checks text-info me-2"></i>1.º Banco GIFT (80 preg.)</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><h6 class="dropdown-header">2.º FP Básica (6 temas)</h6></li>
+            <li><a class="dropdown-item" href="../../documentos/odt/segundo/IPE_2_FPB_Completo.odt"><i class="bi bi-file-earmark-text text-success me-2"></i>2.º LibreOffice (.odt)</a></li>
+            <li><a class="dropdown-item" href="../../documentos/docx/segundo/IPE_2_FPB_Completo.docx"><i class="bi bi-file-earmark-word text-primary me-2"></i>2.º Word (.docx)</a></li>
+            <li><a class="dropdown-item" href="../../documentos/aules-moodle/IPE_2_FPB_Preguntas_GIFT.txt"><i class="bi bi-ui-checks text-info me-2"></i>2.º Banco GIFT (60 preg.)</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><h6 class="dropdown-header">Aules / Moodle (Completo)</h6></li>
+            <li><a class="dropdown-item" href="../../documentos/aules-moodle/IPE_FP_Basica_Aules_Paquete_HTML.zip"><i class="bi bi-file-earmark-zip text-warning me-2"></i>Paquete HTML (.zip)</a></li>
+            <li><a class="dropdown-item" href="../../documentos/aules-moodle/IPE_FP_Basica_Preguntas_GIFT.txt"><i class="bi bi-ui-checks-grid text-info me-2"></i>Banco completo GIFT (140 preg.)</a></li>
+          </ul>
+        </li>
+          <li class="nav-item ms-lg-2 mt-2 mt-lg-0 d-flex flex-wrap gap-1">
+            <button class="btn btn-sm btn-outline-light" onclick="printDocument(false)" title="Imprimir o guardar PDF sin soluciones">
+              <i class="bi bi-printer me-1"></i>PDF
+            </button>
+            <button class="btn btn-sm btn-light text-primary fw-semibold" onclick="printDocument(true)" title="Imprimir o guardar PDF con soluciones">
+              <i class="bi bi-file-earmark-check me-1"></i>PDF + Sol.
+            </button>
+            <button id="theme-toggle" class="btn btn-sm btn-outline-light" onclick="toggleTheme()" title="Cambiar modo claro/oscuro">
+              <i class="bi bi-moon-stars-fill"></i>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <div class="offcanvas offcanvas-start no-print" tabindex="-1" id="ipeSidebarMenu" aria-labelledby="ipeSidebarMenuLabel">
+    <div class="offcanvas-header border-bottom">
+      <h5 class="offcanvas-title fw-bold" id="ipeSidebarMenuLabel"><i class="bi bi-compass me-1 text-primary"></i>Navegación IPE</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
+    </div>
+    <div class="offcanvas-body">
+      
+                <div class="fw-bold text-uppercase small text-body-secondary mb-2">
+                  <i class="bi bi-list-nested me-1"></i>En este tema
+                </div>
+                <nav class="d-flex flex-column gap-1">
+                  <a class="toc-link" href="#qu-vas-a-aprender-en-este-tema">¿Qué vas a aprender en este tema?</a>
+<a class="toc-link" href="#1-planes-de-emergencia-y-evacuaci-n">1. Planes de emergencia y evacuación</a>
+<a class="toc-link" href="#2-el-fuego-clases-de-incendios-y-uso-del-extinto">2. El fuego, clases de incendios y uso del extintor</a>
+<a class="toc-link" href="#3-primeros-auxilios-b-sicos-conducta-p-a-s-y-act">3. Primeros auxilios básicos: conducta P.A.S. y actuaciones clave</a>
+<a class="toc-link" href="#4-el-botiqu-n-del-taller-y-la-empresa">4. El botiquín del taller y la empresa</a>
+<a class="toc-link" href="#actividades-pr-cticas">Actividades prácticas</a>
+<a class="toc-link" href="#test-de-autoevaluaci-n">Test de autoevaluación</a>
+<a class="toc-link" href="#resumen-r-pido-del-tema">Resumen rápido del tema</a>
+<a class="toc-link" href="#glosario">Glosario</a>
+                </nav>
+                <hr class="my-3">
+                <div class="fw-bold text-uppercase small text-body-secondary mb-2">
+                  <i class="bi bi-collection me-1"></i>Temario 1.º y 2.º
+                </div>
+                <nav class="d-flex flex-column gap-1">
+                  <div class="small fw-bold text-body-secondary mt-2 mb-1">1.º FP Básica</div><a class="unit-mini-link" href="1-01-trabajo-salud-y-prl.html"><span class="badge text-bg-secondary">T1</span><span class="text-truncate">Trabajo, salud y prevención de riesgos laborales</span></a><a class="unit-mini-link" href="1-02-riesgos-laborales-y-evaluacion.html"><span class="badge text-bg-secondary">T2</span><span class="text-truncate">Los riesgos laborales y su evaluación</span></a><a class="unit-mini-link" href="1-03-prevencion-proteccion-y-senalizacion.html"><span class="badge text-bg-secondary">T3</span><span class="text-truncate">Prevención y protección frente a los riesgos laborales</span></a><a class="unit-mini-link current" href="1-04-emergencias-y-primeros-auxilios.html"><span class="badge text-bg-primary">T4</span><span class="text-truncate">Emergencias y primeros auxilios</span></a><a class="unit-mini-link" href="1-05-autoconocimiento-y-potencial-profesional.html"><span class="badge text-bg-secondary">T5</span><span class="text-truncate">Autoconocimiento y potencial profesional</span></a><a class="unit-mini-link" href="1-06-habilidades-sociales-y-empleabilidad.html"><span class="badge text-bg-secondary">T6</span><span class="text-truncate">Habilidades sociales y empleabilidad</span></a><a class="unit-mini-link" href="1-07-entorno-profesional-e-itinerarios.html"><span class="badge text-bg-secondary">T7</span><span class="text-truncate">El entorno profesional y los itinerarios académicos</span></a><a class="unit-mini-link" href="1-08-mi-itinerario-academico-y-profesional.html"><span class="badge text-bg-secondary">T8</span><span class="text-truncate">Mi itinerario académico y profesional</span></a><div class="small fw-bold text-body-secondary mt-2 mb-1">2.º FP Básica</div><a class="unit-mini-link" href="2-01-estatuto-trabajadores-y-derechos-laborales.html"><span class="badge text-bg-success">T1</span><span class="text-truncate">El Estatuto de los Trabajadores y los derechos laborales</span></a><a class="unit-mini-link" href="2-02-representacion-y-negociacion-colectiva.html"><span class="badge text-bg-success">T2</span><span class="text-truncate">Representación de los trabajadores y negociación colectiva</span></a><a class="unit-mini-link" href="2-03-jornada-laboral-y-nomina.html"><span class="badge text-bg-success">T3</span><span class="text-truncate">La jornada laboral y la nómina</span></a><a class="unit-mini-link" href="2-04-busqueda-de-empleo-como-proceso.html"><span class="badge text-bg-success">T4</span><span class="text-truncate">La búsqueda de empleo como proceso</span></a><a class="unit-mini-link" href="2-05-canales-y-tecnicas-de-busqueda.html"><span class="badge text-bg-success">T5</span><span class="text-truncate">Canales y técnicas de búsqueda de empleo</span></a><a class="unit-mini-link" href="2-06-herramientas-para-la-insercion-laboral.html"><span class="badge text-bg-success">T6</span><span class="text-truncate">Herramientas para la inserción laboral</span></a>
+                </nav>
+                <hr class="my-3">
+                <div class="d-grid gap-2">
+                  <a class="btn btn-sm btn-outline-primary" href="../index.html"><i class="bi bi-house-door me-1"></i>Índice general</a>
+                  <a class="btn btn-sm btn-outline-secondary" href="../cuadernillo-1-primero.html"><i class="bi bi-journal-text me-1"></i>Cuadernillo 1.º FP Básica</a>
+                </div>
+    </div>
+  </div>
+  <main class="container-xl py-4 fallback-wrap">
+    
+        
+        <nav aria-label="breadcrumb" class="mb-3 no-print">
+          <ol class="breadcrumb small mb-0">
+            <li class="breadcrumb-item"><a class="text-decoration-none" href="../index.html"><i class="bi bi-house-door me-1"></i>Inicio</a></li>
+            <li class="breadcrumb-item">1.º FP Básica</li>
+            <li class="breadcrumb-item active" aria-current="page">Tema 4: Emergencias y primeros auxilios</li>
+          </ol>
+        </nav>
+        
+        <header class="ipe-hero mb-4">
+          <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
+            <span class="badge bg-light text-primary fs-6">1.º FP Básica · Tema 4</span>
+            <span class="badge bg-white bg-opacity-25 text-white">Módulo IPE · Dualizado</span>
+          </div>
+          <h1 class="display-6 fw-bold mb-3">Emergencias y primeros auxilios</h1>
+          <div class="ipe-ra-box small">
+            <i class="bi bi-award-fill me-1"></i> Resultado de Aprendizaje 3 (RA 3 — Parte 2 · 1.er trimestre): Aplica protocolos básicos de emergencia, evacuación y primeros auxilios ante accidentes laborales. | Evaluación: 9,50 % aula / 0,50 % empresa (10,00 % del curso).
+          </div>
+          
+            <div class="d-flex flex-wrap gap-2 mt-3 no-print">
+              <a class="btn btn-sm btn-light text-primary fw-semibold" href="../../diapositivas/1-04.html"><i class="bi bi-easel2-fill me-1"></i>Diapositivas</a>
+              <a class="btn btn-sm btn-outline-light" href="../../documentos/odt/primero/04-emergencias-y-primeros-auxilios.odt"><i class="bi bi-file-earmark-text me-1"></i>LibreOffice (.odt)</a>
+              <a class="btn btn-sm btn-outline-light" href="../../documentos/docx/primero/04-emergencias-y-primeros-auxilios.docx"><i class="bi bi-file-earmark-word me-1"></i>Word (.docx)</a>
+            </div>
+        </header>
+        
+        <div class="row g-4">
+          <aside class="col-lg-3 toc-col d-none d-lg-block no-print">
+            <div class="card border-0 shadow-sm toc-sticky">
+              <div class="card-body p-3">
+                
+                <div class="fw-bold text-uppercase small text-body-secondary mb-2">
+                  <i class="bi bi-list-nested me-1"></i>En este tema
+                </div>
+                <nav class="d-flex flex-column gap-1">
+                  <a class="toc-link" href="#qu-vas-a-aprender-en-este-tema">¿Qué vas a aprender en este tema?</a>
+<a class="toc-link" href="#1-planes-de-emergencia-y-evacuaci-n">1. Planes de emergencia y evacuación</a>
+<a class="toc-link" href="#2-el-fuego-clases-de-incendios-y-uso-del-extinto">2. El fuego, clases de incendios y uso del extintor</a>
+<a class="toc-link" href="#3-primeros-auxilios-b-sicos-conducta-p-a-s-y-act">3. Primeros auxilios básicos: conducta P.A.S. y actuaciones clave</a>
+<a class="toc-link" href="#4-el-botiqu-n-del-taller-y-la-empresa">4. El botiquín del taller y la empresa</a>
+<a class="toc-link" href="#actividades-pr-cticas">Actividades prácticas</a>
+<a class="toc-link" href="#test-de-autoevaluaci-n">Test de autoevaluación</a>
+<a class="toc-link" href="#resumen-r-pido-del-tema">Resumen rápido del tema</a>
+<a class="toc-link" href="#glosario">Glosario</a>
+                </nav>
+                <hr class="my-3">
+                <div class="fw-bold text-uppercase small text-body-secondary mb-2">
+                  <i class="bi bi-collection me-1"></i>Temario 1.º y 2.º
+                </div>
+                <nav class="d-flex flex-column gap-1">
+                  <div class="small fw-bold text-body-secondary mt-2 mb-1">1.º FP Básica</div><a class="unit-mini-link" href="1-01-trabajo-salud-y-prl.html"><span class="badge text-bg-secondary">T1</span><span class="text-truncate">Trabajo, salud y prevención de riesgos laborales</span></a><a class="unit-mini-link" href="1-02-riesgos-laborales-y-evaluacion.html"><span class="badge text-bg-secondary">T2</span><span class="text-truncate">Los riesgos laborales y su evaluación</span></a><a class="unit-mini-link" href="1-03-prevencion-proteccion-y-senalizacion.html"><span class="badge text-bg-secondary">T3</span><span class="text-truncate">Prevención y protección frente a los riesgos laborales</span></a><a class="unit-mini-link current" href="1-04-emergencias-y-primeros-auxilios.html"><span class="badge text-bg-primary">T4</span><span class="text-truncate">Emergencias y primeros auxilios</span></a><a class="unit-mini-link" href="1-05-autoconocimiento-y-potencial-profesional.html"><span class="badge text-bg-secondary">T5</span><span class="text-truncate">Autoconocimiento y potencial profesional</span></a><a class="unit-mini-link" href="1-06-habilidades-sociales-y-empleabilidad.html"><span class="badge text-bg-secondary">T6</span><span class="text-truncate">Habilidades sociales y empleabilidad</span></a><a class="unit-mini-link" href="1-07-entorno-profesional-e-itinerarios.html"><span class="badge text-bg-secondary">T7</span><span class="text-truncate">El entorno profesional y los itinerarios académicos</span></a><a class="unit-mini-link" href="1-08-mi-itinerario-academico-y-profesional.html"><span class="badge text-bg-secondary">T8</span><span class="text-truncate">Mi itinerario académico y profesional</span></a><div class="small fw-bold text-body-secondary mt-2 mb-1">2.º FP Básica</div><a class="unit-mini-link" href="2-01-estatuto-trabajadores-y-derechos-laborales.html"><span class="badge text-bg-success">T1</span><span class="text-truncate">El Estatuto de los Trabajadores y los derechos laborales</span></a><a class="unit-mini-link" href="2-02-representacion-y-negociacion-colectiva.html"><span class="badge text-bg-success">T2</span><span class="text-truncate">Representación de los trabajadores y negociación colectiva</span></a><a class="unit-mini-link" href="2-03-jornada-laboral-y-nomina.html"><span class="badge text-bg-success">T3</span><span class="text-truncate">La jornada laboral y la nómina</span></a><a class="unit-mini-link" href="2-04-busqueda-de-empleo-como-proceso.html"><span class="badge text-bg-success">T4</span><span class="text-truncate">La búsqueda de empleo como proceso</span></a><a class="unit-mini-link" href="2-05-canales-y-tecnicas-de-busqueda.html"><span class="badge text-bg-success">T5</span><span class="text-truncate">Canales y técnicas de búsqueda de empleo</span></a><a class="unit-mini-link" href="2-06-herramientas-para-la-insercion-laboral.html"><span class="badge text-bg-success">T6</span><span class="text-truncate">Herramientas para la inserción laboral</span></a>
+                </nav>
+                <hr class="my-3">
+                <div class="d-grid gap-2">
+                  <a class="btn btn-sm btn-outline-primary" href="../index.html"><i class="bi bi-house-door me-1"></i>Índice general</a>
+                  <a class="btn btn-sm btn-outline-secondary" href="../cuadernillo-1-primero.html"><i class="bi bi-journal-text me-1"></i>Cuadernillo 1.º FP Básica</a>
+                </div>
+              </div>
+            </div>
+          </aside>
+          <div class="col-lg-9 print-full-width">
+            <section id="qu-vas-a-aprender-en-este-tema" class="card border-0 shadow-sm mb-4 section-card "><div class="card-body p-4"><h2><i class="bi bi-bullseye text-primary"></i> <span>¿Qué vas a aprender en este tema?</span></h2><ol>
+<li>Distinguir los <strong>niveles de emergencia</strong> y seguir correctamente un <strong>plan de evacuación</strong>.</li>
+<li>Conocer las <strong>clases de fuego</strong>, qué está prohibido usar en ciertos incendios y cómo manejar un <strong>extintor portátil</strong>.</li>
+<li>Aplicar la regla de oro de los primeros auxilios: la <strong>conducta P.A.S.</strong> (Proteger, Avisar, Socorrer).</li>
+<li>Saber qué hacer ante una víctima inconsciente (<strong>PLS</strong> o <strong>RCP</strong>), un <strong>atragantamiento</strong>, una <strong>hemorragia</strong> o una <strong>quemadura</strong>.</li>
+<li>Conocer el contenido básico del <strong>botiquín</strong> y cómo localizar emergencias y botiquín en tu empresa.</li>
+</ol></div></section>
+<section id="1-planes-de-emergencia-y-evacuaci-n" class="card border-0 shadow-sm mb-4 section-card "><div class="card-body p-4"><h2><i class="bi bi-bookmark-fill text-primary"></i> <span>1. Planes de emergencia y evacuación</span></h2><p>Todas las empresas y centros educativos tienen un <strong>Plan de Emergencia y Evacuación</strong> para que nadie improvise si ocurre un incendio, una fuga de gas o un accidente grave.</p>
+<h3>Tres niveles de emergencia</h3>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Nivel</th><th>¿Qué ha ocurrido?</th><th>¿Quién interviene?</th></tr></thead><tbody><tr><td><strong>1. Conato de emergencia</strong></td><td>Fuego o incidente pequeño que se controla rápido en el mismo sitio (ej. papelera ardiendo).</td><td>El propio personal del local usando un extintor o cortando la corriente.</td></tr><tr><td><strong>2. Emergencia parcial</strong></td><td>Afecta a una zona o planta concreta del edificio; requiere evacuar esa parte.</td><td>Los equipos de emergencia internos del centro (y se avisa al 112 si empeora).</td></tr><tr><td><strong>3. Emergencia general</strong></td><td>Afecta a todo el edificio o supera los medios de la empresa; exige <strong>evacuación total</strong>.</td><td>Los servicios externos (<strong>112</strong>: bomberos, ambulancias, policía).</td></tr></tbody></table></div>
+<h3>6 reglas de oro en cualquier evacuación</h3>
+<ol>
+<li><strong>Mantén la calma:</strong> No grites ni corras (el pánico provoca caídas y tapones en las puertas).</li>
+<li><strong>No recojas pertenencias:</strong> Deja mochila, chaqueta y herramientas; cada segundo cuenta.</li>
+<li><strong>Sigue las señales verdes</strong> de salida de emergencia y obedece al responsable de evacuación.</li>
+<li><strong>NUNCA uses el ascensor:</strong> Puede cortarse la luz o llenarse el hueco de humo.</li>
+<li><strong>Si hay humo, agáchate:</strong> El aire más limpio y fresco está pegado al suelo.</li>
+<li><strong>Ve al Punto de Reunión exterior</strong> y <strong>no vuelvas a entrar</strong> al edificio hasta que lo autoricen los bomberos o responsables.</li>
+</ol></div></section>
+<section id="2-el-fuego-clases-de-incendios-y-uso-del-extinto" class="card border-0 shadow-sm mb-4 section-card "><div class="card-body p-4"><h2><i class="bi bi-bookmark-fill text-primary"></i> <span>2. El fuego, clases de incendios y uso del extintor</span></h2><p>Para que empiece un fuego hacen falta tres cosas (<strong>triángulo del fuego</strong>): <strong>Combustible</strong> (papel, gasolina, grasa), <strong>Comburente</strong> (oxígeno del aire) y <strong>Calor</strong> (chispa o llama). Si quitas uno de los tres, el fuego se apaga.</p>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Clase de fuego</th><th>Tipo de combustible</th><th>Ejemplos en FP Básica</th></tr></thead><tbody><tr><td><strong>Clase A</strong></td><td>Sólidos (dejan brasas)</td><td>Madera, cartón, papel, telas, plásticos.</td></tr><tr><td><strong>Clase B</strong></td><td>Líquidos inflamables</td><td>Disolventes, gasolina, alcohol, pinturas.</td></tr><tr><td><strong>Clase C</strong></td><td>Gases inflamables</td><td>Butano, propano, gas natural.</td></tr><tr><td><strong>Clase D</strong></td><td>Metales combustibles</td><td>Magnesio, aluminio en polvo, sodio.</td></tr><tr><td><strong>Clase F</strong></td><td>Aceites y grasas de cocina</td><td>Sartén o freidora ardiendo.</td></tr></tbody></table></div>
+<blockquote class="callout"><strong>¡PELIGRO MORTAL CON EL AGUA!</strong><br>- <strong>NUNCA eches agua</strong> a un fuego <strong>eléctrico</strong> (riesgo de electrocución).<br>- <strong>NUNCA eches agua</strong> a <strong>aceite ardiendo en cocina</strong>: el agua hierve al instante bajo el aceite y provoca una enorme bola de fuego. En cocina hay que <strong>apagar el fuego/extractor y tapar con tapa metálica o manta ignífuga</strong>.</blockquote>
+<h3>Cómo usar un extintor portátil (solo en conatos y con la salida detrás de ti)</h3>
+<ol>
+<li>Comprueba el tipo de extintor: el de <strong>polvo ABC</strong> sirve para casi todo; para cuadros eléctricos y ordenadores se prefiere el de <strong>CO₂</strong> (no estropea los equipos ni conduce electricidad).</li>
+<li><strong>Tira de la anilla</strong> de seguridad para romper el precinto.</li>
+<li>Haz una <strong>breve descarga de prueba</strong> al suelo.</li>
+<li>Colócate a unos <strong>2–3 metros</strong>, siempre con la <strong>puerta de salida a tu espalda</strong> (nunca te quedes encerrado).</li>
+<li>Apunta a la <strong>BASE de las llamas</strong> (no arriba al humo) moviendo la boquilla en <strong>zigzag</strong>.</li>
+</ol></div></section>
+<section id="3-primeros-auxilios-b-sicos-conducta-p-a-s-y-act" class="card border-0 shadow-sm mb-4 section-card "><div class="card-body p-4"><h2><i class="bi bi-bookmark-fill text-primary"></i> <span>3. Primeros auxilios básicos: conducta P.A.S. y actuaciones clave</span></h2><p>Los <strong>primeros auxilios</strong> son las primeras ayudas que prestamos a un herido antes de que lleguen los sanitarios. Su objetivo es <strong>salvar la vida, no empeorar las lesiones y tranquilizar a la persona</strong>.</p>
+<h3>La conducta universal P.A.S. (siempre en este orden)</h3>
+<pre class="schema"><code>  [ P ] PROTEGER  --&gt; Asegura la zona antes de tocar a nadie
+                      (corta la corriente, apaga la máquina, aparta tráfico).
+          |
+          v
+  [ A ] AVISAR    --&gt; Llama al 112 (teléfono único europeo gratuito).
+                      Di claramente: DÓNDE estás, QUÉ ha pasado, CUÁNTOS heridos
+                      y su ESTADO. ¡No cuelgues hasta que te lo digan!
+          |
+          v
+  [ S ] SOCORRER  --&gt; Comprueba consciencia y respiración; aplica ayuda básica
+                      sin hacer maniobras que no sepas.</code></pre>
+<h3>¿Cómo actuar si alguien está en el suelo? (Consciencia y respiración)</h3>
+<pre class="schema"><code>                       ¿RESPONDE AL HABLARLE Y TOCAR HOMBROS?
+                         /                               \
+                       SÍ                                 NO
+                       /                                   \
+       Déjale en postura cómoda,                Pide ayuda / Llama al 112
+       busca heridas y acompáñale.              Abre vía aérea y mira pecho (máx. 10 s):
+                                                  ¿RESPIRA CON NORMALIDAD?
+                                                  /                      \
+                                                SÍ                        NO
+                                                /                          \
+                                POSICIÓN LATERAL DE              INICIAR RCP INMEDIATAMENTE
+                                SEGURIDAD (PLS)                  (100-120 compresiones/min
+                                (de lado y vigilar)               en centro del pecho + DESA)</code></pre>
+<h3>Guía rápida de lesiones más frecuentes</h3>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Emergencia</th><th>Qué DEBES hacer</th><th>Qué NO debes hacer jamás</th></tr></thead><tbody><tr><td><strong>Inconsciente y SÍ respira</strong></td><td>Colocar en <strong>Posición Lateral de Seguridad (PLS)</strong> (tumbado de lado para que no se ahogue con su lengua o vómito) y vigilar respiración.</td><td>Dejarle boca arriba sin vigilancia ni darle agua.</td></tr><tr><td><strong>Parada (inconsciente y NO respira)</strong></td><td>Llamar al <strong>112</strong>, pedir un <strong>DESA</strong> (desfibrilador) si hay uno cerca e iniciar <strong>RCP</strong>: manos entrelazadas en el centro del pecho, brazos rectos, comprimir 5–6 cm a <strong>100–120 por minuto</strong> (30 compresiones : 2 insuflaciones si estás formado, o <strong>compresiones continuas</strong> sin parar).</td><td>Parar las compresiones antes de que llegue el 112 o alguien te releve.</td></tr><tr><td><strong>Atragantamiento</strong></td><td>• <strong>Si tose con fuerza:</strong> anímale a seguir tosiendo.<br>• <strong>Si NO puede hablar ni toser (asfixia total):</strong> inclínale hacia delante y da <strong>5 golpes secos en la espalda</strong> (entre los omóplatos); si no sale, haz <strong>5 compresiones abdominales (Maniobra de Heimlich)</strong> alternando 5 y 5.</td><td>Dar golpes en la espalda si tose fuerte ni darle agua o pan.</td></tr><tr><td><strong>Hemorragia externa</strong></td><td>Ponte guantes si hay, aplica <strong>presión directa y firme</strong> con gasas o un paño limpio. Si se empapa, <strong>pon otra gasa encima</strong> sin quitar la primera.</td><td>Quitar objetos clavados (cuchillos, cristales) ni retirar el primer apósito.</td></tr><tr><td><strong>Quemadura leve</strong></td><td>Enfriar con <strong>agua corriente fresca (no helada)</strong> durante <strong>10–20 minutos</strong>, quitar anillos/relojes antes de que se hinche y cubrir con gasa húmeda estéril.</td><td>Echar pasta de dientes, aceite, mantequilla, hielo directo ni <strong>pinchar ampollas</strong>.</td></tr><tr><td><strong>Golpe fuerte en espalda/cuello</strong></td><td><strong>No mover</strong> a la persona (salvo peligro mortal como fuego) y esperar al 112.</td><td>Sentar o levantar al herido o intentar «colocar» un hueso roto.</td></tr></tbody></table></div></div></section>
+<section id="4-el-botiqu-n-del-taller-y-la-empresa" class="card border-0 shadow-sm mb-4 section-card "><div class="card-body p-4"><h2><i class="bi bi-bookmark-fill text-primary"></i> <span>4. El botiquín del taller y la empresa</span></h2><p>Todo centro de trabajo debe contar con un <strong>botiquín</strong> bien señalizado (cruz blanca sobre fondo verde), limpio y revisado (sin medicamentos caducados). Su contenido básico incluye: <strong>guantes desechables, gasas estériles, vendas, esparadrapo, tiritas, suero fisiológico, antiséptico (clorhexidina o povidona), tijeras de punta roma y pinzas</strong>. <em>(No debe guardar pastillas ni medicamentos sin control sanitario).</em></p>
+<h3>En tu estancia en empresa (Dualización — CE 3.c y 3.d: 0,50 %)</h3>
+<p>El tutor de empresa confirmará mediante su <strong>registro</strong> que has completado dos comprobaciones esenciales al incorporarte:</p>
+<ol>
+<li><strong>Conocer el plan de evacuación y los itinerarios reales (0,25 %):</strong> salida de emergencia más cercana y Punto de Reunión exterior.</li>
+<li><strong>Ubicar el botiquín y conocer las normas de aviso interno (0,25 %):</strong> a quién avisar primero dentro de la empresa ante un accidente y dónde está el botiquín (y el DESA si hubiera).</li>
+</ol></div></section>
+<section id="actividades-pr-cticas" class="card border-0 shadow-sm mb-4 section-card section-activities"><div class="card-body p-4"><h2><i class="bi bi-pencil-square text-success"></i> <span>Actividades prácticas</span></h2><h3>Actividad 1: Estudio de casos — «¿Qué haces en los primeros 30 segundos?»</h3>
+<p>Explica paso a paso cómo actuarías en cada situación:</p>
+<ol>
+<li>En el taller de <strong>Electricidad</strong>, un compañero toca una máquina averiada, sufre una descarga y sigue en contacto con el cable tirado en el suelo. Aplica la conducta <strong>P.A.S.</strong> en orden estricto.</li>
+<li>En el taller de <strong>Cocina</strong>, arde el aceite dentro de una freidora pequeña. ¿Qué clase de fuego es, qué está prohibido usar y cómo se apaga?</li>
+<li>En la cafetería del instituto, una compañera se lleva las manos al cuello, no emite ningún sonido y se está poniendo azulada. ¿Qué secuencia aplicas?</li>
+</ol>
+<h3>Actividad 2: Simulacro guiado de llamada al 112 y práctica PAS / PLS / RCP (Con rúbrica)</h3>
+<p>En grupos de 3 (víctima, socorrista y evaluador):</p>
+<ol>
+<li>Simulad que un compañero cae de una escalera en el taller, está inconsciente pero <strong>sí respira</strong>.</li>
+<li>El socorrista realiza la secuencia <strong>Proteger → Avisar al 112 (dando los 4 datos sin colgar) → Valorar consciencia/respiración → Colocar en PLS</strong> (o simula compresiones RCP a ritmo 100–120/min en un segundo caso).</li>
+<li>El evaluador comprueba si se respetó el orden PAS, no se movió bruscamente la espalda si había sospecha de caída y los datos al 112 fueron completos.</li>
+</ol>
+<h3>Actividad 3: Registro de emergencias y botiquín (Aula y Empresa · Dualización CE 3.c y 3.d)</h3>
+<p>Rellena primero los datos de tu <strong>taller del instituto</strong> y, cuando te incorpores a la empresa, cumplimenta los de tu <strong>centro de trabajo</strong>:</p>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Elemento de emergencia</th><th>En mi centro educativo (aula/taller)</th><th>En mi empresa (Dualización)</th></tr></thead><tbody><tr><td><strong>Salida de emergencia más cercana</strong></td><td></td><td></td></tr><tr><td><strong>Punto de Reunión exterior</strong></td><td></td><td></td></tr><tr><td><strong>Extintor más próximo y tipo (ABC / CO₂)</strong></td><td></td><td></td></tr><tr><td><strong>Ubicación exacta del botiquín</strong></td><td></td><td></td></tr><tr><td><strong>Persona/teléfono de aviso interno ante accidente</strong></td><td></td><td></td></tr></tbody></table></div>
+<p><em>Registro revisado por el tutor de empresa (CE 3.c y 3.d):</em> Fecha: __________ · Firma tutor/a: _______________</p>
+<details class="solutions card border-success-subtle bg-success-subtle bg-opacity-10 p-3 my-3"><summary class="fw-bold text-success-emphasis">Pauta de corrección y criterios de logro (docente)</summary><div class="solutions-body mt-2"><ul>
+<li><strong>Actividad 1:</strong> 1) P: cortar corriente del diferencial/cuadro antes de tocarle (o apartar cable con objeto aislante seco); A: avisar al profesor/112; S: valorar consciencia/respiración y aplicar PLS o RCP; 2) Fuego Clase F; prohibido agua y extintor inadecuado que proyecte aceite; cortar calor y tapar con tapa metálica o manta ignífuga; 3) Obstrucción total: 5 golpes interescapulares alternando con 5 compresiones abdominales (Heimlich); si pierde conciencia, 112 + RCP.</li>
+<li><strong>Actividad 2:</strong> Rúbrica de práctica simulada: verifica orden PAS, datos completos al 112 (qué, dónde, cuántos, estado, no colgar primero), comprobación de respiración ≤10 s y posición correcta en PLS/RCP.</li>
+<li><strong>Actividad 3 (Dualizada):</strong> Se verifica que el registro esté cumplimentado y visado por el tutor (0,50 %).</li>
+</ul></div></details></div></section>
+<section id="test-de-autoevaluaci-n" class="card border-0 shadow-sm mb-4 section-card section-quiz"><div class="card-body p-4"><h2><i class="bi bi-ui-checks-grid text-indigo"></i> <span>Test de autoevaluación</span></h2><div class="interactive-only"><p class="text-body-secondary small mb-3"><i class="bi bi-lightning-charge-fill text-warning me-1"></i>Marca tus respuestas y pulsa <strong>Corregir test</strong> para obtener tu puntuación al instante.</p><div class="card border mb-3 iq-card" data-answer="b" data-feedback="Un conato es la emergencia inicial controlable con los medios locales (como un extintor)."><div class="card-body"><p class="fw-semibold mb-2"><span class="badge text-bg-primary me-2">1</span>¿Cómo se llama un incendio pequeño, como una papelera ardiendo, que puede apagarse rápido con un extintor del propio local?</p><div class="list-group list-group-flush border rounded"><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="c1_t4_q1_a"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="c1_t4_q1" id="c1_t4_q1_a" value="a"><span><strong>a)</strong> Emergencia general.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="c1_t4_q1_b"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="c1_t4_q1" id="c1_t4_q1_b" value="b"><span><strong>b)</strong> Conato de emergencia.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="c1_t4_q1_c"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="c1_t4_q1" id="c1_t4_q1_c" value="c"><span><strong>c)</strong> Accidente <em>in itinere</em>.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="c1_t4_q1_d"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="c1_t4_q1" id="c1_t4_q1_d" value="d"><span><strong>d)</strong> Riesgo psicosocial.</span></label></div><div class="iq-feedback d-none"></div></div></div><div class="card border mb-3 iq-card" data-answer="c" data-feedback="El ascensor puede fallar o llenarse de humo y volver atrás hace perder segundos vitales."><div class="card-body"><p class="fw-semibold mb-2"><span class="badge text-bg-primary me-2">2</span>Durante una evacuación por incendio en un edificio con varias plantas, ¿qué NO debes hacer NUNCA?</p><div class="list-group list-group-flush border rounded"><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="c1_t4_q2_a"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="c1_t4_q2" id="c1_t4_q2_a" value="a"><span><strong>a)</strong> Mantener la calma y caminar rápido sin correr.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="c1_t4_q2_b"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="c1_t4_q2" id="c1_t4_q2_b" value="b"><span><strong>b)</strong> Seguir las señales verdes hacia la salida.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="c1_t4_q2_c"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="c1_t4_q2" id="c1_t4_q2_c" value="c"><span><strong>c)</strong> Utilizar el ascensor o volver a por tu mochila.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="c1_t4_q2_d"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="c1_t4_q2" id="c1_t4_q2_d" value="d"><span><strong>d)</strong> Esperar en el Punto de Reunión exterior.</span></label></div><div class="iq-feedback d-none"></div></div></div><div class="card border mb-3 iq-card" data-answer="c" data-feedback="La clase F corresponde específicamente a aceites y grasas vegetales o animales en cocina."><div class="card-body"><p class="fw-semibold mb-2"><span class="badge text-bg-primary me-2">3</span>¿Qué tipo de fuego corresponde a aceites y grasas de cocina (freidoras, sartenes)?</p><div class="list-group list-group-flush border rounded"><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="c1_t4_q3_a"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="c1_t4_q3" id="c1_t4_q3_a" value="a"><span><strong>a)</strong> Clase A.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="c1_t4_q3_b"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="c1_t4_q3" id="c1_t4_q3_b" value="b"><span><strong>b)</strong> Clase C.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="c1_t4_q3_c"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="c1_t4_q3" id="c1_t4_q3_c" value="c"><span><strong>c)</strong> Clase F.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="c1_t4_q3_d"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="c1_t4_q3" id="c1_t4_q3_d" value="d"><span><strong>d)</strong> Clase D.</span></label></div><div class="iq-feedback d-none"></div></div></div><div class="card border mb-3 iq-card" data-answer="b" data-feedback="El agua pesa más que el aceite, baja al fondo, hierve al instante y lanza aceite ardiendo al aire."><div class="card-body"><p class="fw-semibold mb-2"><span class="badge text-bg-primary me-2">4</span>¿Qué ocurre si echas agua sobre una sartén con aceite ardiendo?</p><div class="list-group list-group-flush border rounded"><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="c1_t4_q4_a"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="c1_t4_q4" id="c1_t4_q4_a" value="a"><span><strong>a)</strong> Se apaga al instante sin peligro.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="c1_t4_q4_b"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="c1_t4_q4" id="c1_t4_q4_b" value="b"><span><strong>b)</strong> El agua se evapora violentamente y proyecta una gran llamarada (peligro mortal).</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="c1_t4_q4_c"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="c1_t4_q4" id="c1_t4_q4_c" value="c"><span><strong>c)</strong> Se convierte en espuma de CO₂.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="c1_t4_q4_d"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="c1_t4_q4" id="c1_t4_q4_d" value="d"><span><strong>d)</strong> No pasa nada.</span></label></div><div class="iq-feedback d-none"></div></div></div><div class="card border mb-3 iq-card" data-answer="c" data-feedback="Apuntar a la base ataca el foco donde arde el combustible, manteniendo siempre vía de escape detrás."><div class="card-body"><p class="fw-semibold mb-2"><span class="badge text-bg-primary me-2">5</span>Al usar un extintor portátil ante un conato de fuego, debes colocarte con la puerta de salida detrás de ti y apuntar:</p><div class="list-group list-group-flush border rounded"><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="c1_t4_q5_a"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="c1_t4_q5" id="c1_t4_q5_a" value="a"><span><strong>a)</strong> A lo más alto del humo negro.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="c1_t4_q5_b"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="c1_t4_q5" id="c1_t4_q5_b" value="b"><span><strong>b)</strong> Al techo de la habitación.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="c1_t4_q5_c"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="c1_t4_q5" id="c1_t4_q5_c" value="c"><span><strong>c)</strong> A la base de las llamas moviendo en zigzag.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="c1_t4_q5_d"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="c1_t4_q5" id="c1_t4_q5_d" value="d"><span><strong>d)</strong> A la ventana cerrada.</span></label></div><div class="iq-feedback d-none"></div></div></div><div class="card border mb-3 iq-card" data-answer="b" data-feedback="Primero Proteger (evitar más heridos), después Avisar al 112 y por último Socorrer."><div class="card-body"><p class="fw-semibold mb-2"><span class="badge text-bg-primary me-2">6</span>En primeros auxilios, la conducta P.A.S. significa y se aplica en este orden:</p><div class="list-group list-group-flush border rounded"><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="c1_t4_q6_a"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="c1_t4_q6" id="c1_t4_q6_a" value="a"><span><strong>a)</strong> Preguntar, Ayudar, Salir.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="c1_t4_q6_b"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="c1_t4_q6" id="c1_t4_q6_b" value="b"><span><strong>b)</strong> Proteger, Avisar, Socorrer.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="c1_t4_q6_c"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="c1_t4_q6" id="c1_t4_q6_c" value="c"><span><strong>c)</strong> Parar, Actuar, Sentar.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="c1_t4_q6_d"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="c1_t4_q6" id="c1_t4_q6_d" value="d"><span><strong>d)</strong> Prevenir, Acompañar, Salvar.</span></label></div><div class="iq-feedback d-none"></div></div></div><div class="card border mb-3 iq-card" data-answer="a" data-feedback="La PLS evita que la lengua o un vómito bloqueen la respiración mientras llegan los sanitarios."><div class="card-body"><p class="fw-semibold mb-2"><span class="badge text-bg-primary me-2">7</span>Si una persona está INCONSCIENTE pero RESPIRA CON NORMALIDAD (sin sospecha de golpe en columna), debes:</p><div class="list-group list-group-flush border rounded"><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="c1_t4_q7_a"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="c1_t4_q7" id="c1_t4_q7_a" value="a"><span><strong>a)</strong> Colocarla en Posición Lateral de Seguridad (PLS) y vigilarla hasta que llegue el 112.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="c1_t4_q7_b"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="c1_t4_q7" id="c1_t4_q7_b" value="b"><span><strong>b)</strong> Empezar a darle compresiones torácicas (RCP) con fuerza.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="c1_t4_q7_c"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="c1_t4_q7" id="c1_t4_q7_c" value="c"><span><strong>c)</strong> Darle agua fría para que despierte.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="c1_t4_q7_d"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="c1_t4_q7" id="c1_t4_q7_d" value="d"><span><strong>d)</strong> Dejarla boca arriba y marcharte.</span></label></div><div class="iq-feedback d-none"></div></div></div><div class="card border mb-3 iq-card" data-answer="b" data-feedback="Las guías de reanimación recomiendan 100–120 compresiones/min de 5–6 cm en el centro del pecho."><div class="card-body"><p class="fw-semibold mb-2"><span class="badge text-bg-primary me-2">8</span>Si una víctima NO responde y NO respira, ¿a qué ritmo se realizan las compresiones torácicas en la RCP?</p><div class="list-group list-group-flush border rounded"><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="c1_t4_q8_a"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="c1_t4_q8" id="c1_t4_q8_a" value="a"><span><strong>a)</strong> 20 compresiones por minuto.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="c1_t4_q8_b"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="c1_t4_q8" id="c1_t4_q8_b" value="b"><span><strong>b)</strong> 100 a 120 compresiones por minuto en el centro del pecho.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="c1_t4_q8_c"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="c1_t4_q8" id="c1_t4_q8_c" value="c"><span><strong>c)</strong> 200 compresiones por minuto.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="c1_t4_q8_d"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="c1_t4_q8" id="c1_t4_q8_d" value="d"><span><strong>d)</strong> 10 compresiones por minuto.</span></label></div><div class="iq-feedback d-none"></div></div></div><div class="card border mb-3 iq-card" data-answer="b" data-feedback="Alternar 5 golpes interescapulares y 5 compresiones de Heimlich busca expulsar el objeto de la vía aérea."><div class="card-body"><p class="fw-semibold mb-2"><span class="badge text-bg-primary me-2">9</span>Ante un atragantamiento TOTAL en el que la persona no puede toser ni hablar, se debe alternar:</p><div class="list-group list-group-flush border rounded"><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="c1_t4_q9_a"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="c1_t4_q9" id="c1_t4_q9_a" value="a"><span><strong>a)</strong> Darle agua y tumbarla en el suelo.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="c1_t4_q9_b"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="c1_t4_q9" id="c1_t4_q9_b" value="b"><span><strong>b)</strong> 5 golpes en la espalda (entre los omóplatos) y 5 compresiones abdominales (Maniobra de Heimlich).</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="c1_t4_q9_c"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="c1_t4_q9" id="c1_t4_q9_c" value="c"><span><strong>c)</strong> Ponerle hielo en la frente.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="c1_t4_q9_d"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="c1_t4_q9" id="c1_t4_q9_d" value="d"><span><strong>d)</strong> Esperar sentado 20 minutos.</span></label></div><div class="iq-feedback d-none"></div></div></div><div class="card border mb-3 iq-card" data-answer="b" data-feedback="El agua fresca corriente detiene el daño térmico y calma el dolor; nunca deben aplicarse remedios caseros."><div class="card-body"><p class="fw-semibold mb-2"><span class="badge text-bg-primary me-2">10</span>Ante una quemadura leve por contacto con una plancha o tubo caliente, la actuación correcta es:</p><div class="list-group list-group-flush border rounded"><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="c1_t4_q10_a"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="c1_t4_q10" id="c1_t4_q10_a" value="a"><span><strong>a)</strong> Aplicar pasta de dientes, aceite o mantequilla.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="c1_t4_q10_b"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="c1_t4_q10" id="c1_t4_q10_b" value="b"><span><strong>b)</strong> Enfriar con agua corriente fresca durante 10–20 minutos y cubrir con gasa estéril húmeda sin pinchar ampollas.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="c1_t4_q10_c"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="c1_t4_q10" id="c1_t4_q10_c" value="c"><span><strong>c)</strong> Poner hielo directo pegado a la piel y reventar las ampollas.</span></label><label class="list-group-item quiz-option d-flex align-items-start gap-2" for="c1_t4_q10_d"><input class="form-check-input mt-1 flex-shrink-0" type="radio" name="c1_t4_q10" id="c1_t4_q10_d" value="d"><span><strong>d)</strong> Echar alcohol de farmacia encima.</span></label></div><div class="iq-feedback d-none"></div></div></div><div class="d-flex flex-wrap gap-2 mt-3"><button type="button" class="btn btn-primary" onclick="checkInteractiveQuiz()"><i class="bi bi-check2-circle me-1"></i>Corregir test</button><button type="button" class="btn btn-outline-secondary" onclick="resetInteractiveQuiz()"><i class="bi bi-arrow-counterclockwise me-1"></i>Reiniciar</button></div><div id="iq-result" class="d-none"></div></div><div class="d-none d-print-block"><p><strong>1. ¿Cómo se llama un incendio pequeño, como una papelera ardiendo, que puede apagarse rápido con un extintor del propio local?</strong></p>
+<ul>
+<li>a) Emergencia general.</li>
+<li>b) Conato de emergencia.</li>
+<li>c) Accidente <em>in itinere</em>.</li>
+<li>d) Riesgo psicosocial.</li>
+</ul>
+<p><strong>2. Durante una evacuación por incendio en un edificio con varias plantas, ¿qué NO debes hacer NUNCA?</strong></p>
+<ul>
+<li>a) Mantener la calma y caminar rápido sin correr.</li>
+<li>b) Seguir las señales verdes hacia la salida.</li>
+<li>c) Utilizar el ascensor o volver a por tu mochila.</li>
+<li>d) Esperar en el Punto de Reunión exterior.</li>
+</ul>
+<p><strong>3. ¿Qué tipo de fuego corresponde a aceites y grasas de cocina (freidoras, sartenes)?</strong></p>
+<ul>
+<li>a) Clase A.</li>
+<li>b) Clase C.</li>
+<li>c) Clase F.</li>
+<li>d) Clase D.</li>
+</ul>
+<p><strong>4. ¿Qué ocurre si echas agua sobre una sartén con aceite ardiendo?</strong></p>
+<ul>
+<li>a) Se apaga al instante sin peligro.</li>
+<li>b) El agua se evapora violentamente y proyecta una gran llamarada (peligro mortal).</li>
+<li>c) Se convierte en espuma de CO₂.</li>
+<li>d) No pasa nada.</li>
+</ul>
+<p><strong>5. Al usar un extintor portátil ante un conato de fuego, debes colocarte con la puerta de salida detrás de ti y apuntar:</strong></p>
+<ul>
+<li>a) A lo más alto del humo negro.</li>
+<li>b) Al techo de la habitación.</li>
+<li>c) A la base de las llamas moviendo en zigzag.</li>
+<li>d) A la ventana cerrada.</li>
+</ul>
+<p><strong>6. En primeros auxilios, la conducta P.A.S. significa y se aplica en este orden:</strong></p>
+<ul>
+<li>a) Preguntar, Ayudar, Salir.</li>
+<li>b) Proteger, Avisar, Socorrer.</li>
+<li>c) Parar, Actuar, Sentar.</li>
+<li>d) Prevenir, Acompañar, Salvar.</li>
+</ul>
+<p><strong>7. Si una persona está INCONSCIENTE pero RESPIRA CON NORMALIDAD (sin sospecha de golpe en columna), debes:</strong></p>
+<ul>
+<li>a) Colocarla en Posición Lateral de Seguridad (PLS) y vigilarla hasta que llegue el 112.</li>
+<li>b) Empezar a darle compresiones torácicas (RCP) con fuerza.</li>
+<li>c) Darle agua fría para que despierte.</li>
+<li>d) Dejarla boca arriba y marcharte.</li>
+</ul>
+<p><strong>8. Si una víctima NO responde y NO respira, ¿a qué ritmo se realizan las compresiones torácicas en la RCP?</strong></p>
+<ul>
+<li>a) 20 compresiones por minuto.</li>
+<li>b) 100 a 120 compresiones por minuto en el centro del pecho.</li>
+<li>c) 200 compresiones por minuto.</li>
+<li>d) 10 compresiones por minuto.</li>
+</ul>
+<p><strong>9. Ante un atragantamiento TOTAL en el que la persona no puede toser ni hablar, se debe alternar:</strong></p>
+<ul>
+<li>a) Darle agua y tumbarla en el suelo.</li>
+<li>b) 5 golpes en la espalda (entre los omóplatos) y 5 compresiones abdominales (Maniobra de Heimlich).</li>
+<li>c) Ponerle hielo en la frente.</li>
+<li>d) Esperar sentado 20 minutos.</li>
+</ul>
+<p><strong>10. Ante una quemadura leve por contacto con una plancha o tubo caliente, la actuación correcta es:</strong></p>
+<ul>
+<li>a) Aplicar pasta de dientes, aceite o mantequilla.</li>
+<li>b) Enfriar con agua corriente fresca durante 10–20 minutos y cubrir con gasa estéril húmeda sin pinchar ampollas.</li>
+<li>c) Poner hielo directo pegado a la piel y reventar las ampollas.</li>
+<li>d) Echar alcohol de farmacia encima.</li>
+</ul></div><details class="solutions card border-success-subtle bg-success-subtle bg-opacity-10 p-3 my-3"><summary class="fw-bold text-success-emphasis">Ver soluciones del test (haz clic para desplegar)</summary><div class="solutions-body mt-2"><ol>
+<li><strong>b)</strong> Un conato es la emergencia inicial controlable con los medios locales (como un extintor).</li>
+<li><strong>c)</strong> El ascensor puede fallar o llenarse de humo y volver atrás hace perder segundos vitales.</li>
+<li><strong>c)</strong> La clase F corresponde específicamente a aceites y grasas vegetales o animales en cocina.</li>
+<li><strong>b)</strong> El agua pesa más que el aceite, baja al fondo, hierve al instante y lanza aceite ardiendo al aire.</li>
+<li><strong>c)</strong> Apuntar a la base ataca el foco donde arde el combustible, manteniendo siempre vía de escape detrás.</li>
+<li><strong>b)</strong> Primero Proteger (evitar más heridos), después Avisar al 112 y por último Socorrer.</li>
+<li><strong>a)</strong> La PLS evita que la lengua o un vómito bloqueen la respiración mientras llegan los sanitarios.</li>
+<li><strong>b)</strong> Las guías de reanimación recomiendan 100–120 compresiones/min de 5–6 cm en el centro del pecho.</li>
+<li><strong>b)</strong> Alternar 5 golpes interescapulares y 5 compresiones de Heimlich busca expulsar el objeto de la vía aérea.</li>
+<li><strong>b)</strong> El agua fresca corriente detiene el daño térmico y calma el dolor; nunca deben aplicarse remedios caseros.</li>
+</ol></div></details></div></section>
+<section id="resumen-r-pido-del-tema" class="card border-0 shadow-sm mb-4 section-card section-summary"><div class="card-body p-4"><h2><i class="bi bi-card-checklist text-primary"></i> <span>Resumen rápido del tema</span></h2><ul>
+<li>En una <strong>evacuación</strong>: mantén la calma, deja tus cosas, sigue las <strong>señales verdes</strong>, <strong>no uses el ascensor</strong>, agáchate si hay humo y ve al <strong>Punto de Reunión</strong>.</li>
+<li><strong>Nunca eches agua</strong> sobre fuegos eléctricos ni sobre aceite ardiendo; usa el extintor apuntando a la <strong>base de las llamas</strong> con la salida detrás.</li>
+<li>Ante cualquier accidente aplica <strong>P.A.S.</strong> (<strong>Proteger → Avisar al 112 → Socorrer</strong>).</li>
+<li>Inconsciente que <strong>sí respira → PLS</strong>; inconsciente que <strong>no respira → RCP (100–120/min) + DESA</strong>.</li>
+<li>En empresa, ubica desde el primer día la <strong>salida de evacuación</strong>, el <strong>botiquín</strong> y el <strong>aviso interno</strong>.</li>
+</ul></div></section>
+<section id="glosario" class="card border-0 shadow-sm mb-4 section-card section-glossary"><div class="card-body p-4"><h2><i class="bi bi-book-half text-warning"></i> <span>Glosario</span></h2><ul>
+<li><strong>Botiquín:</strong> Caja o armario señalizado con material básico de cura y primeros auxilios (sin fármacos sin prescripción).</li>
+<li><strong>Conato de emergencia:</strong> Emergencia pequeña que puede resolverse rápido con medios propios del local.</li>
+<li><strong>Conducta P.A.S.:</strong> Regla de actuación ante accidentes: Proteger, Avisar (112) y Socorrer.</li>
+<li><strong>DESA:</strong> Desfibrilador Externo Semiautomático que guía con voz para dar una descarga si el corazón está en parada.</li>
+<li><strong>Maniobra de Heimlich:</strong> Compresiones abdominales para desobstruir la vía aérea en atragantamientos totales.</li>
+<li><strong>PLS (Posición Lateral de Seguridad):</strong> Postura de lado para víctimas inconscientes que respiran con normalidad.</li>
+<li><strong>Punto de Reunión:</strong> Zona exterior segura donde se concentra el personal tras evacuar para comprobar que no falta nadie.</li>
+<li><strong>RCP (Reanimación Cardiopulmonar):</strong> Compresiones torácicas (100–120/min) y ventilaciones de rescate para mantener la circulación en una parada cardiorrespiratoria.</li>
+</ul></div></section>
+            <nav class="d-flex justify-content-between align-items-center flex-wrap gap-2 mt-4 pt-3 border-top no-print">
+              <a class="btn btn-outline-primary" href="1-03-prevencion-proteccion-y-senalizacion.html"><i class="bi bi-arrow-left me-1"></i>1.º FP Básica · T3: Prevención y protección frente a los riesgos laborales</a>
+              <a class="btn btn-primary" href="1-05-autoconocimiento-y-potencial-profesional.html">1.º FP Básica · T5: Autoconocimiento y potencial profesional<i class="bi bi-arrow-right ms-1"></i></a>
+            </nav>
+          </div>
+        </div>
+        
+  </main>
+  <button id="back-to-top" class="btn btn-primary rounded-circle shadow no-print" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Volver arriba" style="width:44px;height:44px;">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+  <footer class="text-center text-body-secondary small py-4 border-top mt-4 no-print">
+    Módulo profesional <strong>3159 · Itinerario Personal para la Empleabilidad (IPE)</strong> — FP de Grado Básico (LO 3/2022 · RD 659/2023 · RD 498/2024)
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>// Modo oscuro / claro persistente
+(function initTheme() {
+  const saved = localStorage.getItem('ipe-theme') || 'light';
+  document.documentElement.setAttribute('data-bs-theme', saved);
+  const btn = document.getElementById('theme-toggle');
+  if (btn) btn.innerHTML = saved === 'dark' ? '<i class="bi bi-sun-fill"></i>' : '<i class="bi bi-moon-stars-fill"></i>';
+})();
+
+function toggleTheme() {
+  const cur = document.documentElement.getAttribute('data-bs-theme') || 'light';
+  const next = cur === 'dark' ? 'light' : 'dark';
+  document.documentElement.setAttribute('data-bs-theme', next);
+  localStorage.setItem('ipe-theme', next);
+  const btn = document.getElementById('theme-toggle');
+  if (btn) btn.innerHTML = next === 'dark' ? '<i class="bi bi-sun-fill"></i>' : '<i class="bi bi-moon-stars-fill"></i>';
+}
+
+function toggleAllSolutions(openState) {
+  document.querySelectorAll('details.solutions').forEach(d => { d.open = openState; });
+}
+
+function printDocument(includeSolutions) {
+  if (typeof includeSolutions === 'boolean') toggleAllSolutions(includeSolutions);
+  window.print();
+}
+
+// Barra de progreso de lectura + TOC activo + botón volver arriba
+window.addEventListener('scroll', () => {
+  const bar = document.getElementById('read-progress');
+  if (bar) {
+    const h = document.documentElement;
+    const pct = (h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight)) * 100;
+    bar.style.width = Math.min(100, Math.max(0, pct)) + '%';
+  }
+  const topBtn = document.getElementById('back-to-top');
+  if (topBtn) topBtn.classList.toggle('show', window.scrollY > 360);
+  const tocLinks = document.querySelectorAll('.toc-link');
+  if (tocLinks.length) {
+    let activeId = null;
+    document.querySelectorAll('.section-card[id]').forEach(sec => {
+      if (sec.getBoundingClientRect().top <= 130) activeId = sec.id;
+    });
+    tocLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + activeId));
+  }
+});
+
+// Respaldo ligero si Bootstrap JS no carga (modo 100 % sin conexión)
+(function offlineBootstrapFallback() {
+  if (typeof window.bootstrap !== 'undefined') return;
+  document.querySelectorAll('[data-bs-toggle="dropdown"]').forEach(btn => {
+    btn.addEventListener('click', e => {
+      e.preventDefault();
+      const menu = btn.nextElementSibling;
+      if (menu) menu.classList.toggle('show');
+    });
+  });
+  document.querySelectorAll('[data-bs-toggle="pill"]').forEach(tabBtn => {
+    tabBtn.addEventListener('click', () => {
+      const targetSel = tabBtn.getAttribute('data-bs-target');
+      const nav = tabBtn.closest('.nav');
+      if (nav) nav.querySelectorAll('.nav-link').forEach(b => b.classList.remove('active'));
+      tabBtn.classList.add('active');
+      const pane = document.querySelector(targetSel);
+      if (pane && pane.parentElement) {
+        pane.parentElement.querySelectorAll('.tab-pane').forEach(p => p.classList.remove('show', 'active'));
+        pane.classList.add('show', 'active');
+      }
+    });
+  });
+})();
+
+// Test interactivo autocorregible
+function checkInteractiveQuiz() {
+  const questions = document.querySelectorAll('.iq-card');
+  if (!questions.length) return;
+  let correct = 0;
+  let answered = 0;
+  questions.forEach(card => {
+    const ans = card.dataset.answer;
+    const fb = card.dataset.feedback || '';
+    const chosen = card.querySelector('input[type="radio"]:checked');
+    const fbBox = card.querySelector('.iq-feedback');
+    card.querySelectorAll('.quiz-option').forEach(lbl => lbl.classList.remove('opt-correct', 'opt-wrong'));
+    if (chosen) {
+      answered++;
+      const chosenLbl = chosen.closest('.quiz-option');
+      if (chosen.value === ans) {
+        correct++;
+        chosenLbl.classList.add('opt-correct');
+        fbBox.className = 'iq-feedback alert alert-success py-2 px-3 mt-2 mb-0 small';
+        fbBox.innerHTML = '<strong>¡Correcto!</strong> ' + fb;
+      } else {
+        chosenLbl.classList.add('opt-wrong');
+        const rightInput = card.querySelector('input[value="' + ans + '"]');
+        if (rightInput) rightInput.closest('.quiz-option').classList.add('opt-correct');
+        fbBox.className = 'iq-feedback alert alert-danger py-2 px-3 mt-2 mb-0 small';
+        fbBox.innerHTML = '<strong>Respuesta correcta: ' + ans + ')</strong> — ' + fb;
+      }
+      fbBox.classList.remove('d-none');
+    } else {
+      fbBox.className = 'iq-feedback alert alert-warning py-2 px-3 mt-2 mb-0 small';
+      fbBox.innerHTML = 'Sin responder. Selecciona una opción y vuelve a corregir.';
+      fbBox.classList.remove('d-none');
+    }
+  });
+  const total = questions.length;
+  const pct = Math.round((correct / total) * 100);
+  const res = document.getElementById('iq-result');
+  if (res) {
+    const tone = pct >= 80 ? 'success' : (pct >= 50 ? 'warning' : 'danger');
+    const msg = pct >= 80 ? '¡Excelente dominio de la unidad!' : (pct >= 50 ? 'Buen trabajo, repasa las preguntas marcadas.' : 'Conviene repasar el resumen antes de intentarlo de nuevo.');
+    res.className = 'alert alert-' + tone + ' mt-3 mb-0';
+    res.innerHTML = '<div class="d-flex justify-content-between align-items-center flex-wrap gap-2"><div><strong>Resultado: ' + correct + ' / ' + total + ' (' + pct + '%)</strong> — ' + msg + '</div><span class="badge text-bg-' + tone + ' fs-6">Nota: ' + (correct * 10 / total).toFixed(1) + '</span></div>';
+    res.classList.remove('d-none');
+  }
+}
+
+function resetInteractiveQuiz() {
+  document.querySelectorAll('.iq-card').forEach(card => {
+    card.querySelectorAll('input[type="radio"]').forEach(r => r.checked = false);
+    card.querySelectorAll('.quiz-option').forEach(l => l.classList.remove('opt-correct', 'opt-wrong'));
+    const fbBox = card.querySelector('.iq-feedback');
+    if (fbBox) fbBox.classList.add('d-none');
+  });
+  const res = document.getElementById('iq-result');
+  if (res) res.classList.add('d-none');
+}
+
+// Laboratorio interactivo UD 1: Calculadora RIASEC + Borrador DAFO guardado en localStorage
+function calcRiasec() {
+  const labels = {
+    R: ['Realista (Práctico)', 'Electricidad, mecánica, mantenimiento, informática de sistemas, cocina o jardinería.'],
+    I: ['Investigador (Analítico)', 'Soporte informático, diagnóstico de averías, laboratorio o control técnico.'],
+    A: ['Artístico (Creativo)', 'Peluquería y estética, cocina creativa, diseño gráfico, escaparatismo o carpintería.'],
+    S: ['Social (Personas)', 'Comercio, recepción, atención a clientes, hostelería o atención sociosanitaria.'],
+    E: ['Emprendedor (Iniciativa)', 'Ventas, encargado de tienda, gestión de proyectos o trabajo autónomo.'],
+    C: ['Convencional (Organizado)', 'Servicios administrativos, archivo digital, almacén o control de pedidos.']
+  };
+  const scores = Object.keys(labels).map(k => {
+    const el = document.getElementById('riasec-' + k);
+    return { key: k, val: el ? parseInt(el.value, 10) : 3 };
+  }).sort((a, b) => b.val - a.val);
+  const top1 = scores[0], top2 = scores[1];
+  const out = document.getElementById('riasec-result');
+  if (out) {
+    out.innerHTML =
+      '<div class="alert alert-primary mb-0">' +
+      '<h6 class="fw-bold mb-2"><i class="bi bi-compass-fill me-1"></i>Tus dos perfiles predominantes: ' + top1.key + ' + ' + top2.key + '</h6>' +
+      '<p class="mb-1"><strong>1.º ' + labels[top1.key][0] + ' (' + top1.val + '/5):</strong> ' + labels[top1.key][1] + '</p>' +
+      '<p class="mb-0"><strong>2.º ' + labels[top2.key][0] + ' (' + top2.val + '/5):</strong> ' + labels[top2.key][1] + '</p>' +
+      '</div>';
+  }
+}
+
+(function initDafoDraft() {
+  const fields = ['dafo-f', 'dafo-d', 'dafo-o', 'dafo-a'];
+  fields.forEach(id => {
+    const el = document.getElementById(id);
+    if (!el) return;
+    el.value = localStorage.getItem('ipe-' + id) || '';
+    el.addEventListener('input', () => localStorage.setItem('ipe-' + id, el.value));
+  });
+})();
+
+function clearDafoDraft() {
+  ['dafo-f', 'dafo-d', 'dafo-o', 'dafo-a'].forEach(id => {
+    localStorage.removeItem('ipe-' + id);
+    const el = document.getElementById(id);
+    if (el) el.value = '';
+  });
+}</script>
+</body>
+</html>

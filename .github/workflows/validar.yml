@@ -20,9 +20,15 @@ jobs:
       - name: Comprobar archivos generados
         run: |
           test -f web/index.html
+          test -f web/cuadernillo-1-primero.html
+          test -f web/cuadernillo-2-segundo.html
           test -f web/cuadernillo-completo.html
           test -f diapositivas/index.html
-          test -f documentos/odt/IPE_FP_Basica_Completo.odt
-          test -f documentos/docx/IPE_FP_Basica_Completo.docx
+          test -f documentos/odt/primero/IPE_1_FPB_Completo.odt
+          test -f documentos/odt/segundo/IPE_2_FPB_Completo.odt
+          test -f documentos/docx/primero/IPE_1_FPB_Completo.docx
+          test -f documentos/docx/segundo/IPE_2_FPB_Completo.docx
           test -f documentos/aules-moodle/IPE_FP_Basica_Aules_Paquete_HTML.zip
           test -f documentos/aules-moodle/IPE_FP_Basica_Preguntas_GIFT.txt
+          test -f documentos/aules-moodle/IPE_1_FPB_Preguntas_GIFT.txt
+          test -f documentos/aules-moodle/IPE_2_FPB_Preguntas_GIFT.txt
