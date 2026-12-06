@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eff6ff"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-6%" y="-6%" width="112%" height="114%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.09"/>
+    </filter>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bgGrad)"/>
+  <text x="400" y="38" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="800" fill="#0f172a">Nuevo Sistema de Formación Profesional (Ley 3/2022): Grados A–E</text>
+  <rect x="60" y="66" width="680" height="56" rx="12" fill="#7c3aed" stroke="#7c3aed" stroke-width="2" filter="url(#cardShadow)"/>
+  <text x="400" y="90" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="800" fill="#ffffff">GRADO E — Cursos de Especialización</text>
+  <text x="400" y="110" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#f8fafc">«Másteres FP» tras Grado Medio o Superior (ej. Vehículos Híbridos)</text>
+  <rect x="60" y="138" width="680" height="56" rx="12" fill="#1e3a8a" stroke="#1e3a8a" stroke-width="2" filter="url(#cardShadow)"/>
+  <text x="400" y="162" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="800" fill="#ffffff">GRADO D — Ciclos Formativos (Básico -&gt; Medio -&gt; Superior)</text>
+  <text x="400" y="182" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#f8fafc">TÚ HOY: Técnico Básico + Graduado en ESO -&gt; acceso directo a Grado Medio</text>
+  <rect x="60" y="210" width="680" height="56" rx="12" fill="#0284c7" stroke="#0284c7" stroke-width="2" filter="url(#cardShadow)"/>
+  <text x="400" y="234" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="800" fill="#ffffff">GRADO C — Certificados Profesionales (Niveles 1, 2 y 3)</text>
+  <text x="400" y="254" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#f8fafc">Módulos agrupados para cualificar en ocupaciones reales</text>
+  <rect x="60" y="282" width="680" height="56" rx="12" fill="#0f766e" stroke="#0f766e" stroke-width="2" filter="url(#cardShadow)"/>
+  <text x="400" y="306" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="800" fill="#ffffff">GRADO B — Certificado de Competencia</text>
+  <text x="400" y="326" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#f8fafc">Superar un módulo profesional completo y guardarlo en tu historial</text>
+  <rect x="60" y="354" width="680" height="56" rx="12" fill="#d97706" stroke="#d97706" stroke-width="2" filter="url(#cardShadow)"/>
+  <text x="400" y="378" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="800" fill="#ffffff">GRADO A — Acreditación Parcial (Microformación)</text>
+  <text x="400" y="398" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#f8fafc">Pieza corta certificable y acumulable para subir escalones</text>
+</svg>

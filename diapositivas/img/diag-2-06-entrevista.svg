@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eff6ff"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-6%" y="-6%" width="112%" height="114%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.09"/>
+    </filter>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bgGrad)"/>
+  <text x="400" y="38" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="800" fill="#0f172a">Carta en 3 párrafos, Entrevista y Método CAR</text>
+  <rect x="30" y="68" width="355" height="224" rx="14" fill="#ffffff" stroke="#1e3a8a" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="30" y="68" width="355" height="34" rx="14" fill="#1e3a8a"/>
+  <rect x="30" y="88" width="355" height="14" fill="#1e3a8a"/>
+  <text x="207" y="90" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">CARTA EN 3 PÁRRAFOS + ATS</text>
+  <text x="44" y="126" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Asunto claro: Puesto + Nombre completo.</text>
+  <text x="44" y="147" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Párrafo 1: Por qué esa empresa y tu título.</text>
+  <text x="44" y="168" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Párrafo 2: 2–3 tareas reales + PRL + actitud.</text>
+  <text x="44" y="189" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Párrafo 3: CV adjunto y disponibilidad.</text>
+  <text x="44" y="210" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• CV ATS: PDF limpio (no foto escaneada),</text>
+  <text x="44" y="231" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">  verbos de acción (monté, atendí, ordené)</text>
+  <text x="44" y="252" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">  y prueba de los 15 seg en el móvil.</text>
+  <text x="44" y="273" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Huella digital limpia + Cl@ve activada.</text>
+  <rect x="415" y="68" width="355" height="224" rx="14" fill="#ffffff" stroke="#0f766e" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="415" y="68" width="355" height="34" rx="14" fill="#0f766e"/>
+  <rect x="415" y="88" width="355" height="14" fill="#0f766e"/>
+  <text x="592" y="90" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">ENTREVISTA (PRESENCIAL Y ONLINE)</text>
+  <text x="429" y="126" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Antes: estudia la empresa, CV en carpeta,</text>
+  <text x="429" y="147" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">  llega 10 min antes (o prueba luz/cámara).</text>
+  <text x="429" y="168" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Durante: móvil en silencio total, postura</text>
+  <text x="429" y="189" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">  abierta, mira a los ojos/cámara, no mientas.</text>
+  <text x="429" y="210" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• MÉTODO CAR (ejemplos en 30 segundos):</text>
+  <text x="429" y="231" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">  C = Contexto (en mis prácticas...)</text>
+  <text x="429" y="252" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">  A = Acción (qué hice exactamente yo...)</text>
+  <text x="429" y="273" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">  R = Resultado (qué se consiguió).</text>
+  <rect x="30" y="308" width="740" height="106" rx="14" fill="#ecfdf5" stroke="#0f766e" stroke-width="2" filter="url(#cardShadow)"/>
+  <text x="400" y="338" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#065f46">PREGUNTA FINAL GANADORA: «¿Cómo suele ser el día a día en las primeras semanas?»</text>
+  <text x="400" y="366" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#064e3b">Nunca hables mal de antiguos profes o empresas • Nunca preguntes primero «¿cuándo cobro?»</text>
+  <text x="400" y="392" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#0f766e">Al día siguiente: envía un breve correo cordial agradeciendo la entrevista</text>
+</svg>

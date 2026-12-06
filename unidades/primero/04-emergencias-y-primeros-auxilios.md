@@ -50,6 +50,17 @@ Todas las empresas e institutos tienen un **Plan de Emergencia y Evacuación**. 
 
 > **Ejemplo en FP Básica (Comercio y Marketing):** En una tienda llena de clientes, la encargada activa la evacuación por humo en el almacén. El estudiante en prácticas no bloquea la puerta de salida con carros, indica con voz tranquila a los clientes hacia la salida principal y verifica en el exterior que todo el equipo de tienda ha salido.
 
+### Quién es quién dentro del Plan de Emergencia
+
+En el instituto y en las empresas medianas o grandes, varias personas tienen un papel asignado antes de que pase nada:
+
+- **Jefe/a de Emergencia (JE):** Coordina todo desde el puesto de control, decide si se evacúa todo el edificio y recibe a los bomberos o ambulancias.
+- **Equipos de Primera Intervención (EPI de emergencia):** Trabajadores con formación básica que intentan apagar un conato pequeño con extintor si es seguro (¡no confundir con los EPIs que te pones en el cuerpo!).
+- **Equipos de Alarma y Evacuación (EAE):** Revisan aulas, baños o talleres para que no quede nadie dentro, guían a los grupos hacia las salidas y pasan lista en el Punto de Reunión.
+- **Equipos de Primeros Auxilios (EPA):** Atienden a heridos leves o inician P.A.S. / RCP hasta que llegan los sanitarios del 112.
+
+*(Si estás en prácticas y eres alumnado, tu papel es obedecer al EAE, ayudar a personas con movilidad reducida si te lo indican y salir sin bloqueos hasta el Punto de Reunión).*
+
 ---
 
 ## 2. El fuego, clases de incendios y uso del extintor
@@ -96,6 +107,17 @@ Antes de acercarte, comprueba que el fuego es **pequeño** (conato) y que tienes
 > **Ejemplo en FP Básica (Cocina y Restauración):** Durante una práctica empieza a arder el aceite dentro de una sartén (**fuego Clase F**). El alumnado **no echa agua** y **no usa** un chorro fuerte de extintor de polvo encima porque salpicaría aceite ardiendo: apaga el fuego o la placa, apaga la campana extractora para no avivar la llama y cubre la sartén suavemente con una **tapa metálica o manta ignífuga** deslizando desde el borde hacia el centro para quitar el oxígeno.
 
 > **Ejemplo en FP Básica (Informática de Oficina):** Sale humo y una llama pequeña de una regleta junto a los ordenadores del aula. Primero se corta la corriente del cuadro eléctrico si es seguro; si hay que usar extintor en un **conato eléctrico**, se elige el extintor de **CO₂** apuntando a la base, nunca agua ni polvo si puede evitarse dañar equipos electrónicos.
+
+### El tetraedro del fuego y qué agente extintor conviene en cada caso
+
+A veces habrás oído hablar del **tetraedro del fuego**: además de Combustible, Comburente y Calor, para que la llama siga viva hace falta un cuarto elemento llamado **reacción en cadena** (los gases que siguen ardiendo en cadena). Los extintores de **polvo ABC** cortan precisamente esa reacción en cadena y sofocan el fuego muy rápido.
+
+| Agente extintor | Cómo apaga | Ventajas | Precauciones e inconvenientes |
+| :--- | :--- | :--- | :--- |
+| **Polvo químico ABC** | Corta la reacción en cadena y sofoca | Muy polivalente (fuegos **A, B y C**) y rápido de manejar. | Ensucia muchísimo y puede dañar ordenadores, motores finos o comida abierta. |
+| **CO₂ (nieve carbónica)** | Desplaza el oxígeno y enfría | No conduce electricidad ni deja residuos; ideal para **ordenadores y cuadros eléctricos**. | Su boquilla alcanza **-78 °C** (quema por frío si no agarras la empuñadura) y pierde eficacia al aire libre con viento. |
+| **Agua / Espuma** | Enfría (agua) y aísla del oxígeno (espuma) | Económica para maderas, cartones o charcos combustibles (espuma). | **Prohibida en fuegos con electricidad** y **mortal en aceites hirviendo**. |
+| **Manta ignífuga / Agente F** | Sofoca cerrando el paso al oxígeno | Limpia, rápida y sin salpicaduras en **sartenes o freidoras (Clase F)** y ropa ardiendo sobre una persona. | Solo sirve para fuegos pequeños muy localizados. |
 
 ---
 
@@ -162,6 +184,22 @@ Sirve para evitar que la persona se ahogue con su propia lengua o con un vómito
 | **Hemorragia externa** | Ponte guantes si hay, aplica **presión directa y firme** con gasas o paño limpio durante varios minutos. Si la gasa se empapa, **pon otra encima** sin quitar la primera. | Retirar la primera gasa (rompe el coágulo) ni sacar objetos clavados (cuchillos, cristales). |
 | **Quemadura leve** | Enfriar con **agua corriente fresca (no helada)** durante **10–20 minutos**, retirar anillos o relojes antes de que se hinche y cubrir con gasa estéril húmeda sin apretar. | Echar pasta de dientes, aceite, mantequilla, hielo directo ni **pinchar ampollas**. |
 | **Golpe o caída grave en espalda/cuello** | **No mover** a la persona (salvo peligro mortal inmediato como incendio), sujetar suavemente la cabeza si sabes hacerlo y esperar al 112. | Sentar o levantar al herido para ver si «puede andar» ni intentar colocar huesos rotos. |
+| **Salpicadura química en piel u ojo** | Quitar la ropa manchada con guantes y lavar con **agua abundante tibia o ducha lavaojos 15–20 minutos** seguidos; en el ojo, mantener párpados abiertos. | Echar otro químico «para neutralizar» (genera más calor y quema el doble). |
+
+### Qué decir exactamente al llamar al 112 y cómo actuar en otras urgencias frecuentes
+
+Una llamada clara al **112** ahorra minutos decisivos. Sigue este guion en orden:
+1. **Dónde estás:** dirección exacta, polígono, planta, puerta o referencia visible para que entre la ambulancia.
+2. **Qué ha pasado:** descarga eléctrica, caída de escalera, corte profundo, intoxicación o incendio.
+3. **Cuántas personas hay heridas y su estado:** si están conscientes, si respiran y si sangran mucho.
+4. **Quién llama y teléfono de contacto:** confirma tu número por si se corta.
+5. **Espera instrucciones y NO cuelgues primero:** el operador puede guiarte paso a paso en la RCP hasta que llegue la ayuda.
+
+#### Otras urgencias habituales en el instituto o la empresa
+- **Lipotimia o mareo (desmayo breve):** Si la persona respira con normalidad y no se ha golpeado la cabeza/espalda al caer, aflójale cuello o cinturón, **túmbala boca arriba y elévale las piernas unos 30–40 cm** en un lugar ventilado; no le des agua ni comida hasta que recupere por completo el conocimiento.
+- **Auto-Heimlich (si te atragantas estando solo):** Empuña una mano por encima del ombligo o apoya con fuerza esa zona sobre el **respaldo firme de una silla o el borde redondeado de una mesa** realizando compresiones rápidas hacia dentro y arriba.
+- **Golpe de calor (cocinas o talleres calurosos en verano):** Lleva a la persona a un lugar fresco y con sombra, retira exceso de ropa, aplica paños húmedos frescos en cuello, axilas e ingles y dale agua fresca en pequeños sorbos solo si está totalmente consciente (si está confusa o inconsciente, llama al 112 de inmediato).
+- **Epistaxis (hemorragia nasal):** Sienta a la persona con la **cabeza ligeramente inclinada hacia delante** (nunca hacia atrás, para no tragar sangre ni atragantarse) y presiona firmemente con dos dedos la parte blanda de la nariz durante 5–10 minutos seguidos.
 
 ### Errores frecuentes frente a buenas prácticas en primeros auxilios
 

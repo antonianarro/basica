@@ -8,7 +8,7 @@
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
   <link rel="stylesheet" href="../estilos.css">
 </head>
-<body>
+<body class="hide-solutions">
   <div id="read-progress" class="no-print"></div>
   <nav class="navbar navbar-expand-lg navbar-dark ipe-navbar sticky-top shadow-sm no-print">
     <div class="container-xl">
@@ -60,6 +60,9 @@
           </ul>
         </li>
           <li class="nav-item ms-lg-2 mt-2 mt-lg-0 d-flex flex-wrap gap-1">
+            <button id="solutions-toggle" class="btn btn-sm btn-outline-light" onclick="toggleSolutions()" title="Mostrar u ocultar soluciones y pautas docentes">
+              <i class="bi bi-eye-slash-fill me-1"></i>Soluciones: OFF
+            </button>
             <button class="btn btn-sm btn-outline-light" onclick="printDocument(false)" title="Imprimir o guardar PDF sin soluciones">
               <i class="bi bi-printer me-1"></i>PDF
             </button>
@@ -196,7 +199,16 @@
 <div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Error frecuente</th><th>Práctica correcta</th></tr></thead><tbody><tr><td>Volver al vestuario o a clase a coger la mochila o la chaqueta.</td><td>Salir de inmediato con las <strong>manos vacías</strong> siguiendo las señales verdes.</td></tr><tr><td>Bajar en ascensor para llegar antes a la calle.</td><td>Bajar siempre por las <strong>escaleras</strong>, pegado a la pared o barandilla en fila ordenada.</td></tr><tr><td>Irse a casa desde la puerta sin avisar tras evacuar.</td><td>Acudir al <strong>Punto de Reunión</strong> para que confirmen que no falta nadie dentro.</td></tr></tbody></table></div>
 <blockquote class="callout"><strong>¡Regla de oro!</strong> En una evacuación real o simulacro, nunca te separes de tu grupo ni entres al edificio por ningún objeto olvidado. Si sabes que falta un compañero dentro, díselo de inmediato al profesorado o a los bomberos, pero <strong>no entres tú a buscarlo</strong>.</blockquote>
 <blockquote class="callout"><strong>Ejemplo en FP Básica (Servicios Administrativos):</strong> Suena la alarma de incendios en una gestoría situada en la 3.ª planta. El alumno de prácticas apaga la pantalla si está a mano, deja su bolso bajo la mesa, guía a un cliente mayor hacia la escalera de emergencia (nunca al ascensor) siguiendo las flechas verdes y espera en el <strong>Punto de Reunión</strong> de la plaza exterior.</blockquote>
-<blockquote class="callout"><strong>Ejemplo en FP Básica (Comercio y Marketing):</strong> En una tienda llena de clientes, la encargada activa la evacuación por humo en el almacén. El estudiante en prácticas no bloquea la puerta de salida con carros, indica con voz tranquila a los clientes hacia la salida principal y verifica en el exterior que todo el equipo de tienda ha salido.</blockquote></div></section>
+<blockquote class="callout"><strong>Ejemplo en FP Básica (Comercio y Marketing):</strong> En una tienda llena de clientes, la encargada activa la evacuación por humo en el almacén. El estudiante en prácticas no bloquea la puerta de salida con carros, indica con voz tranquila a los clientes hacia la salida principal y verifica en el exterior que todo el equipo de tienda ha salido.</blockquote>
+<h3>Quién es quién dentro del Plan de Emergencia</h3>
+<p>En el instituto y en las empresas medianas o grandes, varias personas tienen un papel asignado antes de que pase nada:</p>
+<ul>
+<li><strong>Jefe/a de Emergencia (JE):</strong> Coordina todo desde el puesto de control, decide si se evacúa todo el edificio y recibe a los bomberos o ambulancias.</li>
+<li><strong>Equipos de Primera Intervención (EPI de emergencia):</strong> Trabajadores con formación básica que intentan apagar un conato pequeño con extintor si es seguro (¡no confundir con los EPIs que te pones en el cuerpo!).</li>
+<li><strong>Equipos de Alarma y Evacuación (EAE):</strong> Revisan aulas, baños o talleres para que no quede nadie dentro, guían a los grupos hacia las salidas y pasan lista en el Punto de Reunión.</li>
+<li><strong>Equipos de Primeros Auxilios (EPA):</strong> Atienden a heridos leves o inician P.A.S. / RCP hasta que llegan los sanitarios del 112.</li>
+</ul>
+<p><em>(Si estás en prácticas y eres alumnado, tu papel es obedecer al EAE, ayudar a personas con movilidad reducida si te lo indican y salir sin bloqueos hasta el Punto de Reunión).</em></p></div></section>
 <section id="2-el-fuego-clases-de-incendios-y-uso-del-extinto" class="card border-0 shadow-sm mb-4 section-card "><div class="card-body p-4"><h2><i class="bi bi-bookmark-fill text-primary"></i> <span>2. El fuego, clases de incendios y uso del extintor</span></h2><p>Para que exista un fuego hacen falta tres elementos juntos (<strong>triángulo del fuego</strong>): un <strong>Combustible</strong> (lo que arde: papel, gasolina, grasa), un <strong>Comburente</strong> (el oxígeno del aire) y <strong>Calor</strong> (una chispa, llama o cortocircuito). Si eliminas uno de los tres lados, el fuego se apaga.</p>
 <pre class="schema"><code>                        CALOR (chispa, llama, fallo eléctrico)
                          / \
@@ -221,7 +233,10 @@
 <li><strong>Aprieta la maneta y apunta a la BASE de las llamas</strong> (nunca arriba al humo) moviendo la manguera en <strong>zigzag</strong> hasta apagarlo.</li>
 </ol>
 <blockquote class="callout"><strong>Ejemplo en FP Básica (Cocina y Restauración):</strong> Durante una práctica empieza a arder el aceite dentro de una sartén (<strong>fuego Clase F</strong>). El alumnado <strong>no echa agua</strong> y <strong>no usa</strong> un chorro fuerte de extintor de polvo encima porque salpicaría aceite ardiendo: apaga el fuego o la placa, apaga la campana extractora para no avivar la llama y cubre la sartén suavemente con una <strong>tapa metálica o manta ignífuga</strong> deslizando desde el borde hacia el centro para quitar el oxígeno.</blockquote>
-<blockquote class="callout"><strong>Ejemplo en FP Básica (Informática de Oficina):</strong> Sale humo y una llama pequeña de una regleta junto a los ordenadores del aula. Primero se corta la corriente del cuadro eléctrico si es seguro; si hay que usar extintor en un <strong>conato eléctrico</strong>, se elige el extintor de <strong>CO₂</strong> apuntando a la base, nunca agua ni polvo si puede evitarse dañar equipos electrónicos.</blockquote></div></section>
+<blockquote class="callout"><strong>Ejemplo en FP Básica (Informática de Oficina):</strong> Sale humo y una llama pequeña de una regleta junto a los ordenadores del aula. Primero se corta la corriente del cuadro eléctrico si es seguro; si hay que usar extintor en un <strong>conato eléctrico</strong>, se elige el extintor de <strong>CO₂</strong> apuntando a la base, nunca agua ni polvo si puede evitarse dañar equipos electrónicos.</blockquote>
+<h3>El tetraedro del fuego y qué agente extintor conviene en cada caso</h3>
+<p>A veces habrás oído hablar del <strong>tetraedro del fuego</strong>: además de Combustible, Comburente y Calor, para que la llama siga viva hace falta un cuarto elemento llamado <strong>reacción en cadena</strong> (los gases que siguen ardiendo en cadena). Los extintores de <strong>polvo ABC</strong> cortan precisamente esa reacción en cadena y sofocan el fuego muy rápido.</p>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Agente extintor</th><th>Cómo apaga</th><th>Ventajas</th><th>Precauciones e inconvenientes</th></tr></thead><tbody><tr><td><strong>Polvo químico ABC</strong></td><td>Corta la reacción en cadena y sofoca</td><td>Muy polivalente (fuegos <strong>A, B y C</strong>) y rápido de manejar.</td><td>Ensucia muchísimo y puede dañar ordenadores, motores finos o comida abierta.</td></tr><tr><td><strong>CO₂ (nieve carbónica)</strong></td><td>Desplaza el oxígeno y enfría</td><td>No conduce electricidad ni deja residuos; ideal para <strong>ordenadores y cuadros eléctricos</strong>.</td><td>Su boquilla alcanza <strong>-78 °C</strong> (quema por frío si no agarras la empuñadura) y pierde eficacia al aire libre con viento.</td></tr><tr><td><strong>Agua / Espuma</strong></td><td>Enfría (agua) y aísla del oxígeno (espuma)</td><td>Económica para maderas, cartones o charcos combustibles (espuma).</td><td><strong>Prohibida en fuegos con electricidad</strong> y <strong>mortal en aceites hirviendo</strong>.</td></tr><tr><td><strong>Manta ignífuga / Agente F</strong></td><td>Sofoca cerrando el paso al oxígeno</td><td>Limpia, rápida y sin salpicaduras en <strong>sartenes o freidoras (Clase F)</strong> y ropa ardiendo sobre una persona.</td><td>Solo sirve para fuegos pequeños muy localizados.</td></tr></tbody></table></div></div></section>
 <section id="3-primeros-auxilios-b-sicos-conducta-p-a-s-y-act" class="card border-0 shadow-sm mb-4 section-card "><div class="card-body p-4"><h2><i class="bi bi-bookmark-fill text-primary"></i> <span>3. Primeros auxilios básicos: conducta P.A.S. y actuaciones clave</span></h2><p>Los <strong>primeros auxilios</strong> son la ayuda inmediata que damos a una persona accidentada antes de que lleguen los servicios sanitarios. Su objetivo es <strong>salvar la vida, evitar que la lesión empeore y tranquilizar a la persona herida</strong> sin hacer maniobras médicas que no sepamos.</p>
 <h3>La conducta universal P.A.S. (SIEMPRE en este orden)</h3>
 <pre class="schema"><code>  [ P ] PROTEGER  --&gt; Asegura primero el lugar para evitar otro accidente
@@ -268,7 +283,23 @@
 <li>Cuando llegue el <strong>DESA</strong>, enciéndelo y sigue exactamente las instrucciones por voz del aparato sin apagarlo hasta que lleguen los sanitarios.</li>
 </ol>
 <h4>C) Atragantamiento, hemorragias, quemaduras y golpes graves</h4>
-<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Emergencia</th><th>Qué DEBES hacer paso a paso</th><th>Qué NO debes hacer jamás</th></tr></thead><tbody><tr><td><strong>Atragantamiento</strong></td><td>• <strong>Si tose con fuerza:</strong> anímale a seguir tosiendo.<br>• <strong>Si NO puede hablar ni toser (asfixia total):</strong> inclínale hacia delante, da <strong>5 golpes secos en la espalda</strong> (entre los omóplatos); si no sale, haz <strong>5 compresiones abdominales (Maniobra de Heimlich)</strong> alternando 5 y 5. Si pierde el conocimiento: al suelo, 112 y RCP.</td><td>Dar golpes en la espalda mientras tose fuerte ni darle agua, miga de pan o meter dedos a ciegas.</td></tr><tr><td><strong>Hemorragia externa</strong></td><td>Ponte guantes si hay, aplica <strong>presión directa y firme</strong> con gasas o paño limpio durante varios minutos. Si la gasa se empapa, <strong>pon otra encima</strong> sin quitar la primera.</td><td>Retirar la primera gasa (rompe el coágulo) ni sacar objetos clavados (cuchillos, cristales).</td></tr><tr><td><strong>Quemadura leve</strong></td><td>Enfriar con <strong>agua corriente fresca (no helada)</strong> durante <strong>10–20 minutos</strong>, retirar anillos o relojes antes de que se hinche y cubrir con gasa estéril húmeda sin apretar.</td><td>Echar pasta de dientes, aceite, mantequilla, hielo directo ni <strong>pinchar ampollas</strong>.</td></tr><tr><td><strong>Golpe o caída grave en espalda/cuello</strong></td><td><strong>No mover</strong> a la persona (salvo peligro mortal inmediato como incendio), sujetar suavemente la cabeza si sabes hacerlo y esperar al 112.</td><td>Sentar o levantar al herido para ver si «puede andar» ni intentar colocar huesos rotos.</td></tr></tbody></table></div>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Emergencia</th><th>Qué DEBES hacer paso a paso</th><th>Qué NO debes hacer jamás</th></tr></thead><tbody><tr><td><strong>Atragantamiento</strong></td><td>• <strong>Si tose con fuerza:</strong> anímale a seguir tosiendo.<br>• <strong>Si NO puede hablar ni toser (asfixia total):</strong> inclínale hacia delante, da <strong>5 golpes secos en la espalda</strong> (entre los omóplatos); si no sale, haz <strong>5 compresiones abdominales (Maniobra de Heimlich)</strong> alternando 5 y 5. Si pierde el conocimiento: al suelo, 112 y RCP.</td><td>Dar golpes en la espalda mientras tose fuerte ni darle agua, miga de pan o meter dedos a ciegas.</td></tr><tr><td><strong>Hemorragia externa</strong></td><td>Ponte guantes si hay, aplica <strong>presión directa y firme</strong> con gasas o paño limpio durante varios minutos. Si la gasa se empapa, <strong>pon otra encima</strong> sin quitar la primera.</td><td>Retirar la primera gasa (rompe el coágulo) ni sacar objetos clavados (cuchillos, cristales).</td></tr><tr><td><strong>Quemadura leve</strong></td><td>Enfriar con <strong>agua corriente fresca (no helada)</strong> durante <strong>10–20 minutos</strong>, retirar anillos o relojes antes de que se hinche y cubrir con gasa estéril húmeda sin apretar.</td><td>Echar pasta de dientes, aceite, mantequilla, hielo directo ni <strong>pinchar ampollas</strong>.</td></tr><tr><td><strong>Golpe o caída grave en espalda/cuello</strong></td><td><strong>No mover</strong> a la persona (salvo peligro mortal inmediato como incendio), sujetar suavemente la cabeza si sabes hacerlo y esperar al 112.</td><td>Sentar o levantar al herido para ver si «puede andar» ni intentar colocar huesos rotos.</td></tr><tr><td><strong>Salpicadura química en piel u ojo</strong></td><td>Quitar la ropa manchada con guantes y lavar con <strong>agua abundante tibia o ducha lavaojos 15–20 minutos</strong> seguidos; en el ojo, mantener párpados abiertos.</td><td>Echar otro químico «para neutralizar» (genera más calor y quema el doble).</td></tr></tbody></table></div>
+<h3>Qué decir exactamente al llamar al 112 y cómo actuar en otras urgencias frecuentes</h3>
+<p>Una llamada clara al <strong>112</strong> ahorra minutos decisivos. Sigue este guion en orden:</p>
+<ol>
+<li><strong>Dónde estás:</strong> dirección exacta, polígono, planta, puerta o referencia visible para que entre la ambulancia.</li>
+<li><strong>Qué ha pasado:</strong> descarga eléctrica, caída de escalera, corte profundo, intoxicación o incendio.</li>
+<li><strong>Cuántas personas hay heridas y su estado:</strong> si están conscientes, si respiran y si sangran mucho.</li>
+<li><strong>Quién llama y teléfono de contacto:</strong> confirma tu número por si se corta.</li>
+<li><strong>Espera instrucciones y NO cuelgues primero:</strong> el operador puede guiarte paso a paso en la RCP hasta que llegue la ayuda.</li>
+</ol>
+<h4>Otras urgencias habituales en el instituto o la empresa</h4>
+<ul>
+<li><strong>Lipotimia o mareo (desmayo breve):</strong> Si la persona respira con normalidad y no se ha golpeado la cabeza/espalda al caer, aflójale cuello o cinturón, <strong>túmbala boca arriba y elévale las piernas unos 30–40 cm</strong> en un lugar ventilado; no le des agua ni comida hasta que recupere por completo el conocimiento.</li>
+<li><strong>Auto-Heimlich (si te atragantas estando solo):</strong> Empuña una mano por encima del ombligo o apoya con fuerza esa zona sobre el <strong>respaldo firme de una silla o el borde redondeado de una mesa</strong> realizando compresiones rápidas hacia dentro y arriba.</li>
+<li><strong>Golpe de calor (cocinas o talleres calurosos en verano):</strong> Lleva a la persona a un lugar fresco y con sombra, retira exceso de ropa, aplica paños húmedos frescos en cuello, axilas e ingles y dale agua fresca en pequeños sorbos solo si está totalmente consciente (si está confusa o inconsciente, llama al 112 de inmediato).</li>
+<li><strong>Epistaxis (hemorragia nasal):</strong> Sienta a la persona con la <strong>cabeza ligeramente inclinada hacia delante</strong> (nunca hacia atrás, para no tragar sangre ni atragantarse) y presiona firmemente con dos dedos la parte blanda de la nariz durante 5–10 minutos seguidos.</li>
+</ul>
 <h3>Errores frecuentes frente a buenas prácticas en primeros auxilios</h3>
 <div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Error frecuente</th><th>Práctica correcta</th></tr></thead><tbody><tr><td>Correr a tocar a alguien que acaba de sufrir una descarga eléctrica.</td><td><strong>Proteger primero:</strong> cortar la corriente del interruptor general antes de acercarse.</td></tr><tr><td>Quitar la primera gasa llena de sangre en una herida para cambiarla por una limpia.</td><td>Colocar <strong>nuevas gasas encima</strong> manteniendo firme la presión directa.</td></tr><tr><td>Dar agua a una persona inconsciente o recién desmayada.</td><td>No dar nada de beber ni comer a una persona inconsciente o aturdida.</td></tr></tbody></table></div>
 <blockquote class="callout"><strong>¡Regla de oro!</strong> Nunca muevas a un herido tras una caída desde altura o un golpe fuerte en cabeza o espalda, y nunca quites un objeto clavado (lo sujetas alrededor y esperas al 112). Tu calma y una buena llamada al 112 salvan vidas.</blockquote>
@@ -556,13 +587,44 @@ function toggleTheme() {
   if (btn) btn.innerHTML = next === 'dark' ? '<i class="bi bi-sun-fill"></i>' : '<i class="bi bi-moon-stars-fill"></i>';
 }
 
+function applySolutionsState(show) {
+  document.body.classList.toggle('hide-solutions', !show);
+  document.querySelectorAll('details.solutions').forEach(d => { d.open = show; });
+  const btn = document.getElementById('solutions-toggle');
+  if (btn) {
+    btn.classList.toggle('btn-warning', show);
+    btn.classList.toggle('text-dark', show);
+    btn.classList.toggle('btn-outline-light', !show);
+    btn.innerHTML = show
+      ? '<i class="bi bi-eye-fill me-1"></i>Soluciones: ON'
+      : '<i class="bi bi-eye-slash-fill me-1"></i>Soluciones: OFF';
+    btn.title = show ? 'Ocultar soluciones y pautas docentes' : 'Mostrar soluciones y pautas docentes';
+  }
+}
+
+(function initSolutions() {
+  const params = new URLSearchParams(window.location.search);
+  let show = localStorage.getItem('ipe-solutions') === '1';
+  if (params.get('soluciones') === '1') show = true;
+  else if (params.get('soluciones') === '0') show = false;
+  applySolutionsState(show);
+})();
+
+function toggleSolutions() {
+  const show = document.body.classList.contains('hide-solutions');
+  localStorage.setItem('ipe-solutions', show ? '1' : '0');
+  applySolutionsState(show);
+}
+
 function toggleAllSolutions(openState) {
-  document.querySelectorAll('details.solutions').forEach(d => { d.open = openState; });
+  applySolutionsState(Boolean(openState));
 }
 
 function printDocument(includeSolutions) {
-  if (typeof includeSolutions === 'boolean') toggleAllSolutions(includeSolutions);
+  const prevShow = !document.body.classList.contains('hide-solutions');
+  if (typeof includeSolutions === 'boolean') applySolutionsState(includeSolutions);
   window.print();
+  if (typeof includeSolutions === 'boolean') applySolutionsState(prevShow);
 }
 
 // Barra de progreso de lectura + TOC activo + botón volver arriba

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eff6ff"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-6%" y="-6%" width="112%" height="114%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.09"/>
+    </filter>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bgGrad)"/>
+  <text x="400" y="38" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="800" fill="#0f172a">4 fases de búsqueda y embudo real de selección en pymes</text>
+  <rect x="30" y="68" width="355" height="348" rx="14" fill="#ffffff" stroke="#1e3a8a" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="30" y="68" width="355" height="34" rx="14" fill="#1e3a8a"/>
+  <rect x="30" y="88" width="355" height="14" fill="#1e3a8a"/>
+  <text x="207" y="90" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">TU PROCESO EN 4 FASES</text>
+  <text x="44" y="126" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">FASE 1: OBJETIVO REALISTA</text>
+  <text x="44" y="147" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">  2-3 puestos diana + radio en km/bus.</text>
+  <text x="44" y="168" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">FASE 2: PREPARACIÓN</text>
+  <text x="44" y="189" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">  Huella digital, correo serio, CV 1 pág.</text>
+  <text x="44" y="210" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">FASE 3: PLANIFICACIÓN (3 h/semana)</text>
+  <text x="44" y="231" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">  Agenda semanal + mapa de 15 empresas.</text>
+  <text x="44" y="252" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">FASE 4: SEGUIMIENTO</text>
+  <text x="44" y="273" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">  Tabla de control + devolver llamadas.</text>
+  <text x="44" y="294" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b"></text>
+  <text x="44" y="315" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">Recursos gratis: SEPE, Serv. Autonómico</text>
+  <text x="44" y="336" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">(DARDE), Garantía Juvenil (16-29) y ADL.</text>
+  <rect x="415" y="68" width="355" height="348" rx="14" fill="#ffffff" stroke="#0f766e" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="415" y="68" width="355" height="34" rx="14" fill="#0f766e"/>
+  <rect x="415" y="88" width="355" height="14" fill="#0f766e"/>
+  <text x="592" y="90" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">EMBUDO DE SELECCIÓN (Por dentro)</text>
+  <text x="429" y="126" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">  [ 40 CV recibidos ]</text>
+  <text x="429" y="147" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">        v   1. Cribado 15–30 seg (orden/foto)</text>
+  <text x="429" y="168" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">  [ 10 pasan el corte ]</text>
+  <text x="429" y="189" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">        v   2. Llamada filtro (educación/hora)</text>
+  <text x="429" y="210" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">  [ 4 citados ]</text>
+  <text x="429" y="231" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">        v   3. Entrevista + prueba práctica</text>
+  <text x="429" y="252" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">  [ 1 contratado ] -&gt; Periodo de prueba</text>
+  <text x="429" y="273" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b"></text>
+  <text x="429" y="294" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">En FP Básica buscan: puntualidad, orden,</text>
+  <text x="429" y="315" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">trato respetuoso, seguridad (PRL) y ganas</text>
+  <text x="429" y="336" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">reales de aprender sin chulería.</text>
+</svg>

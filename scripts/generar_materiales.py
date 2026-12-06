@@ -13,6 +13,7 @@ Sin dependencias externas: funciona 100 % offline con Python 3 estándar.
 
 from __future__ import annotations
 
+import argparse
 import html
 import pathlib
 import re
@@ -308,8 +309,10 @@ li.subitem { margin-left: 1.25rem; list-style-type: circle; }
 }
 /* Fallback mínimo por si se abre sin conexión a CDN */
 .fallback-wrap { max-width: 1180px; margin: 0 auto; padding: 1.25rem; }
+body.hide-solutions details.solutions { display: none !important; }
 @media print {
   body { background: #fff !important; color: #000 !important; font-size: 10.5pt; line-height: 1.45; }
+  body.hide-solutions details.solutions { display: none !important; }
   .no-print, #read-progress, #back-to-top, .ipe-navbar, .toc-col, .interactive-only { display: none !important; }
   .print-full-width { width: 100% !important; max-width: 100% !important; flex: 0 0 100% !important; }
   .ipe-hero {
@@ -347,13 +350,44 @@ function toggleTheme() {
   if (btn) btn.innerHTML = next === 'dark' ? '<i class="bi bi-sun-fill"></i>' : '<i class="bi bi-moon-stars-fill"></i>';
 }
 
+function applySolutionsState(show) {
+  document.body.classList.toggle('hide-solutions', !show);
+  document.querySelectorAll('details.solutions').forEach(d => { d.open = show; });
+  const btn = document.getElementById('solutions-toggle');
+  if (btn) {
+    btn.classList.toggle('btn-warning', show);
+    btn.classList.toggle('text-dark', show);
+    btn.classList.toggle('btn-outline-light', !show);
+    btn.innerHTML = show
+      ? '<i class="bi bi-eye-fill me-1"></i>Soluciones: ON'
+      : '<i class="bi bi-eye-slash-fill me-1"></i>Soluciones: OFF';
+    btn.title = show ? 'Ocultar soluciones y pautas docentes' : 'Mostrar soluciones y pautas docentes';
+  }
+}
+
+(function initSolutions() {
+  const params = new URLSearchParams(window.location.search);
+  let show = localStorage.getItem('ipe-solutions') === '1';
+  if (params.get('soluciones') === '1') show = true;
+  else if (params.get('soluciones') === '0') show = false;
+  applySolutionsState(show);
+})();
+
+function toggleSolutions() {
+  const show = document.body.classList.contains('hide-solutions');
+  localStorage.setItem('ipe-solutions', show ? '1' : '0');
+  applySolutionsState(show);
+}
+
 function toggleAllSolutions(openState) {
-  document.querySelectorAll('details.solutions').forEach(d => { d.open = openState; });
+  applySolutionsState(Boolean(openState));
 }
 
 function printDocument(includeSolutions) {
-  if (typeof includeSolutions === 'boolean') toggleAllSolutions(includeSolutions);
+  const prevShow = !document.body.classList.contains('hide-solutions');
+  if (typeof includeSolutions === 'boolean') applySolutionsState(includeSolutions);
   window.print();
+  if (typeof includeSolutions === 'boolean') applySolutionsState(prevShow);
 }
 
 // Barra de progreso de lectura + TOC activo + botón volver arriba
@@ -624,7 +658,7 @@ def render_web_page(
   <link href="{BS_ICONS_CDN}" rel="stylesheet">
   <link rel="stylesheet" href="{css_href}">
 </head>
-<body>
+<body class="hide-solutions">
   <div id="read-progress" class="no-print"></div>
   <nav class="navbar navbar-expand-lg navbar-dark ipe-navbar sticky-top shadow-sm no-print">
     <div class="container-xl">
@@ -645,6 +679,9 @@ def render_web_page(
           {dropdown_block}
           {extra_nav}
           <li class="nav-item ms-lg-2 mt-2 mt-lg-0 d-flex flex-wrap gap-1">
+            <button id="solutions-toggle" class="btn btn-sm btn-outline-light" onclick="toggleSolutions()" title="Mostrar u ocultar soluciones y pautas docentes">
+              <i class="bi bi-eye-slash-fill me-1"></i>Soluciones: OFF
+            </button>
             <button class="btn btn-sm btn-outline-light" onclick="printDocument(false)" title="Imprimir o guardar PDF sin soluciones">
               <i class="bi bi-printer me-1"></i>PDF
             </button>
@@ -932,6 +969,7 @@ def _render_booklet_file(
             <div class="d-flex justify-content-center flex-wrap gap-2 no-print">
               <button class="btn btn-primary btn-lg" onclick="printDocument(false)"><i class="bi bi-printer me-1"></i>Guardar PDF (alumnado, sin soluciones)</button>
               <button class="btn btn-outline-primary btn-lg" onclick="printDocument(true)"><i class="bi bi-file-earmark-check me-1"></i>Guardar PDF (docente, con soluciones)</button>
+              <button class="btn btn-outline-secondary btn-lg" onclick="toggleSolutions()"><i class="bi bi-eye me-1"></i>Mostrar / ocultar soluciones</button>
             </div>
           </div>
         </section>
@@ -1403,16 +1441,16 @@ body {
   font-weight: 600;
 }
 .slide-diagram {
-  margin: 0.85rem 0 0;
+  margin: 0.75rem 0 0;
   background: #f8fafc;
   border: 1px solid #cbd5e1;
   border-radius: 14px;
-  padding: 0.75rem;
+  padding: 0.65rem;
   text-align: center;
 }
 .slide-diagram img {
   max-width: 100%;
-  max-height: 330px;
+  max-height: 320px;
   object-fit: contain;
   border-radius: 10px;
   display: block;
@@ -1471,6 +1509,12 @@ body {
   padding: 0.6rem 0.9rem;
   margin-top: 0.7rem;
 }
+body.hide-solutions details.solutions { display: none !important; }
+.deck-bar button.sol-active {
+  background: #facc15;
+  color: #0f172a;
+  border-color: #eab308;
+}
 .progress { height: 4px; background: #1e293b; width: 100%; }
 .progress-fill { height: 100%; background: #38bdf8; width: 0%; transition: width 0.2s; }
 @media print {
@@ -1510,12 +1554,34 @@ function toggleFullscreen() {
   if (!document.fullscreenElement) document.documentElement.requestFullscreen();
   else document.exitFullscreen();
 }
+function applySlideSolutions(show) {
+  document.body.classList.toggle('hide-solutions', !show);
+  document.querySelectorAll('details.solutions').forEach(d => { d.open = show; });
+  const btn = document.getElementById('slide-sol-toggle');
+  if (btn) {
+    btn.classList.toggle('sol-active', show);
+    btn.textContent = show ? 'Soluciones: ON (S)' : 'Soluciones: OFF (S)';
+  }
+}
+function toggleSlideSolutions() {
+  const show = document.body.classList.contains('hide-solutions');
+  localStorage.setItem('ipe-solutions', show ? '1' : '0');
+  applySlideSolutions(show);
+}
+(function initSlideSolutions() {
+  const params = new URLSearchParams(window.location.search);
+  let show = localStorage.getItem('ipe-solutions') === '1';
+  if (params.get('soluciones') === '1') show = true;
+  else if (params.get('soluciones') === '0') show = false;
+  applySlideSolutions(show);
+})();
 document.addEventListener('keydown', (e) => {
   if (e.key === 'ArrowRight' || e.key === ' ' || e.key === 'PageDown') { e.preventDefault(); nextSlide(); }
   else if (e.key === 'ArrowLeft' || e.key === 'PageUp') { e.preventDefault(); prevSlide(); }
   else if (e.key === 'Home') { showSlide(0); }
   else if (e.key === 'End') { showSlide(slides.length - 1); }
   else if (e.key.toLowerCase() === 'f') { toggleFullscreen(); }
+  else if (e.key.toLowerCase() === 's') { toggleSlideSolutions(); }
 });
 showSlide(0);
 """.strip()
@@ -1575,27 +1641,101 @@ def _resolve_slide_cover(u: UnitDoc) -> str:
     return ""
 
 
-def _match_slide_diagram(u: UnitDoc, slide_title: str) -> str:
-    """Asocia diagramas visuales específicos a diapositivas teóricas clave del temario."""
+# Tabla declarativa de recursos visuales por unidad y título de diapositiva:
+# (fragmento_obligatorio, excluir_subapartados, nombre_archivo, usar_split_lateral, pie_de_imagen)
+SLIDE_VISUALS: Dict[tuple, List[tuple]] = {
+    (1, 1): [
+        ("tres dimensiones de la salud", False, "ilus-1-01-salud.svg", False, "Dimensiones de la salud laboral (OMS)"),
+        ("cinco palabras clave", False, "diag-1-01-prl.svg", False, "Relación peligro, riesgo, prevención y daño"),
+        ("patologías más comunes", False, "diag-1-01-piramide.svg", False, "Pirámide de Heinrich y accidente in itinere"),
+        ("marco normativo básico", True, "diag-1-01-derechos.svg", False, "Derechos, deberes LPRL y protección < 18 años"),
+    ],
+    (1, 2): [
+        ("condiciones de trabajo y clasificación", True, "diag-1-02-riesgos.svg", False, "Los 4 grupos de factores de riesgo laboral"),
+        ("levantar un peso", False, "ilus-1-02-ergonomia.svg", False, "Ergonomía visual en PVD y levantamiento de cargas"),
+        ("inspeccionar tu puesto", False, "ilus-1-02-riesgos.jpg", True, "Inspección preventiva en el taller"),
+        ("evaluación de riesgos?", True, "diag-1-02-matriz.svg", False, "Matriz Probabilidad × Gravedad y plazos"),
+    ],
+    (1, 3): [
+        ("técnicas de prevención y protección", True, "diag-1-03-prioridad.svg", False, "Orden de prioridad preventiva (LPRL art. 15)"),
+        ("equipos de protección individual (epi)", True, "ilus-1-03-epi.jpg", True, "Equipos de protección colectiva e individual"),
+        ("elegir, revisar y cuidar", False, "ilus-1-03-epi.svg", False, "Mapa visual de EPIs de cabeza a pies"),
+        ("señalización de seguridad", True, "diag-1-03-senales.svg", False, "Colores y formas de señalización europea"),
+        ("etiqueta clp", False, "diag-1-03-clp.svg", False, "Categorías de EPI (CE) y pictogramas CLP"),
+    ],
+    (1, 4): [
+        ("cómo actuar paso a paso en una evacuación", False, "ilus-1-04-emergencia.jpg", True, "Evacuación ordenada hacia el Punto de Reunión"),
+        ("el fuego, clases", True, "diag-1-04-fuego.svg", False, "Tetraedro del fuego, clases A–F y peligro del agua"),
+        ("conducta universal p.a.s.", False, "diag-1-04-pas.svg", False, "Secuencia P.A.S.: Proteger, Avisar y Socorrer"),
+        ("valorar a una persona", False, "diag-1-04-rcp.svg", False, "Algoritmo PLS frente a RCP + DESA"),
+        ("botiquín del taller", True, "ilus-1-04-evacuacion.svg", False, "Reglas de evacuación, 112 y botiquín laboral"),
+    ],
+    (1, 5): [
+        ("modelo riasec (6 tipos", False, "diag-1-05-riasec.svg", False, "Hexágono RIASEC aplicado a FP Básica"),
+        ("competencias técnicas, personales", True, "ilus-1-05-competencias.svg", False, "Bloques de competencias y mentalidad de crecimiento"),
+        ("análisis dafo personal", True, "diag-1-05-dafo.svg", False, "Matriz DAFO personal y estrategia CAME"),
+        ("objetivos smart", False, "diag-1-05-smart.svg", False, "Del DAFO/CAME a objetivos SMART y microhábitos"),
+    ],
+    (1, 6): [
+        ("semáforo emocional", False, "diag-1-06-estilos.svg", False, "Estilos comunicativos, semáforo y asertividad"),
+        ("hablar en público, imagen personal", False, "ilus-1-06-comunicacion.svg", False, "Comunicación no verbal y mensajes profesionales"),
+        ("trabajo en equipo, flexibilidad", True, "ilus-1-06-equipo.jpg", True, "Colaboración asertiva en equipo"),
+        ("las 5 «c»", False, "diag-1-06-conflictos.svg", False, "Las 5 «C» del equipo y resolución en 5 pasos"),
+    ],
+    (1, 7): [
+        ("realidad sociolaboral actual", True, "ilus-1-07-fuentes.svg", False, "Doble titulación FPB y fuentes oficiales"),
+        ("nuevo sistema de fp", True, "diag-1-07-fp.svg", False, "Escalera del Sistema de FP (Grados A–E)"),
+        ("tus 4 caminos reales", False, "diag-1-07-dual.svg", False, "Salidas tras FP Básica y FP Dual"),
+    ],
+    (1, 8): [
+        ("comparar opciones", True, "ilus-1-08-opciones.svg", False, "Comparativa de tus 4 itinerarios tras FPB"),
+        ("cómo comparar opciones con números", False, "diag-1-08-decision.svg", False, "Filtros personales, sesgos y Proyecto Profesional"),
+        ("diseño de tu proyecto profesional", True, "ilus-1-08-futuro.jpg", True, "Construyendo tu itinerario profesional"),
+        ("calendario práctico", False, "diag-1-08-calendario.svg", False, "Calendario oficial de primavera a septiembre"),
+    ],
+    (2, 1): [
+        ("cuándo existe relación laboral", True, "ilus-2-01-vias.svg", False, "Cuenta ajena, cuenta propia y empleo público"),
+        ("modalidades básicas de contrato", False, "diag-2-01-contratos.svg", False, "Contratos vigentes, periodo de prueba e Import@ss"),
+        ("derechos, deberes laborales", True, "diag-2-01-derechos.svg", False, "Menores de 18 años y derechos fundamentales"),
+    ],
+    (2, 2): [
+        ("representación unitaria", True, "diag-2-02-representacion.svg", False, "Delegados, Comité de Empresa y huelga legal"),
+        ("pirámide de tus normas", False, "diag-2-02-piramide.svg", False, "Pirámide normativa laboral y lectura del Convenio"),
+        ("fragmento tipo de un convenio", False, "ilus-2-02-convenio.jpg", True, "Diálogo social y negociación colectiva"),
+    ],
+    (2, 3): [
+        ("jornada laboral, registro", True, "diag-2-03-jornada.svg", False, "Límites de jornada, descansos, baja IT y finiquito"),
+        ("12 pagas prorrateadas", False, "ilus-2-03-pagas.svg", False, "Comparativa 12 vs. 14 pagas y deducciones"),
+        ("nómina desglosada", False, "diag-2-03-nomina.svg", False, "Estructura desglosada de la nómina"),
+    ],
+    (2, 4): [
+        ("mercado de trabajo", True, "ilus-2-04-busqueda.jpg", True, "Planificación organizada de la búsqueda de empleo"),
+        ("agenda semanal modelo", False, "ilus-2-04-agenda.svg", False, "Agenda semanal, hoja de control, SEPE y DARDE"),
+        ("cómo seleccionan personal", True, "diag-2-04-embudo.svg", False, "Fases de búsqueda y embudo de selección en pymes"),
+    ],
+    (2, 5): [
+        ("mercado oculto: networking", True, "diag-2-05-canales.svg", False, "Mercado visible vs. oculto y semáforo antifraude"),
+        ("anatomía de una oferta", True, "ilus-2-05-oferta.svg", False, "Análisis de ofertas y autocandidatura eficaz"),
+    ],
+    (2, 6): [
+        ("estructura modelo de un cv", False, "diag-2-06-cv.svg", False, "Estructura modelo de CV en 1 página"),
+        ("la entrevista de trabajo", True, "ilus-2-06-entrevista.jpg", True, "Preparación de la entrevista de trabajo"),
+        ("método car", False, "diag-2-06-entrevista.svg", False, "Carta en 3 párrafos, ATS, entrevista y método CAR"),
+    ],
+}
+
+
+def _match_slide_diagram(u: UnitDoc, slide_title: str) -> tuple[str, bool, str]:
+    """Asocia diagramas e ilustraciones a diapositivas teóricas clave del temario."""
     lower = slide_title.lower()
     if any(skip in lower for skip in ("actividades prácticas", "test de autoevaluación", "resumen rápido", "glosario", "dualización")):
-        return ""
-    diag = ""
-    if (u.course, u.num) == (1, 1) and "cinco palabras clave" in lower:
-        diag = "diag-1-01-prl.svg"
-    elif (u.course, u.num) == (1, 3) and ("colores y formas" in lower or ("señalización" in lower and "—" not in lower)):
-        diag = "diag-1-03-senales.svg"
-    elif (u.course, u.num) == (1, 4) and "conducta universal p.a.s." in lower:
-        diag = "diag-1-04-pas.svg"
-    elif (u.course, u.num) == (1, 5) and "análisis dafo personal" in lower and "came" in lower and ("—" not in lower or "estrategia came" in lower):
-        diag = "diag-1-05-dafo.svg"
-    elif (u.course, u.num) == (2, 3) and "nómina desglosada" in lower:
-        diag = "diag-2-03-nomina.svg"
-    elif (u.course, u.num) == (2, 6) and "estructura modelo de un cv" in lower:
-        diag = "diag-2-06-cv.svg"
-    if diag and (SLIDES_DIR / "img" / diag).is_file():
-        return f"img/{diag}"
-    return ""
+        return "", False, ""
+    for needle, only_base, fname, use_split, caption in SLIDE_VISUALS.get((u.course, u.num), []):
+        part = lower if only_base else lower.split("—", 1)[-1]
+        if needle in part and (not only_base or "—" not in lower):
+            if (SLIDES_DIR / "img" / fname).is_file():
+                return f"img/{fname}", use_split, caption
+    return "", False, ""
 
 
 def generate_slides(units: List[UnitDoc]) -> None:
@@ -1629,7 +1769,7 @@ def generate_slides(units: List[UnitDoc]) -> None:
         ]
         for s_title, s_body in slide_pairs:
             lower_title = s_title.lower()
-            diag_img = _match_slide_diagram(u, s_title)
+            diag_img, use_split, diag_caption = _match_slide_diagram(u, s_title)
             if cover_img and ("qué vas a aprender" in lower_title or "resumen rápido" in lower_title):
                 caption = "Mapa visual del tema" if "qué vas a aprender" in lower_title else "Ideas clave del tema"
                 body_out = (
@@ -1640,12 +1780,21 @@ def generate_slides(units: List[UnitDoc]) -> None:
                     f'<figcaption class="slide-visual-caption">{caption}</figcaption>'
                     f"</figure></div>"
                 )
+            elif diag_img and use_split:
+                body_out = (
+                    f'<div class="slide-split">'
+                    f"<div>{s_body}</div>"
+                    f'<figure class="slide-visual-card">'
+                    f'<img src="{diag_img}" alt="{html.escape(diag_caption)}">'
+                    f'<figcaption class="slide-visual-caption">{html.escape(diag_caption)}</figcaption>'
+                    f"</figure></div>"
+                )
             elif diag_img:
                 body_out = (
                     f"{s_body}"
                     f'<figure class="slide-diagram">'
-                    f'<img src="{diag_img}" alt="Esquema de {html.escape(s_title)}">'
-                    f'<figcaption class="slide-visual-caption">Esquema visual: {html.escape(s_title)}</figcaption>'
+                    f'<img src="{diag_img}" alt="{html.escape(diag_caption)}">'
+                    f'<figcaption class="slide-visual-caption">{html.escape(diag_caption)}</figcaption>'
                     f"</figure>"
                 )
             else:
@@ -1660,7 +1809,7 @@ def generate_slides(units: List[UnitDoc]) -> None:
   <title>Diapositivas {html.escape(u.course_label)} · Tema {u.num}: {html.escape(u.short_title)}</title>
   <link rel="stylesheet" href="slides.css">
 </head>
-<body>
+<body class="hide-solutions">
   <header class="deck-bar">
     <div><strong>{html.escape(u.course_label)} · Tema {u.num}: {html.escape(u.short_title)}</strong></div>
     <div style="display:flex;gap:0.45rem;align-items:center;">
@@ -1669,6 +1818,7 @@ def generate_slides(units: List[UnitDoc]) -> None:
       <button onclick="prevSlide()">←</button>
       <span id="counter" style="min-width:56px;text-align:center;">1 / {len(slides_html)}</span>
       <button onclick="nextSlide()">→</button>
+      <button id="slide-sol-toggle" onclick="toggleSlideSolutions()" title="Mostrar u ocultar soluciones y pautas (tecla S)">Soluciones: OFF (S)</button>
       <button onclick="toggleFullscreen()">Pantalla completa (F)</button>
       <button onclick="window.print()">Imprimir / PDF</button>
     </div>
@@ -2217,18 +2367,58 @@ def generate_aules_moodle(units: List[UnitDoc]) -> int:
     return total_q
 
 
+def strip_details_blocks(units: List[UnitDoc]) -> List[UnitDoc]:
+    """Devuelve copias de las unidades sin bloques <details> (pautas docentes ni soluciones)."""
+    out: List[UnitDoc] = []
+    for u in units:
+        out.append(
+            UnitDoc(
+                course=u.course,
+                course_slug=u.course_slug,
+                course_label=u.course_label,
+                num=u.num,
+                slug=u.slug,
+                file_stem=u.file_stem,
+                title=u.title,
+                short_title=u.short_title,
+                ra_text=u.ra_text,
+                md_path=u.md_path,
+                md_text=u.md_text,
+                blocks=[b for b in u.blocks if b.kind != "details"],
+            )
+        )
+    return out
+
+
 def main() -> None:
-    units = load_units()
-    if not units:
+    parser = argparse.ArgumentParser(description="Genera los materiales de IPE FP Básica (1.º y 2.º).")
+    group = parser.add_mutually_exclusive_group()
+    group.add_argument(
+        "--con-soluciones",
+        action="store_true",
+        help="Incluye los bloques de soluciones con interruptor visible/oculto (opción por defecto).",
+    )
+    group.add_argument(
+        "--sin-soluciones",
+        action="store_true",
+        help="Omite por completo las pautas docentes y soluciones en web, diapositivas, ODT y DOCX.",
+    )
+    args = parser.parse_args()
+
+    units_full = load_units()
+    if not units_full:
         raise SystemExit("No se encontraron archivos .md en ./unidades/")
 
-    generate_web(units, WEB_DIR, include_cross_links=True)
-    generate_slides(units)
-    generate_odt(units)
-    generate_docx(units)
-    total_q = generate_aules_moodle(units)
+    units_out = strip_details_blocks(units_full) if args.sin_soluciones else units_full
 
-    print(f"Unidades procesadas: {len(units)}")
+    generate_web(units_out, WEB_DIR, include_cross_links=True)
+    generate_slides(units_out)
+    generate_odt(units_out)
+    generate_docx(units_out)
+    total_q = generate_aules_moodle(units_full if not args.sin_soluciones else units_out)
+
+    modo = "SIN soluciones" if args.sin_soluciones else "CON soluciones opcionales (visibles/ocultas)"
+    print(f"Unidades procesadas: {len(units_out)} ({modo})")
     print(f" - Web HTML + Cuadernillo PDF: {WEB_DIR}")
     print(f" - Diapositivas 16:9:          {SLIDES_DIR}")
     print(f" - Documentos LibreOffice ODT: {ODT_DIR}")

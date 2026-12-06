@@ -203,8 +203,10 @@ li.subitem { margin-left: 1.25rem; list-style-type: circle; }
 }
 /* Fallback mínimo por si se abre sin conexión a CDN */
 .fallback-wrap { max-width: 1180px; margin: 0 auto; padding: 1.25rem; }
+body.hide-solutions details.solutions { display: none !important; }
 @media print {
   body { background: #fff !important; color: #000 !important; font-size: 10.5pt; line-height: 1.45; }
+  body.hide-solutions details.solutions { display: none !important; }
   .no-print, #read-progress, #back-to-top, .ipe-navbar, .toc-col, .interactive-only { display: none !important; }
   .print-full-width { width: 100% !important; max-width: 100% !important; flex: 0 0 100% !important; }
   .ipe-hero {

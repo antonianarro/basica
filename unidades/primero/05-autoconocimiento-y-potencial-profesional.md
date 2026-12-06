@@ -85,6 +85,17 @@ Fíjate en cómo se interpreta un test RIASEC real con puntuaciones del 1 al 10 
 
 > **Ejemplo en FP Básica (Informática de Oficina):** A Hugo le encanta abrir torres de ordenador para descubrir qué componente falla (**I** + **R**), mientras que su compañera Sara disfruta ayudando a sus compañeros cuando no entienden una hoja de cálculo (**S** + **C**). Aunque cursan el mismo ciclo, Hugo disfrutará más en un taller de reparación y Sara en soporte de oficina o atención al usuario.
 
+### Combinaciones RIASEC más frecuentes según tu familia de FP Básica
+
+Aunque nadie encaja en una sola caja, combinar **dos letras fuertes** te da pistas muy fiables para orientarte:
+
+| Pareja RIASEC | Qué te suele gustar hacer | Salidas y ciclos afines |
+| :---: | :--- | :--- |
+| **R + I** *(Realista + Investigador)* | Probar, desmontar, medir y descubrir la causa de una avería. | Electricidad, Automoción, Mantenimiento de PC y redes. |
+| **R + A** *(Realista + Artístico)* | Trabajar con las manos cuidando el acabado visual o estético. | Cocina y pastelería, Peluquería, Carpintería, Estética. |
+| **S + E** *(Social + Emprendedor)* | Tratar con gente, convencer, dinamizar ventas y atender público. | Comercio, Atención al cliente, Sala y restauración. |
+| **C + S** *(Convencional + Social)* | Ordenar información, tramitar citas y ayudar a compañeros o clientes. | Servicios Administrativos, Recepción, Soporte de oficina. |
+
 ---
 
 ## 2. Competencias técnicas, personales y sociales, autoestima y mentalidad de crecimiento
@@ -132,6 +143,14 @@ Tu forma de hablarte por dentro influye directamente en que consigas o pierdas o
 > **¡Regla de oro!** Nadie entra en 1.º de FP Básica sabiendo un oficio al 100 %. Cambia el *«no sé hacerlo»* por **«todavía no sé hacerlo, pero puedo aprenderlo»**. Esa palabra —*todavía*— abre puertas en cualquier taller o empresa.
 
 > **Ejemplo en FP Básica (Peluquería y Estética):** A Sofía le temblaba el pulso en sus primeros cortes con peine y tijera. En lugar de dejar el ciclo, pidió practicar 15 minutos diarios con la cabeza de muñeca y observó cómo sujetaba el peine su profesora. Al final del trimestre hacía cortes rectos limpios y ganó confianza para atender a clientela real en el taller del centro.
+
+### Cómo recibir correcciones sin bloquearte y entrenar con microhábitos
+
+En 1.º de FP Básica muchas veces confundimos una **corrección técnica** con un **ataque personal**. Aprender a separarlas es una de las competencias más valoradas en prácticas:
+
+- **Crítica destructiva (a evitar siempre):** Ataca a tu persona (*«Eres un desastre»*). No dice cómo mejorar.
+- **Corrección profesional (tu mayor ayuda):** Señala un paso concreto del trabajo (*«El empalme queda flojo si no pelas 2 mm más el cable; fíjate cómo lo aprieto»*). Cuando un tutor te corrige en el taller o la empresa, es señal de que quiere que aprendas el oficio bien.
+- **La regla de los microhábitos:** No intentes pasar de 0 horas de estudio a 3 horas al día (lo dejarás a la tercera tarde). Empieza con **15–20 minutos fijos diarios** sin móvil encima de la mesa, siempre a la misma hora y con una tarea concreta (*«hoy repaso los 5 tipos de señales»*). La constancia pequeña vence al atracón de última hora.
 
 ---
 
@@ -194,6 +213,17 @@ Tener **expectativas profesionales realistas** significa aspirar a metas posible
 | **T** (Tiempo límite) | Tiene fecha exacta en el calendario. | *«Algún día lo haré.»* | *«Antes de la evaluación final del 19 de junio.»* |
 
 > **Ejemplo en FP Básica (Servicios Administrativos):** En lugar de decir *«ojalá me vaya bien en prácticas»*, un objetivo SMART bien construido sería: *«Completar el 100 % de los ejercicios de hojas de cálculo y redactar un correo semanal sin faltas de ortografía dedicando 20 minutos cada martes y jueves hasta el 30 de mayo, para llegar preparado a la estancia en empresa»*.
+
+### Cómo cruzar tu DAFO para elegir estrategias inteligentes
+
+Cuando ya tienes tus cuatro cajas del DAFO y tus metas SMART, puedes combinar piezas de dos en dos para decidir dónde poner tu energía primero:
+
+| Cruce DAFO | Tipo de estrategia | Pregunta clave para ti | Ejemplo rápido |
+| :--- | :--- | :--- | :--- |
+| **Fortaleza + Oportunidad** | **Ofensiva (Atacar)** | ¿Qué se me da ya bien que encaja con lo que piden fuera? | Se me da bien atender al público + buscan aprendiz en una tienda del barrio → llevo mi ficha pronto. |
+| **Debilidad + Oportunidad** | **Adaptativa (Mejorar para aprovechar)** | ¿Qué debo corregir para no perder una oportunidad cercana? | Hay plazas en Grado Medio, pero suspendo inglés → me apunto a repaso los martes para aprobar todo. |
+| **Fortaleza + Amenaza** | **Defensiva (Protegerse)** | ¿Cómo uso mis puntos fuertes para vencer un obstáculo externo? | Hay muchos candidatos con más edad → destaco con mi puntualidad extrema y buena actitud en prácticas. |
+| **Debilidad + Amenaza** | **Supervivencia (Plan de choque)** | ¿Qué riesgo grave debo tapar ya para no quedarme fuera? | Me cuesta madrugar + el taller empieza a las 8:00 con poco bus → preparo todo la noche anterior y dos alarmas. |
 
 ---
 

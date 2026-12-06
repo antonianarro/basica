@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eff6ff"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-6%" y="-6%" width="112%" height="114%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.09"/>
+    </filter>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bgGrad)"/>
+  <text x="400" y="38" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="800" fill="#0f172a">Tetraedro del fuego, Clases A–F y peligros con el agua</text>
+  <rect x="30" y="68" width="330" height="222" rx="14" fill="#ffffff" stroke="#ea580c" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="30" y="68" width="330" height="34" rx="14" fill="#ea580c"/>
+  <rect x="30" y="88" width="330" height="14" fill="#ea580c"/>
+  <text x="195" y="90" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">TETRAEDRO DEL FUEGO (4 lados)</text>
+  <text x="44" y="126" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">1. Combustible (lo que arde: madera, gas).</text>
+  <text x="44" y="147" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">2. Comburente (oxígeno del aire).</text>
+  <text x="44" y="168" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">3. Calor (chispa, llama, fallo eléctrico).</text>
+  <text x="44" y="189" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">4. Reacción en cadena (mantiene la llama).</text>
+  <text x="44" y="210" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b"></text>
+  <text x="44" y="231" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">Polvo ABC -&gt; corta reacción en cadena.</text>
+  <text x="44" y="252" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">CO₂ -&gt; desplaza oxígeno, apto tensión.</text>
+  <text x="44" y="273" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">Manta F -&gt; sofoca aceites y sartenes.</text>
+  <rect x="380" y="68" width="390" height="222" rx="14" fill="#ffffff" stroke="#1e3a8a" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="380" y="68" width="390" height="34" rx="14" fill="#1e3a8a"/>
+  <rect x="380" y="88" width="390" height="14" fill="#1e3a8a"/>
+  <text x="575" y="90" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">CLASES DE FUEGO Y EXTINTOR</text>
+  <text x="394" y="126" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Clase A (Sólidos con brasa): Polvo ABC / Agua.</text>
+  <text x="394" y="147" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Clase B (Líquidos): Polvo ABC / Espuma / CO₂.</text>
+  <text x="394" y="168" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Clase C (Gases): Cerrar llave gas + Polvo ABC.</text>
+  <text x="394" y="189" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Clase D (Metales): Polvo especial clase D.</text>
+  <text x="394" y="210" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Clase F (Aceites cocina): Apagar placa + tapa</text>
+  <text x="394" y="231" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">  metálica o manta ignífuga (o agente F).</text>
+  <text x="394" y="252" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b"></text>
+  <text x="394" y="273" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">Uso: 2-3 m, salida a la espalda, apunta a BASE.</text>
+  <rect x="30" y="308" width="740" height="106" rx="14" fill="#fee2e2" stroke="#dc2626" stroke-width="2.5" filter="url(#cardShadow)"/>
+  <text x="400" y="338" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="800" fill="#991b1b">¡PELIGRO MORTAL: NUNCA USES AGUA EN ESTOS DOS FUEGOS!</text>
+  <text x="400" y="366" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#7f1d1d">1) Fuegos con ELECTRICIDAD -> riesgo de electrocución directa (usa CO₂ tras cortar luz)</text>
+  <text x="400" y="392" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#7f1d1d">2) Aceites hirviendo (Clase F) -> el agua hierve abajo y explota en bola de fuego</text>
+</svg>

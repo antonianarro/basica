@@ -8,7 +8,7 @@
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
   <link rel="stylesheet" href="../estilos.css">
 </head>
-<body>
+<body class="hide-solutions">
   <div id="read-progress" class="no-print"></div>
   <nav class="navbar navbar-expand-lg navbar-dark ipe-navbar sticky-top shadow-sm no-print">
     <div class="container-xl">
@@ -60,6 +60,9 @@
           </ul>
         </li>
           <li class="nav-item ms-lg-2 mt-2 mt-lg-0 d-flex flex-wrap gap-1">
+            <button id="solutions-toggle" class="btn btn-sm btn-outline-light" onclick="toggleSolutions()" title="Mostrar u ocultar soluciones y pautas docentes">
+              <i class="bi bi-eye-slash-fill me-1"></i>Soluciones: OFF
+            </button>
             <button class="btn btn-sm btn-outline-light" onclick="printDocument(false)" title="Imprimir o guardar PDF sin soluciones">
               <i class="bi bi-printer me-1"></i>PDF
             </button>
@@ -183,7 +186,12 @@
 <section id="1-canales-de-acceso-al-empleo-no-pongas-todo-en-" class="card border-0 shadow-sm mb-4 section-card "><div class="card-body p-4"><h2><i class="bi bi-bookmark-fill text-primary"></i> <span>1. Canales de acceso al empleo: no pongas todo en una sola cesta</span></h2><p>Quien busca trabajo mirando únicamente una aplicación del móvil se pierde más de la mitad de las vacantes reales de su comarca. Combinar <strong>varios canales</strong> multiplica tus posibilidades y te permite encontrar ofertas con menos competencia.</p>
 <div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Canal de búsqueda</th><th>¿Cómo funciona?</th><th>Ventajas e inconvenientes</th><th>Consejos prácticos en FP Básica</th></tr></thead><tbody><tr><td><strong>Portales de empleo digitales</strong></td><td>Creas tu perfil, activas alertas por municipio/categoría y te inscribes online.</td><td>Muy cómodos y con muchas ofertas, pero reciben decenas de CV en pocas horas.</td><td><strong>InfoJobs, Indeed, JobToday</strong> y portal <strong>Empléate</strong> (SEPE). Completa tu perfil al 100 % y responde rápido si envían mensajes.</td></tr><tr><td><strong>Servicios Públicos de Empleo y ADL</strong></td><td>Inscripción como demandante para acceder a ofertas locales, orientación y cursos.</td><td>Ofertas verificadas y acceso gratuito a orientación y formación.</td><td><strong>SEPE</strong> y servicio autonómico (Labora, SAE, SOC, Lanbide…), más las <strong>Agencias de Desarrollo Local (ADL)</strong> de tu ayuntamiento.</td></tr><tr><td><strong>Empresas de Trabajo Temporal (ETT)</strong></td><td>Contratan personal para cederlo temporalmente a una <em>empresa usuaria</em> en picos de trabajo o sustituciones.</td><td>Puerta muy rápida al primer empleo; muchos contratos pasan luego a plantilla fija.</td><td>Adecco, Randstad, Manpower, Synergie, etc. <strong>Importante:</strong> por ley tienes derecho a cobrar <strong>el mismo salario que fija el convenio de la empresa donde trabajas</strong>.</td></tr><tr><td><strong>Redes profesionales (LinkedIn)</strong></td><td>Perfil digital orientado al trabajo donde conectas con empresas, técnicos y compañeros.</td><td>Muy útil en informática, administración, comercio y mantenimiento industrial; menos usada en bares pequeños.</td><td>Crea un perfil limpio con tu título de FP Básica, prácticas, cursos (PRL, carnet) y sigue a empresas reales de tu provincia.</td></tr><tr><td><strong>Bolsas del centro, gremios y asociaciones</strong></td><td>Ofertas que llegan directamente al instituto o a asociaciones de comerciantes/talleres.</td><td>Poca competencia porque van dirigidas justo a tu perfil.</td><td>Consulta el tablón o aula virtual de orientación del instituto y mantén buena relación con tu tutoría tras titularte.</td></tr></tbody></table></div>
 <blockquote class="callout"><strong>Ejemplo en FP Básica (Comercio y Marketing):</strong> Alba no se limita a pulsar «Inscribirme» en JobToday. Además, deja su perfil en dos ETT de logística de su polígono para campañas de rebajas, se apunta a la bolsa de empleo del comercio local en su ayuntamiento y revisa cada lunes los correos del departamento de orientación de su IES. En tres semanas consigue dos entrevistas por vías distintas.</blockquote>
-<blockquote class="callout"><strong>¡Regla de oro!</strong> Si una ETT o cualquier intermediario te dice que te cobra una comisión por buscarte trabajo o te paga por debajo del convenio de la empresa usuaria, <strong>desconfía</strong>: en España la intermediación de las ETT es gratuita para el trabajador y rige la igualdad salarial.</blockquote></div></section>
+<blockquote class="callout"><strong>¡Regla de oro!</strong> Si una ETT o cualquier intermediario te dice que te cobra una comisión por buscarte trabajo o te paga por debajo del convenio de la empresa usuaria, <strong>desconfía</strong>: en España la intermediación de las ETT es gratuita para el trabajador y rige la igualdad salarial.</blockquote>
+<h3>Qué derechos tienes en una ETT y cómo preparar LinkedIn en FP Básica</h3>
+<ul>
+<li><strong>Tus derechos si te contrata una ETT:</strong> La ETT firma tu contrato y te paga la nómina, pero tú trabajas en la <em>empresa usuaria</em> con <strong>las mismas condiciones esenciales</strong> que un trabajador contratado directamente por esa empresa (salario según su convenio, descansos, vacaciones proporcionales y <strong>equipos de protección / PRL gratuitos</strong>). Además, la ETT <strong>nunca</strong> puede descontarte dinero por gestionarte el contrato ni enviarte a sustituir trabajadores en huelga.</li>
+<li><strong>Checklist exprés de LinkedIn para empezar con 16–18 años:</strong> 1. <strong>Foto clara y sonriente</strong> con fondo neutro (nada de gafas de sol o recortes de fiesta). 2. <strong>Titular profesional claro:</strong> por ejemplo, <em>«Técnico Básico en Informática de Oficina | Prácticas en soporte técnico y gestión documental | PRL Básico»</em>. 3. <strong>Acerca de (3–4 líneas):</strong> qué has estudiado, qué hiciste en prácticas, qué puntos fuertes tienes y qué puestos buscas. 4. <strong>Experiencia y Educación:</strong> incluye tu estancia en empresa como experiencia real con 2–3 tareas concretas y sigue a empresas locales de tu sector.</li>
+</ul></div></section>
 <section id="2-el-mercado-oculto-networking-y-autocandidatura" class="card border-0 shadow-sm mb-4 section-card "><div class="card-body p-4"><h2><i class="bi bi-bookmark-fill text-primary"></i> <span>2. El mercado oculto: networking y autocandidatura paso a paso</span></h2><p>Se calcula que <strong>entre el 60 % y el 70 % de los puestos de entrada</strong> en pymes, talleres, peluquerías, comercios y restaurantes <strong>no se publican nunca en portales de internet</strong>. Se cubren a través del <strong>mercado oculto</strong>: recomendaciones de confianza, antiguos alumnos en prácticas o personas que dejaron su CV en persona justo cuando hacía falta alguien.</p>
 <pre class="schema"><code>  +-----------------------------------+-----------------------------------+
   |     MERCADO VISIBLE (30-40 %)     |      MERCADO OCULTO (60-70 %)     |
@@ -204,7 +212,9 @@
 <p>La <strong>autocandidatura</strong> consiste en ofrecer tu CV a 10–15 empresas reales de tu comarca aunque no hayan publicado ninguna oferta:</p>
 <div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Vía de autocandidatura</th><th>Cuándo y cómo aplicarla</th><th>Guion / Modelo concreto listo para usar</th></tr></thead><tbody><tr><td><strong>Presencial (en mano)</strong></td><td>Acude en <strong>horario tranquilo</strong> (en bares: 10:00–12:00 o 16:30–18:00; en tiendas: primera hora o media tarde), bien aseado y con el CV en una carpeta rígida. Pide hablar con el encargado.</td><td><em>«Buenos días, disculpe la molestia. Soy [Nombre], termino ahora la FP Básica de [especialidad] y he hecho prácticas en [tipo de empresa]. Me gustaría dejarle mi currículum por si necesitan apoyo próximamente. Muchas gracias por su tiempo.»</em></td></tr><tr><td><strong>Digital (correo o web)</strong></td><td>Entra en el apartado <em>«Trabaja con nosotros»</em> de la web o escribe al correo corporativo adjuntando tu <code>CV_Nombre_Apellido.pdf</code> (nunca sin texto).</td><td><strong>Asunto:</strong> <em>Candidatura espontánea – Auxiliar de [puesto] – [Nombre Apellido]</em><br><strong>Cuerpo:</strong> <em>«Estimado/a responsable de selección: Le escribo porque conozco su empresa en [localidad] y finalizo este curso la FP Básica de [ciclo]. Durante mis prácticas he realizado tareas de [2 tareas concretas] y cuento con formación en PRL. Adjunto mi CV en PDF por si encajara en futuras vacantes. Un cordial saludo, [Nombre · Teléfono].»</em></td></tr></tbody></table></div>
 <blockquote class="callout"><strong>Ejemplo en FP Básica (Peluquería y Estética / Electricidad y Electrónica):</strong> Un alumno de Electricidad busca en Google Maps todas las empresas instaladoras y de mantenimiento en un radio de 15 km de su localidad. Selecciona 12, prepara un listado con su dirección y correo, visita 4 en mano entre las 09:30 y las 11:00 con su CV en carpeta y envía correo profesional a las 8 restantes. Dos semanas después una de ellas lo llama para cubrir una baja sin haber publicado anuncio en ningún portal.</blockquote>
-<blockquote class="callout"><strong>Ojo con los errores frecuentes:</strong> En autocandidatura presencial, <strong>nunca vayas en hora punta</strong> (por ejemplo, a las 14:00 en un restaurante o un sábado por la tarde en una tienda llena) ni entregues el currículum doblado en el bolsillo o con manchas. Tampoco envíes un correo vacío con solo el archivo adjunto.</blockquote></div></section>
+<blockquote class="callout"><strong>Ojo con los errores frecuentes:</strong> En autocandidatura presencial, <strong>nunca vayas en hora punta</strong> (por ejemplo, a las 14:00 en un restaurante o un sábado por la tarde en una tienda llena) ni entregues el currículum doblado en el bolsillo o con manchas. Tampoco envíes un correo vacío con solo el archivo adjunto.</blockquote>
+<h3>Cómo hacer una ruta física de autocandidatura eficaz (sin perder la mañana)</h3>
+<p>Si vas a salir a dejar CV en mano por un polígono industrial o calle comercial, organiza la salida como un profesional: lleva <strong>8–10 copias impresas</strong> en una carpeta rígida (sin grapas sueltas ni arrugas), bolígrafo y una libreta; pregunta con educación <em>«¿Podría hablar un momento con la persona encargada o de selección?»</em>; sonríe, entrega tu <strong>pitch de 20 segundos</strong>, y nada más salir a la calle apunta en tu libreta <strong>con quién hablaste y qué te respondió</strong> para poder hacer seguimiento si te indican volver otro día.</p></div></section>
 <section id="3-anatom-a-de-una-oferta-de-empleo-real-desmenuz" class="card border-0 shadow-sm mb-4 section-card "><div class="card-body p-4"><h2><i class="bi bi-bookmark-fill text-primary"></i> <span>3. Anatomía de una oferta de empleo real (desmenuzada)</span></h2><p>Antes de inscribirte a una oferta, léela completa dos veces y desmenúzala para saber si encajas y adaptar tu candidatura. Observa este ejemplo real de oferta dirigida a un perfil inicial de FP Básica:</p>
 <pre class="schema"><code>  =======================================================================
   OFERTA: AUXILIAR DE SOPORTE INFORMÁTICO Y ALMACÉN TI (REF. 2026-08)
@@ -235,6 +245,14 @@
 <div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Nivel de alerta</th><th>Qué aparece en el anuncio</th><th>Qué debes hacer</th></tr></thead><tbody><tr><td><strong>Verde · Oferta fiable</strong></td><td>Nombre de empresa identificable, funciones concretas, salario según convenio o rango realista, entrevista presencial o videollamada oficial.</td><td>Investiga brevemente la empresa, guarda copia de la oferta e inscríbete.</td></tr><tr><td><strong>Amarillo · Dudosa / Incompleta</strong></td><td>Poca información sobre tareas, no dice el nombre de la empresa (a veces ocurre en consultoras/ETT) o salario «a convenir».</td><td>Verifica que el portal o ETT sea oficial; pregunta con educación las condiciones en la primera llamada.</td></tr><tr><td><strong>Rojo · Estafa laboral clara</strong></td><td>Piden <strong>dinero por adelantado</strong> (Bizum/transferencia por «uniforme, envío de material o curso obligatorio»), prometen <strong>sueldos altísimos sin experiencia</strong> («2.500 € desde casa montando piezas»), piden <strong>foto del DNI por ambas caras o cuenta bancaria por WhatsApp</strong> antes de firmar contrato, o usan teléfonos 807/905.</td><td><strong>No envíes datos ni dinero.</strong> Corta el contacto, haz captura y repórtalo en el portal o plataforma (y coméntalo con tu familia o tutoría).</td></tr></tbody></table></div>
 <blockquote class="callout"><strong>Ejemplo en FP Básica (Cocina y Restauración):</strong> A Lucía le llega por un grupo de mensajería un enlace que promete <em>«Trabajo de ayudante en hotel 5 estrellas: 2.200 € netos, incorporación inmediata sin entrevista. Paga 29 € por Bizum para tramitar tu carnet de manipulador express y envía foto de tu DNI»</em>. Lucía detecta tres alertas rojas seguidas (sueldo irreal sin entrevista, pago previo por Bizum y petición de DNI por chat), bloquea el contacto y avisa a sus compañeros en clase para que nadie caiga.</blockquote>
 <blockquote class="callout"><strong>Ojo con las ofertas falsas:</strong> Ninguna empresa seria te pedirá pagar por trabajar ni te exigirá copia completa de tu DNI, tarjeta sanitaria o número de cuenta bancaria <strong>antes de haber superado la selección y tener un contrato real sobre la mesa</strong>.</blockquote>
+<h3>Cuatro trampas digitales frecuentes en jóvenes (y cómo frenarlas)</h3>
+<p>Además del cobro por Bizum, vigila estas <strong>4 señales de alerta</strong> en redes sociales y chats:</p>
+<ol>
+<li><strong>Ofertas solo a comisión sin contrato ni alta en Seguridad Social:</strong> prometen ganar miles de euros vendiendo productos o captando gente, pero no hay salario fijo ni alta en Seguridad Social (o te obligan a pagar un «kit de inicio» caro).</li>
+<li><strong>Falsos SMS o correos del SEPE / paquetería / bancos (<em>smishing</em>):</strong> enlaces raros acortados que imitan un logo oficial pidiendo confirmar datos bancarios con urgencia; la Administración <strong>nunca</strong> pide claves ni tarjetas por enlace SMS.</li>
+<li><strong>Recoger paquetes o recibir transferencias en tu cuenta («mulas bancarias»):</strong> es un <strong>delito grave de blanqueo</strong> disfrazado de «trabajo fácil desde casa»; jamás prestes tu cuenta bancaria ni tu identidad para mover dinero de desconocidos.</li>
+<li><strong>Falsos autónomos en reparto o plataformas:</strong> te prometen trabajo rápido si te das de alta como autónomo el primer día, asumiendo tú cuotas, gasolina y riesgos bajo horarios rígidos de una sola empresa.</li>
+</ol>
 <h3>En tu estancia en empresa (Dualización — CE 8.b y 8.c: 2,00 %)</h3>
 <p>En tu estancia en empresa vas a comprobar sobre el terreno cómo funciona lo aprendido en este tema completando <strong>dos fichas prácticas oficiales</strong> (<strong>Actividad 10</strong>):</p>
 <ol>
@@ -481,13 +499,44 @@ function toggleTheme() {
   if (btn) btn.innerHTML = next === 'dark' ? '<i class="bi bi-sun-fill"></i>' : '<i class="bi bi-moon-stars-fill"></i>';
 }
 
+function applySolutionsState(show) {
+  document.body.classList.toggle('hide-solutions', !show);
+  document.querySelectorAll('details.solutions').forEach(d => { d.open = show; });
+  const btn = document.getElementById('solutions-toggle');
+  if (btn) {
+    btn.classList.toggle('btn-warning', show);
+    btn.classList.toggle('text-dark', show);
+    btn.classList.toggle('btn-outline-light', !show);
+    btn.innerHTML = show
+      ? '<i class="bi bi-eye-fill me-1"></i>Soluciones: ON'
+      : '<i class="bi bi-eye-slash-fill me-1"></i>Soluciones: OFF';
+    btn.title = show ? 'Ocultar soluciones y pautas docentes' : 'Mostrar soluciones y pautas docentes';
+  }
+}
+
+(function initSolutions() {
+  const params = new URLSearchParams(window.location.search);
+  let show = localStorage.getItem('ipe-solutions') === '1';
+  if (params.get('soluciones') === '1') show = true;
+  else if (params.get('soluciones') === '0') show = false;
+  applySolutionsState(show);
+})();
+
+function toggleSolutions() {
+  const show = document.body.classList.contains('hide-solutions');
+  localStorage.setItem('ipe-solutions', show ? '1' : '0');
+  applySolutionsState(show);
+}
+
 function toggleAllSolutions(openState) {
-  document.querySelectorAll('details.solutions').forEach(d => { d.open = openState; });
+  applySolutionsState(Boolean(openState));
 }
 
 function printDocument(includeSolutions) {
-  if (typeof includeSolutions === 'boolean') toggleAllSolutions(includeSolutions);
+  const prevShow = !document.body.classList.contains('hide-solutions');
+  if (typeof includeSolutions === 'boolean') applySolutionsState(includeSolutions);
   window.print();
+  if (typeof includeSolutions === 'boolean') applySolutionsState(prevShow);
 }
 
 // Barra de progreso de lectura + TOC activo + botón volver arriba

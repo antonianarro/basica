@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f0f9ff"/>
+      <stop offset="100%" stop-color="#e0e7ff"/>
+    </linearGradient>
+    <filter id="sh" x="-8%" y="-8%" width="116%" height="118%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#0f172a" flood-opacity="0.11"/>
+    </filter>
+  </defs>
+  <rect width="800" height="440" rx="22" fill="url(#bg)"/>
+  <circle cx="740" cy="60" r="85" fill="#ffffff" opacity="0.35"/>
+  <circle cx="70" cy="390" r="70" fill="#ffffff" opacity="0.30"/>
+  <text x="400" y="38" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="800" fill="#0f172a">Comparativa visual de tus 4 caminos al acabar FP Básica</text>
+  <text x="400" y="59" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#475569">Ningún camino es «el mejor para todos»: elige con datos según tu meta y realidad</text>
+
+  <g filter="url(#sh)">
+    <rect x="34" y="84" width="352" height="154" rx="16" fill="#ffffff" stroke="#1e3a8a" stroke-width="2.5"/>
+    <text x="210" y="114" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14.5" font-weight="800" fill="#1e3a8a">A) GRADO MEDIO (2 años)</text>
+    <text x="52" y="142" font-family="system-ui, sans-serif" font-size="12.5" fill="#166534">+ Acceso directo, mejor sueldo, Dual/Erasmus+</text>
+    <text x="52" y="166" font-family="system-ui, sans-serif" font-size="12.5" fill="#b45309">– 2 años más de estudio (pide Beca transporte)</text>
+    <text x="52" y="206" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#1e40af">Ideal si quieres dominar el oficio o cambiar rama</text>
+
+    <rect x="414" y="84" width="352" height="154" rx="16" fill="#ffffff" stroke="#0f766e" stroke-width="2.5"/>
+    <text x="590" y="114" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14.5" font-weight="800" fill="#0f766e">B) EMPLEO DIRECTO</text>
+    <text x="432" y="142" font-family="system-ui, sans-serif" font-size="12.5" fill="#166534">+ Sueldo propio ya + experiencia real</text>
+    <text x="432" y="166" font-family="system-ui, sans-serif" font-size="12.5" fill="#b45309">– Sueldos base más bajos y menor ascenso</text>
+    <text x="432" y="206" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#0f766e">Ideal si urge trabajar o te contrata tu empresa</text>
+
+    <rect x="34" y="256" width="352" height="154" rx="16" fill="#ffffff" stroke="#d97706" stroke-width="2.5"/>
+    <text x="210" y="286" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14.5" font-weight="800" fill="#b45309">C) TRABAJAR + FORMACIÓN</text>
+    <text x="52" y="314" font-family="system-ui, sans-serif" font-size="12.5" fill="#166534">+ Ganas dinero sin parar de subir de nivel</text>
+    <text x="52" y="338" font-family="system-ui, sans-serif" font-size="12.5" fill="#b45309">– Exige constancia y buena agenda semanal</text>
+    <text x="52" y="378" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#92400e">FP online, matrícula parcial o Grados A-B-C</text>
+
+    <rect x="414" y="256" width="352" height="154" rx="16" fill="#ffffff" stroke="#7c3aed" stroke-width="2.5"/>
+    <text x="590" y="286" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14.5" font-weight="800" fill="#6d28d9">D) BACHILLERATO</text>
+    <text x="432" y="314" font-family="system-ui, sans-serif" font-size="12.5" fill="#166534">+ Acceso con tu ESO a Universidad o GS</text>
+    <text x="432" y="338" font-family="system-ui, sans-serif" font-size="12.5" fill="#b45309">– Muy teórico (apenas taller práctico)</text>
+    <text x="432" y="378" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#5b21b6">Ideal si disfrutas la teoría y metas largas</text>
+  </g>
+
+</svg>

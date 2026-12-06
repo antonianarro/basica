@@ -8,7 +8,7 @@
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
   <link rel="stylesheet" href="../estilos.css">
 </head>
-<body>
+<body class="hide-solutions">
   <div id="read-progress" class="no-print"></div>
   <nav class="navbar navbar-expand-lg navbar-dark ipe-navbar sticky-top shadow-sm no-print">
     <div class="container-xl">
@@ -60,6 +60,9 @@
           </ul>
         </li>
           <li class="nav-item ms-lg-2 mt-2 mt-lg-0 d-flex flex-wrap gap-1">
+            <button id="solutions-toggle" class="btn btn-sm btn-outline-light" onclick="toggleSolutions()" title="Mostrar u ocultar soluciones y pautas docentes">
+              <i class="bi bi-eye-slash-fill me-1"></i>Soluciones: OFF
+            </button>
             <button class="btn btn-sm btn-outline-light" onclick="printDocument(false)" title="Imprimir o guardar PDF sin soluciones">
               <i class="bi bi-printer me-1"></i>PDF
             </button>
@@ -184,6 +187,10 @@
 <li><strong>Parte positiva del trabajo:</strong> Nos da dinero para vivir con independencia, nos ayuda a aprender un oficio, organiza nuestro día, mejora nuestra autoestima y nos permite conocer a otras personas.</li>
 <li><strong>Parte negativa (si las condiciones de trabajo son malas):</strong> Puede provocarnos heridas, enfermedades lentas, cansancio extremo o estrés. Además, si pierdes la salud por un accidente, tampoco puedes trabajar bien.</li>
 </ul>
+<h3>Las tres dimensiones de la salud y la carga de trabajo</h3>
+<p>Para entender por qué la prevención no trata solo de «ponerse un casco», conviene mirar las <strong>tres dimensiones</strong> de la salud laboral:</p>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Dimensión de la salud</th><th>¿Qué cuida en tu día a día?</th><th>Qué la daña en el trabajo</th><th>Qué la protege</th></tr></thead><tbody><tr><td><strong>Física</strong></td><td>Que el cuerpo no sufra cortes, golpes, quemaduras, sordera ni dolor de espalda.</td><td>Máquinas sin resguardo, ruido alto, posturas forzadas o cargar peso mal.</td><td>Orden, protecciones colectivas, pausas, herramientas seguras y EPIs.</td></tr><tr><td><strong>Mental</strong></td><td>Poder concentrarte sin agobios extremos, bloqueo ni agotamiento nervioso.</td><td>Prisas imposibles, instrucciones confusas o miedo constante al error.</td><td>Formación previa, tareas bien repartidas, descansos y apoyo del tutor.</td></tr><tr><td><strong>Social</strong></td><td>Sentirte respetado, integrado en el equipo y útil con lo que aportas.</td><td>Burlas, aislamiento, gritos, discriminación o trato injusto.</td><td>Comunicación respetuosa, trabajo en equipo y normas claras de convivencia.</td></tr></tbody></table></div>
+<blockquote class="callout"><strong>¿Qué es la carga de trabajo?</strong> Es todo el esfuerzo <strong>físico</strong> (fuerza, estar de pie, repetir gestos) y <strong>mental</strong> (atención, memoria, trato con clientes con prisa) que exige una tarea. Si la carga es adecuada, aprendes y rindes; si supera tu capacidad durante semanas, aparece la fatiga crónica.</blockquote>
 <h3>Cinco palabras clave que debes diferenciar</h3>
 <p>En <strong>Prevención de Riesgos Laborales (PRL)</strong> se usan palabras parecidas que no significan lo mismo. Aprender a separarlas es el primer paso para evitar accidentes:</p>
 <div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Concepto</th><th>¿Qué significa en palabras sencillas?</th><th>Ejemplo cotidiano en taller o empresa</th></tr></thead><tbody><tr><td><strong>Peligro</strong></td><td>La cosa, máquina, sustancia o situación que <strong>puede</strong> hacer daño.</td><td>Un cable eléctrico pelado o un charco de aceite en el suelo.</td></tr><tr><td><strong>Riesgo laboral</strong></td><td>La <strong>posibilidad</strong> de que alguien sufra un daño al acercarse o usar ese peligro.</td><td>Que alguien toque el cable pelado o pise el charco y resbale.</td></tr><tr><td><strong>Daño derivado del trabajo</strong></td><td>La <strong>lesión, golpe o enfermedad</strong> que sufre la persona cuando el riesgo se cumple.</td><td>Una descarga eléctrica o un esguince de tobillo por la caída.</td></tr><tr><td><strong>Prevención</strong></td><td>Actuar <strong>antes</strong> para eliminar el peligro o evitar que pueda ocurrir nada.</td><td>Cambiar el cable pelado por uno nuevo y secar el aceite al momento.</td></tr><tr><td><strong>Protección</strong></td><td>Poner una <strong>barrera</strong> para reducir el daño si el peligro no se ha podido quitar del todo.</td><td>Usar calzado antideslizante o un interruptor diferencial que corte la luz.</td></tr></tbody></table></div>
@@ -228,7 +235,16 @@
 </ol>
 <blockquote class="callout"><strong>¡Regla de oro!</strong> Si en el taller se suelta una pieza o salta una chispa junto a tu cara y no te da, nunca digas <em>«menos mal, no ha pasado nada»</em>. Eso es un <strong>incidente</strong>. Cada incidente que se tapa es un accidente grave esperando su turno.</blockquote>
 <blockquote class="callout"><strong>Ejemplo en FP Básica (Peluquería y Estética):</strong> Si una alumna aplica tintes y decolorantes todos los días sin ponerse guantes ni encender el extractor, al principio solo nota un leve picor; con los meses puede desarrollar una dermatitis alérgica en las manos (<strong>enfermedad profesional</strong>). En cambio, si resbala con pelo mojado y se tuerce el tobillo en el instante, es un <strong>accidente de trabajo</strong>.</blockquote>
-<blockquote class="callout"><strong>Ejemplo en FP Básica (Comercio y Marketing):</strong> Un estudiante sale de su casa por el camino habitual hacia la tienda donde hace prácticas, pero se desvía 40 minutos al centro comercial para quedar con unos amigos y allí se cae por las escaleras. Ese golpe <strong>no</strong> es accidente <em>in itinere</em> porque interrumpió el trayecto por un motivo personal ajeno al trabajo.</blockquote></div></section>
+<blockquote class="callout"><strong>Ejemplo en FP Básica (Comercio y Marketing):</strong> Un estudiante sale de su casa por el camino habitual hacia la tienda donde hace prácticas, pero se desvía 40 minutos al centro comercial para quedar con unos amigos y allí se cae por las escaleras. Ese golpe <strong>no</strong> es accidente <em>in itinere</em> porque interrumpió el trayecto por un motivo personal ajeno al trabajo.</blockquote>
+<h3>Los cuatro requisitos del accidente <em>in itinere</em> y el accidente <em>en misión</em></h3>
+<p>Muchas dudas de examen y de la vida real tratan sobre desplazamientos. Para que una caída o accidente en la calle cuente legalmente como <strong>accidente <em>in itinere</strong></em> deben cumplirse <strong>4 requisitos a la vez</strong>:</p>
+<ol>
+<li><strong>Finalidad laboral (<em>teleológico</em>):</strong> El viaje tiene como único motivo ir a trabajar o volver a casa tras la jornada (no vale desviarse a hacer compras personales).</li>
+<li><strong>Tiempo razonable (<em>cronológico</em>):</strong> Ocurre en el margen lógico antes de entrar o después de salir, sin paradas largas injustificadas.</li>
+<li><strong>Recorrido habitual (<em>topográfico</em>):</strong> Vas por la ruta normal y lógica entre tu domicilio y el centro de trabajo (salvo desvío obligatorio por obras o tráfico).</li>
+<li><strong>Transporte adecuado (<em>mecánico</em>):</strong> Usas un medio normal y seguro (a pie, autobús, metro, bicicleta, patinete o coche cumpliendo las normas de tráfico).</li>
+</ol>
+<blockquote class="callout"><strong>¡No lo confundas con el accidente <em>en misión</em>!</strong> Si ya estás dentro de tu horario de trabajo y la empresa te manda a llevar un paquete, reparar una avería a domicilio o visitar a un cliente, cualquier accidente en ese trayecto es un <strong>accidente <em>en misión</strong></em> (accidente de trabajo pleno, no <em>in itinere</em>).</blockquote></div></section>
 <section id="3-marco-normativo-b-sico-derechos-y-deberes-en-p" class="card border-0 shadow-sm mb-4 section-card "><div class="card-body p-4"><h2><i class="bi bi-bookmark-fill text-primary"></i> <span>3. Marco normativo básico: derechos y deberes en PRL</span></h2><p>En España, la norma principal que protege la seguridad y la salud en el trabajo es la <strong>Ley 31/1995 de Prevención de Riesgos Laborales (LPRL)</strong>, acompañada por el <strong>Estatuto de los Trabajadores</strong>.</p>
 <p>Esta ley deja muy clara una idea: la seguridad es una <strong>responsabilidad compartida</strong>. La empresa tiene la obligación principal de protegerte, pero tú también tienes deberes diarios que cumplir para cuidarte y cuidar a tus compañeros.</p>
 <div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Derechos del trabajador (Obligaciones de la EMPRESA)</th><th>Deberes del trabajador (Tus OBLIGACIONES)</th></tr></thead><tbody><tr><td>• Trabajar en un entorno seguro con <strong>riesgos evaluados</strong>.</td><td>• Usar correctamente máquinas, herramientas y productos químicos.</td></tr><tr><td>• Recibir <strong>información y formación</strong> práctica en PRL sobre tu puesto antes de empezar.</td><td>• <strong>Ponerse y cuidar los EPI</strong> (guantes, gafas, botas...) que te entregue la empresa.</td></tr><tr><td>• Recibir <strong>Equipos de Protección Individual (EPI) gratuitos</strong> y en buen estado.</td><td>• <strong>No quitar ni anular</strong> nunca resguardos, carcasas o dispositivos de seguridad.</td></tr><tr><td>• Contar con plan de emergencias, primeros auxilios y <strong>vigilancia de la salud</strong> (reconocimiento médico).</td><td>• <strong>Avisar de inmediato</strong> al encargado, tutor o responsable de prevención si ves una avería o peligro.</td></tr><tr><td>• <strong>Paralizar la actividad</strong> si existe un <strong>riesgo grave e inminente</strong> para tu vida o salud.</td><td>• Cumplir las normas de seguridad y colaborar con la empresa en prevención.</td></tr></tbody></table></div>
@@ -245,6 +261,14 @@
 <blockquote class="callout"><strong>Ojo en el taller / empresa (menores de 18 años):</strong> Si tienes 15, 16 o 17 años, la ley te protege de forma especial. Está prohibido que realices <strong>trabajos peligrosos, insalubres, nocturnos (entre las 22:00 y las 06:00) u horas extraordinarias</strong>. En tus prácticas nunca debes manejar maquinaria peligrosa ni productos tóxicos si nadie te ha formado antes y sin supervisión.</blockquote>
 <blockquote class="callout"><strong>Ejemplo en FP Básica (Electricidad y Electrónica):</strong> En un taller de prácticas, el tutor pide a un alumno de 16 años que revise un cuadro eléctrico que tiene cables pelados echando chispas y sin cortar la corriente general. El alumno tiene <strong>derecho a no tocarlo y detener la actividad</strong> por riesgo grave e inminente y por la protección especial de menores, avisando al tutor para cortar el interruptor general antes de revisar nada.</blockquote>
 <blockquote class="callout"><strong>Ejemplo en FP Básica (Mantenimiento de Vehículos):</strong> Un estudiante en prácticas observa que el gato hidráulico que sujeta un coche pierde aceite y baja poco a poco. Su <strong>deber</strong> es salir inmediatamente de debajo del vehículo y avisar al jefe de taller para asegurar el coche con borriquetas y retirar el gato averiado.</blockquote>
+<h3>Quién organiza la prevención y cómo funciona la vigilancia de la salud</h3>
+<p>En cualquier empresa o centro de trabajo, la prevención no es improvisada; participan varias figuras con papeles definidos:</p>
+<ul>
+<li><strong>Dirección de la empresa:</strong> Toma las decisiones, pone el presupuesto, compra EPIs y exige cumplir las normas.</li>
+<li><strong>Servicio de Prevención (Propio o Ajeno):</strong> Técnicos y médicos especialistas que evalúan los riesgos, diseñan el plan de emergencia y forman al personal.</li>
+<li><strong>Delegados/as de Prevención y Comité de Seguridad y Salud:</strong> Trabajadores elegidos por la plantilla para vigilar que se cumpla la PRL y proponer mejoras <em>(en empresas grandes de 50 o más personas trabajan juntos en un comité mixto)</em>.</li>
+<li><strong>Vigilancia de la salud (reconocimiento médico):</strong> Es un derecho gratuito que sirve para detectar pronto si el puesto está dañando tu cuerpo (por ejemplo, revisión de oído si hay ruido). Por regla general es <strong>voluntario</strong> y <strong>confidencial</strong> (la empresa solo recibe si eres «apto» o «no apto», nunca tu historial médico privado), salvo en puestos donde es obligatorio por ley para evitar graves peligros a ti o a terceros.</li>
+</ul>
 <h3>En tu estancia en empresa (Dualización — CE 1.a: 0,50 %)</h3>
 <p>Durante tus primeros días en el centro de trabajo deberás entrenarte para mirar tu entorno con «ojos de prevención». Tu trabajo en empresa evaluado en este tema consiste en:</p>
 <ul>
@@ -550,13 +574,44 @@ function toggleTheme() {
   if (btn) btn.innerHTML = next === 'dark' ? '<i class="bi bi-sun-fill"></i>' : '<i class="bi bi-moon-stars-fill"></i>';
 }
 
+function applySolutionsState(show) {
+  document.body.classList.toggle('hide-solutions', !show);
+  document.querySelectorAll('details.solutions').forEach(d => { d.open = show; });
+  const btn = document.getElementById('solutions-toggle');
+  if (btn) {
+    btn.classList.toggle('btn-warning', show);
+    btn.classList.toggle('text-dark', show);
+    btn.classList.toggle('btn-outline-light', !show);
+    btn.innerHTML = show
+      ? '<i class="bi bi-eye-fill me-1"></i>Soluciones: ON'
+      : '<i class="bi bi-eye-slash-fill me-1"></i>Soluciones: OFF';
+    btn.title = show ? 'Ocultar soluciones y pautas docentes' : 'Mostrar soluciones y pautas docentes';
+  }
+}
+
+(function initSolutions() {
+  const params = new URLSearchParams(window.location.search);
+  let show = localStorage.getItem('ipe-solutions') === '1';
+  if (params.get('soluciones') === '1') show = true;
+  else if (params.get('soluciones') === '0') show = false;
+  applySolutionsState(show);
+})();
+
+function toggleSolutions() {
+  const show = document.body.classList.contains('hide-solutions');
+  localStorage.setItem('ipe-solutions', show ? '1' : '0');
+  applySolutionsState(show);
+}
+
 function toggleAllSolutions(openState) {
-  document.querySelectorAll('details.solutions').forEach(d => { d.open = openState; });
+  applySolutionsState(Boolean(openState));
 }
 
 function printDocument(includeSolutions) {
-  if (typeof includeSolutions === 'boolean') toggleAllSolutions(includeSolutions);
+  const prevShow = !document.body.classList.contains('hide-solutions');
+  if (typeof includeSolutions === 'boolean') applySolutionsState(includeSolutions);
   window.print();
+  if (typeof includeSolutions === 'boolean') applySolutionsState(prevShow);
 }
 
 // Barra de progreso de lectura + TOC activo + botón volver arriba

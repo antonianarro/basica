@@ -6,15 +6,16 @@
   <title>Diapositivas 1.º FP Básica · Tema 8: Mi itinerario académico y profesional</title>
   <link rel="stylesheet" href="slides.css">
 </head>
-<body>
+<body class="hide-solutions">
   <header class="deck-bar">
     <div><strong>1.º FP Básica · Tema 8: Mi itinerario académico y profesional</strong></div>
     <div style="display:flex;gap:0.45rem;align-items:center;">
       <a href="index.html">Todos los temas</a>
       <a href="../web/unidades/1-08-mi-itinerario-academico-y-profesional.html">Apuntes</a>
       <button onclick="prevSlide()">←</button>
-      <span id="counter" style="min-width:56px;text-align:center;">1 / 20</span>
+      <span id="counter" style="min-width:56px;text-align:center;">1 / 24</span>
       <button onclick="nextSlide()">→</button>
+      <button id="slide-sol-toggle" onclick="toggleSlideSolutions()" title="Mostrar u ocultar soluciones y pautas (tecla S)">Soluciones: OFF (S)</button>
       <button onclick="toggleFullscreen()">Pantalla completa (F)</button>
       <button onclick="window.print()">Imprimir / PDF</button>
     </div>
@@ -41,7 +42,7 @@
 <p>Una misma salida puede ser ideal para un compañero y poco práctica para ti. Por eso conviene comparar todas las alternativas con datos reales sobre duración, requisitos y esfuerzo:</p>
 <div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Opción tras 2.º de FP Básica</th><th>Ventajas principales</th><th>Posibles inconvenientes o retos</th><th>¿Para quién encaja mejor?</th></tr></thead><tbody><tr><td><strong>A) Seguir a Grado Medio (misma familia u otra)</strong></td><td>• Aprendes mucho más del oficio.<br>• Mejores contratos y estabilidad a medio plazo.<br>• <strong>Acceso directo</strong> sin examen y opción de <strong>FP Dual / Erasmus+</strong>.</td><td>• Son <strong>2 cursos más</strong> de estudio.<br>• Puede exigir autobús o desplazamiento si el ciclo está en otra localidad.</td><td>Quieres cualificarte bien y mejorar tus oportunidades de empleo estable.</td></tr><tr><td><strong>B) Buscar empleo directamente</strong></td><td>• Ganas tu propio dinero desde el principio.<br>• Sumas <strong>experiencia laboral real</strong> y autonomía.</td><td>• Puestos de entrada con sueldos más bajos o contratos temporales.<br>• Cuesta más ascender si no sigues formándote.</td><td>Necesitas ingresos pronto o ya tienes una oferta clara en una empresa conocida.</td></tr><tr><td><strong>C) Trabajar + formación (online / parcial / Grados A-B-C)</strong></td><td>• No renuncias a ganar dinero ni a seguir subiendo de nivel.<br>• Muestras gran iniciativa y constancia.</td><td>• Exige mucha organización y fuerza de voluntad al salir del turno de trabajo.</td><td>Necesitas aportar ingresos en casa pero quieres llegar al Grado Medio o a un Certificado.</td></tr><tr><td><strong>D) Cursar Bachillerato</strong></td><td>• Abre camino directo hacia la Universidad o hacia Ciclos de Grado Superior de cualquier rama.</td><td>• Es mucho más teórico y general (apenas hay práctica de taller).</td><td>Disfrutas estudiando materias teóricas y tienes claro que quieres ir a la Universidad.</td></tr></tbody></table></div>
 <blockquote class="callout"><strong>¿Sabías que...?</strong> Si te preocupa el coste del transporte, libros o material al pasar a <strong>Grado Medio</strong>, existen <strong>becas anuales del Ministerio de Educación</strong> y ayudas autonómicas. Además, la diferencia salarial y de estabilidad laboral entre tener solo nivel básico y tener un título de <strong>Técnico de Grado Medio</strong> suele notarse muchísimo en pocos años.</blockquote>
-<blockquote class="callout"><strong>Ejemplo en FP Básica (Electricidad y Electrónica vs. Cocina y Restauración):</strong> Si a Carlos le encanta la instalación eléctrica y quiere optar a empresas grandes de mantenimiento con buen sueldo, estudiar el <strong>Grado Medio</strong> 2 años le compensa claramente frente a buscar trabajos sueltos sin cualificación media. En cambio, si Lucía necesita ingresos urgentes en casa al terminar Cocina, la <strong>opción C (trabajar en hostelería + matrícula parcial o Certificado Profesional)</strong> le permite ganar dinero sin cerrar su futuro.</blockquote></section><section class="slide"><h2>2. Seleccionar la opción acorde a tu perfil, matriz de decisión y toma de decisiones</h2><p>Para elegir con criterio y no «a cara o cruz», pasa tus opciones por <strong>cuatro filtros personales</strong> que conectan todo lo trabajado en el Tema 5 y el Tema 7:</p>
+<blockquote class="callout"><strong>Ejemplo en FP Básica (Electricidad y Electrónica vs. Cocina y Restauración):</strong> Si a Carlos le encanta la instalación eléctrica y quiere optar a empresas grandes de mantenimiento con buen sueldo, estudiar el <strong>Grado Medio</strong> 2 años le compensa claramente frente a buscar trabajos sueltos sin cualificación media. En cambio, si Lucía necesita ingresos urgentes en casa al terminar Cocina, la <strong>opción C (trabajar en hostelería + matrícula parcial o Certificado Profesional)</strong> le permite ganar dinero sin cerrar su futuro.</blockquote><figure class="slide-diagram"><img src="img/ilus-1-08-opciones.svg" alt="Comparativa de tus 4 itinerarios tras FPB"><figcaption class="slide-visual-caption">Comparativa de tus 4 itinerarios tras FPB</figcaption></figure></section><section class="slide"><h2>2. Seleccionar la opción acorde a tu perfil, matriz de decisión y toma de decisiones</h2><p>Para elegir con criterio y no «a cara o cruz», pasa tus opciones por <strong>cuatro filtros personales</strong> que conectan todo lo trabajado en el Tema 5 y el Tema 7:</p>
 <pre class="schema"><code>  1. MIS INTERESES (RIASEC — Tema 5) --&gt; ¿Me veo trabajando en esto cada mañana?
                  +
   2. MIS CAPACIDADES Y HÁBITOS       --&gt; ¿Qué se me da bien y qué necesito reforzar?
@@ -52,14 +53,20 @@
                  |
                  v
   DECISIÓN CON FUNDAMENTO  =  PLAN A (Opción principal)  +  PLAN B (Alternativa segura)</code></pre></section><section class="slide"><h2>2. Seleccionar la opción acorde a tu perfil, matriz de decisión y toma de decisiones — La matriz de decisión: cómo comparar opciones con números</h2><p>Cuando dudas entre dos o tres caminos parecidos, una <strong>matriz de decisión</strong> te ayuda a pensar en frío. Valora cada opción del <strong>1 (muy poco)</strong> al <strong>5 (mucho)</strong> en cuatro criterios clave y suma los puntos:</p>
-<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Criterio de decisión (1 a 5 puntos)</th><th>Opción 1: Grado Medio de mi familia (SMR)</th><th>Opción 2: Grado Medio de otra familia (Activ. Comerciales)</th><th>Opción 3: Trabajar ya + curso corto</th></tr></thead><tbody><tr><td><strong>Encaja con mis intereses (RIASEC)</strong></td><td>5</td><td>3</td><td>3</td></tr><tr><td><strong>Encaja con mis capacidades actuales</strong></td><td>4</td><td>4</td><td>4</td></tr><tr><td><strong>Viable en transporte y economía (beca)</strong></td><td>4</td><td>5</td><td>4</td></tr><tr><td><strong>Salidas reales y sueldo a medio plazo</strong></td><td>5</td><td>4</td><td>2</td></tr><tr><td><strong>PUNTUACIÓN TOTAL (sobre 20)</strong></td><td><strong>18 / 20 (Plan A)</strong></td><td><strong>16 / 20 (Plan B)</strong></td><td><strong>13 / 20</strong></td></tr></tbody></table></div></section><section class="slide"><h2>2. Seleccionar la opción acorde a tu perfil, matriz de decisión y toma de decisiones — Errores típicos al decidir itinerario (y cómo evitarlos)</h2><ol>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Criterio de decisión (1 a 5 puntos)</th><th>Opción 1: Grado Medio de mi familia (SMR)</th><th>Opción 2: Grado Medio de otra familia (Activ. Comerciales)</th><th>Opción 3: Trabajar ya + curso corto</th></tr></thead><tbody><tr><td><strong>Encaja con mis intereses (RIASEC)</strong></td><td>5</td><td>3</td><td>3</td></tr><tr><td><strong>Encaja con mis capacidades actuales</strong></td><td>4</td><td>4</td><td>4</td></tr><tr><td><strong>Viable en transporte y economía (beca)</strong></td><td>4</td><td>5</td><td>4</td></tr><tr><td><strong>Salidas reales y sueldo a medio plazo</strong></td><td>5</td><td>4</td><td>2</td></tr><tr><td><strong>PUNTUACIÓN TOTAL (sobre 20)</strong></td><td><strong>18 / 20 (Plan A)</strong></td><td><strong>16 / 20 (Plan B)</strong></td><td><strong>13 / 20</strong></td></tr></tbody></table></div><figure class="slide-diagram"><img src="img/diag-1-08-decision.svg" alt="Filtros personales, sesgos y Proyecto Profesional"><figcaption class="slide-visual-caption">Filtros personales, sesgos y Proyecto Profesional</figcaption></figure></section><section class="slide"><h2>2. Seleccionar la opción acorde a tu perfil, matriz de decisión y toma de decisiones — Errores típicos al decidir itinerario (y cómo evitarlos)</h2><ol>
 <li><strong>Elegir «a ciegas» por seguir a tu grupo de amigos:</strong> Tus intereses, notas y situación familiar son únicos; seguiréis siendo amigos aunque estudiéis en centros o ciclos distintos.</li>
 <li><strong>No preparar un Plan B:</strong> ¿Qué pasa si hay mucha demanda en tu primera opción de Grado Medio o cambia la economía en casa? Tener un <strong>Plan B</strong> evita quedarte sin nada en septiembre.</li>
 <li><strong>Dejar pasar los plazos oficiales:</strong> En FP, la admisión y las becas se piden en <strong>primavera/principio de verano</strong>, no cuando empieza septiembre.</li>
 <li><strong>Elegir solo por el nombre bonito del ciclo:</strong> Mira antes los módulos reales en <code>todofp.es</code> para saber qué vas a estudiar exactamente cada semana.</li>
 </ol>
 <blockquote class="callout"><strong>¡Regla de oro!</strong> Decidir bien no significa acertar por suerte: significa comparar con datos, escuchar a tu tutor y a Orientación, y llevar siempre <strong>un Plan A ilusionante y un Plan B seguro</strong> en la mochila.</blockquote>
-<blockquote class="callout"><strong>Ejemplo en FP Básica (Comercio y Marketing / Mantenimiento de Vehículos):</strong> A Pablo le encantan los coches, pero duda entre el Grado Medio de Electromecánica (en un instituto a 20 minutos en tren) o apuntarse con sus dos mejores amigos al Grado Medio de Gestión Administrativa (al lado de casa), aunque odia estar sentado frente a papeles todo el día. Al hacer la <strong>matriz de decisión</strong>, ve que Electromecánica suma 18 puntos y Administración solo 11. Elige Electromecánica pidiendo beca de transporte.</blockquote></section><section class="slide"><h2>3. Diseño de tu Proyecto Profesional Personal</h2><p>Tu <strong>Proyecto Profesional Personal</strong> es tu mapa de ruta escrito para los próximos <strong>2 o 3 años</strong>. No es un papel burocrático: es una guía viva que revisas en tutoría y adaptas si cambian tus circunstancias.</p>
+<blockquote class="callout"><strong>Ejemplo en FP Básica (Comercio y Marketing / Mantenimiento de Vehículos):</strong> A Pablo le encantan los coches, pero duda entre el Grado Medio de Electromecánica (en un instituto a 20 minutos en tren) o apuntarse con sus dos mejores amigos al Grado Medio de Gestión Administrativa (al lado de casa), aunque odia estar sentado frente a papeles todo el día. Al hacer la <strong>matriz de decisión</strong>, ve que Electromecánica suma 18 puntos y Administración solo 11. Elige Electromecánica pidiendo beca de transporte.</blockquote></section><section class="slide"><h2>2. Seleccionar la opción acorde a tu perfil, matriz de decisión y toma de decisiones — Cuatro sesgos mentales que te pueden hacer decidir mal</h2><p>Antes de firmar tu preinscripción o rechazar una oportunidad, comprueba si te está frenando alguno de estos <strong>sesgos</strong>:</p>
+<ul>
+<li><strong>Efecto rebaño:</strong> Apuntarte a algo <em>«porque va mi mejor amigo»</em> o porque está de moda en redes, sin mirar si te gusta ese trabajo diario.</li>
+<li><strong>Cortoplacismo:</strong> Elegir un empleo precario y sin formación solo por ganar 200 € rápido este verano, renunciando a un Grado Medio que multiplicaría tu salario y estabilidad en dos años.</li>
+<li><strong>Miedo al cambio (zona de confort):</strong> Descartar un ciclo que te encanta solo porque tienes que coger el autobús 20 minutos o conocer compañeros nuevos.</li>
+<li><strong>Etiqueta negativa del pasado:</strong> Pensar <em>«como me costó la ESO antes, ya no valgo para estudiar Grado Medio»</em>, olvidando que en FP Básica ya estás demostrando que en un oficio práctico sí aprendes y avanzas.</li>
+</ul></section><section class="slide"><h2>3. Diseño de tu Proyecto Profesional Personal</h2><div class="slide-split"><div><p>Tu <strong>Proyecto Profesional Personal</strong> es tu mapa de ruta escrito para los próximos <strong>2 o 3 años</strong>. No es un papel burocrático: es una guía viva que revisas en tutoría y adaptas si cambian tus circunstancias.</p>
 <pre class="schema"><code>  [HOY EN 1.º FPB]       [2.º FPB + PRÁCTICAS]      [ABRIL - JULIO]          [PRÓXIMOS 2 AÑOS]
   Perfil RIASEC +   ---&gt;  Titular Técnico Básico ---&gt; Solicitar Plan A   ---&gt;  Ejecutar Plan A o
   DAFO/CAME (T. 5)        + Graduado en ESO           (y Plan B) + Becas       activar Plan B</code></pre>
@@ -74,9 +81,7 @@
 <li class="subitem"><em>Corto plazo (este curso):</em> aprobar los módulos de 1.º y lograr buena valoración en prácticas.</li>
 <li class="subitem"><em>Medio plazo (1–2 años):</em> obtener el título de Técnico Básico + ESO y completar mi Plan A.</li>
 <li><strong>Mi Plan de Acción con fechas:</strong> tabla paso a paso con acciones, plazos reales, recursos necesarios e indicadores de logro.</li>
-</ol>
-<h3>Ejemplo completo resuelto de Proyecto Profesional Personal</h3>
-<p>Observa el proyecto real de <strong>Mateo</strong>, alumno de 1.º de FP Básica de <strong>Informática de Oficina</strong>:</p>
+</ol></div><figure class="slide-visual-card"><img src="img/ilus-1-08-futuro.jpg" alt="Construyendo tu itinerario profesional"><figcaption class="slide-visual-caption">Construyendo tu itinerario profesional</figcaption></figure></div></section><section class="slide"><h2>3. Diseño de tu Proyecto Profesional Personal — Ejemplo completo resuelto de Proyecto Profesional Personal</h2><p>Observa el proyecto real de <strong>Mateo</strong>, alumno de 1.º de FP Básica de <strong>Informática de Oficina</strong>:</p>
 <ul>
 <li><strong>1. Quién soy:</strong> Perfil RIASEC <strong>I - R - C</strong> (Investigador, Realista, Convencional). Fortalezas: paciencia detectando fallos en PC, puntualidad y trato respetuoso. A mejorar: hábito de repaso teórico en casa y hablar en público con menos nervios.</li>
 <li><strong>2. Opciones comparadas:</strong> Grado Medio de <em>Sistemas Microinformáticos y Redes (SMR)</em> (18/20), Grado Medio de <em>Gestión Administrativa</em> (15/20) y Empleo directo + Certificado Profesional (13/20).</li>
@@ -89,7 +94,12 @@
 <li><strong>5. Plan de Acción con fechas:</strong></li>
 </ul>
 <div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Paso concreto del Plan de Acción</th><th>¿Cuándo?</th><th>¿Qué necesito?</th><th>¿Cómo sabré que lo he logrado?</th></tr></thead><tbody><tr><td>Completar con éxito la estancia en empresa</td><td>2.º / 3.er trimestre</td><td>Puntualidad, buena actitud y ficha firmada al día</td><td>Valoración positiva del tutor de empresa</td></tr><tr><td>Consultar calendario oficial de admisión a GM y becas</td><td>Abril – Mayo</td><td>Cita con Orientación y web de Consejería</td><td>Fechas guardadas en la agenda del móvil</td></tr><tr><td>Aprobar 1.º (y titular en 2.º) sin módulos pendientes</td><td>Junio</td><td>Rutina de 25 min/día y entregar todas las prácticas</td><td>Boletín final con todo aprobado</td></tr><tr><td>Presentar solicitud de plaza (Plan A + 2.ª opción Plan B) y beca</td><td>Junio – Julio</td><td>DNI, certificado académico y ayuda de secretaría</td><td>Resguardo oficial guardado en PDF</td></tr></tbody></table></div>
-<blockquote class="callout"><strong>Ejemplo en FP Básica (Peluquería y Estética):</strong> <strong>Paula</strong> sabe que su Plan A es el Grado Medio de Peluquería y Cosmética Capilar, pero por si la nota de acceso se quedara justa en su ciudad, incluye en la misma solicitud como <strong>Plan B</strong> el Grado Medio de Estética y Belleza en el centro vecino y revisa los plazos de beca en abril junto a su tutora.</blockquote></section><section class="slide"><h2>Actividades prácticas — Actividad 1: Comprensión clave — «Conecta todo lo aprendido (Temas 5, 7 y 8)»</h2><ul>
+<blockquote class="callout"><strong>Ejemplo en FP Básica (Peluquería y Estética):</strong> <strong>Paula</strong> sabe que su Plan A es el Grado Medio de Peluquería y Cosmética Capilar, pero por si la nota de acceso se quedara justa en su ciudad, incluye en la misma solicitud como <strong>Plan B</strong> el Grado Medio de Estética y Belleza en el centro vecino y revisa los plazos de beca en abril junto a su tutora.</blockquote></section><section class="slide"><h2>3. Diseño de tu Proyecto Profesional Personal — Cómo activar tu Plan B si surge un imprevisto (escenarios reales)</h2><p>Un buen Plan B no es improvisar en septiembre: es saber exactamente qué botón pulsar si cambia el guion:</p>
+<ul>
+<li><strong>Si quedas en lista de espera de tu Plan A en julio:</strong> No renuncies a las resultas de septiembre ni te quedes parado: matricúlate provisionalmente en tu <strong>2.ª opción (Plan B)</strong> dentro de plazo para no perder la plaza pública mientras esperas las listas de vacantes.</li>
+<li><strong>Si surge una necesidad económica en casa:</strong> No abandones la formación del todo. Busca un contrato a media jornada o fin de semana y cambia a <strong>FP presencial vespertina, FP online o matrícula parcial de 2–3 módulos</strong> (o un Certificado Profesional de Grado C).</li>
+<li><strong>Si descubres durante las prácticas que esa familia no es lo tuyo:</strong> Con tu <strong>Graduado en ESO / Técnico Básico</strong> obtenido en 2.º puedes cambiar de familia profesional al entrar a Grado Medio (por ejemplo, pasar de Administración a Cocina o de Electricidad a Comercio) sin repetir cursos de atrás.</li>
+</ul></section><section class="slide"><h2>3. Diseño de tu Proyecto Profesional Personal — Calendario práctico de primavera a septiembre (tu hoja de ruta real)</h2><div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Periodo del año</th><th>Qué debes hacer sin falta</th><th>Dónde / Con quién</th></tr></thead><tbody><tr><td><strong>Marzo – Abril</strong></td><td>Revisar ciclos de tu zona, comparar salidas y abrir la solicitud de <strong>Beca MEFP</strong> (aunque aún no tengas nota final).</td><td>Tutoría, Departamento de Orientación y web de Becas.</td></tr><tr><td><strong>Mayo – Junio</strong></td><td>Presentar la <strong>preinscripción oficial a Grado Medio</strong> poniendo Plan A (1.ª opción) + Plan B (2.ª y 3.ª opciones).</td><td>Secretaría del centro / Sede electrónica autonómica.</td></tr><tr><td><strong>Julio</strong></td><td>Consultar listas provisionales/definitivas y <strong>formalizar matrícula</strong> en el plazo exacto (si faltas un día, pierdes la plaza).</td><td>Web Consejería y secretaría del nuevo centro.</td></tr><tr><td><strong>Septiembre</strong></td><td>Atender adjudicaciones extraordinarias / vacantes o inscribirte en cursos <strong>Grado C / Garantía Juvenil</strong> si buscas empleo.</td><td>Orientación, SEPE o centro integrado de FP.</td></tr></tbody></table></div><figure class="slide-diagram"><img src="img/diag-1-08-calendario.svg" alt="Calendario oficial de primavera a septiembre"><figcaption class="slide-visual-caption">Calendario oficial de primavera a septiembre</figcaption></figure></section><section class="slide"><h2>Actividades prácticas — Actividad 1: Comprensión clave — «Conecta todo lo aprendido (Temas 5, 7 y 8)»</h2><ul>
 <li><strong>Modalidad y tiempo estimado:</strong> Individual · 15 minutos.</li>
 <li><strong>Criterio de Evaluación (CE):</strong> CE 7.b y CE 7.c.</li>
 <li><strong>Instrucciones paso a paso:</strong> 1. Explica en 2 líneas qué aporta cada bloque anterior a tu <strong>Proyecto Profesional Personal</strong>:</li>
@@ -302,12 +312,34 @@ function toggleFullscreen() {
   if (!document.fullscreenElement) document.documentElement.requestFullscreen();
   else document.exitFullscreen();
 }
+function applySlideSolutions(show) {
+  document.body.classList.toggle('hide-solutions', !show);
+  document.querySelectorAll('details.solutions').forEach(d => { d.open = show; });
+  const btn = document.getElementById('slide-sol-toggle');
+  if (btn) {
+    btn.classList.toggle('sol-active', show);
+    btn.textContent = show ? 'Soluciones: ON (S)' : 'Soluciones: OFF (S)';
+  }
+}
+function toggleSlideSolutions() {
+  const show = document.body.classList.contains('hide-solutions');
+  localStorage.setItem('ipe-solutions', show ? '1' : '0');
+  applySlideSolutions(show);
+}
+(function initSlideSolutions() {
+  const params = new URLSearchParams(window.location.search);
+  let show = localStorage.getItem('ipe-solutions') === '1';
+  if (params.get('soluciones') === '1') show = true;
+  else if (params.get('soluciones') === '0') show = false;
+  applySlideSolutions(show);
+})();
 document.addEventListener('keydown', (e) => {
   if (e.key === 'ArrowRight' || e.key === ' ' || e.key === 'PageDown') { e.preventDefault(); nextSlide(); }
   else if (e.key === 'ArrowLeft' || e.key === 'PageUp') { e.preventDefault(); prevSlide(); }
   else if (e.key === 'Home') { showSlide(0); }
   else if (e.key === 'End') { showSlide(slides.length - 1); }
   else if (e.key.toLowerCase() === 'f') { toggleFullscreen(); }
+  else if (e.key.toLowerCase() === 's') { toggleSlideSolutions(); }
 });
 showSlide(0);</script>
 </body>

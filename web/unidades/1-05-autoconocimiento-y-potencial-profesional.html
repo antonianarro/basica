@@ -8,7 +8,7 @@
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
   <link rel="stylesheet" href="../estilos.css">
 </head>
-<body>
+<body class="hide-solutions">
   <div id="read-progress" class="no-print"></div>
   <nav class="navbar navbar-expand-lg navbar-dark ipe-navbar sticky-top shadow-sm no-print">
     <div class="container-xl">
@@ -60,6 +60,9 @@
           </ul>
         </li>
           <li class="nav-item ms-lg-2 mt-2 mt-lg-0 d-flex flex-wrap gap-1">
+            <button id="solutions-toggle" class="btn btn-sm btn-outline-light" onclick="toggleSolutions()" title="Mostrar u ocultar soluciones y pautas docentes">
+              <i class="bi bi-eye-slash-fill me-1"></i>Soluciones: OFF
+            </button>
             <button class="btn btn-sm btn-outline-light" onclick="printDocument(false)" title="Imprimir o guardar PDF sin soluciones">
               <i class="bi bi-printer me-1"></i>PDF
             </button>
@@ -213,7 +216,10 @@
 <li><strong>Código RIASEC de Nora:</strong> <strong>S - A - E</strong> (Social, Artístico y Emprendedor).</li>
 <li><strong>Salidas ideales:</strong> Dependienta de moda o decoración, escaparatista, atención al cliente en tienda, promotora de ventas o Grado Medio de Actividades Comerciales.</li>
 </ul>
-<blockquote class="callout"><strong>Ejemplo en FP Básica (Informática de Oficina):</strong> A Hugo le encanta abrir torres de ordenador para descubrir qué componente falla (<strong>I</strong> + <strong>R</strong>), mientras que su compañera Sara disfruta ayudando a sus compañeros cuando no entienden una hoja de cálculo (<strong>S</strong> + <strong>C</strong>). Aunque cursan el mismo ciclo, Hugo disfrutará más en un taller de reparación y Sara en soporte de oficina o atención al usuario.</blockquote></div></section>
+<blockquote class="callout"><strong>Ejemplo en FP Básica (Informática de Oficina):</strong> A Hugo le encanta abrir torres de ordenador para descubrir qué componente falla (<strong>I</strong> + <strong>R</strong>), mientras que su compañera Sara disfruta ayudando a sus compañeros cuando no entienden una hoja de cálculo (<strong>S</strong> + <strong>C</strong>). Aunque cursan el mismo ciclo, Hugo disfrutará más en un taller de reparación y Sara en soporte de oficina o atención al usuario.</blockquote>
+<h3>Combinaciones RIASEC más frecuentes según tu familia de FP Básica</h3>
+<p>Aunque nadie encaja en una sola caja, combinar <strong>dos letras fuertes</strong> te da pistas muy fiables para orientarte:</p>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Pareja RIASEC</th><th>Qué te suele gustar hacer</th><th>Salidas y ciclos afines</th></tr></thead><tbody><tr><td><strong>R + I</strong> <em>(Realista + Investigador)</em></td><td>Probar, desmontar, medir y descubrir la causa de una avería.</td><td>Electricidad, Automoción, Mantenimiento de PC y redes.</td></tr><tr><td><strong>R + A</strong> <em>(Realista + Artístico)</em></td><td>Trabajar con las manos cuidando el acabado visual o estético.</td><td>Cocina y pastelería, Peluquería, Carpintería, Estética.</td></tr><tr><td><strong>S + E</strong> <em>(Social + Emprendedor)</em></td><td>Tratar con gente, convencer, dinamizar ventas y atender público.</td><td>Comercio, Atención al cliente, Sala y restauración.</td></tr><tr><td><strong>C + S</strong> <em>(Convencional + Social)</em></td><td>Ordenar información, tramitar citas y ayudar a compañeros o clientes.</td><td>Servicios Administrativos, Recepción, Soporte de oficina.</td></tr></tbody></table></div></div></section>
 <section id="2-competencias-t-cnicas-personales-y-sociales-au" class="card border-0 shadow-sm mb-4 section-card "><div class="card-body p-4"><h2><i class="bi bi-bookmark-fill text-primary"></i> <span>2. Competencias técnicas, personales y sociales, autoestima y mentalidad de crecimiento</span></h2><p>Cuando una empresa busca a alguien para prácticas o su primer empleo, no solo mira sus notas. Analiza tres bloques de <strong>competencias profesionales</strong> (es decir, lo que sabes hacer y cómo te comportas):</p>
 <div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Bloque de competencias</th><th>¿Qué mide exactamente?</th><th>Ejemplos muy valorados en FP Básica</th></tr></thead><tbody><tr><td><strong>Competencias técnicas</strong> (<em>Hard skills</em>)</td><td>Conocimientos y destrezas concretas del oficio que estás aprendiendo.</td><td>Cablear un cuadro básico, preparar un plato, cambiar un filtro de aceite, archivar facturas o peinar.</td></tr><tr><td><strong>Competencias personales</strong> (<em>Soft skills</em>)</td><td>Tu forma de organizarte, cumplir normas y responder ante los retos diarios.</td><td><strong>Puntualidad</strong>, limpieza, responsabilidad, paciencia, constancia y ganas de aprender.</td></tr><tr><td><strong>Competencias sociales</strong> (<em>Soft skills</em>)</td><td>Tu manera de relacionarte con compañeros, encargados y clientes.</td><td>Educación, empatía, escucha, trabajo en equipo y aceptar correcciones sin enfadarte.</td></tr></tbody></table></div>
 <h3>Cómo demostrar competencias aunque no hayas trabajado con contrato</h3>
@@ -230,7 +236,14 @@
 </ol>
 <div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Situación real en FP Básica</th><th>Mentalidad fija (te bloquea)</th><th>Mentalidad de crecimiento (te hace mejorar)</th></tr></thead><tbody><tr><td><strong>Se te quema una salsa o falla un circuito</strong></td><td><em>«Soy un inútil, no sirvo para este oficio.»</em></td><td><em>«Todavía no lo domino; voy a revisar en qué paso fallé y practicar de nuevo.»</em></td></tr><tr><td><strong>El profesor o tutor te corrige un trabajo</strong></td><td><em>«Me tiene manía, siempre me critica.»</em></td><td><em>«Me está enseñando cómo se hace en una empresa real para no repetir el fallo.»</em></td></tr><tr><td><strong>Ves a un compañero hacerlo más rápido</strong></td><td><em>«Él nació sabiendo, yo nunca llegaré ahí.»</em></td><td><em>«Le preguntaré qué truco usa para organizarse mejor la próxima vez.»</em></td></tr></tbody></table></div>
 <blockquote class="callout"><strong>¡Regla de oro!</strong> Nadie entra en 1.º de FP Básica sabiendo un oficio al 100 %. Cambia el <em>«no sé hacerlo»</em> por <strong>«todavía no sé hacerlo, pero puedo aprenderlo»</strong>. Esa palabra —<em>todavía</em>— abre puertas en cualquier taller o empresa.</blockquote>
-<blockquote class="callout"><strong>Ejemplo en FP Básica (Peluquería y Estética):</strong> A Sofía le temblaba el pulso en sus primeros cortes con peine y tijera. En lugar de dejar el ciclo, pidió practicar 15 minutos diarios con la cabeza de muñeca y observó cómo sujetaba el peine su profesora. Al final del trimestre hacía cortes rectos limpios y ganó confianza para atender a clientela real en el taller del centro.</blockquote></div></section>
+<blockquote class="callout"><strong>Ejemplo en FP Básica (Peluquería y Estética):</strong> A Sofía le temblaba el pulso en sus primeros cortes con peine y tijera. En lugar de dejar el ciclo, pidió practicar 15 minutos diarios con la cabeza de muñeca y observó cómo sujetaba el peine su profesora. Al final del trimestre hacía cortes rectos limpios y ganó confianza para atender a clientela real en el taller del centro.</blockquote>
+<h3>Cómo recibir correcciones sin bloquearte y entrenar con microhábitos</h3>
+<p>En 1.º de FP Básica muchas veces confundimos una <strong>corrección técnica</strong> con un <strong>ataque personal</strong>. Aprender a separarlas es una de las competencias más valoradas en prácticas:</p>
+<ul>
+<li><strong>Crítica destructiva (a evitar siempre):</strong> Ataca a tu persona (<em>«Eres un desastre»</em>). No dice cómo mejorar.</li>
+<li><strong>Corrección profesional (tu mayor ayuda):</strong> Señala un paso concreto del trabajo (<em>«El empalme queda flojo si no pelas 2 mm más el cable; fíjate cómo lo aprieto»</em>). Cuando un tutor te corrige en el taller o la empresa, es señal de que quiere que aprendas el oficio bien.</li>
+<li><strong>La regla de los microhábitos:</strong> No intentes pasar de 0 horas de estudio a 3 horas al día (lo dejarás a la tercera tarde). Empieza con <strong>15–20 minutos fijos diarios</strong> sin móvil encima de la mesa, siempre a la misma hora y con una tarea concreta (<em>«hoy repaso los 5 tipos de señales»</em>). La constancia pequeña vence al atracón de última hora.</li>
+</ul></div></section>
 <section id="3-tu-an-lisis-dafo-personal-came-y-expectativas-" class="card border-0 shadow-sm mb-4 section-card "><div class="card-body p-4"><h2><i class="bi bi-bookmark-fill text-primary"></i> <span>3. Tu análisis DAFO personal, CAME y expectativas (SMART)</span></h2><p>Una vez sabes qué te gusta y qué se te da bien, toca ordenar tu situación actual en una fotografía clara. Para eso usamos el <strong>análisis DAFO personal</strong>, que separa lo que <strong>depende de ti (interno)</strong> de lo que <strong>viene del entorno (externo)</strong>.</p>
 <pre class="schema"><code>+--------------------------------------+--------------------------------------+
 |          INTERNO (Depende de ti)     |        EXTERNO (Viene de fuera)      |
@@ -259,7 +272,10 @@
 <p>Tener <strong>expectativas profesionales realistas</strong> significa aspirar a metas posibles según tu momento actual, avanzando escalón a escalón. Un deseo vago como <em>«quiero encontrar un buen trabajo»</em> casi nunca se cumple; en cambio, funciona cuando lo transformas en un <strong>objetivo SMART</strong>:</p>
 <pre class="schema"><code>  DAFO (Dónde estoy hoy) ---&gt; CAME (Qué voy a hacer) ---&gt; SMART (Meta con fecha y medida)</code></pre>
 <div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Letra SMART</th><th>Qué significa</th><th>Ejemplo MAL formulado (vago)</th><th>Ejemplo BIEN formulado (SMART)</th></tr></thead><tbody><tr><td><strong>S</strong> (Específico)</td><td>Dice exactamente qué quieres lograr.</td><td><em>«Quiero estudiar más.»</em></td><td><em>«Quiero aprobar todos los módulos de 1.º de FP Básica.»</em></td></tr><tr><td><strong>M</strong> (Medible)</td><td>Puedes comprobar con números si se cumple.</td><td><em>«Voy a hacer cosas en clase.»</em></td><td><em>«Entregar el 100 % de las prácticas y sacar mínimo un 6.»</em></td></tr><tr><td><strong>A</strong> (Alcanzable)</td><td>Es realista con tu tiempo y nivel actual.</td><td><em>«Voy a aprender 5 idiomas en un mes.»</em></td><td><em>«Dedicar 25 minutos al día de lunes a jueves a repasar.»</em></td></tr><tr><td><strong>R</strong> (Relevante)</td><td>Te acerca de verdad a tu futuro oficio.</td><td><em>«Memorizar matrículas de coches.»</em></td><td><em>«Para titular en 2.º y entrar directo al Grado Medio.»</em></td></tr><tr><td><strong>T</strong> (Tiempo límite)</td><td>Tiene fecha exacta en el calendario.</td><td><em>«Algún día lo haré.»</em></td><td><em>«Antes de la evaluación final del 19 de junio.»</em></td></tr></tbody></table></div>
-<blockquote class="callout"><strong>Ejemplo en FP Básica (Servicios Administrativos):</strong> En lugar de decir <em>«ojalá me vaya bien en prácticas»</em>, un objetivo SMART bien construido sería: <em>«Completar el 100 % de los ejercicios de hojas de cálculo y redactar un correo semanal sin faltas de ortografía dedicando 20 minutos cada martes y jueves hasta el 30 de mayo, para llegar preparado a la estancia en empresa»</em>.</blockquote></div></section>
+<blockquote class="callout"><strong>Ejemplo en FP Básica (Servicios Administrativos):</strong> En lugar de decir <em>«ojalá me vaya bien en prácticas»</em>, un objetivo SMART bien construido sería: <em>«Completar el 100 % de los ejercicios de hojas de cálculo y redactar un correo semanal sin faltas de ortografía dedicando 20 minutos cada martes y jueves hasta el 30 de mayo, para llegar preparado a la estancia en empresa»</em>.</blockquote>
+<h3>Cómo cruzar tu DAFO para elegir estrategias inteligentes</h3>
+<p>Cuando ya tienes tus cuatro cajas del DAFO y tus metas SMART, puedes combinar piezas de dos en dos para decidir dónde poner tu energía primero:</p>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Cruce DAFO</th><th>Tipo de estrategia</th><th>Pregunta clave para ti</th><th>Ejemplo rápido</th></tr></thead><tbody><tr><td><strong>Fortaleza + Oportunidad</strong></td><td><strong>Ofensiva (Atacar)</strong></td><td>¿Qué se me da ya bien que encaja con lo que piden fuera?</td><td>Se me da bien atender al público + buscan aprendiz en una tienda del barrio → llevo mi ficha pronto.</td></tr><tr><td><strong>Debilidad + Oportunidad</strong></td><td><strong>Adaptativa (Mejorar para aprovechar)</strong></td><td>¿Qué debo corregir para no perder una oportunidad cercana?</td><td>Hay plazas en Grado Medio, pero suspendo inglés → me apunto a repaso los martes para aprobar todo.</td></tr><tr><td><strong>Fortaleza + Amenaza</strong></td><td><strong>Defensiva (Protegerse)</strong></td><td>¿Cómo uso mis puntos fuertes para vencer un obstáculo externo?</td><td>Hay muchos candidatos con más edad → destaco con mi puntualidad extrema y buena actitud en prácticas.</td></tr><tr><td><strong>Debilidad + Amenaza</strong></td><td><strong>Supervivencia (Plan de choque)</strong></td><td>¿Qué riesgo grave debo tapar ya para no quedarme fuera?</td><td>Me cuesta madrugar + el taller empieza a las 8:00 con poco bus → preparo todo la noche anterior y dos alarmas.</td></tr></tbody></table></div></div></section>
 
     <section id="lab-autoconocimiento" class="card border-0 shadow-sm mb-4 section-card interactive-only" style="border-top: 4px solid #0ea5e9 !important;">
       <div class="card-body p-4">
@@ -627,13 +643,44 @@ function toggleTheme() {
   if (btn) btn.innerHTML = next === 'dark' ? '<i class="bi bi-sun-fill"></i>' : '<i class="bi bi-moon-stars-fill"></i>';
 }
 
+function applySolutionsState(show) {
+  document.body.classList.toggle('hide-solutions', !show);
+  document.querySelectorAll('details.solutions').forEach(d => { d.open = show; });
+  const btn = document.getElementById('solutions-toggle');
+  if (btn) {
+    btn.classList.toggle('btn-warning', show);
+    btn.classList.toggle('text-dark', show);
+    btn.classList.toggle('btn-outline-light', !show);
+    btn.innerHTML = show
+      ? '<i class="bi bi-eye-fill me-1"></i>Soluciones: ON'
+      : '<i class="bi bi-eye-slash-fill me-1"></i>Soluciones: OFF';
+    btn.title = show ? 'Ocultar soluciones y pautas docentes' : 'Mostrar soluciones y pautas docentes';
+  }
+}
+
+(function initSolutions() {
+  const params = new URLSearchParams(window.location.search);
+  let show = localStorage.getItem('ipe-solutions') === '1';
+  if (params.get('soluciones') === '1') show = true;
+  else if (params.get('soluciones') === '0') show = false;
+  applySolutionsState(show);
+})();
+
+function toggleSolutions() {
+  const show = document.body.classList.contains('hide-solutions');
+  localStorage.setItem('ipe-solutions', show ? '1' : '0');
+  applySolutionsState(show);
+}
+
 function toggleAllSolutions(openState) {
-  document.querySelectorAll('details.solutions').forEach(d => { d.open = openState; });
+  applySolutionsState(Boolean(openState));
 }
 
 function printDocument(includeSolutions) {
-  if (typeof includeSolutions === 'boolean') toggleAllSolutions(includeSolutions);
+  const prevShow = !document.body.classList.contains('hide-solutions');
+  if (typeof includeSolutions === 'boolean') applySolutionsState(includeSolutions);
   window.print();
+  if (typeof includeSolutions === 'boolean') applySolutionsState(prevShow);
 }
 
 // Barra de progreso de lectura + TOC activo + botón volver arriba

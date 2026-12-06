@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eff6ff"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-6%" y="-6%" width="112%" height="114%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.09"/>
+    </filter>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bgGrad)"/>
+  <text x="400" y="38" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="800" fill="#0f172a">Modelo RIASEC de Holland adaptado a FP Básica</text>
+  <rect x="30" y="68" width="235" height="165" rx="14" fill="#ffffff" stroke="#1e3a8a" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="30" y="68" width="235" height="34" rx="14" fill="#1e3a8a"/>
+  <rect x="30" y="88" width="235" height="14" fill="#1e3a8a"/>
+  <text x="147" y="90" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">[R] Realista (Práctico)</text>
+  <text x="44" y="126" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">Manos, taller y herramientas.</text>
+  <text x="44" y="147" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">Electricidad, Automoción,</text>
+  <text x="44" y="168" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">Cocina, Mantenimiento.</text>
+  <rect x="282" y="68" width="235" height="165" rx="14" fill="#ffffff" stroke="#0284c7" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="282" y="68" width="235" height="34" rx="14" fill="#0284c7"/>
+  <rect x="282" y="88" width="235" height="14" fill="#0284c7"/>
+  <text x="399" y="90" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">[I] Investigador</text>
+  <text x="296" y="126" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">Analizar averías y pensar.</text>
+  <text x="296" y="147" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">Soporte PC, diagnóstico</text>
+  <text x="296" y="168" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">eléctrico o mecánico.</text>
+  <rect x="535" y="68" width="235" height="165" rx="14" fill="#ffffff" stroke="#9333ea" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="535" y="68" width="235" height="34" rx="14" fill="#9333ea"/>
+  <rect x="535" y="88" width="235" height="14" fill="#9333ea"/>
+  <text x="652" y="90" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">[A] Artístico (Creativo)</text>
+  <text x="549" y="126" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">Diseñar, estilo y estética.</text>
+  <text x="549" y="147" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">Peluquería, Estética,</text>
+  <text x="549" y="168" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">Cocina creativa, Escaparate.</text>
+  <rect x="30" y="252" width="235" height="165" rx="14" fill="#ffffff" stroke="#0f766e" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="30" y="252" width="235" height="34" rx="14" fill="#0f766e"/>
+  <rect x="30" y="272" width="235" height="14" fill="#0f766e"/>
+  <text x="147" y="274" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">[S] Social (Personas)</text>
+  <text x="44" y="310" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">Ayudar, escuchar y atender.</text>
+  <text x="44" y="331" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">Comercio, Sala, Atención</text>
+  <text x="44" y="352" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">al público, Recepción.</text>
+  <rect x="282" y="252" width="235" height="165" rx="14" fill="#ffffff" stroke="#d97706" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="282" y="252" width="235" height="34" rx="14" fill="#d97706"/>
+  <rect x="282" y="272" width="235" height="14" fill="#d97706"/>
+  <text x="399" y="274" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">[E] Emprendedor</text>
+  <text x="296" y="310" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">Vender, convencer y liderar.</text>
+  <text x="296" y="331" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">Promoción comercial, jefe</text>
+  <text x="296" y="352" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">de turno, negocio propio.</text>
+  <rect x="535" y="252" width="235" height="165" rx="14" fill="#ffffff" stroke="#475569" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="535" y="252" width="235" height="34" rx="14" fill="#475569"/>
+  <rect x="535" y="272" width="235" height="14" fill="#475569"/>
+  <text x="652" y="274" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">[C] Convencional</text>
+  <text x="549" y="310" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">Datos, orden y archivo.</text>
+  <text x="549" y="331" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">Servicios Administrativos,</text>
+  <text x="549" y="352" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">Almacén, Control de stock.</text>
+</svg>

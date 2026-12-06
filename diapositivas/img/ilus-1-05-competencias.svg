@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f0f9ff"/>
+      <stop offset="100%" stop-color="#e0e7ff"/>
+    </linearGradient>
+    <filter id="sh" x="-8%" y="-8%" width="116%" height="118%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#0f172a" flood-opacity="0.11"/>
+    </filter>
+  </defs>
+  <rect width="800" height="440" rx="22" fill="url(#bg)"/>
+  <circle cx="740" cy="60" r="85" fill="#ffffff" opacity="0.35"/>
+  <circle cx="70" cy="390" r="70" fill="#ffffff" opacity="0.30"/>
+  <text x="400" y="38" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="800" fill="#0f172a">Tus 3 bloques de competencias y Mentalidad de Crecimiento</text>
+  <text x="400" y="59" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#475569">Aunque no hayas tenido contrato, ya entrenas competencias en clase, deporte y casa</text>
+
+  <g filter="url(#sh)">
+    <rect x="34" y="84" width="228" height="190" rx="16" fill="#ffffff" stroke="#1e3a8a" stroke-width="2"/>
+    <circle cx="148" cy="124" r="24" fill="#dbeafe"/>
+    <text x="148" y="131" text-anchor="middle" font-family="system-ui, sans-serif" font-size="20">🔧</text>
+    <text x="148" y="168" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#1e3a8a">TÉCNICAS (Hard)</text>
+    <text x="148" y="194" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#334155">Destrezas del oficio:</text>
+    <text x="148" y="214" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#334155">montar, cocinar, archivar,</text>
+    <text x="148" y="234" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#334155">cablear, usar EPI y PRL.</text>
+
+    <rect x="286" y="84" width="228" height="190" rx="16" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+    <circle cx="400" cy="124" r="24" fill="#ccfbf1"/>
+    <text x="400" y="131" text-anchor="middle" font-family="system-ui, sans-serif" font-size="20">⏱️</text>
+    <text x="400" y="168" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#0f766e">PERSONALES (Soft)</text>
+    <text x="400" y="194" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#334155">Autogestión diaria:</text>
+    <text x="400" y="214" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#334155">puntualidad, orden,</text>
+    <text x="400" y="234" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#334155">constancia y ganas.</text>
+
+    <rect x="538" y="84" width="228" height="190" rx="16" fill="#ffffff" stroke="#d97706" stroke-width="2"/>
+    <circle cx="652" cy="124" r="24" fill="#fef3c7"/>
+    <text x="652" y="131" text-anchor="middle" font-family="system-ui, sans-serif" font-size="20">🤝</text>
+    <text x="652" y="168" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#b45309">SOCIALES (Soft)</text>
+    <text x="652" y="194" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#334155">Relación con otros:</text>
+    <text x="652" y="214" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#334155">escucha, respeto, equipo</text>
+    <text x="652" y="234" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#334155">y aceptar correcciones.</text>
+
+    <rect x="34" y="294" width="352" height="114" rx="14" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+    <text x="210" y="322" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#991b1b">MENTALIDAD FIJA (Bloquea)</text>
+    <text x="210" y="350" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" fill="#7f1d1d">«No sirvo para esto» • «Nunca he trabajado»</text>
+    <text x="210" y="374" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" fill="#7f1d1d">«El tutor me corrige porque me tiene manía»</text>
+
+    <rect x="414" y="294" width="352" height="114" rx="14" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+    <text x="590" y="322" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#166534">MENTALIDAD DE CRECIMIENTO</text>
+    <text x="590" y="350" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" fill="#14532d">«TODAVÍA no lo domino, voy a practicar 15 min»</text>
+    <text x="590" y="374" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" fill="#14532d">Traduce tu vida (taller, equipo, casa) en logros</text>
+  </g>
+
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eff6ff"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-6%" y="-6%" width="112%" height="114%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.09"/>
+    </filter>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bgGrad)"/>
+  <text x="400" y="38" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="800" fill="#0f172a">Evaluación de Riesgos: Probabilidad × Gravedad</text>
+  <rect x="30" y="64" width="740" height="36" rx="8" fill="#1e3a8a"/>
+  <text x="115" y="87" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#fff">Prob. \ Grav.</text>
+  <text x="295" y="87" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#fff">Ligeramente dañino</text>
+  <text x="485" y="87" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#fff">Dañino</text>
+  <text x="675" y="87" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#fff">Extremadamente dañino</text>
+  <rect x="30" y="112" width="170" height="62" rx="10" fill="#e2e8f0" stroke="#94a3b8"/>
+  <text x="115" y="148" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#0f172a">Baja</text>
+  <rect x="210" y="112" width="180" height="62" rx="10" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+  <text x="300" y="148" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14.5" font-weight="800" fill="#166534">Trivial</text>
+  <rect x="400" y="112" width="180" height="62" rx="10" fill="#e0f2fe" stroke="#075985" stroke-width="2"/>
+  <text x="490" y="148" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14.5" font-weight="800" fill="#075985">Tolerable</text>
+  <rect x="590" y="112" width="180" height="62" rx="10" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+  <text x="680" y="148" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14.5" font-weight="800" fill="#92400e">Moderado</text>
+  <rect x="30" y="186" width="170" height="62" rx="10" fill="#e2e8f0" stroke="#94a3b8"/>
+  <text x="115" y="222" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#0f172a">Media</text>
+  <rect x="210" y="186" width="180" height="62" rx="10" fill="#e0f2fe" stroke="#075985" stroke-width="2"/>
+  <text x="300" y="222" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14.5" font-weight="800" fill="#075985">Tolerable</text>
+  <rect x="400" y="186" width="180" height="62" rx="10" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+  <text x="490" y="222" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14.5" font-weight="800" fill="#92400e">Moderado</text>
+  <rect x="590" y="186" width="180" height="62" rx="10" fill="#ffedd5" stroke="#9a3412" stroke-width="2"/>
+  <text x="680" y="222" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14.5" font-weight="800" fill="#9a3412">Importante</text>
+  <rect x="30" y="260" width="170" height="62" rx="10" fill="#e2e8f0" stroke="#94a3b8"/>
+  <text x="115" y="296" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#0f172a">Alta</text>
+  <rect x="210" y="260" width="180" height="62" rx="10" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+  <text x="300" y="296" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14.5" font-weight="800" fill="#92400e">Moderado</text>
+  <rect x="400" y="260" width="180" height="62" rx="10" fill="#ffedd5" stroke="#9a3412" stroke-width="2"/>
+  <text x="490" y="296" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14.5" font-weight="800" fill="#9a3412">Importante</text>
+  <rect x="590" y="260" width="180" height="62" rx="10" fill="#fee2e2" stroke="#991b1b" stroke-width="2"/>
+  <text x="680" y="296" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14.5" font-weight="800" fill="#991b1b">INTOLERABLE</text>
+  <rect x="30" y="346" width="740" height="70" rx="12" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+  <text x="400" y="374" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#991b1b">Importante -> Corregir antes de trabajar   |   INTOLERABLE -> PARAR DE INMEDIATO</text>
+  <text x="400" y="398" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" fill="#7f1d1d">Fases: 1) Identificar peligros -> 2) Estimar P × G -> 3) Planificar con plazos -> 4) Comprobar y actualizar</text>
+</svg>

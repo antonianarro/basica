@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f0f9ff"/>
+      <stop offset="100%" stop-color="#e0e7ff"/>
+    </linearGradient>
+    <filter id="sh" x="-8%" y="-8%" width="116%" height="118%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#0f172a" flood-opacity="0.11"/>
+    </filter>
+  </defs>
+  <rect width="800" height="440" rx="22" fill="url(#bg)"/>
+  <circle cx="740" cy="60" r="85" fill="#ffffff" opacity="0.35"/>
+  <circle cx="70" cy="390" r="70" fill="#ffffff" opacity="0.30"/>
+  <text x="400" y="38" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="800" fill="#0f172a">Plan semanal de búsqueda (3 horas), Mapa local y DARDE</text>
+  <text x="400" y="59" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#475569">Buscar empleo con orden rinde el triple que mandar CV al azar sin control</text>
+
+  <g filter="url(#sh)">
+    <rect x="34" y="84" width="440" height="322" rx="18" fill="#ffffff" stroke="#1e3a8a" stroke-width="2.5"/>
+    <text x="254" y="114" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="800" fill="#1e3a8a">AGENDA SEMANAL EN 5 BLOQUES</text>
+    <text x="54" y="150" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#0284c7">LUNES (45 min):</text>
+    <text x="190" y="150" font-family="system-ui, sans-serif" font-size="12.5" fill="#334155">Revisar Empléate, SEPE, InfoJobs y centro.</text>
+    <text x="54" y="186" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#0f766e">MARTES (30 min):</text>
+    <text x="190" y="186" font-family="system-ui, sans-serif" font-size="12.5" fill="#334155">Adaptar perfil CV y enviar 2–3 candidaturas.</text>
+    <text x="54" y="222" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#d97706">MIÉRCOLES (45 min):</text>
+    <text x="190" y="222" font-family="system-ui, sans-serif" font-size="12.5" fill="#334155">Ruta mapa local (Google Maps 15 empresas).</text>
+    <text x="54" y="258" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#7c3aed">JUEVES (30 min):</text>
+    <text x="190" y="258" font-family="system-ui, sans-serif" font-size="12.5" fill="#334155">Contactos (networking) y cursos cortos.</text>
+    <text x="54" y="294" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#dc2626">VIERNES (20 min):</text>
+    <text x="190" y="294" font-family="system-ui, sans-serif" font-size="12.5" fill="#334155">Mirar spam, llamadas y tabla de control.</text>
+    <rect x="54" y="324" width="400" height="62" rx="10" fill="#eff6ff"/>
+    <text x="254" y="348" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" font-weight="800" fill="#1e3a8a">HOJA DE CONTROL DE CANDIDATURAS</text>
+    <text x="254" y="370" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#334155">Fecha • Empresa • Puesto • Canal • Contacto • Estado</text>
+
+    <rect x="494" y="84" width="272" height="322" rx="18" fill="#ffffff" stroke="#0f766e" stroke-width="2.5"/>
+    <text x="630" y="116" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="800" fill="#0f766e">ALTA SEPE Y JUVENIL</text>
+    <text x="514" y="152" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a">1. Prepara tus documentos:</text>
+    <text x="524" y="174" font-family="system-ui, sans-serif" font-size="12" fill="#475569">DNI, título FPB/ESO y PRL.</text>
+    <text x="514" y="208" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a">2. Alta Servicio Autonómico:</text>
+    <text x="524" y="230" font-family="system-ui, sans-serif" font-size="12" fill="#475569">Obtén DARDE y sella a fecha.</text>
+    <text x="514" y="264" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a">3. Garantía Juvenil (16–29):</text>
+    <text x="524" y="286" font-family="system-ui, sans-serif" font-size="12" fill="#475569">Gratis con Cl@ve; abre cursos</text>
+    <text x="524" y="306" font-family="system-ui, sans-serif" font-size="12" fill="#475569">y contratos bonificados.</text>
+    <rect x="514" y="330" width="232" height="56" rx="10" fill="#ccfbf1"/>
+    <text x="630" y="354" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#0f766e">Búsqueda activa = meta tuya</text>
+    <text x="630" y="374" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" fill="#115e59">Llamada perdida -> devuelve calmo</text>
+  </g>
+
+</svg>

@@ -8,7 +8,7 @@
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
   <link rel="stylesheet" href="../estilos.css">
 </head>
-<body>
+<body class="hide-solutions">
   <div id="read-progress" class="no-print"></div>
   <nav class="navbar navbar-expand-lg navbar-dark ipe-navbar sticky-top shadow-sm no-print">
     <div class="container-xl">
@@ -60,6 +60,9 @@
           </ul>
         </li>
           <li class="nav-item ms-lg-2 mt-2 mt-lg-0 d-flex flex-wrap gap-1">
+            <button id="solutions-toggle" class="btn btn-sm btn-outline-light" onclick="toggleSolutions()" title="Mostrar u ocultar soluciones y pautas docentes">
+              <i class="bi bi-eye-slash-fill me-1"></i>Soluciones: OFF
+            </button>
             <button class="btn btn-sm btn-outline-light" onclick="printDocument(false)" title="Imprimir o guardar PDF sin soluciones">
               <i class="bi bi-printer me-1"></i>PDF
             </button>
@@ -204,7 +207,15 @@
 <li><strong>Elegir solo por el nombre bonito del ciclo:</strong> Mira antes los módulos reales en <code>todofp.es</code> para saber qué vas a estudiar exactamente cada semana.</li>
 </ol>
 <blockquote class="callout"><strong>¡Regla de oro!</strong> Decidir bien no significa acertar por suerte: significa comparar con datos, escuchar a tu tutor y a Orientación, y llevar siempre <strong>un Plan A ilusionante y un Plan B seguro</strong> en la mochila.</blockquote>
-<blockquote class="callout"><strong>Ejemplo en FP Básica (Comercio y Marketing / Mantenimiento de Vehículos):</strong> A Pablo le encantan los coches, pero duda entre el Grado Medio de Electromecánica (en un instituto a 20 minutos en tren) o apuntarse con sus dos mejores amigos al Grado Medio de Gestión Administrativa (al lado de casa), aunque odia estar sentado frente a papeles todo el día. Al hacer la <strong>matriz de decisión</strong>, ve que Electromecánica suma 18 puntos y Administración solo 11. Elige Electromecánica pidiendo beca de transporte.</blockquote></div></section>
+<blockquote class="callout"><strong>Ejemplo en FP Básica (Comercio y Marketing / Mantenimiento de Vehículos):</strong> A Pablo le encantan los coches, pero duda entre el Grado Medio de Electromecánica (en un instituto a 20 minutos en tren) o apuntarse con sus dos mejores amigos al Grado Medio de Gestión Administrativa (al lado de casa), aunque odia estar sentado frente a papeles todo el día. Al hacer la <strong>matriz de decisión</strong>, ve que Electromecánica suma 18 puntos y Administración solo 11. Elige Electromecánica pidiendo beca de transporte.</blockquote>
+<h3>Cuatro sesgos mentales que te pueden hacer decidir mal</h3>
+<p>Antes de firmar tu preinscripción o rechazar una oportunidad, comprueba si te está frenando alguno de estos <strong>sesgos</strong>:</p>
+<ul>
+<li><strong>Efecto rebaño:</strong> Apuntarte a algo <em>«porque va mi mejor amigo»</em> o porque está de moda en redes, sin mirar si te gusta ese trabajo diario.</li>
+<li><strong>Cortoplacismo:</strong> Elegir un empleo precario y sin formación solo por ganar 200 € rápido este verano, renunciando a un Grado Medio que multiplicaría tu salario y estabilidad en dos años.</li>
+<li><strong>Miedo al cambio (zona de confort):</strong> Descartar un ciclo que te encanta solo porque tienes que coger el autobús 20 minutos o conocer compañeros nuevos.</li>
+<li><strong>Etiqueta negativa del pasado:</strong> Pensar <em>«como me costó la ESO antes, ya no valgo para estudiar Grado Medio»</em>, olvidando que en FP Básica ya estás demostrando que en un oficio práctico sí aprendes y avanzas.</li>
+</ul></div></section>
 <section id="3-dise-o-de-tu-proyecto-profesional-personal" class="card border-0 shadow-sm mb-4 section-card "><div class="card-body p-4"><h2><i class="bi bi-bookmark-fill text-primary"></i> <span>3. Diseño de tu Proyecto Profesional Personal</span></h2><p>Tu <strong>Proyecto Profesional Personal</strong> es tu mapa de ruta escrito para los próximos <strong>2 o 3 años</strong>. No es un papel burocrático: es una guía viva que revisas en tutoría y adaptas si cambian tus circunstancias.</p>
 <pre class="schema"><code>  [HOY EN 1.º FPB]       [2.º FPB + PRÁCTICAS]      [ABRIL - JULIO]          [PRÓXIMOS 2 AÑOS]
   Perfil RIASEC +   ---&gt;  Titular Técnico Básico ---&gt; Solicitar Plan A   ---&gt;  Ejecutar Plan A o
@@ -235,7 +246,16 @@
 <li><strong>5. Plan de Acción con fechas:</strong></li>
 </ul>
 <div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Paso concreto del Plan de Acción</th><th>¿Cuándo?</th><th>¿Qué necesito?</th><th>¿Cómo sabré que lo he logrado?</th></tr></thead><tbody><tr><td>Completar con éxito la estancia en empresa</td><td>2.º / 3.er trimestre</td><td>Puntualidad, buena actitud y ficha firmada al día</td><td>Valoración positiva del tutor de empresa</td></tr><tr><td>Consultar calendario oficial de admisión a GM y becas</td><td>Abril – Mayo</td><td>Cita con Orientación y web de Consejería</td><td>Fechas guardadas en la agenda del móvil</td></tr><tr><td>Aprobar 1.º (y titular en 2.º) sin módulos pendientes</td><td>Junio</td><td>Rutina de 25 min/día y entregar todas las prácticas</td><td>Boletín final con todo aprobado</td></tr><tr><td>Presentar solicitud de plaza (Plan A + 2.ª opción Plan B) y beca</td><td>Junio – Julio</td><td>DNI, certificado académico y ayuda de secretaría</td><td>Resguardo oficial guardado en PDF</td></tr></tbody></table></div>
-<blockquote class="callout"><strong>Ejemplo en FP Básica (Peluquería y Estética):</strong> <strong>Paula</strong> sabe que su Plan A es el Grado Medio de Peluquería y Cosmética Capilar, pero por si la nota de acceso se quedara justa en su ciudad, incluye en la misma solicitud como <strong>Plan B</strong> el Grado Medio de Estética y Belleza en el centro vecino y revisa los plazos de beca en abril junto a su tutora.</blockquote></div></section>
+<blockquote class="callout"><strong>Ejemplo en FP Básica (Peluquería y Estética):</strong> <strong>Paula</strong> sabe que su Plan A es el Grado Medio de Peluquería y Cosmética Capilar, pero por si la nota de acceso se quedara justa en su ciudad, incluye en la misma solicitud como <strong>Plan B</strong> el Grado Medio de Estética y Belleza en el centro vecino y revisa los plazos de beca en abril junto a su tutora.</blockquote>
+<h3>Cómo activar tu Plan B si surge un imprevisto (escenarios reales)</h3>
+<p>Un buen Plan B no es improvisar en septiembre: es saber exactamente qué botón pulsar si cambia el guion:</p>
+<ul>
+<li><strong>Si quedas en lista de espera de tu Plan A en julio:</strong> No renuncies a las resultas de septiembre ni te quedes parado: matricúlate provisionalmente en tu <strong>2.ª opción (Plan B)</strong> dentro de plazo para no perder la plaza pública mientras esperas las listas de vacantes.</li>
+<li><strong>Si surge una necesidad económica en casa:</strong> No abandones la formación del todo. Busca un contrato a media jornada o fin de semana y cambia a <strong>FP presencial vespertina, FP online o matrícula parcial de 2–3 módulos</strong> (o un Certificado Profesional de Grado C).</li>
+<li><strong>Si descubres durante las prácticas que esa familia no es lo tuyo:</strong> Con tu <strong>Graduado en ESO / Técnico Básico</strong> obtenido en 2.º puedes cambiar de familia profesional al entrar a Grado Medio (por ejemplo, pasar de Administración a Cocina o de Electricidad a Comercio) sin repetir cursos de atrás.</li>
+</ul>
+<h3>Calendario práctico de primavera a septiembre (tu hoja de ruta real)</h3>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Periodo del año</th><th>Qué debes hacer sin falta</th><th>Dónde / Con quién</th></tr></thead><tbody><tr><td><strong>Marzo – Abril</strong></td><td>Revisar ciclos de tu zona, comparar salidas y abrir la solicitud de <strong>Beca MEFP</strong> (aunque aún no tengas nota final).</td><td>Tutoría, Departamento de Orientación y web de Becas.</td></tr><tr><td><strong>Mayo – Junio</strong></td><td>Presentar la <strong>preinscripción oficial a Grado Medio</strong> poniendo Plan A (1.ª opción) + Plan B (2.ª y 3.ª opciones).</td><td>Secretaría del centro / Sede electrónica autonómica.</td></tr><tr><td><strong>Julio</strong></td><td>Consultar listas provisionales/definitivas y <strong>formalizar matrícula</strong> en el plazo exacto (si faltas un día, pierdes la plaza).</td><td>Web Consejería y secretaría del nuevo centro.</td></tr><tr><td><strong>Septiembre</strong></td><td>Atender adjudicaciones extraordinarias / vacantes o inscribirte en cursos <strong>Grado C / Garantía Juvenil</strong> si buscas empleo.</td><td>Orientación, SEPE o centro integrado de FP.</td></tr></tbody></table></div></div></section>
 <section id="actividades-pr-cticas" class="card border-0 shadow-sm mb-4 section-card section-activities"><div class="card-body p-4"><h2><i class="bi bi-pencil-square text-success"></i> <span>Actividades prácticas</span></h2><h3>Actividad 1: Comprensión clave — «Conecta todo lo aprendido (Temas 5, 7 y 8)»</h3>
 <ul>
 <li><strong>Modalidad y tiempo estimado:</strong> Individual · 15 minutos.</li>
@@ -484,13 +504,44 @@ function toggleTheme() {
   if (btn) btn.innerHTML = next === 'dark' ? '<i class="bi bi-sun-fill"></i>' : '<i class="bi bi-moon-stars-fill"></i>';
 }
 
+function applySolutionsState(show) {
+  document.body.classList.toggle('hide-solutions', !show);
+  document.querySelectorAll('details.solutions').forEach(d => { d.open = show; });
+  const btn = document.getElementById('solutions-toggle');
+  if (btn) {
+    btn.classList.toggle('btn-warning', show);
+    btn.classList.toggle('text-dark', show);
+    btn.classList.toggle('btn-outline-light', !show);
+    btn.innerHTML = show
+      ? '<i class="bi bi-eye-fill me-1"></i>Soluciones: ON'
+      : '<i class="bi bi-eye-slash-fill me-1"></i>Soluciones: OFF';
+    btn.title = show ? 'Ocultar soluciones y pautas docentes' : 'Mostrar soluciones y pautas docentes';
+  }
+}
+
+(function initSolutions() {
+  const params = new URLSearchParams(window.location.search);
+  let show = localStorage.getItem('ipe-solutions') === '1';
+  if (params.get('soluciones') === '1') show = true;
+  else if (params.get('soluciones') === '0') show = false;
+  applySolutionsState(show);
+})();
+
+function toggleSolutions() {
+  const show = document.body.classList.contains('hide-solutions');
+  localStorage.setItem('ipe-solutions', show ? '1' : '0');
+  applySolutionsState(show);
+}
+
 function toggleAllSolutions(openState) {
-  document.querySelectorAll('details.solutions').forEach(d => { d.open = openState; });
+  applySolutionsState(Boolean(openState));
 }
 
 function printDocument(includeSolutions) {
-  if (typeof includeSolutions === 'boolean') toggleAllSolutions(includeSolutions);
+  const prevShow = !document.body.classList.contains('hide-solutions');
+  if (typeof includeSolutions === 'boolean') applySolutionsState(includeSolutions);
   window.print();
+  if (typeof includeSolutions === 'boolean') applySolutionsState(prevShow);
 }
 
 // Barra de progreso de lectura + TOC activo + botón volver arriba

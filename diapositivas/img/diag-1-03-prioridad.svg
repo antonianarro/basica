@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eff6ff"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-6%" y="-6%" width="112%" height="114%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.09"/>
+    </filter>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bgGrad)"/>
+  <text x="400" y="38" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="800" fill="#0f172a">Orden de prioridad legal en Prevención (LPRL art. 15)</text>
+  <rect x="70" y="66" width="660" height="56" rx="12" fill="#0f766e" stroke="#0f766e" stroke-width="2" filter="url(#cardShadow)"/>
+  <text x="400" y="90" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="800" fill="#ffffff">1. EVITAR EL RIESGO</text>
+  <text x="400" y="110" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#f8fafc">Eliminar la fuente de peligro desde el principio</text>
+  <rect x="70" y="138" width="660" height="56" rx="12" fill="#0284c7" stroke="#0284c7" stroke-width="2" filter="url(#cardShadow)"/>
+  <text x="400" y="162" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="800" fill="#ffffff">2. COMBATIR EN SU ORIGEN</text>
+  <text x="400" y="182" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#f8fafc">Reparar avería o sustituir producto tóxico por otro seguro</text>
+  <rect x="70" y="210" width="660" height="56" rx="12" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" filter="url(#cardShadow)"/>
+  <text x="400" y="234" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="800" fill="#ffffff">3. PROTECCIÓN COLECTIVA</text>
+  <text x="400" y="254" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#f8fafc">Protege a TODAS las personas a la vez (SIEMPRE antes que el EPI)</text>
+  <rect x="70" y="282" width="660" height="56" rx="12" fill="#d97706" stroke="#d97706" stroke-width="2" filter="url(#cardShadow)"/>
+  <text x="400" y="306" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="800" fill="#ffffff">4. PROTECCIÓN INDIVIDUAL (EPI)</text>
+  <text x="400" y="326" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#f8fafc">Solo protege a quien lo lleva puesto: complemento obligatorio</text>
+  <rect x="70" y="354" width="660" height="56" rx="12" fill="#64748b" stroke="#64748b" stroke-width="2" filter="url(#cardShadow)"/>
+  <text x="400" y="378" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="800" fill="#ffffff">5. SEÑALES Y FORMACIÓN</text>
+  <text x="400" y="398" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#f8fafc">Avisan, ordenan e informan, pero no quitan el peligro por sí solas</text>
+</svg>

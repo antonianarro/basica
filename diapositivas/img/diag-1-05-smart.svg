@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eff6ff"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-6%" y="-6%" width="112%" height="114%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.09"/>
+    </filter>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bgGrad)"/>
+  <text x="400" y="38" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="800" fill="#0f172a">Del diagnóstico a la acción: DAFO -&gt; CAME -&gt; Metas SMART</text>
+  <rect x="30" y="68" width="355" height="162" rx="14" fill="#ffffff" stroke="#0f766e" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="30" y="68" width="355" height="34" rx="14" fill="#0f766e"/>
+  <rect x="30" y="88" width="355" height="14" fill="#0f766e"/>
+  <text x="207" y="90" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">CAME: Qué haces con tu DAFO</text>
+  <text x="44" y="126" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• C — Corregir Debilidades (internas)</text>
+  <text x="44" y="147" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• A — Afrontar Amenazas (externas)</text>
+  <text x="44" y="168" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• M — Mantener Fortalezas (internas)</text>
+  <text x="44" y="189" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• E — Explotar Oportunidades (externas)</text>
+  <rect x="415" y="68" width="355" height="162" rx="14" fill="#ffffff" stroke="#1e3a8a" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="415" y="68" width="355" height="34" rx="14" fill="#1e3a8a"/>
+  <rect x="415" y="88" width="355" height="14" fill="#1e3a8a"/>
+  <text x="592" y="90" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">Cruces inteligentes del DAFO</text>
+  <text x="429" y="126" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• F + O -&gt; Estrategia Ofensiva (aprovechar ya)</text>
+  <text x="429" y="147" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• D + O -&gt; Adaptativa (mejorar para entrar)</text>
+  <text x="429" y="168" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• F + A -&gt; Defensiva (usar fuerte ante reto)</text>
+  <text x="429" y="189" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• D + A -&gt; Supervivencia (plan de choque)</text>
+  <rect x="30" y="248" width="740" height="170" rx="14" fill="#ffffff" stroke="#d97706" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="30" y="248" width="740" height="34" rx="14" fill="#d97706"/>
+  <rect x="30" y="268" width="740" height="14" fill="#d97706"/>
+  <text x="400" y="270" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#ffffff">OBJETIVOS SMART + REGLA DE LOS MICROHÁBITOS</text>
+  <text x="52" y="306" font-family="system-ui, sans-serif" font-size="13" fill="#1e293b">S (Específico): qué exacto   •   M (Medible): cuánto / nota   •   A (Alcanzable): realista hoy</text>
+  <text x="52" y="330" font-family="system-ui, sans-serif" font-size="13" fill="#1e293b">R (Relevante): útil para tu oficio   •   T (Tiempo límite): fecha exacta en calendario</text>
+  <rect x="52" y="348" width="696" height="52" rx="10" fill="#fef3c7"/>
+  <text x="400" y="370" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#92400e">Ejemplo: «Aprobar el 100 % de módulos en junio estudiando 20 min de lunes a jueves sin móvil.»</text>
+  <text x="400" y="390" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#78350f">Microhábitos diarios vencen al atracón de última hora · Cambia el «no sé» por «TODAVÍA no sé»</text>
+</svg>

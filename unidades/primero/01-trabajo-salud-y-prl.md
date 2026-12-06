@@ -24,6 +24,18 @@ El trabajo y la salud están siempre conectados y se influyen en dos direcciones
 - **Parte positiva del trabajo:** Nos da dinero para vivir con independencia, nos ayuda a aprender un oficio, organiza nuestro día, mejora nuestra autoestima y nos permite conocer a otras personas.
 - **Parte negativa (si las condiciones de trabajo son malas):** Puede provocarnos heridas, enfermedades lentas, cansancio extremo o estrés. Además, si pierdes la salud por un accidente, tampoco puedes trabajar bien.
 
+### Las tres dimensiones de la salud y la carga de trabajo
+
+Para entender por qué la prevención no trata solo de «ponerse un casco», conviene mirar las **tres dimensiones** de la salud laboral:
+
+| Dimensión de la salud | ¿Qué cuida en tu día a día? | Qué la daña en el trabajo | Qué la protege |
+| :--- | :--- | :--- | :--- |
+| **Física** | Que el cuerpo no sufra cortes, golpes, quemaduras, sordera ni dolor de espalda. | Máquinas sin resguardo, ruido alto, posturas forzadas o cargar peso mal. | Orden, protecciones colectivas, pausas, herramientas seguras y EPIs. |
+| **Mental** | Poder concentrarte sin agobios extremos, bloqueo ni agotamiento nervioso. | Prisas imposibles, instrucciones confusas o miedo constante al error. | Formación previa, tareas bien repartidas, descansos y apoyo del tutor. |
+| **Social** | Sentirte respetado, integrado en el equipo y útil con lo que aportas. | Burlas, aislamiento, gritos, discriminación o trato injusto. | Comunicación respetuosa, trabajo en equipo y normas claras de convivencia. |
+
+> **¿Qué es la carga de trabajo?** Es todo el esfuerzo **físico** (fuerza, estar de pie, repetir gestos) y **mental** (atención, memoria, trato con clientes con prisa) que exige una tarea. Si la carga es adecuada, aprendes y rindes; si supera tu capacidad durante semanas, aparece la fatiga crónica.
+
 ### Cinco palabras clave que debes diferenciar
 
 En **Prevención de Riesgos Laborales (PRL)** se usan palabras parecidas que no significan lo mismo. Aprender a separarlas es el primer paso para evitar accidentes:
@@ -108,6 +120,17 @@ Cuando fallan las condiciones de trabajo o no se aplica la prevención, aparecen
 
 > **Ejemplo en FP Básica (Comercio y Marketing):** Un estudiante sale de su casa por el camino habitual hacia la tienda donde hace prácticas, pero se desvía 40 minutos al centro comercial para quedar con unos amigos y allí se cae por las escaleras. Ese golpe **no** es accidente *in itinere* porque interrumpió el trayecto por un motivo personal ajeno al trabajo.
 
+### Los cuatro requisitos del accidente *in itinere* y el accidente *en misión*
+
+Muchas dudas de examen y de la vida real tratan sobre desplazamientos. Para que una caída o accidente en la calle cuente legalmente como **accidente *in itinere*** deben cumplirse **4 requisitos a la vez**:
+
+1. **Finalidad laboral (*teleológico*):** El viaje tiene como único motivo ir a trabajar o volver a casa tras la jornada (no vale desviarse a hacer compras personales).
+2. **Tiempo razonable (*cronológico*):** Ocurre en el margen lógico antes de entrar o después de salir, sin paradas largas injustificadas.
+3. **Recorrido habitual (*topográfico*):** Vas por la ruta normal y lógica entre tu domicilio y el centro de trabajo (salvo desvío obligatorio por obras o tráfico).
+4. **Transporte adecuado (*mecánico*):** Usas un medio normal y seguro (a pie, autobús, metro, bicicleta, patinete o coche cumpliendo las normas de tráfico).
+
+> **¡No lo confundas con el accidente *en misión*!** Si ya estás dentro de tu horario de trabajo y la empresa te manda a llevar un paquete, reparar una avería a domicilio o visitar a un cliente, cualquier accidente en ese trayecto es un **accidente *en misión*** (accidente de trabajo pleno, no *in itinere*).
+
 ---
 
 ## 3. Marco normativo básico: derechos y deberes en PRL
@@ -146,6 +169,15 @@ Un **riesgo grave e inminente** es una situación muy probable de accidente con 
 > **Ejemplo en FP Básica (Electricidad y Electrónica):** En un taller de prácticas, el tutor pide a un alumno de 16 años que revise un cuadro eléctrico que tiene cables pelados echando chispas y sin cortar la corriente general. El alumno tiene **derecho a no tocarlo y detener la actividad** por riesgo grave e inminente y por la protección especial de menores, avisando al tutor para cortar el interruptor general antes de revisar nada.
 
 > **Ejemplo en FP Básica (Mantenimiento de Vehículos):** Un estudiante en prácticas observa que el gato hidráulico que sujeta un coche pierde aceite y baja poco a poco. Su **deber** es salir inmediatamente de debajo del vehículo y avisar al jefe de taller para asegurar el coche con borriquetas y retirar el gato averiado.
+
+### Quién organiza la prevención y cómo funciona la vigilancia de la salud
+
+En cualquier empresa o centro de trabajo, la prevención no es improvisada; participan varias figuras con papeles definidos:
+
+- **Dirección de la empresa:** Toma las decisiones, pone el presupuesto, compra EPIs y exige cumplir las normas.
+- **Servicio de Prevención (Propio o Ajeno):** Técnicos y médicos especialistas que evalúan los riesgos, diseñan el plan de emergencia y forman al personal.
+- **Delegados/as de Prevención y Comité de Seguridad y Salud:** Trabajadores elegidos por la plantilla para vigilar que se cumpla la PRL y proponer mejoras *(en empresas grandes de 50 o más personas trabajan juntos en un comité mixto)*.
+- **Vigilancia de la salud (reconocimiento médico):** Es un derecho gratuito que sirve para detectar pronto si el puesto está dañando tu cuerpo (por ejemplo, revisión de oído si hay ruido). Por regla general es **voluntario** y **confidencial** (la empresa solo recibe si eres «apto» o «no apto», nunca tu historial médico privado), salvo en puestos donde es obligatorio por ley para evitar graves peligros a ti o a terceros.
 
 ### En tu estancia en empresa (Dualización — CE 1.a: 0,50 %)
 

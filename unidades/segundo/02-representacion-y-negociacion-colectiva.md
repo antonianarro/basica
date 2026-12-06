@@ -74,6 +74,13 @@ Además, en prevención de riesgos laborales, los representantes designan a los 
 
 > **Ejemplo en FP Básica (Comercio y Marketing):** En una tienda de electrónica con **38 trabajadores**, corresponden **3 Delegados de Personal**. Si un dependiente joven detecta que no le respetan el descanso entre turnos, puede acudir primero a uno de esos delegados para informarse y que intermedie con la dirección antes de iniciar una reclamación formal.
 
+### Elecciones sindicales y secciones sindicales: cuándo puedes votar
+
+En tu primer empleo quizá te sorprenda ver papeletas de votación en el taller o la oficina: son las **elecciones a representantes del personal**, que se celebran cada **4 años** (aunque puedes pedirlas si se abre un centro nuevo). Recuerda dos datos clave:
+- **Puedes votar (elector/a)** desde los **16 años**, en cuanto lleves **al menos 1 mes** de antigüedad en la empresa.
+- **Puedes presentarte como candidato/a (elegible)** al cumplir los **18 años** y tener al menos **6 meses** de antigüedad en la empresa (o 3 meses por convenio en sectores de alta rotación).
+- **Secciones sindicales:** Dentro de una empresa también puede existir una *sección sindical* formada solo por los trabajadores afiliados a un sindicato concreto (por ejemplo, UGT, CCOO, CGT o ELA), distinta del Comité de Empresa (que representa a toda la plantilla sin distinción).
+
 ---
 
 ## 3. Negociación colectiva y lectura de un Convenio Colectivo
@@ -116,6 +123,14 @@ En tu vida laboral verás textos largos en los boletines oficiales. No hace falt
 > - **Anexo I (Tabla salarial orientativa · ejemplo práctico):** Grupo IV: Salario base mensual orientativo de `1.220,00 €` + `2 pagas extraordinarias` completas en junio y diciembre (siempre garantizando como mínimo el SMI vigente).
 
 > **Ojo en tu primer contrato:** Busca en el propio documento de tu contrato una casilla que suele decir *«En lo no previsto en este contrato se estará a lo dispuesto en el Convenio Colectivo de...»*. Si aparece en blanco o pone un convenio que no tiene nada que ver con la actividad real de la empresa, pregunta con educación a tu tutor o a los representantes.
+
+### Cómo se negocia un convenio y dos reglas clave del sueldo: ultraactividad y absorción
+
+Un Convenio Colectivo no aparece de la nada: sigue un proceso pactado en **cuatro pasos**: 1) una de las partes (sindicatos o patronal) comunica por escrito que quiere negociar el nuevo convenio; 2) se constituye la **mesa negociadora** con representantes legitimados; 3) se debaten salarios, jornada y permisos hasta lograr mayoría de cada parte; y 4) se registra ante la autoridad laboral y se publica en el **BOE o boletín provincial/autonómico** para ser obligatorio para todas las empresas del ámbito.
+
+Además, al leer tus primeras nóminas verás dos palabras que conviene entender desde 2.º curso:
+- **Ultraactividad (prórroga automática):** Si un convenio termina su vigencia y tardan meses o años en firmar el siguiente, **el convenio antiguo sigue vigente** en prórroga para que nadie pierda salario ni derechos mientras negocian.
+- **Salario base vs. complementos y «absorción»:** Tu sueldo se compone de un **salario base** de convenio más **pluses o complementos** (transporte, peligrosidad, antigüedad o un *«plus voluntario / mejora voluntaria»* de la empresa). Cuando sube el convenio o el SMI, las empresas a veces compensan o *absorben* parte de una mejora voluntaria si el total ya supera el nuevo mínimo legal, salvo que el convenio prohíba absorber ciertos pluses concretos.
 
 > **Ejemplo en FP Básica (Peluquería y Estética y Cocina y Restauración):** Una titulada en Peluquería y Estética entra en un salón con categoría de *Ayudante de peluquería*. Al consultar el Convenio Nacional de Peluquerías, descubre que tiene derecho a **ropa de trabajo/uniforme facilitado por la empresa** y a **días de permiso retribuido para exámenes oficiales** si sigue estudiando un Grado Medio. Por su parte, un titulado de Cocina y Restauración consulta el Convenio Provincial de Hostelería y comprueba su plus de manutención y los festivos compensables.
 

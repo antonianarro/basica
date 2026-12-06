@@ -62,6 +62,15 @@ Para revisarlo todo sin olvidar nada, los factores de riesgo se dividen en **4 g
 
 > **¡Regla de oro!** **Nunca trasvases productos químicos a botellas de agua o refresco.** Lee siempre la etiqueta y consulta la **Ficha de Datos de Seguridad (FDS)**, que es el documento oficial que explica los riesgos de cada producto y qué hacer si salpica o se derrama.
 
+### Claves prácticas de higiene industrial y seguridad eléctrica en el taller
+
+Para recordar los límites y precauciones que más se repiten en los talleres reales, ten presentes estas cuatro referencias:
+
+- **Las 5 reglas básicas con electricidad:** Antes de manipular un equipo averiado, el personal cualificado debe: 1) desconectar la corriente, 2) bloquear el interruptor para que nadie lo vuelva a subir, 3) comprobar con medidor que no hay tensión, 4) proteger elementos cercanos y 5) señalizar la zona. *(Como alumnado de FP Básica, nunca manipules cuadros con tensión).*
+- **Cómo entran los químicos en el cuerpo (4 vías):** Por la nariz al respirar humos o aerosoles (**vía inhalatoria**, la más frecuente), a través de la piel o los ojos (**vía dérmica**), al comer o beber con manos sucias (**vía digestiva**) o por un corte o pinchazo (**vía parenteral**).
+- **Qué mirar rápido en una FDS:** Aunque tiene 16 apartados legales, en FP Básica te interesa localizar enseguida: **qué peligro tiene** (apartado 2), **qué hacer en primeros auxilios si salpica** (apartado 4), **qué EPI exacto exige** (apartado 8) y **cómo limpiarlo si se derrama** (apartado 6).
+- **Grupos de agentes biológicos:** Se clasifican del **Grupo 1** (apenas causan enfermedad) al **Grupo 4** (muy graves y contagiosos sin cura fácil). En peluquería, cocina o limpieza suele haber riesgo de hongos y bacterias (Grupos 1–2) si no se desinfectan utensilios o superficies.
+
 ### C) Factores ergonómicos y carga de trabajo
 
 La **ergonomía** adapta las mesas, sillas, herramientas y tareas al cuerpo humano para evitar dolores y lesiones.
@@ -124,6 +133,15 @@ Cada especialidad de FP Básica tiene peligros muy repetidos en su día a día. 
 
 > **Ejemplo en FP Básica (Cocina y Restauración):** Durante un servicio rápido, una freidora humea sin que funcione la campana extractora y el suelo tiene salpicaduras de aceite. El alumnado se expone a quemaduras (seguridad), resbalones (seguridad) e irritación respiratoria por humos (medioambiental químico).
 
+### Mitos habituales frente a la realidad preventiva
+
+| Mito peligroso en FP Básica | Realidad demostrada |
+| :--- | :--- |
+| «Si este disolvente no huele mal, no hace daño.» | Muchos gases tóxicos (como el monóxido de carbono o ciertos vapores) **apenas tienen olor** y dañan pulmones o sistema nervioso. |
+| «La música alta o la radial no me dejan sordo si estoy acostumbrado.» | Acostumbrarse al ruido solo significa que **ya estás perdiendo sensibilidad auditiva** de forma irreversible. |
+| «Una silla incómoda o estar encorvado no es un riesgo laboral.» | Las malas posturas mantenidas meses provocan **contracturas, tendinitis y hernias discales** reales. |
+| «Las bromas pesadas a los nuevos son para que espabilen.» | Humillar o aislar repetidamente es un **factor psicosocial grave (acoso laboral)** y daña la salud mental. |
+
 ---
 
 ## 3. ¿Qué es y para qué sirve la Evaluación de Riesgos?
@@ -153,6 +171,23 @@ Para decidir **qué riesgo hay que corregir primero con más urgencia**, la eval
 > **Ejemplo en FP Básica (Informática de Oficina):** En un aula de ordenadores hay dos fallos: una silla con el respaldo algo duro (probabilidad media × ligeramente dañino = **Tolerable**) y un cable de corriente pelado junto a la pata metálica de la mesa (probabilidad media × extremadamente dañino = **Importante**). La evaluación demuestra que primero hay que cortar corriente y cambiar el cable pelado de inmediato.
 
 > **Ejemplo en FP Básica (Mantenimiento de Vehículos):** Si un alumno trabaja bajo un coche sujeto solo por un gato hidráulico viejo sin borriquetas de seguridad, la probabilidad es media/alta y la gravedad es extrema (aplastamiento mortal): es un **Riesgo Intolerable** que obliga a parar al momento.
+
+### Las fases de la Evaluación de Riesgos y plazos de actuación
+
+Una evaluación seria no consiste solo en rellenar una tabla: sigue **4 pasos ordenados** en los que tú también puedes colaborar informando de fallos:
+
+1. **Identificar peligros:** Revisar máquinas, sustancias, posturas y organización de cada puesto.
+2. **Estimar probabilidad y gravedad:** Calcular si cada riesgo es Trivial, Tolerable, Moderado, Importante o Intolerable.
+3. **Planificar medidas preventivas:** Poner por escrito **qué hay que cambiar, quién es responsable, con qué presupuesto y en qué fecha límite** (a esto se le llama *Planificación de la Actividad Preventiva*).
+4. **Comprobar y revisar:** Verificar que la solución funcionó y repetir el estudio si entra maquinaria nueva, cambia el proceso o ocurre un accidente o incidente serio.
+
+| Nivel obtenido | Urgencia de la medida | Qué se hace en la práctica |
+| :--- | :--- | :--- |
+| **Trivial** | Sin acción especial | Mantener la rutina de orden y limpieza habitual. |
+| **Tolerable** | Mejora a medio plazo | Vigilar periódicamente y corregir si no supone un gran coste. |
+| **Moderado** | Plazo determinado | Fijar fecha concreta (semanas o pocos meses) para eliminarlo o reducirlo. |
+| **Importante** | Urgente (antes de trabajar) | No iniciar la tarea (o corregirla en horas/días) hasta controlar el peligro. |
+| **Intolerable** | **Inmediata (paralización)** | Prohibido trabajar en ese puesto hasta eliminar o controlar el riesgo por completo. |
 
 ### En tu estancia en empresa (Dualización — CE 2.a, 2.b y 2.c: 2,00 %)
 

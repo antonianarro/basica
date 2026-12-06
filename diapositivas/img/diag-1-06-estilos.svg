@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eff6ff"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-6%" y="-6%" width="112%" height="114%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.09"/>
+    </filter>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bgGrad)"/>
+  <text x="400" y="38" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="800" fill="#0f172a">Estilos de comunicación, Semáforo y Técnicas Asertivas</text>
+  <rect x="30" y="68" width="232" height="165" rx="14" fill="#ffffff" stroke="#64748b" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="30" y="68" width="232" height="34" rx="14" fill="#64748b"/>
+  <rect x="30" y="88" width="232" height="14" fill="#64748b"/>
+  <text x="146" y="90" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">PASIVO (Tú ganas / Yo pierdo)</text>
+  <text x="44" y="126" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">Calla por miedo, dice sí a todo.</text>
+  <text x="44" y="147" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">Acumula enfado y le cargan</text>
+  <text x="44" y="168" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">tareas que no le corresponden.</text>
+  <rect x="284" y="68" width="232" height="165" rx="14" fill="#ffffff" stroke="#dc2626" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="284" y="68" width="232" height="34" rx="14" fill="#dc2626"/>
+  <rect x="284" y="88" width="232" height="14" fill="#dc2626"/>
+  <text x="400" y="90" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">AGRESIVO (Yo gano / Tú pierdes)</text>
+  <text x="298" y="126" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">Grita, culpa o ironiza.</text>
+  <text x="298" y="147" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">Rompe el equipo y provoca</text>
+  <text x="298" y="168" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">quejas o sanciones laborales.</text>
+  <rect x="538" y="68" width="232" height="165" rx="14" fill="#ffffff" stroke="#0f766e" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="538" y="68" width="232" height="34" rx="14" fill="#0f766e"/>
+  <rect x="538" y="88" width="232" height="14" fill="#0f766e"/>
+  <text x="654" y="90" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">ASERTIVO (Yo gano / Tú ganas)</text>
+  <text x="552" y="126" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">Expresa límites y propuestas</text>
+  <text x="552" y="147" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">con calma, hechos y respeto.</text>
+  <text x="552" y="168" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">Genera confianza profesional.</text>
+  <rect x="30" y="252" width="355" height="165" rx="14" fill="#ffffff" stroke="#d97706" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="30" y="252" width="355" height="34" rx="14" fill="#d97706"/>
+  <rect x="30" y="272" width="355" height="14" fill="#d97706"/>
+  <text x="207" y="274" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">SEMÁFORO EMOCIONAL</text>
+  <text x="44" y="310" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• ROJO -&gt; PARAR: no contestes en caliente.</text>
+  <text x="44" y="331" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• ÁMBAR -&gt; PENSAR: respira 3 seg y elige fin.</text>
+  <text x="44" y="352" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• VERDE -&gt; ACTUAR: responde con calma.</text>
+  <text x="44" y="373" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">Cuida postura, mirada y tono (ni todo mayús).</text>
+  <rect x="415" y="252" width="355" height="165" rx="14" fill="#ffffff" stroke="#1e3a8a" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="415" y="252" width="355" height="34" rx="14" fill="#1e3a8a"/>
+  <rect x="415" y="272" width="355" height="14" fill="#1e3a8a"/>
+  <text x="592" y="274" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">4 GUIONES ASERTIVOS</text>
+  <text x="429" y="310" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">1. Mensajes YO: Hecho + efecto + solución.</text>
+  <text x="429" y="331" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">2. Disco rayado: repite límite con calma.</text>
+  <text x="429" y="352" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">3. Banco niebla: acepta parte sin pelear.</text>
+  <text x="429" y="373" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">4. Decir «no» breve y amable sin excusas.</text>
+</svg>

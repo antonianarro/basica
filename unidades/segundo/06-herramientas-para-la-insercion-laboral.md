@@ -30,6 +30,11 @@ Antes de llamarte a una entrevista, muchas empresas teclean tu nombre en Google 
 
 > **Ojo con los errores frecuentes:** No compartas nunca capturas de tu DNI ni datos bancarios por redes sociales ni en formularios sin candado oficial (`https://`). Para trámites con la Administración usa siempre **Cl@ve** o **Certificado Digital** en portales oficiales (`.gob.es`).
 
+### Cómo activar Cl@ve paso a paso y limpiar tu huella digital en 10 minutos
+
+1. **Audita tu rastro en Google:** Abre una ventana privada/incógnito y busca `"Tu Nombre Apellido"` + ciudad. Revisa fotos públicas, antiguos canales o comentarios y pasa a modo **privado** todo lo personal (dejando público solo LinkedIn si lo tienes cuidado).
+2. **Prepara tu sistema Cl@ve (gratis y oficial):** Puedes solicitar el registro presencial con tu DNI y teléfono en una oficina de registro (Seguridad Social, Hacienda, SEPE) o por videollamada oficial en `clave.gob.es`; en pocos minutos te descargas la app **Cl@ve** para entrar sin complicaciones a **Import@ss**, **SEPE**, **Vida Laboral** y **Becas/Matrículas**. *(Si eres menor de 18 años, acude acompañado de tu madre, padre o tutor legal cuando se requiera verificación presencial).*
+
 ---
 
 ## 2. El Currículum Vitae (CV) en 1 página y formato Europass
@@ -84,6 +89,19 @@ Tu **Currículum Vitae (CV)** es tu tarjeta de visita escrita. Al principio de t
 > **Ejemplo en FP Básica (Servicios Administrativos / Peluquería y Estética):** Claudia, alumna de Peluquería y Estética, tenía un CV de 2 páginas donde explicaba su paso por Educación Primaria y dejaba media hoja en blanco. Lo rehace en 1 página con una plantilla limpia: arriba coloca su titular (*Técnico Básico en Peluquería y Estética*), en **Experiencia** detalla sus tareas reales en prácticas (*lavado, aplicación de tinte bajo supervisión, limpieza de herramientas y atención en recepción*) y exporta `CV_Claudia_Ruiz.pdf`. En su centro de prácticas le felicitan por la claridad.
 
 > **¡Regla de oro!** Antes de enviar tu CV, ábrelo en el móvil y haz la **prueba de los 15 segundos**: si de un solo vistazo se distinguen tu nombre, teléfono, titulación de FP Básica y qué tareas sabes hacer, está listo.
+
+### Qué son los filtros automáticos (ATS) y qué verbos hacen brillar tu CV
+
+Muchas empresas medianas y grandes utilizan programas llamados **ATS** (*Applicant Tracking System*) que leen el texto del CV antes de que lo vea una persona. Para que tu CV pase tanto el filtro automático como el humano:
+- **Evita PDF escaneados como foto**, barras de porcentaje inventadas (*«Word 80 %»*) o tablas muy complicadas que desordenan el texto.
+- **Usa tipografía limpia** (Arial, Calibri o Inter a 10–11 pt), apartados claros y **palabras clave reales de la oferta**.
+- **Empieza cada tarea con un verbo de acción concreto** en lugar de poner frases vagas:
+
+| En lugar de escribir algo vago… | Escribe con verbo de acción concreto |
+| :--- | :--- |
+| *«Estuve ayudando en un taller»* | *«Colaboré en el mantenimiento básico de vehículos (cambios de aceite, filtros y presiones) aplicando PRL».* |
+| *«Hacía cosas con papeles en la oficina»* | *«Clasifiqué y archivé facturas digitales, atendí llamadas y registré pedidos en hojas de cálculo».* |
+| *«Estaba en la tienda mirando»* | *«Repuse mercancía en lineales, controlé caducidades, etiqueté precios y atendí al público en caja».* |
 
 ---
 
@@ -152,6 +170,16 @@ Superar el cribado del CV significa que ya les interesas sobre el papel. Ahora l
 > **Ejemplo en FP Básica (Comercio y Marketing / Cocina y Restauración):** En una entrevista para dependiente/reponedor, a Youssef le preguntan qué haría si ve dos cajas rotas en el almacén mientras atiende a un cliente. Responde tranquilo: *«Termino de atender con amabilidad al cliente para no dejarle esperando, señalizo o aparto las cajas si pueden causar un tropiezo y aviso al encargado para retirarlas de forma segura»*. Esa respuesta une atención al cliente y PRL, y consigue el puesto.
 
 > **¡Regla de oro!** Nunca hables mal en una entrevista de antiguos profesores, compañeros o jefes de prácticas: quien escucha pensará que mañana hablarás igual de su empresa.
+
+### El método CAR para responder con ejemplos y el mensaje tras la entrevista
+
+Cuando en una entrevista te pregunten por tus puntos fuertes o por cómo resolviste un problema, no respondas con palabras sueltas (*«soy muy trabajador»*): demuestra lo que dices en **30 segundos** con el **método CAR**:
+- **C (Contexto):** Dónde ocurrió (*«Durante mis prácticas de 2.º en el restaurante...»*).
+- **A (Acción):** Qué hiciste exactamente tú (*«...vi un derrame de aceite junto a los fogones en hora punta, lo limpié al momento, puse la señal y avisé al equipo»*).
+- **R (Resultado):** Qué se logró (*«...evitamos caídas en el servicio y el jefe de cocina me felicitó por la iniciativa»*).
+
+**¿Y después de la entrevista?** Un detalle que diferencia mucho a un candidato profesional es enviar al día siguiente un **mensaje breve de agradecimiento** (solo si ya tenías su correo de contacto):
+> *«Buenos días, [Nombre]: Muchas gracias por su tiempo en la entrevista de ayer para el puesto de [puesto]. Tras conocer cómo trabajan, confirmo aún más mi interés y disponibilidad para incorporarme y aportar desde el primer día. Un cordial saludo, [Tu Nombre].»*
 
 ### En tu estancia en empresa (Dualización — CE 8.d: 2,50 %)
 

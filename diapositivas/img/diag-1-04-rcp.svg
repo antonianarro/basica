@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eff6ff"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-6%" y="-6%" width="112%" height="114%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.09"/>
+    </filter>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bgGrad)"/>
+  <text x="400" y="38" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="800" fill="#0f172a">Valoración en el suelo: PLS vs. RCP + DESA (100–120/min)</text>
+  <rect x="210" y="66" width="380" height="56" rx="12" fill="#1e3a8a" stroke="#1e3a8a" stroke-width="2" filter="url(#cardShadow)"/>
+  <text x="400" y="90" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="800" fill="#ffffff">1. ¿RESPONDE al hablar y tocar hombros?</text>
+  <text x="400" y="110" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#f8fafc">Si SÍ -&gt; postura cómoda, vigilar. Si NO -&gt; pide ayuda y abre vía aérea.</text>
+  <line x1="300" y1="122" x2="210" y2="156" stroke="#64748b" stroke-width="3"/>
+  <line x1="500" y1="122" x2="590" y2="156" stroke="#64748b" stroke-width="3"/>
+  <rect x="30" y="158" width="355" height="254" rx="14" fill="#ffffff" stroke="#0f766e" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="30" y="158" width="355" height="34" rx="14" fill="#0f766e"/>
+  <rect x="30" y="178" width="355" height="14" fill="#0f766e"/>
+  <text x="207" y="180" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">NO responde + SÍ respira normal</text>
+  <text x="44" y="216" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">-&gt; POSICIÓN LATERAL DE SEGURIDAD (PLS)</text>
+  <text x="44" y="237" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b"></text>
+  <text x="44" y="258" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Evita asfixia con lengua o vómitos.</text>
+  <text x="44" y="279" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Brazo cercano en ángulo recto.</text>
+  <text x="44" y="300" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Mano contraria en mejilla opuesta.</text>
+  <text x="44" y="321" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Dobla pierna lejana y gira en bloque.</text>
+  <text x="44" y="342" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Vigila respiración hasta que llegue 112.</text>
+  <text x="44" y="363" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b"></text>
+  <text x="44" y="384" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">OJO: NO mover si sospechas golpe en</text>
+  <text x="44" y="405" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">cabeza o columna vertebral.</text>
+  <rect x="415" y="158" width="355" height="254" rx="14" fill="#ffffff" stroke="#dc2626" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="415" y="158" width="355" height="34" rx="14" fill="#dc2626"/>
+  <rect x="415" y="178" width="355" height="14" fill="#dc2626"/>
+  <text x="592" y="180" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">NO responde + NO respira (o jadea)</text>
+  <text x="429" y="216" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">-&gt; INICIAR RCP INMEDIATA + PEDIR DESA</text>
+  <text x="429" y="237" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b"></text>
+  <text x="429" y="258" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Llaman al 112 y traen DESA.</text>
+  <text x="429" y="279" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Superficie dura boca arriba.</text>
+  <text x="429" y="300" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Centro del pecho: 100–120 compresiones/min</text>
+  <text x="429" y="321" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">  hundiendo 5–6 cm (30 comp. + 2 insufl.</text>
+  <text x="429" y="342" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">  o compresiones continuas sin parar).</text>
+  <text x="429" y="363" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Al llegar DESA: encender y obedecer voz.</text>
+  <text x="429" y="384" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b"></text>
+  <text x="429" y="405" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">Atragantamiento grave: 5 espalda + 5 Heimlich.</text>
+</svg>

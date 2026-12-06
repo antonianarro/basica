@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eff6ff"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-6%" y="-6%" width="112%" height="114%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.09"/>
+    </filter>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bgGrad)"/>
+  <text x="400" y="38" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="800" fill="#0f172a">Calendario clave de primavera a septiembre (Hoja de ruta)</text>
+  <rect x="30" y="76" width="172" height="330" rx="14" fill="#ffffff" stroke="#0284c7" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="30" y="76" width="172" height="34" rx="14" fill="#0284c7"/>
+  <rect x="30" y="96" width="172" height="14" fill="#0284c7"/>
+  <text x="116" y="98" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">MARZO – ABRIL</text>
+  <text x="44" y="134" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">Consultar oferta Grado Medio</text>
+  <text x="44" y="155" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">Cita con Orientación / Tutor</text>
+  <text x="44" y="176" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">Pedir Beca MEFP (abierta)</text>
+  <text x="44" y="197" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">Confirmar distancias/transporte</text>
+  <rect x="220" y="76" width="172" height="330" rx="14" fill="#ffffff" stroke="#1e3a8a" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="220" y="76" width="172" height="34" rx="14" fill="#1e3a8a"/>
+  <rect x="220" y="96" width="172" height="14" fill="#1e3a8a"/>
+  <text x="306" y="98" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">MAYO – JUNIO</text>
+  <text x="234" y="134" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">Aprobar módulos y prácticas</text>
+  <text x="234" y="155" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">Preinscripción oficial GM:</text>
+  <text x="234" y="176" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">Plan A en 1.ª opción +</text>
+  <text x="234" y="197" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">Plan B en 2.ª y 3.ª opciones</text>
+  <rect x="410" y="76" width="172" height="330" rx="14" fill="#ffffff" stroke="#0f766e" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="410" y="76" width="172" height="34" rx="14" fill="#0f766e"/>
+  <rect x="410" y="96" width="172" height="14" fill="#0f766e"/>
+  <text x="496" y="98" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">JULIO</text>
+  <text x="424" y="134" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">Mirar listas provisionales</text>
+  <text x="424" y="155" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">Revisar listas definitivas</text>
+  <text x="424" y="176" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">FORMALIZAR MATRÍCULA</text>
+  <text x="424" y="197" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">(sin perder el plazo exacto)</text>
+  <rect x="600" y="76" width="172" height="330" rx="14" fill="#ffffff" stroke="#d97706" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="600" y="76" width="172" height="34" rx="14" fill="#d97706"/>
+  <rect x="600" y="96" width="172" height="14" fill="#d97706"/>
+  <text x="686" y="98" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">SEPTIEMBRE</text>
+  <text x="614" y="134" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">Adjudicaciones de vacantes</text>
+  <text x="614" y="155" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">Activar Plan B si cambió algo</text>
+  <text x="614" y="176" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">Cursos Grado C / Garantía</text>
+  <text x="614" y="197" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">Inicio nuevo curso o empleo</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eff6ff"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-6%" y="-6%" width="112%" height="114%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.09"/>
+    </filter>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bgGrad)"/>
+  <text x="400" y="38" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="800" fill="#0f172a">Las 5 «C» del Equipo y Gestión de Conflictos en 5 pasos</text>
+  <rect x="30" y="68" width="355" height="348" rx="14" fill="#ffffff" stroke="#1e3a8a" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="30" y="68" width="355" height="34" rx="14" fill="#1e3a8a"/>
+  <rect x="30" y="88" width="355" height="14" fill="#1e3a8a"/>
+  <text x="207" y="90" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">LAS 5 «C» DEL VERDADERO EQUIPO</text>
+  <text x="44" y="126" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">1. COMPLEMENTARIEDAD:</text>
+  <text x="44" y="147" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">   Cada persona aporta su punto fuerte.</text>
+  <text x="44" y="168" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">2. COORDINACIÓN:</text>
+  <text x="44" y="189" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">   Reparto claro y plazos para no duplicar.</text>
+  <text x="44" y="210" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">3. COMUNICACIÓN:</text>
+  <text x="44" y="231" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">   Escucha activa y avisar a tiempo si atascas.</text>
+  <text x="44" y="252" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">4. CONFIANZA:</text>
+  <text x="44" y="273" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">   Cumplir tu parte sin necesitar vigilancia.</text>
+  <text x="44" y="294" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">5. COMPROMISO:</text>
+  <text x="44" y="315" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">   Dar lo mejor y echar un cable al cierre.</text>
+  <text x="44" y="336" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b"></text>
+  <text x="44" y="357" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">Grupo = coincidir | Equipo = meta común.</text>
+  <rect x="415" y="68" width="355" height="348" rx="14" fill="#ffffff" stroke="#0f766e" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="415" y="68" width="355" height="34" rx="14" fill="#0f766e"/>
+  <rect x="415" y="88" width="355" height="14" fill="#0f766e"/>
+  <text x="592" y="90" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">RESOLVER CONFLICTOS EN 5 PASOS</text>
+  <text x="429" y="126" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">Paso 1: PARAR y enfriar impulsos.</text>
+  <text x="429" y="147" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">Paso 2: ESCUCHAR a ambas partes sin cortar.</text>
+  <text x="429" y="168" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">Paso 3: IR AL PROBLEMA (nunca insultar).</text>
+  <text x="429" y="189" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">Paso 4: NEGOCIAR acuerdo justo (colaborar).</text>
+  <text x="429" y="210" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">Paso 5: CUMPLIR y revisar si funcionó.</text>
+  <text x="429" y="231" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b"></text>
+  <text x="429" y="252" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">5 estilos ante el conflicto:</text>
+  <text x="429" y="273" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Evitar / Ceder / Competir (solo urgencia)</text>
+  <text x="429" y="294" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Negociar (50/50) y COLABORAR (ganar-ganar)</text>
+  <text x="429" y="315" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b"></text>
+  <text x="429" y="336" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">Tutor valora: asertividad, equipo y adaptación.</text>
+</svg>

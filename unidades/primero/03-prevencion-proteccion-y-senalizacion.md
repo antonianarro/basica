@@ -22,11 +22,12 @@ En seguridad laboral, **prevenir** y **proteger** trabajan juntos, pero no actú
 - **Prevención:** Actúa sobre el peligro **antes** de que pueda ocurrir nada para eliminarlo o reducirlo desde la raíz. Por ejemplo: cambiar un producto muy tóxico por otro seguro, reparar un cable pelado o rediseñar una mesa para no doblar la espalda.
 - **Protección:** Cuando el peligro no se ha podido quitar del todo, **pone una barrera** entre el peligro y las personas para evitar el daño o hacerlo mucho menor.
 
-Para prevenir de forma ordenada, existen **cinco especialidades técnicas** que trabajan en equipo en las empresas:
-- **Seguridad en el Trabajo:** Evita accidentes (caídas, cortes, golpes, incendios, descargas eléctricas).
-- **Higiene Industrial:** Controla los contaminantes del ambiente (ruido, polvo, gases, vapores, bacterias).
-- **Ergonomía y Psicosociología:** Adapta el puesto al cuerpo (cargas, posturas, pantallas) y cuida la organización y el ambiente humano.
-- **Medicina del Trabajo:** Vigila la salud con reconocimientos médicos y primeros auxilios.
+Para prevenir de forma ordenada, existen **cinco disciplinas o especialidades preventivas** que trabajan en equipo en las empresas:
+- **Seguridad en el Trabajo:** Evita accidentes súbitos (caídas, cortes, golpes, incendios, atrapamientos o descargas eléctricas).
+- **Higiene Industrial:** Mide y controla los contaminantes del ambiente para prevenir enfermedades profesionales (ruido, polvo, gases, vapores, vibraciones o agentes biológicos).
+- **Ergonomía:** Adapta el puesto, las herramientas, las mesas, las pantallas y los pesos a las medidas y capacidades del cuerpo humano.
+- **Psicosociología Aplicada:** Cuida la organización del tiempo, el ritmo, los turnos, la carga mental, el estilo de mando y el buen clima laboral.
+- **Medicina del Trabajo:** Vigila la salud del personal mediante reconocimientos médicos, vacunaciones, estudios epidemiológicos y primeros auxilios.
 
 La Ley de PRL obliga a seguir siempre este **orden de prioridad** (de lo más eficaz a lo último):
 
@@ -58,6 +59,15 @@ La Ley de PRL obliga a seguir siempre este **orden de prioridad** (de lo más ef
 > **Ejemplo en FP Básica (Mantenimiento de Vehículos):** En un taller de coches donde se arrancan motores, primero se conecta la **manguera extractora de gases de escape** al tubo (protección colectiva para todo el taller); después, si se va a lijar pintura, el operario se pone además **gafas y mascarilla FFP2** (EPI individual).
 
 > **Ejemplo en FP Básica (Cocina y Restauración):** Al trabajar en la zona de planchas y freidoras, la **campana extractora** y las **losetas antideslizantes** protegen a todo el equipo a la vez (colectiva), mientras que los **guantes térmicos** para sacar bandejas y el **calzado cerrado antideslizante** protegen a cada cocinero (EPI).
+
+### Cómo funciona la protección colectiva en los talleres de FP Básica
+
+Aunque a veces pasa desapercibida porque ya viene instalada, la protección colectiva funciona de cuatro maneras principales:
+
+- **Separación mecánica (resguardos y carcasas):** Tapas transparentes en sierras o taladros que impiden meter la mano, o interruptores de seguridad que paran la máquina en cuanto abres la puerta (*enclavamiento*).
+- **Corte automático eléctrico:** El **interruptor diferencial** corta la luz en milésimas de segundo si nota una fuga de corriente hacia una persona, evitando una electrocución mortal; la **toma de tierra** desvía esa corriente peligrosa al suelo.
+- **Captación en origen (extracción localizada):** Brazos aspiradores junto a soldadores o mesas de lijado y campanas extractoras que recogen el humo o vapor justo donde nace, antes de que llegue a tu cara.
+- **Seguridad estructural y de paso:** Barandillas firmes de al menos 90 cm en altillos, redes de seguridad, pasillos pintados y suelos antideslizantes.
 
 ---
 
@@ -99,6 +109,18 @@ Un **EPI** es cualquier equipo pensado para que lo lleve o sujete la persona tra
 
 > **Ejemplo en FP Básica (Electricidad y Electrónica):** Para comprobar un cuadro eléctrico que pudiera tener tensión residual o hacer rozas en pared, se usan **guantes dieléctricos** (aislantes) o **calzado de seguridad aislante** y **gafas antichispas**. Unos guantes húmedos o con un pequeño pinchazo pierden su capacidad aislante y deben desecharse al instante.
 
+### Categorías de EPI y qué debes revisar en su etiqueta
+
+No todos los peligros tienen la misma gravedad; por eso la normativa europea clasifica los EPI en **tres categorías** según el riesgo frente al que protegen:
+
+| Categoría | Nivel de riesgo | Ejemplos habituales | Qué exige además |
+| :---: | :--- | :--- | :--- |
+| **Categoría I** | **Riesgos mínimos** (molestias superficiales) | Guantes de jardinería ligera o dediles frente a limpieza suave. | Marcado **CE** del fabricante. |
+| **Categoría II** | **Riesgos medios o graves** (pero no mortales directos) | Casco de obra, calzado con puntera, gafas contra impactos, guantes anticorte. | Marcado **CE** + examen de un laboratorio europeo autorizado. |
+| **Categoría III** | **Riesgos mortales o daños irreversibles** | Arnés anticaídas, guantes dieléctricos de alta tensión, mascarillas FFP3 frente a tóxicos/amianto, orejeras para ruido extremo. | Marcado **CE + 4 números** (código del organismo que controla la calidad) + **formación práctica obligatoria** antes de usarlos. |
+
+> **Fíjate siempre en el folleto informativo:** Todo EPI homologado trae instrucciones en español donde indica exactamente qué talla es, cómo limpiarlo, si caduca (¡los cascos de plástico y filtros químicos caducan aunque parezcan nuevos!) y frente a qué riesgos protege y frente a cuáles NO.
+
 ---
 
 ## 3. Señalización de seguridad en el trabajo y pictogramas químicos
@@ -138,6 +160,12 @@ En productos de limpieza, peluquería, cocina o taller de pintura verás **rombo
 | **Signo de exclamación (`!`)** | **Irritante / Nocivo** | Irrita ojos, piel o garganta si se toca o respira. | Detergentes industriales, amoniaco doméstico, tintes. |
 | **Calavera y tibias** | **Tóxico agudo** | Puede causar daño mortal si se traga, inhala o absorbe. | Disolventes fuertes, productos fitosanitarios. |
 | **Silueta humana con estrella en pecho** | **Peligro grave para la salud** | Daños serios a largo plazo (alergias respiratorias, cáncer). | Algunas resinas, barnices y combustibles. |
+| **Llama sobre un círculo (`O`)** | **Comburente** | Aporta oxígeno y hace arder con violencia otros materiales. | Agua oxigenada concentrada, decolorantes fuertes, oxígeno medicinal. |
+| **Bombona de gas** | **Gas a presión** | Puede explotar si se calienta o caer causando quemaduras por frío. | Botellas de aire comprimido, gas de soldadura o refrigerantes. |
+| **Árbol y pez muertos** | **Peligroso para el medio ambiente** | Contamina ríos, suelos y fauna; **prohibido tirarlo por el desagüe**. | Restos de pintura al disolvente, aceites usados de motor, biocidas. |
+| **Bomba explotando** | **Explosivo** | Puede explotar por calor, golpe, chispa o roce. | Pirotecnia, ciertos sprays o reactivos inestables. |
+
+> **¿Y si una señal es una luz o un sonido?** En una alarma **luminosa** (baliza naranja giratoria en un toro mecánico o luz roja en cabina de pintura), el color sigue las mismas reglas (rojo = peligro/parar, amarillo = precaución, verde = seguro). En una **acústica** (sirena), el sonido continuo suele pedir **evacuación inmediata** y el intermitente **aviso o marcha atrás**. En **señales gestuales** (por ejemplo, dirigir una furgoneta dando marcha atrás en un muelle de carga), el compañero guía debe estar siempre visible para el conductor y con movimientos amplios y claros.
 
 ### Errores frecuentes frente a buenas prácticas en señalización
 

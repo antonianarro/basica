@@ -8,7 +8,7 @@
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
   <link rel="stylesheet" href="../estilos.css">
 </head>
-<body>
+<body class="hide-solutions">
   <div id="read-progress" class="no-print"></div>
   <nav class="navbar navbar-expand-lg navbar-dark ipe-navbar sticky-top shadow-sm no-print">
     <div class="container-xl">
@@ -60,6 +60,9 @@
           </ul>
         </li>
           <li class="nav-item ms-lg-2 mt-2 mt-lg-0 d-flex flex-wrap gap-1">
+            <button id="solutions-toggle" class="btn btn-sm btn-outline-light" onclick="toggleSolutions()" title="Mostrar u ocultar soluciones y pautas docentes">
+              <i class="bi bi-eye-slash-fill me-1"></i>Soluciones: OFF
+            </button>
             <button class="btn btn-sm btn-outline-light" onclick="printDocument(false)" title="Imprimir o guardar PDF sin soluciones">
               <i class="bi bi-printer me-1"></i>PDF
             </button>
@@ -194,7 +197,14 @@
               * Menores de 18 años: 2 días seguidos como mínimo</code></pre>
 <div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Concepto laboral</th><th>Regla general (mayores de 18 años)</th><th>Protección especial (menores de 18 años)</th><th>Claves importantes</th></tr></thead><tbody><tr><td><strong>Jornada ordinaria máxima</strong></td><td><strong>40 h semanales</strong> de promedio anual; máx. <strong>9 h diarias</strong> (salvo pacto en convenio o acuerdo).</td><td><strong>Máximo 8 horas diarias</strong> (incluyendo el tiempo dedicado a formación si aplica).</td><td>El convenio colectivo suele fijar una jornada anual total (ej. 1.750–1.800 horas/año).</td></tr><tr><td><strong>Descanso en jornada continua</strong></td><td>Mínimo <strong>15 minutos</strong> si trabajas más de <strong>6 horas</strong> seguidas.</td><td>Mínimo <strong>30 minutos</strong> si superas <strong>4 horas y media</strong> seguidas.</td><td>Solo es tiempo retribuido si así lo pacta el convenio o la empresa.</td></tr><tr><td><strong>Descanso entre jornadas</strong></td><td>Mínimo <strong>12 horas</strong> entre salida y siguiente entrada.</td><td>Mínimo <strong>12 horas</strong> (y prohibido turno de noche de 22:00 a 06:00).</td><td>Protege tu sueño, salud y seguridad frente a accidentes laborales.</td></tr><tr><td><strong>Descanso semanal</strong></td><td><strong>1 día y medio ininterrumpido</strong> (acumulable por periodos de hasta 14 días).</td><td><strong>2 días seguidos</strong> obligatorios cada semana.</td><td>En comercio o hostelería puede disfrutarse entre semana en lugar del fin de semana.</td></tr><tr><td><strong>Horas extraordinarias</strong></td><td>Máximo <strong>80 horas al año</strong>. Son <strong>voluntarias</strong> (salvo fuerza mayor o pacto).</td><td><strong>Totalmente prohibidas</strong> para menores de 18 años (y en trabajo nocturno).</td><td>Se pagan (nunca menos que una hora ordinaria) o se compensan con descanso en los 4 meses siguientes.</td></tr></tbody></table></div>
 <blockquote class="callout"><strong>¡Regla de oro!</strong> El <strong>registro diario de jornada</strong> sirve para protegerte: ficha siempre a tu hora real de entrada y salida. Si te piden «fichar a las 14:00 pero quedarte limpiando hasta las 15:00», están ocultando horas trabajadas de forma ilegal.</blockquote>
-<blockquote class="callout"><strong>Ejemplo en FP Básica (Electricidad y Electrónica y Cocina y Restauración):</strong> Un instalador eléctrico mayor de edad termina una reparación un martes a las <strong>21:30</strong>; su empresa no puede citarle el miércoles a las <strong>07:00</strong>, porque solo habrían pasado <strong>9 horas y media</strong> y faltaría al mínimo legal de <strong>12 horas</strong> entre jornadas. Por su parte, un ayudante de cocina de <strong>17 años</strong> que trabaja los sábados de 11:00 a 16:30 (5 horas y media seguidas) tiene derecho obligatorio a <strong>30 minutos de descanso</strong> y nunca puede hacer horas extra aunque falte un compañero.</blockquote></div></section>
+<blockquote class="callout"><strong>Ejemplo en FP Básica (Electricidad y Electrónica y Cocina y Restauración):</strong> Un instalador eléctrico mayor de edad termina una reparación un martes a las <strong>21:30</strong>; su empresa no puede citarle el miércoles a las <strong>07:00</strong>, porque solo habrían pasado <strong>9 horas y media</strong> y faltaría al mínimo legal de <strong>12 horas</strong> entre jornadas. Por su parte, un ayudante de cocina de <strong>17 años</strong> que trabaja los sábados de 11:00 a 16:30 (5 horas y media seguidas) tiene derecho obligatorio a <strong>30 minutos de descanso</strong> y nunca puede hacer horas extra aunque falte un compañero.</blockquote>
+<h3>Trabajo nocturno, trabajo a turnos y distribución irregular de la jornada</h3>
+<p>En sectores como hostelería, logística, comercio o mantenimiento es muy habitual encontrar horarios especiales regulados por el Estatuto:</p>
+<ul>
+<li><strong>Trabajo nocturno:</strong> Es el que se realiza entre las <strong>22:00 y las 06:00 horas</strong>. Se considera <em>trabajador nocturno</em> a quien hace al menos 3 horas diarias de noche (o un tercio de su jornada anual). Tiene prohibidas las horas extra (salvo excepciones concretas), recibe retribución o descanso específico según convenio y <strong>está prohibido para menores de 18 años</strong>.</li>
+<li><strong>Trabajo a turnos:</strong> Cuando distintos equipos rotan por mañana, tarde o noche en un mismo puesto. Ninguna persona puede ser obligada a estar en el turno de noche <strong>más de 2 semanas seguidas</strong>, salvo adscripción voluntaria.</li>
+<li><strong>Distribución irregular de jornada:</strong> Salvo que el convenio diga otra cosa, la empresa puede distribuir de forma irregular hasta un <strong>10 % de la jornada anual</strong> para adaptarse a picos de trabajo, pero debe avisarte <strong>al menos con 5 días de antelación</strong> del día y la hora exactos, y respetar siempre los <strong>12 h entre jornadas</strong> y el descanso semanal.</li>
+</ul></div></section>
 <section id="2-permisos-retribuidos-vacaciones-y-finiquito-b-" class="card border-0 shadow-sm mb-4 section-card "><div class="card-body p-4"><h2><i class="bi bi-bookmark-fill text-primary"></i> <span>2. Permisos retribuidos, vacaciones y finiquito básico</span></h2><p>Trabajar no impide atender situaciones personales importantes ni disfrutar de descanso anual pagado. Cuando termina un contrato, además, se realiza una liquidación final llamada <strong>finiquito</strong>.</p>
 <div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Derecho</th><th>Duración mínima en el Estatuto</th><th>Condiciones clave que debes saber</th></tr></thead><tbody><tr><td><strong>Vacaciones anuales retribuidas</strong></td><td><strong>30 días naturales al año</strong> (equivalente a <strong>2,5 días</strong> por mes trabajado).</td><td>Son irrenunciables: <strong>no se pueden cambiar por dinero</strong> mientras dura el contrato. Deben conocerse con al menos <strong>2 meses</strong> de antelación.</td></tr><tr><td><strong>Matrimonio o registro de pareja de hecho</strong></td><td><strong>15 días naturales</strong> pagados.</td><td>Se disfruta manteniendo el salario íntegro; avisa y entrega el justificante oficial.</td></tr><tr><td><strong>Accidente, enfermedad grave, hospitalización o intervención quirúrgica</strong></td><td><strong>5 días</strong> (para cónyuge, pareja de hecho o familiares hasta 2.º grado y convivientes que requieran cuidado).</td><td>Requiere justificante médico/hospitalario (consulta siempre tu convenio por si amplía o concreta el inicio).</td></tr><tr><td><strong>Fallecimiento de familiar cercano</strong></td><td><strong>2 días</strong> (ampliable a <strong>4 días</strong> si requiere desplazamiento).</td><td>Corresponde a cónyuge, pareja de hecho o parientes hasta 2.º grado.</td></tr><tr><td><strong>Traslado de domicilio habitual</strong></td><td><strong>1 día</strong> pagado (muchos convenios lo amplían a 2 días).</td><td>Se justifica con volante de empadronamiento, contrato de alquiler o factura de mudanza.</td></tr><tr><td><strong>Exámenes oficiales y deberes públicos</strong></td><td>Tiempo indispensable (votar, citación judicial, examen de FP o ESO).</td><td>Justifica la asistencia con certificado del centro educativo o del organismo oficial.</td></tr></tbody></table></div>
 <h3>¿Qué es el finiquito cuando termina tu contrato?</h3>
@@ -205,7 +215,13 @@
 <li><strong>Vacaciones generadas y no disfrutadas:</strong> es el único caso en el que la ley obliga a pagar en dinero los días de vacaciones que te correspondían (por ejemplo, si trabajaste 4 meses y no cogiste vacaciones, te pagan <code>4 × 2,5 = 10 días</code>).</li>
 </ol>
 <blockquote class="callout"><strong>¡Regla de oro!</strong> Si la empresa te entrega el finiquito y no estás seguro de si las cuentas son correctas, puedes firmar escribiendo <strong>«Recibido, no conforme»</strong> junto a la fecha y pedir copia para que lo revise un sindicato o asesor antes de perder cualquier plazo de reclamación.</blockquote>
-<blockquote class="callout"><strong>Ejemplo en FP Básica (Servicios Administrativos y Peluquería y Estética):</strong> Una auxiliar administrativa acaba un contrato temporal de <strong>6 meses</strong> sin haber disfrutado vacaciones y con dos pagas extra anuales (junio y diciembre). Al terminar su contrato en septiembre, en su <strong>finiquito</strong> cobrará los días trabajados de septiembre, la parte proporcional de la paga extra de Navidad acumulada desde julio y <strong>15 días naturales de vacaciones no disfrutadas</strong> (<code>6 × 2,5 = 15 días</code>).</blockquote></div></section>
+<blockquote class="callout"><strong>Ejemplo en FP Básica (Servicios Administrativos y Peluquería y Estética):</strong> Una auxiliar administrativa acaba un contrato temporal de <strong>6 meses</strong> sin haber disfrutado vacaciones y con dos pagas extra anuales (junio y diciembre). Al terminar su contrato en septiembre, en su <strong>finiquito</strong> cobrará los días trabajados de septiembre, la parte proporcional de la paga extra de Navidad acumulada desde julio y <strong>15 días naturales de vacaciones no disfrutadas</strong> (<code>6 × 2,5 = 15 días</code>).</blockquote>
+<h3>¿Qué pasa con tu sueldo si te pones enfermo o tienes un accidente? (Baja médica / IT)</h3>
+<p>Cuando el médico de cabecera o la mutua te da la <strong>baja médica (Incapacidad Temporal)</strong>, no cobras lo mismo según el origen del problema:</p>
+<ul>
+<li><strong>Por enfermedad común o accidente no laboral (ej. gripe o esguince jugando al fútbol):</strong> Los días <strong>1, 2 y 3</strong> no se cobran (salvo que tu Convenio Colectivo mejore esto pagando el 100 %); del <strong>día 4 al 20</strong> cobras el <strong>60 %</strong> de la base reguladora; y desde el <strong>día 21</strong> en adelante pasas a cobrar el <strong>75 %</strong>.</li>
+<li><strong>Por accidente de trabajo o enfermedad profesional:</strong> Cobras el <strong>75 %</strong> desde el <strong>día siguiente a la baja</strong> (el propio día del accidente te lo paga entero la empresa), sin importar los meses que lleves trabajando. <em>(Nota: las empresas comunican el parte electrónico directamente con el INSS/Mutua sin que tengas que llevar el papel físico).</em></li>
+</ul></div></section>
 <section id="3-estructura-de-la-n-mina-12-vs-14-pagas-y-c-lcu" class="card border-0 shadow-sm mb-4 section-card "><div class="card-body p-4"><h2><i class="bi bi-bookmark-fill text-primary"></i> <span>3. Estructura de la nómina, 12 vs. 14 pagas y cálculo paso a paso</span></h2><p>La <strong>nómina</strong> (o recibo individual de salarios) es el documento mensual obligatorio que justifica todo lo que ganas y todos los descuentos legales que la empresa ingresa en tu nombre en la Seguridad Social y en Hacienda.</p>
 <pre class="schema"><code>  ESTRUCTURA BÁSICA DE UNA NÓMINA
        |
@@ -238,6 +254,15 @@
 <p>Supongamos a un joven titulado en FP Básica contratado a jornada completa como <strong>Auxiliar / Ayudante</strong> con <strong>pagas prorrateadas en 12 meses</strong>:</p>
 <div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Bloque de la nómina</th><th>Concepto</th><th>Importe orientativo</th><th>¿Qué significa?</th></tr></thead><tbody><tr><td><strong>DEVENGOS (Suman)</strong></td><td>Salario base</td><td><code>1.200,00 €</code></td><td>Sueldo fijo mensual según la tabla de tu convenio.</td></tr><tr><td></td><td>Plus de transporte / actividad</td><td><code>100,00 €</code></td><td>Complemento por desplazamiento o desempeño del puesto.</td></tr><tr><td></td><td>Prorrata de pagas extras <em>(2 pagas de 1.200 € / 12)</em></td><td><code>200,00 €</code></td><td>Parte mensual de las dos pagas extraordinarias repartidas en 12 meses.</td></tr><tr><td><strong>→ TOTAL DEVENGADO</strong></td><td><strong>Salario Bruto mensual</strong></td><td><strong><code>1.500,00 €</code></strong></td><td><strong>Suma total antes de descuentos (<code>1.200 + 100 + 200</code>).</strong></td></tr><tr><td><strong>DEDUCCIONES (Restan)</strong></td><td>Seguridad Social trabajador <em>(ejemplo orientativo ~6,47 % sobre base de 1.500 €)</em></td><td><code>− 97,05 €</code></td><td>Cubre sanidad pública, bajas médicas, prestación por desempleo, FP y futura pensión.</td></tr><tr><td></td><td>Retención de <strong>IRPF</strong> <em>(ejemplo orientativo del 4,00 % sobre 1.500 €)</em></td><td><code>− 60,00 €</code></td><td>Adelanto mensual a Hacienda; varía según salario anual y situación familiar.</td></tr><tr><td><strong>→ TOTAL A DEDUCIR</strong></td><td><strong>Suma de descuentos legales</strong></td><td><strong><code>− 157,05 €</code></strong></td><td><strong>Dinero que la empresa retiene e ingresa en SS y Hacienda (<code>97,05 + 60,00</code>).</strong></td></tr><tr><td><strong>LÍQUIDO A PERCIBIR</strong></td><td><strong>Salario Neto (en tu banco)</strong></td><td><strong><code>1.342,95 €</code></strong></td><td><strong>Total Devengado (<code>1.500,00 €</code>) − Total a Deducir (<code>157,05 €</code>).</strong></td></tr></tbody></table></div>
 <blockquote class="callout"><strong>Ojo en tu primer contrato:</strong> Cuando en una entrevista de trabajo te digan <em>«el sueldo es de 1.500 € al mes»</em>, pregunta siempre con educación dos cosas: <strong>1) ¿Son brutos o netos?</strong> y <strong>2) ¿Son en 12 pagas prorrateadas o en 14 pagas?</strong> Esa diferencia puede suponer más de cien euros al mes en tu cuenta corriente.</blockquote>
+<h3>¿Qué significa cada descuento exacto de la Seguridad Social en tu nómina?</h3>
+<p>Aunque en la tabla anterior hemos sumado las cotizaciones en un porcentaje conjunto orientativo (<code>~6,47 %</code>), en tu nómina real verás el desglose oficial de lo que aporta cada trabajador de su bolsillo cada mes:</p>
+<ul>
+<li><strong>Contingencias comunes (~4,70 %):</strong> Financia tu sanidad pública, bajas médicas comunes y futura pensión de jubilación.</li>
+<li><strong>Desempleo (<code>1,55 %</code> en contratos indefinidos o <code>1,60 %</code> en temporales):</strong> Financia tu prestación de paro si pierdes el empleo.</li>
+<li><strong>Formación Profesional (<code>0,10 %</code>):</strong> Financia cursos gratuitos para personas trabajadoras y desempleadas.</li>
+<li><strong>Mecanismo de Equidad Intergeneracional — MEI (~<code>0,13–0,15 %</code> en subida gradual):</strong> Pequeña aportación extra destinada al fondo de reserva de las pensiones.</li>
+<li><strong>IRPF (porcentaje variable según tu caso):</strong> Es un adelanto del Impuesto sobre la Renta a Hacienda. Si ganaste poco en el año o tienes un contrato corto, puede ser del <code>2 %</code> o muy bajo; si te retuvieron de más durante el año, Hacienda te lo devuelve al hacer la Declaración de la Renta.</li>
+</ul>
 <blockquote class="callout"><strong>Ejemplo en FP Básica (Comercio y Marketing y Mantenimiento de Vehículos):</strong> Dos compañeros titulados cobran el mismo salario anual bruto en sus respectivas empresas. Marta (Comercio) tiene <strong>12 pagas prorrateadas</strong> y cobra unos <code>1.343 €</code> netos orientativos todos los meses. Jorge (Mantenimiento de Vehículos) tiene <strong>14 pagas</strong>, así que en un mes normal cobra alrededor de <code>1.164 €</code> netos orientativos, pero en junio y diciembre recibe su paga extraordinaria completa.</blockquote>
 <h3>En tu estancia en empresa (Dualización — CE 9.d: 3,50 %)</h3>
 <p>Este es el criterio con <strong>mayor peso dualizado de todo 2.º curso (3,50 %)</strong>. Durante tu estancia en empresa deberás:</p>
@@ -493,13 +518,44 @@ function toggleTheme() {
   if (btn) btn.innerHTML = next === 'dark' ? '<i class="bi bi-sun-fill"></i>' : '<i class="bi bi-moon-stars-fill"></i>';
 }
 
+function applySolutionsState(show) {
+  document.body.classList.toggle('hide-solutions', !show);
+  document.querySelectorAll('details.solutions').forEach(d => { d.open = show; });
+  const btn = document.getElementById('solutions-toggle');
+  if (btn) {
+    btn.classList.toggle('btn-warning', show);
+    btn.classList.toggle('text-dark', show);
+    btn.classList.toggle('btn-outline-light', !show);
+    btn.innerHTML = show
+      ? '<i class="bi bi-eye-fill me-1"></i>Soluciones: ON'
+      : '<i class="bi bi-eye-slash-fill me-1"></i>Soluciones: OFF';
+    btn.title = show ? 'Ocultar soluciones y pautas docentes' : 'Mostrar soluciones y pautas docentes';
+  }
+}
+
+(function initSolutions() {
+  const params = new URLSearchParams(window.location.search);
+  let show = localStorage.getItem('ipe-solutions') === '1';
+  if (params.get('soluciones') === '1') show = true;
+  else if (params.get('soluciones') === '0') show = false;
+  applySolutionsState(show);
+})();
+
+function toggleSolutions() {
+  const show = document.body.classList.contains('hide-solutions');
+  localStorage.setItem('ipe-solutions', show ? '1' : '0');
+  applySolutionsState(show);
+}
+
 function toggleAllSolutions(openState) {
-  document.querySelectorAll('details.solutions').forEach(d => { d.open = openState; });
+  applySolutionsState(Boolean(openState));
 }
 
 function printDocument(includeSolutions) {
-  if (typeof includeSolutions === 'boolean') toggleAllSolutions(includeSolutions);
+  const prevShow = !document.body.classList.contains('hide-solutions');
+  if (typeof includeSolutions === 'boolean') applySolutionsState(includeSolutions);
   window.print();
+  if (typeof includeSolutions === 'boolean') applySolutionsState(prevShow);
 }
 
 // Barra de progreso de lectura + TOC activo + botón volver arriba

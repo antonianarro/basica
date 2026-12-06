@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eff6ff"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-6%" y="-6%" width="112%" height="114%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.09"/>
+    </filter>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bgGrad)"/>
+  <text x="400" y="38" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="800" fill="#0f172a">Pirámide normativa laboral y cómo leer tu Convenio</text>
+  <rect x="180" y="66" width="440" height="56" rx="12" fill="#1e3a8a" stroke="#1e3a8a" stroke-width="2" filter="url(#cardShadow)"/>
+  <text x="400" y="90" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="800" fill="#ffffff">1. CONSTITUCIÓN ESPAÑOLA Y UE</text>
+  <text x="400" y="110" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#f8fafc">Derechos fundamentales: igualdad, libertad sindical, huelga</text>
+  <rect x="140" y="134" width="520" height="56" rx="12" fill="#0284c7" stroke="#0284c7" stroke-width="2" filter="url(#cardShadow)"/>
+  <text x="400" y="158" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="800" fill="#ffffff">2. ESTATUTO DE LOS TRABAJADORES (ET)</text>
+  <text x="400" y="178" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#f8fafc">Suelo mínimo obligatorio en toda España (ej. 30 días vacaciones, SMI)</text>
+  <rect x="100" y="202" width="600" height="56" rx="12" fill="#0f766e" stroke="#0f766e" stroke-width="2" filter="url(#cardShadow)"/>
+  <text x="400" y="226" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="800" fill="#ffffff">3. CONVENIO COLECTIVO (Sector o Empresa)</text>
+  <text x="400" y="246" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#f8fafc">Concreta y MEJORA el Estatuto (tablas salariales, pagas, permisos, jornada)</text>
+  <rect x="60" y="270" width="680" height="56" rx="12" fill="#d97706" stroke="#d97706" stroke-width="2" filter="url(#cardShadow)"/>
+  <text x="400" y="294" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="800" fill="#ffffff">4. CONTRATO INDIVIDUAL DE TRABAJO</text>
+  <text x="400" y="314" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#f8fafc">Solo puede igualar o MEJORAR lo que dice tu Convenio (nunca empeorarlo)</text>
+  <rect x="60" y="340" width="680" height="76" rx="12" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+  <text x="400" y="366" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="800" fill="#0f172a">CLAVES PRÁCTICAS: Condición más favorable • Ultraactividad (prórroga si caduca)</text>
+  <text x="400" y="392" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" fill="#334155">5 bloques a mirar en tu Convenio: Ámbito • Categoría profesional • Jornada/Vacaciones • Permisos • Tabla salarial</text>
+</svg>

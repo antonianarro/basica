@@ -48,6 +48,13 @@ La **jornada laboral** es el tiempo diario, semanal o anual en el que estás a d
 
 > **Ejemplo en FP Básica (Electricidad y Electrónica y Cocina y Restauración):** Un instalador eléctrico mayor de edad termina una reparación un martes a las **21:30**; su empresa no puede citarle el miércoles a las **07:00**, porque solo habrían pasado **9 horas y media** y faltaría al mínimo legal de **12 horas** entre jornadas. Por su parte, un ayudante de cocina de **17 años** que trabaja los sábados de 11:00 a 16:30 (5 horas y media seguidas) tiene derecho obligatorio a **30 minutos de descanso** y nunca puede hacer horas extra aunque falte un compañero.
 
+### Trabajo nocturno, trabajo a turnos y distribución irregular de la jornada
+
+En sectores como hostelería, logística, comercio o mantenimiento es muy habitual encontrar horarios especiales regulados por el Estatuto:
+- **Trabajo nocturno:** Es el que se realiza entre las **22:00 y las 06:00 horas**. Se considera *trabajador nocturno* a quien hace al menos 3 horas diarias de noche (o un tercio de su jornada anual). Tiene prohibidas las horas extra (salvo excepciones concretas), recibe retribución o descanso específico según convenio y **está prohibido para menores de 18 años**.
+- **Trabajo a turnos:** Cuando distintos equipos rotan por mañana, tarde o noche en un mismo puesto. Ninguna persona puede ser obligada a estar en el turno de noche **más de 2 semanas seguidas**, salvo adscripción voluntaria.
+- **Distribución irregular de jornada:** Salvo que el convenio diga otra cosa, la empresa puede distribuir de forma irregular hasta un **10 % de la jornada anual** para adaptarse a picos de trabajo, pero debe avisarte **al menos con 5 días de antelación** del día y la hora exactos, y respetar siempre los **12 h entre jornadas** y el descanso semanal.
+
 ---
 
 ## 2. Permisos retribuidos, vacaciones y finiquito básico
@@ -74,6 +81,12 @@ El **finiquito** es el documento de liquidación que la empresa debe entregarte 
 > **¡Regla de oro!** Si la empresa te entrega el finiquito y no estás seguro de si las cuentas son correctas, puedes firmar escribiendo **«Recibido, no conforme»** junto a la fecha y pedir copia para que lo revise un sindicato o asesor antes de perder cualquier plazo de reclamación.
 
 > **Ejemplo en FP Básica (Servicios Administrativos y Peluquería y Estética):** Una auxiliar administrativa acaba un contrato temporal de **6 meses** sin haber disfrutado vacaciones y con dos pagas extra anuales (junio y diciembre). Al terminar su contrato en septiembre, en su **finiquito** cobrará los días trabajados de septiembre, la parte proporcional de la paga extra de Navidad acumulada desde julio y **15 días naturales de vacaciones no disfrutadas** (`6 × 2,5 = 15 días`).
+
+### ¿Qué pasa con tu sueldo si te pones enfermo o tienes un accidente? (Baja médica / IT)
+
+Cuando el médico de cabecera o la mutua te da la **baja médica (Incapacidad Temporal)**, no cobras lo mismo según el origen del problema:
+- **Por enfermedad común o accidente no laboral (ej. gripe o esguince jugando al fútbol):** Los días **1, 2 y 3** no se cobran (salvo que tu Convenio Colectivo mejore esto pagando el 100 %); del **día 4 al 20** cobras el **60 %** de la base reguladora; y desde el **día 21** en adelante pasas a cobrar el **75 %**.
+- **Por accidente de trabajo o enfermedad profesional:** Cobras el **75 %** desde el **día siguiente a la baja** (el propio día del accidente te lo paga entero la empresa), sin importar los meses que lleves trabajando. *(Nota: las empresas comunican el parte electrónico directamente con el INSS/Mutua sin que tengas que llevar el papel físico).*
 
 ---
 
@@ -135,6 +148,15 @@ Supongamos a un joven titulado en FP Básica contratado a jornada completa como 
 | **LÍQUIDO A PERCIBIR** | **Salario Neto (en tu banco)** | **`1.342,95 €`** | **Total Devengado (`1.500,00 €`) − Total a Deducir (`157,05 €`).** |
 
 > **Ojo en tu primer contrato:** Cuando en una entrevista de trabajo te digan *«el sueldo es de 1.500 € al mes»*, pregunta siempre con educación dos cosas: **1) ¿Son brutos o netos?** y **2) ¿Son en 12 pagas prorrateadas o en 14 pagas?** Esa diferencia puede suponer más de cien euros al mes en tu cuenta corriente.
+
+### ¿Qué significa cada descuento exacto de la Seguridad Social en tu nómina?
+
+Aunque en la tabla anterior hemos sumado las cotizaciones en un porcentaje conjunto orientativo (`~6,47 %`), en tu nómina real verás el desglose oficial de lo que aporta cada trabajador de su bolsillo cada mes:
+- **Contingencias comunes (~4,70 %):** Financia tu sanidad pública, bajas médicas comunes y futura pensión de jubilación.
+- **Desempleo (`1,55 %` en contratos indefinidos o `1,60 %` en temporales):** Financia tu prestación de paro si pierdes el empleo.
+- **Formación Profesional (`0,10 %`):** Financia cursos gratuitos para personas trabajadoras y desempleadas.
+- **Mecanismo de Equidad Intergeneracional — MEI (~`0,13–0,15 %` en subida gradual):** Pequeña aportación extra destinada al fondo de reserva de las pensiones.
+- **IRPF (porcentaje variable según tu caso):** Es un adelanto del Impuesto sobre la Renta a Hacienda. Si ganaste poco en el año o tienes un contrato corto, puede ser del `2 %` o muy bajo; si te retuvieron de más durante el año, Hacienda te lo devuelve al hacer la Declaración de la Renta.
 
 > **Ejemplo en FP Básica (Comercio y Marketing y Mantenimiento de Vehículos):** Dos compañeros titulados cobran el mismo salario anual bruto en sus respectivas empresas. Marta (Comercio) tiene **12 pagas prorrateadas** y cobra unos `1.343 €` netos orientativos todos los meses. Jorge (Mantenimiento de Vehículos) tiene **14 pagas**, así que en un mes normal cobra alrededor de `1.164 €` netos orientativos, pero en junio y diciembre recibe su paga extraordinaria completa.
 

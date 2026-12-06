@@ -37,6 +37,12 @@ Para que exista una **relación laboral ordinaria** deben cumplirse **cinco requ
 
 > **¡Regla de oro!** Cuidado con los **«falsos autónomos»**: si una empresa te obliga a darte de alta como autónomo, pero te impone horario fijo, te da sus herramientas y solo trabajas para ella bajo sus órdenes, en realidad existe una relación laboral encubierta y es ilegal.
 
+### Qué actividades quedan fuera del Estatuto y cuáles son relaciones especiales
+
+No todo trabajo se rige exactamente igual por el Estatuto de los Trabajadores:
+- **Actividades excluidas (no tienen contrato laboral ni salario por ET):** Trabajos voluntarios o benéficos (ONG), trabajos amistosos o de buena vecindad, ayuda familiar ocasional sin sueldo mientras convivas en el hogar hasta 2.º grado, prácticas curriculares formativas (como tus prácticas de FP Básica en régimen general, aunque cotizan en SS), y el empleo público funcionarial (tiene su propio estatuto).
+- **Relaciones laborales especiales:** Tienen contrato laboral, pero con normas adaptadas a su oficio: personal del hogar familiar, deportistas profesionales, artistas en espectáculos o personal de alta dirección.
+
 > **Ejemplo en FP Básica (Mantenimiento de Vehículos y Peluquería y Estética):** Un titulado en Mantenimiento de Vehículos puede empezar **por cuenta ajena** en un taller multimarca con contrato; tras adquirir experiencia, puede montar su propio negocio como **autónomo**, o bien presentarse a una **bolsa de empleo público** para mantener la flota de vehículos de su ayuntamiento. Lo mismo ocurre en Peluquería y Estética al elegir entre trabajar en un salón, abrir un estudio propio o acceder a puestos municipales de servicios.
 
 ---
@@ -86,6 +92,24 @@ El **Estatuto de los Trabajadores (ET)** es la norma básica del Derecho Laboral
   - Además, puedes verificarlo en segundos desde el móvil en el portal oficial **Import@ss** descargando tu **Informe de Vida Laboral** (o mirando tu situación actual de alta).
 
 > **Ojo en tu primer contrato:** Nunca empieces a trabajar con la excusa de *«ven una semana a probar sin papeles y si nos gustas ya te hacemos el contrato»*. Eso es trabajo irregular. Exige copia firmada de tu contrato (o resguardo de alta) y comprueba en **Import@ss** que figuras de alta el mismo día que empiezas.
+
+### Las 7 casillas que debes revisar antes de firmar un contrato
+
+No hace falta entender jerga jurídica para revisar un contrato en 3 minutos. Mira siempre estos **7 puntos** antes de estampar tu firma:
+1. **Tus datos y los de la empresa** (CIF, domicilio y centro de trabajo exacto donde vas a ir).
+2. **Tipo de contrato y causa:** Si pone temporal, debe explicar por escrito el motivo real y las fechas.
+3. **Grupo o categoría profesional:** Que coincida con las funciones que realmente vas a hacer (*Ayudante, Auxiliar...*).
+4. **Jornada y horario:** Horas a la semana (completa o parcial) y días de trabajo.
+5. **Salario bruto y pagas:** Cuánto cobras antes de impuestos y si son **12 o 14 pagas**.
+6. **Periodo de prueba:** Cuántos días o meses dura (si no aparece escrito, no existe).
+7. **Convenio Colectivo aplicable:** Qué convenio sectorial o de empresa rige tus derechos.
+
+### Qué protege tu alta en la Seguridad Social (lo que ganas al cotizar)
+
+Cada día cotizado te da cobertura real frente a imprevistos:
+- **Contingencias comunes** (enfermedad común o accidente en casa fuera del trabajo): atención sanitaria gratuita y baja médica pagada a partir del 4.º día si cumples carencia mínima.
+- **Contingencias profesionales** (accidente de trabajo, *in itinere* o enfermedad profesional): **protección desde el primer día**, sin exigir cotización previa mínima, con prestación económica desde el día siguiente al accidente.
+- **Desempleo (paro):** Al acumular al menos **360 días cotizados** en los últimos 6 años y terminar de forma involuntaria (fin de contrato o despido), generas derecho a prestación económica mensual (o subsidio si cotizaste menos).
 
 > **Ejemplo en FP Básica (Electricidad y Electrónica):** A Hugo, recién titulado de Electricidad, le ofrecen un contrato formativo para la obtención de la práctica profesional de 8 meses en una empresa de climatización, con 1 mes de periodo de prueba por escrito. El primer día a las 08:30 recibe un SMS oficial confirmando su alta en la Seguridad Social y lo verifica en **Import@ss**: todo es legal y correcto.
 

@@ -50,6 +50,15 @@ Cuando alguien te corrige o te habla mal en el taller, tu cerebro quiere reaccio
 
 > **Ejemplo en FP Básica (Comercio y Marketing):** En una tienda de ropa, un cliente llega molesto diciendo que nadie le atiende. Si **Aitor** (aprendiz de 1.º) se pone a la defensiva y contesta *«¿No ve que estoy solo?»*, empeora el problema. En cambio, si aplica la **autorregulación** y la **empatía**, sonríe y responde: *«Disculpe la espera, estoy terminando de cobrar aquí y en un minuto le atiendo encantado»*. El cliente se calma al sentirse escuchado.
 
+### Barreras de la comunicación que generan problemas en el trabajo
+
+Muchas discusiones laborales no ocurren por maldad, sino porque el mensaje llega roto por una de estas **cuatro barreras**:
+
+- **Barreras físicas (el entorno):** Ruido de máquinas, distancia o mascarilla que impide oír bien. *Solución:* acércate, haz contacto visual y confirma que te han oído antes de soltar la orden.
+- **Barreras semánticas (las palabras):** Usar siglas técnicas o jerga con alguien nuevo o con un cliente (*«cambia el magnetotérmico de la PIA»*). *Solución:* explica con palabras sencillas y comprueba si la otra persona lo entendió.
+- **Barreras psicológicas (prejuicios y enfados):** Escuchar ya enfadado pensando *«seguro que me va a echar la bronca»* o juzgar por el aspecto. *Solución:* aplica el semáforo emocional y céntrate en los hechos.
+- **Barreras digitales (chats fríos):** Leer un mensaje breve de WhatsApp o correo e imaginar que el otro está enfadado cuando solo tenía prisa. *Solución:* escribe saludos cordiales y, si algo es delicado, háblalo en persona o por teléfono.
+
 ---
 
 ## 2. Comunicación asertiva, presentaciones orales y mensajes escritos
@@ -119,6 +128,16 @@ Para que no te quedes en blanco en un momento tenso, entrena estos **4 guiones r
 
 > **¡Regla de oro!** En un correo o mensaje laboral, **no escribas TODO EN MAYÚSCULAS** (en internet equivale a gritar), no uses abreviaturas de chat (*xq, k, tmb*), pon siempre un **asunto claro** y firma con tu nombre completo.
 
+### Cómo hablar por teléfono y por WhatsApp con tu empresa o tutor
+
+Durante tus prácticas es muy probable que tengas que avisar de una incidencia o responder una llamada del centro de trabajo. Usa estos dos modelos seguros:
+
+- **Al responder o llamar por teléfono:** Descolgar rápido, tono amable y sin ruido de fondo:
+  - *«Buenos días, talleres García, le atiende Carlos en prácticas, ¿en qué puedo ayudarle?»*
+  - Si coges un recado: apunta en papel **nombre de quien llama, teléfono de vuelta, motivo y hora**, y léelo en voz alta para confirmar.
+- **Por WhatsApp o mensajería con tu tutor/encargado:** Evita audios de 3 minutos o mensajes a las 23:30 h (salvo urgencia real). Usa un solo mensaje escrito y educado:
+  - *«Buenos días, Marta. Soy Hugo, de prácticas de 1.º. Le aviso con tiempo de que el jueves saldré a las 13:00 porque tengo revisión médica, como comentamos. Le llevaré el justificante. ¡Gracias y disculpe las molestias!»*
+
 ---
 
 ## 3. Trabajo en equipo, flexibilidad y gestión de conflictos
@@ -168,6 +187,20 @@ En todo equipo surgen roces por horarios, reparto de tareas o cansancio. El conf
 En la empresa real cambian los planes: falta un compañero, llega un pedido urgente o te cambian de zona. Mostrar **flexibilidad laboral** significa aceptar esos cambios o correcciones del encargado con buena disposición, preguntar cómo hacerlo y mantener el ritmo sin quejas constantes.
 
 > **Ejemplo en FP Básica (Cocina y Restauración / Mantenimiento de Vehículos):** En el taller de automoción, **Nadia** iba a hacer cambios de aceite todo el turno, pero entra un vehículo urgente para revisar presiones de neumáticos y limpieza previa a la entrega. En lugar de protestar (*«eso no me toca a mí»*), pregunta al jefe de taller qué herramientas necesita y colabora con el equipo. Su flexibilidad hace que la empresa confíe más en ella.
+
+### Papeles útiles en un equipo y maneras de afrontar un conflicto
+
+Cuando trabajas en grupo en clase o en empresa, cada persona suele destacar en un **rol útil**: quien **coordina y organiza tiempos**, quien **ejecuta con rigor técnico**, quien **aporta ideas nuevas** y quien **revisa calidad y seguridad** al final. Valorar todos los roles evita pensar que solo manda quien habla más alto.
+
+Además, ante un choque con un compañero conviene distinguir **cinco estilos de reacción** para elegir el mejor:
+
+| Estilo ante el conflicto | Qué buscas | Cuándo funciona / cuándo falla |
+| :--- | :--- | :--- |
+| **Evitar** | Hacer como que no pasa nada. | Útil solo para enfriar un enfado de 5 minutos; malo si el problema se pudre durante semanas. |
+| **Ceder** | Dar la razón para no discutir. | Útil en detalles sin importancia; peligroso si siempre tragas injusticias (estilo pasivo). |
+| **Competir / Imponer** | Ganar tú aunque el otro pierda. | Solo en emergencias reales donde manda el responsable; rompe el equipo en el día a día. |
+| **Negociar** | Ceder ambos un poco (50 % / 50 %). | Muy práctico para repartir turnos, tareas o días libres rápido. |
+| **Colaborar** | Buscar juntos una salida donde **ganen los dos**. | El mejor estilo para acuerdos duraderos en el equipo (estilo asertivo). |
 
 ### En tu estancia en empresa (Dualización — CE 5.b, 5.d y 5.e: 1,00 %)
 

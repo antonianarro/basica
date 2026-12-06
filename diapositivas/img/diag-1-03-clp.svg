@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eff6ff"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-6%" y="-6%" width="112%" height="114%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.09"/>
+    </filter>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bgGrad)"/>
+  <text x="400" y="38" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="800" fill="#0f172a">Categorías de EPI (CE) y Pictogramas Químicos CLP</text>
+  <rect x="30" y="68" width="355" height="348" rx="14" fill="#ffffff" stroke="#1e3a8a" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="30" y="68" width="355" height="34" rx="14" fill="#1e3a8a"/>
+  <rect x="30" y="88" width="355" height="14" fill="#1e3a8a"/>
+  <text x="207" y="90" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">3 CATEGORÍAS DE EPI (Norma UE)</text>
+  <text x="44" y="126" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Cat. I (Riesgo mínimo): marcado CE simple.</text>
+  <text x="44" y="147" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">  Ej.: guante ligero de limpieza suave.</text>
+  <text x="44" y="168" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b"></text>
+  <text x="44" y="189" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Cat. II (Riesgo medio/grave): CE + ensayo.</text>
+  <text x="44" y="210" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">  Ej.: gafas impactos, calzado puntera, casco.</text>
+  <text x="44" y="231" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b"></text>
+  <text x="44" y="252" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Cat. III (Mortal/irreversible): CE + 4 dígitos</text>
+  <text x="44" y="273" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">  + formación práctica obligatoria.</text>
+  <text x="44" y="294" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">  Ej.: arnés, guante dieléctrico, FFP3.</text>
+  <text x="44" y="315" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b"></text>
+  <text x="44" y="336" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">REVISA: talla correcta, sin grietas, caducidad</text>
+  <text x="44" y="357" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">y folleto en español. Uso 100 % del tiempo.</text>
+  <rect x="415" y="68" width="355" height="348" rx="14" fill="#ffffff" stroke="#dc2626" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="415" y="68" width="355" height="34" rx="14" fill="#dc2626"/>
+  <rect x="415" y="88" width="355" height="14" fill="#dc2626"/>
+  <text x="592" y="90" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">ROMBOS CLP EN ENVASES QUÍMICOS</text>
+  <text x="429" y="126" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Llama: Inflamable (alcohol, disolventes).</text>
+  <text x="429" y="147" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Llama sobre círculo: Comburente (peróxidos).</text>
+  <text x="429" y="168" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Tubo sobre mano/metal: Corrosivo (sosa, ácidos).</text>
+  <text x="429" y="189" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Exclamación (!): Irritante/nocivo (amoníaco).</text>
+  <text x="429" y="210" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Calavera: Tóxico agudo mortal.</text>
+  <text x="429" y="231" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Silueta + estrella: Peligro grave largo plazo.</text>
+  <text x="429" y="252" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Bombona: Gas a presión.</text>
+  <text x="429" y="273" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Bomba: Explosivo.</text>
+  <text x="429" y="294" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Árbol y pez: Daño ambiental (NO al desagüe).</text>
+  <text x="429" y="315" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b"></text>
+  <text x="429" y="336" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">REGLA: lee la etiqueta ANTES de abrir el bote.</text>
+</svg>

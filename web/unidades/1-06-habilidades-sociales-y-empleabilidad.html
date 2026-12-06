@@ -8,7 +8,7 @@
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
   <link rel="stylesheet" href="../estilos.css">
 </head>
-<body>
+<body class="hide-solutions">
   <div id="read-progress" class="no-print"></div>
   <nav class="navbar navbar-expand-lg navbar-dark ipe-navbar sticky-top shadow-sm no-print">
     <div class="container-xl">
@@ -60,6 +60,9 @@
           </ul>
         </li>
           <li class="nav-item ms-lg-2 mt-2 mt-lg-0 d-flex flex-wrap gap-1">
+            <button id="solutions-toggle" class="btn btn-sm btn-outline-light" onclick="toggleSolutions()" title="Mostrar u ocultar soluciones y pautas docentes">
+              <i class="bi bi-eye-slash-fill me-1"></i>Soluciones: OFF
+            </button>
             <button class="btn btn-sm btn-outline-light" onclick="printDocument(false)" title="Imprimir o guardar PDF sin soluciones">
               <i class="bi bi-printer me-1"></i>PDF
             </button>
@@ -194,7 +197,15 @@
           v
   [VERDE] ACTUAR: Responde con calma, hechos claros y respeto (asertividad).</code></pre>
 <blockquote class="callout"><strong>¿Sabías que...?</strong> Según muchos responsables de Recursos Humanos, la causa número uno de que no renueven a un aprendiz tras sus prácticas no suele ser que le falte técnica, sino los <strong>choques de carácter</strong>, contestar de malas formas al encargado o no saber colaborar con el equipo.</blockquote>
-<blockquote class="callout"><strong>Ejemplo en FP Básica (Comercio y Marketing):</strong> En una tienda de ropa, un cliente llega molesto diciendo que nadie le atiende. Si <strong>Aitor</strong> (aprendiz de 1.º) se pone a la defensiva y contesta <em>«¿No ve que estoy solo?»</em>, empeora el problema. En cambio, si aplica la <strong>autorregulación</strong> y la <strong>empatía</strong>, sonríe y responde: <em>«Disculpe la espera, estoy terminando de cobrar aquí y en un minuto le atiendo encantado»</em>. El cliente se calma al sentirse escuchado.</blockquote></div></section>
+<blockquote class="callout"><strong>Ejemplo en FP Básica (Comercio y Marketing):</strong> En una tienda de ropa, un cliente llega molesto diciendo que nadie le atiende. Si <strong>Aitor</strong> (aprendiz de 1.º) se pone a la defensiva y contesta <em>«¿No ve que estoy solo?»</em>, empeora el problema. En cambio, si aplica la <strong>autorregulación</strong> y la <strong>empatía</strong>, sonríe y responde: <em>«Disculpe la espera, estoy terminando de cobrar aquí y en un minuto le atiendo encantado»</em>. El cliente se calma al sentirse escuchado.</blockquote>
+<h3>Barreras de la comunicación que generan problemas en el trabajo</h3>
+<p>Muchas discusiones laborales no ocurren por maldad, sino porque el mensaje llega roto por una de estas <strong>cuatro barreras</strong>:</p>
+<ul>
+<li><strong>Barreras físicas (el entorno):</strong> Ruido de máquinas, distancia o mascarilla que impide oír bien. <em>Solución:</em> acércate, haz contacto visual y confirma que te han oído antes de soltar la orden.</li>
+<li><strong>Barreras semánticas (las palabras):</strong> Usar siglas técnicas o jerga con alguien nuevo o con un cliente (<em>«cambia el magnetotérmico de la PIA»</em>). <em>Solución:</em> explica con palabras sencillas y comprueba si la otra persona lo entendió.</li>
+<li><strong>Barreras psicológicas (prejuicios y enfados):</strong> Escuchar ya enfadado pensando <em>«seguro que me va a echar la bronca»</em> o juzgar por el aspecto. <em>Solución:</em> aplica el semáforo emocional y céntrate en los hechos.</li>
+<li><strong>Barreras digitales (chats fríos):</strong> Leer un mensaje breve de WhatsApp o correo e imaginar que el otro está enfadado cuando solo tenía prisa. <em>Solución:</em> escribe saludos cordiales y, si algo es delicado, háblalo en persona o por teléfono.</li>
+</ul></div></section>
 <section id="2-comunicaci-n-asertiva-presentaciones-orales-y-" class="card border-0 shadow-sm mb-4 section-card "><div class="card-body p-4"><h2><i class="bi bi-bookmark-fill text-primary"></i> <span>2. Comunicación asertiva, presentaciones orales y mensajes escritos</span></h2><p>Comunicar bien no es soltar palabras rápido: es asegurarte de que la otra persona entiende tu mensaje sin sentirse atacada. En tu comunicación influyen tres canales: lo que dices (<strong>palabras</strong>), cómo suena (<strong>tono de voz</strong>) y lo que muestra tu cuerpo (<strong>mirada, postura y gestos</strong>).</p>
 <h3>Escucha activa y lenguaje no verbal</h3>
 <p>Practicar la <strong>escucha activa</strong> significa escuchar para comprender, no solo esperar tu turno para hablar. Incluye mirar a los ojos, guardar el móvil, asentir ligeramente y repetir con tus palabras lo importante para confirmar (<em>«Entonces, ¿necesita que archive primero las facturas de marzo?»</em>).</p>
@@ -232,7 +243,16 @@
 <li><strong>Correos y mensajes laborales:</strong> En el trabajo no se escribe como en un grupo de amigos. Compara un mensaje incorrecto frente a uno profesional:</li>
 </ul>
 <div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Mensaje con errores (evitar)</th><th>Correo profesional correcto (modelo listo para usar)</th></tr></thead><tbody><tr><td><strong>Asunto:</strong> <em>(vacío)</em><br><br>ola javi mañna yego tarde xq tengo k ir al medico a las 9 vale?? ya ire luego</td><td><strong>Asunto:</strong> Aviso de retraso justificado — Laura Gómez (Prácticas FPB)<br><br>Buenos días, Javier:<br><br>Le escribo para avisarle de que mañana martes 14 de abril llegaré sobre las 10:30 porque tengo cita médica a las 09:00. Llevaré el justificante oficial y recuperaré el tiempo si lo necesita.<br><br>Disculpe las molestias. Muchas gracias.<br><br>Un saludo,<br>Laura Gómez Pérez (1.º FPB Servicios Administrativos)</td></tr></tbody></table></div>
-<blockquote class="callout"><strong>¡Regla de oro!</strong> En un correo o mensaje laboral, <strong>no escribas TODO EN MAYÚSCULAS</strong> (en internet equivale a gritar), no uses abreviaturas de chat (<em>xq, k, tmb</em>), pon siempre un <strong>asunto claro</strong> y firma con tu nombre completo.</blockquote></div></section>
+<blockquote class="callout"><strong>¡Regla de oro!</strong> En un correo o mensaje laboral, <strong>no escribas TODO EN MAYÚSCULAS</strong> (en internet equivale a gritar), no uses abreviaturas de chat (<em>xq, k, tmb</em>), pon siempre un <strong>asunto claro</strong> y firma con tu nombre completo.</blockquote>
+<h3>Cómo hablar por teléfono y por WhatsApp con tu empresa o tutor</h3>
+<p>Durante tus prácticas es muy probable que tengas que avisar de una incidencia o responder una llamada del centro de trabajo. Usa estos dos modelos seguros:</p>
+<ul>
+<li><strong>Al responder o llamar por teléfono:</strong> Descolgar rápido, tono amable y sin ruido de fondo:</li>
+<li class="subitem"><em>«Buenos días, talleres García, le atiende Carlos en prácticas, ¿en qué puedo ayudarle?»</em></li>
+<li class="subitem">Si coges un recado: apunta en papel <strong>nombre de quien llama, teléfono de vuelta, motivo y hora</strong>, y léelo en voz alta para confirmar.</li>
+<li><strong>Por WhatsApp o mensajería con tu tutor/encargado:</strong> Evita audios de 3 minutos o mensajes a las 23:30 h (salvo urgencia real). Usa un solo mensaje escrito y educado:</li>
+<li class="subitem"><em>«Buenos días, Marta. Soy Hugo, de prácticas de 1.º. Le aviso con tiempo de que el jueves saldré a las 13:00 porque tengo revisión médica, como comentamos. Le llevaré el justificante. ¡Gracias y disculpe las molestias!»</em></li>
+</ul></div></section>
 <section id="3-trabajo-en-equipo-flexibilidad-y-gesti-n-de-co" class="card border-0 shadow-sm mb-4 section-card "><div class="card-body p-4"><h2><i class="bi bi-bookmark-fill text-primary"></i> <span>3. Trabajo en equipo, flexibilidad y gestión de conflictos</span></h2><p>Un <strong>grupo</strong> son personas que coinciden en un mismo sitio sin meta compartida (por ejemplo, gente esperando el autobús o alumnos sentados cada uno a lo suyo). Un <strong>equipo</strong> es un grupo organizado que colabora, se reparte tareas y se apoya para lograr un objetivo común.</p>
 <div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Aspecto</th><th>Simple grupo</th><th>Verdadero equipo</th></tr></thead><tbody><tr><td><strong>Meta</strong></td><td>Cada uno va a su bola o busca solo su nota.</td><td>Todos reman hacia un resultado compartido.</td></tr><tr><td><strong>Tareas</strong></td><td>Desorden; dos hacen lo mismo y algo queda sin hacer.</td><td>Reparto claro según lo que mejor se le da a cada uno.</td></tr><tr><td><strong>Ante un fallo</strong></td><td>Se buscan culpables (<em>«fue culpa suya»</em>).</td><td>Se busca solución (<em>«¿cómo lo arreglamos juntos?»</em>).</td></tr></tbody></table></div>
 <h3>Las 5 «C» del trabajo en equipo</h3>
@@ -256,6 +276,10 @@
 <h3>Flexibilidad y adaptación a situaciones nuevas</h3>
 <p>En la empresa real cambian los planes: falta un compañero, llega un pedido urgente o te cambian de zona. Mostrar <strong>flexibilidad laboral</strong> significa aceptar esos cambios o correcciones del encargado con buena disposición, preguntar cómo hacerlo y mantener el ritmo sin quejas constantes.</p>
 <blockquote class="callout"><strong>Ejemplo en FP Básica (Cocina y Restauración / Mantenimiento de Vehículos):</strong> En el taller de automoción, <strong>Nadia</strong> iba a hacer cambios de aceite todo el turno, pero entra un vehículo urgente para revisar presiones de neumáticos y limpieza previa a la entrega. En lugar de protestar (<em>«eso no me toca a mí»</em>), pregunta al jefe de taller qué herramientas necesita y colabora con el equipo. Su flexibilidad hace que la empresa confíe más en ella.</blockquote>
+<h3>Papeles útiles en un equipo y maneras de afrontar un conflicto</h3>
+<p>Cuando trabajas en grupo en clase o en empresa, cada persona suele destacar en un <strong>rol útil</strong>: quien <strong>coordina y organiza tiempos</strong>, quien <strong>ejecuta con rigor técnico</strong>, quien <strong>aporta ideas nuevas</strong> y quien <strong>revisa calidad y seguridad</strong> al final. Valorar todos los roles evita pensar que solo manda quien habla más alto.</p>
+<p>Además, ante un choque con un compañero conviene distinguir <strong>cinco estilos de reacción</strong> para elegir el mejor:</p>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Estilo ante el conflicto</th><th>Qué buscas</th><th>Cuándo funciona / cuándo falla</th></tr></thead><tbody><tr><td><strong>Evitar</strong></td><td>Hacer como que no pasa nada.</td><td>Útil solo para enfriar un enfado de 5 minutos; malo si el problema se pudre durante semanas.</td></tr><tr><td><strong>Ceder</strong></td><td>Dar la razón para no discutir.</td><td>Útil en detalles sin importancia; peligroso si siempre tragas injusticias (estilo pasivo).</td></tr><tr><td><strong>Competir / Imponer</strong></td><td>Ganar tú aunque el otro pierda.</td><td>Solo en emergencias reales donde manda el responsable; rompe el equipo en el día a día.</td></tr><tr><td><strong>Negociar</strong></td><td>Ceder ambos un poco (50 % / 50 %).</td><td>Muy práctico para repartir turnos, tareas o días libres rápido.</td></tr><tr><td><strong>Colaborar</strong></td><td>Buscar juntos una salida donde <strong>ganen los dos</strong>.</td><td>El mejor estilo para acuerdos duraderos en el equipo (estilo asertivo).</td></tr></tbody></table></div>
 <h3>En tu estancia en empresa (Dualización — CE 5.b, 5.d y 5.e: 1,00 %)</h3>
 <p>En este tema, <strong>el 1,00 % de tu nota</strong> procede directamente de lo que observe tu <strong>tutor o tutora de empresa</strong> durante tu estancia mediante la <strong>ficha de valoración</strong>:</p>
 <div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Criterio evaluado en empresa</th><th>Peso</th><th>Qué observa el tutor/a en tu día a día</th><th>Lo que suma (+) / Lo que resta (-)</th></tr></thead><tbody><tr><td><strong>Comunicación asertiva (CE 5.b)</strong></td><td><strong>0,25 %</strong></td><td>Preguntas dudas con educación, escuchas indicaciones sin interrumpir y respondes con respeto.</td><td><strong>(+)</strong> <em>«Disculpa, ¿me confirmas este paso?»</em><br><strong>(-)</strong> Callarte por vergüenza o contestar mal.</td></tr><tr><td><strong>Trabajo en equipo (CE 5.d)</strong></td><td><strong>0,50 %</strong></td><td>Cumples tu parte, ayudas al terminar, compartes herramientas y cuidas el buen clima.</td><td><strong>(+)</strong> Recoger con los compañeros al cierre.<br><strong>(-)</strong> Desentenderte diciendo <em>«eso no es mío»</em>.</td></tr><tr><td><strong>Adaptación a situaciones nuevas (CE 5.e)</strong></td><td><strong>0,25 %</strong></td><td>Aceptas cambios de tarea, horarios o correcciones del tutor con actitud positiva.</td><td><strong>(+)</strong> Agradecer correcciones y aplicarlas.<br><strong>(-)</strong> Poner mala cara o bloquearte ante cambios.</td></tr></tbody></table></div></div></section>
@@ -504,13 +528,44 @@ function toggleTheme() {
   if (btn) btn.innerHTML = next === 'dark' ? '<i class="bi bi-sun-fill"></i>' : '<i class="bi bi-moon-stars-fill"></i>';
 }
 
+function applySolutionsState(show) {
+  document.body.classList.toggle('hide-solutions', !show);
+  document.querySelectorAll('details.solutions').forEach(d => { d.open = show; });
+  const btn = document.getElementById('solutions-toggle');
+  if (btn) {
+    btn.classList.toggle('btn-warning', show);
+    btn.classList.toggle('text-dark', show);
+    btn.classList.toggle('btn-outline-light', !show);
+    btn.innerHTML = show
+      ? '<i class="bi bi-eye-fill me-1"></i>Soluciones: ON'
+      : '<i class="bi bi-eye-slash-fill me-1"></i>Soluciones: OFF';
+    btn.title = show ? 'Ocultar soluciones y pautas docentes' : 'Mostrar soluciones y pautas docentes';
+  }
+}
+
+(function initSolutions() {
+  const params = new URLSearchParams(window.location.search);
+  let show = localStorage.getItem('ipe-solutions') === '1';
+  if (params.get('soluciones') === '1') show = true;
+  else if (params.get('soluciones') === '0') show = false;
+  applySolutionsState(show);
+})();
+
+function toggleSolutions() {
+  const show = document.body.classList.contains('hide-solutions');
+  localStorage.setItem('ipe-solutions', show ? '1' : '0');
+  applySolutionsState(show);
+}
+
 function toggleAllSolutions(openState) {
-  document.querySelectorAll('details.solutions').forEach(d => { d.open = openState; });
+  applySolutionsState(Boolean(openState));
 }
 
 function printDocument(includeSolutions) {
-  if (typeof includeSolutions === 'boolean') toggleAllSolutions(includeSolutions);
+  const prevShow = !document.body.classList.contains('hide-solutions');
+  if (typeof includeSolutions === 'boolean') applySolutionsState(includeSolutions);
   window.print();
+  if (typeof includeSolutions === 'boolean') applySolutionsState(prevShow);
 }
 
 // Barra de progreso de lectura + TOC activo + botón volver arriba

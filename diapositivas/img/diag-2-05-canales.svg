@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eff6ff"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-6%" y="-6%" width="112%" height="114%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.09"/>
+    </filter>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bgGrad)"/>
+  <text x="400" y="38" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="800" fill="#0f172a">Mercado visible vs. oculto (60–70 %) y Semáforo antifraude</text>
+  <rect x="30" y="68" width="355" height="196" rx="14" fill="#ffffff" stroke="#0284c7" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="30" y="68" width="355" height="34" rx="14" fill="#0284c7"/>
+  <rect x="30" y="88" width="355" height="14" fill="#0284c7"/>
+  <text x="207" y="90" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">MERCADO VISIBLE (30–40 % vacantes)</text>
+  <text x="44" y="126" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Portales: Empléate, InfoJobs, Indeed.</text>
+  <text x="44" y="147" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• SEPE y Servicio Autonómico + ADL.</text>
+  <text x="44" y="168" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• ETT (gratis y MISMOS derechos/sueldo).</text>
+  <text x="44" y="189" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Bolsas del instituto y empleo público.</text>
+  <text x="44" y="210" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">-&gt; Regla del 70–80 % al leer ofertas.</text>
+  <rect x="415" y="68" width="355" height="196" rx="14" fill="#ffffff" stroke="#0f766e" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="415" y="68" width="355" height="34" rx="14" fill="#0f766e"/>
+  <rect x="415" y="88" width="355" height="14" fill="#0f766e"/>
+  <text x="592" y="90" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">MERCADO OCULTO (60–70 % vacantes)</text>
+  <text x="429" y="126" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Networking: familia, talleres, docentes.</text>
+  <text x="429" y="147" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Antiguas empresas de prácticas.</text>
+  <text x="429" y="168" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Autocandidatura en mano (hora tranquila,</text>
+  <text x="429" y="189" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">  carpeta rígida, pitch de 20 segundos).</text>
+  <text x="429" y="210" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Correo a empresas locales + LinkedIn.</text>
+  <rect x="30" y="280" width="740" height="136" rx="14" fill="#fee2e2" stroke="#dc2626" stroke-width="2" filter="url(#cardShadow)"/>
+  <text x="400" y="308" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14.5" font-weight="800" fill="#991b1b">SEMÁFORO ANTIFRAUDE: ALERTAS ROJAS DE ESTAFA LABORAL</text>
+  <text x="52" y="336" font-family="system-ui, sans-serif" font-size="13" fill="#7f1d1d">• Piden dinero/Bizum por uniforme, curso o material   • Sueldos irreales sin entrevista («2.500 € desde casa»)</text>
+  <text x="52" y="362" font-family="system-ui, sans-serif" font-size="13" fill="#7f1d1d">• Piden foto del DNI o IBAN por WhatsApp sin contrato  • Mulas bancarias, SMS falsos o teléfonos 807/905</text>
+  <text x="400" y="394" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#166534">VERDE = empresa identificable + funciones concretas + salario convenio + entrevista real</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eff6ff"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-6%" y="-6%" width="112%" height="114%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.09"/>
+    </filter>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bgGrad)"/>
+  <text x="400" y="38" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="800" fill="#0f172a">Los 4 filtros de decisión, sesgos y Plan A + Plan B</text>
+  <rect x="30" y="68" width="355" height="195" rx="14" fill="#ffffff" stroke="#1e3a8a" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="30" y="68" width="355" height="34" rx="14" fill="#1e3a8a"/>
+  <rect x="30" y="88" width="355" height="14" fill="#1e3a8a"/>
+  <text x="207" y="90" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">4 FILTROS + MATRIZ DE DECISIÓN</text>
+  <text x="44" y="126" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">1. Intereses RIASEC (¿me veo cada día ahí?)</text>
+  <text x="44" y="147" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">2. Capacidades y hábitos reales</text>
+  <text x="44" y="168" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">3. Realidad (bus, distancia, beca, economía)</text>
+  <text x="44" y="189" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">4. Salidas laborales en tu comarca</text>
+  <text x="44" y="210" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">-&gt; Puntúa de 1 a 5 cada opción (máx. 20).</text>
+  <text x="44" y="231" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">   Gana = PLAN A  |  2.ª mejor = PLAN B.</text>
+  <rect x="415" y="68" width="355" height="195" rx="14" fill="#ffffff" stroke="#dc2626" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="415" y="68" width="355" height="34" rx="14" fill="#dc2626"/>
+  <rect x="415" y="88" width="355" height="14" fill="#dc2626"/>
+  <text x="592" y="90" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">4 SESGOS QUE EVITAR</text>
+  <text x="429" y="126" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Efecto rebaño: «voy donde mi amigo».</text>
+  <text x="429" y="147" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Cortoplacismo: dinero rápido vs futuro.</text>
+  <text x="429" y="168" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Miedo al cambio: no coger un bus 20 min.</text>
+  <text x="429" y="189" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Etiqueta negativa: «yo no valgo para esto».</text>
+  <text x="429" y="210" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">Recuerda: puedes cambiar de familia al</text>
+  <text x="429" y="231" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">pasar a Grado Medio con tu título FPB.</text>
+  <rect x="30" y="280" width="740" height="136" rx="14" fill="#ecfdf5" stroke="#0f766e" stroke-width="2" filter="url(#cardShadow)"/>
+  <text x="400" y="310" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14.5" font-weight="800" fill="#065f46">ESTRUCTURA DE TU PROYECTO PROFESIONAL PERSONAL (5 APARTADOS)</text>
+  <text x="400" y="340" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#064e3b">1. Quién soy (RIASEC + DAFO)  ->  2. Opciones investigadas  ->  3. Plan A + Plan B</text>
+  <text x="400" y="366" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#064e3b">4. Objetivos SMART (corto y medio plazo)  ->  5. Plan de Acción con fechas y pasos</text>
+  <text x="400" y="394" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#0f766e">Si quedas en lista de espera: matricúlate en Plan B dentro de plazo mientras esperas vacantes</text>
+</svg>

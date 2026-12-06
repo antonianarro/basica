@@ -8,7 +8,7 @@
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
   <link rel="stylesheet" href="../estilos.css">
 </head>
-<body>
+<body class="hide-solutions">
   <div id="read-progress" class="no-print"></div>
   <nav class="navbar navbar-expand-lg navbar-dark ipe-navbar sticky-top shadow-sm no-print">
     <div class="container-xl">
@@ -60,6 +60,9 @@
           </ul>
         </li>
           <li class="nav-item ms-lg-2 mt-2 mt-lg-0 d-flex flex-wrap gap-1">
+            <button id="solutions-toggle" class="btn btn-sm btn-outline-light" onclick="toggleSolutions()" title="Mostrar u ocultar soluciones y pautas docentes">
+              <i class="bi bi-eye-slash-fill me-1"></i>Soluciones: OFF
+            </button>
             <button class="btn btn-sm btn-outline-light" onclick="printDocument(false)" title="Imprimir o guardar PDF sin soluciones">
               <i class="bi bi-printer me-1"></i>PDF
             </button>
@@ -183,7 +186,12 @@
 <section id="1-identidad-digital-correo-profesional-y-tr-mite" class="card border-0 shadow-sm mb-4 section-card "><div class="card-body p-4"><h2><i class="bi bi-bookmark-fill text-primary"></i> <span>1. Identidad digital, correo profesional y trámites con Cl@ve</span></h2><p>Antes de llamarte a una entrevista, muchas empresas teclean tu nombre en Google o miran lo que aparece público en tus redes sociales. Todo lo que existe en internet sobre ti —fotos, comentarios, vídeos, foto de perfil de WhatsApp y correo electrónico— forma tu <strong>identidad digital (o huella digital)</strong>.</p>
 <div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Elemento digital</th><th>Qué revisar y preparar</th><th>Error frecuente que debes evitar</th></tr></thead><tbody><tr><td><strong>Correo electrónico</strong></td><td>Crea una dirección seria tipo <code>nombre.apellido@gmail.com</code> o <code>n.apellido.fp@gmail.com</code> y tenla configurada en el móvil con notificaciones activas.</td><td>Enviar currículums desde cuentas como <code>el_rey_del_taller2008@...</code> o <code>nena_flow99@...</code>.</td></tr><tr><td><strong>Redes sociales (Instagram, TikTok, X)</strong></td><td>Pon en <strong>privado</strong> tus cuentas personales si subes fiestas o bromas de ocio; busca tu nombre completo en Google en modo incógnito para ver qué sale.</td><td>Dejar públicos vídeos que muestren irresponsabilidad, insultos o incumplimientos de seguridad.</td></tr><tr><td><strong>WhatsApp profesional</strong></td><td>Usa una foto de perfil neutra y respetuosa (sin gestos ofensivos ni frases polémicas en el estado), porque muchas pymes escriben por WhatsApp para citarte.</td><td>Contestar a una cita de entrevista con audios de 3 minutos o mensajes llenos de abreviaturas (<code>k tal</code>, <code>ok bro</code>).</td></tr><tr><td><strong>Trámites digitales (Cl@ve / Import@ss)</strong></td><td>Activa <strong>Cl@ve</strong> (Cl@ve Móvil/PIN) o el <strong>Certificado Digital</strong> para inscribirte en el SEPE, consultar tu <strong>Número de la Seguridad Social (NUSS)</strong> o descargar tu <strong>Vida Laboral</strong> en <code>Import@ss</code>.</td><td>Esperar al día en que te van a hacer el contrato para descubrir que no sabes cuál es tu NUSS ni tienes acceso digital.</td></tr></tbody></table></div>
 <blockquote class="callout"><strong>Ejemplo en FP Básica (Informática de Oficina):</strong> Antes de empezar sus prácticas de 2.º, Marcos busca su nombre en Google y descubre un antiguo canal público de YouTube de cuando tenía 13 años y una cuenta abierta con memes. Cambia la privacidad de esas cuentas, crea el correo <code>marcos.serrano.ti@gmail.com</code>, activa <strong>Cl@ve</strong> en una oficina con su padre/DNI y guarda en su Google Drive una carpeta llamada <code>Documentacion_Laboral</code> con su CV en PDF, su NUSS y su certificado de PRL.</blockquote>
-<blockquote class="callout"><strong>Ojo con los errores frecuentes:</strong> No compartas nunca capturas de tu DNI ni datos bancarios por redes sociales ni en formularios sin candado oficial (<code>https://</code>). Para trámites con la Administración usa siempre <strong>Cl@ve</strong> o <strong>Certificado Digital</strong> en portales oficiales (<code>.gob.es</code>).</blockquote></div></section>
+<blockquote class="callout"><strong>Ojo con los errores frecuentes:</strong> No compartas nunca capturas de tu DNI ni datos bancarios por redes sociales ni en formularios sin candado oficial (<code>https://</code>). Para trámites con la Administración usa siempre <strong>Cl@ve</strong> o <strong>Certificado Digital</strong> en portales oficiales (<code>.gob.es</code>).</blockquote>
+<h3>Cómo activar Cl@ve paso a paso y limpiar tu huella digital en 10 minutos</h3>
+<ol>
+<li><strong>Audita tu rastro en Google:</strong> Abre una ventana privada/incógnito y busca <code>&quot;Tu Nombre Apellido&quot;</code> + ciudad. Revisa fotos públicas, antiguos canales o comentarios y pasa a modo <strong>privado</strong> todo lo personal (dejando público solo LinkedIn si lo tienes cuidado).</li>
+<li><strong>Prepara tu sistema Cl@ve (gratis y oficial):</strong> Puedes solicitar el registro presencial con tu DNI y teléfono en una oficina de registro (Seguridad Social, Hacienda, SEPE) o por videollamada oficial en <code>clave.gob.es</code>; en pocos minutos te descargas la app <strong>Cl@ve</strong> para entrar sin complicaciones a <strong>Import@ss</strong>, <strong>SEPE</strong>, <strong>Vida Laboral</strong> y <strong>Becas/Matrículas</strong>. <em>(Si eres menor de 18 años, acude acompañado de tu madre, padre o tutor legal cuando se requiera verificación presencial).</em></li>
+</ol></div></section>
 <section id="2-el-curr-culum-vitae-cv-en-1-p-gina-y-formato-e" class="card border-0 shadow-sm mb-4 section-card "><div class="card-body p-4"><h2><i class="bi bi-bookmark-fill text-primary"></i> <span>2. El Currículum Vitae (CV) en 1 página y formato Europass</span></h2><p>Tu <strong>Currículum Vitae (CV)</strong> es tu tarjeta de visita escrita. Al principio de tu trayectoria tras FP Básica debe ocupar <strong>1 sola página</strong>, no tener ninguna falta de ortografía, resultar fácil de leer en 15 segundos y guardarse siempre en <strong>PDF</strong> con nombre claro: <code>CV_Nombre_Apellido.pdf</code>.</p>
 <h3>Estructura modelo de un CV de FP Básica (1 página)</h3>
 <pre class="schema"><code>+-----------------------------------------------------------------------+
@@ -219,7 +227,15 @@
 </ul>
 <div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Error frecuente en el CV</th><th>Solución correcta</th></tr></thead><tbody><tr><td>Enviarlo en Word como <code>curriculum nuevo final2.docx</code></td><td>Exportar siempre a <strong>PDF</strong>: <code>CV_Nombre_Apellido.pdf</code> (mantiene el formato intacto en cualquier móvil o PC).</td></tr><tr><td>Dejar faltas de ortografía o texto amontonado en 3 páginas</td><td>1 sola página con márgenes amplios, viñetas cortas y revisión ortográfica por otra persona.</td></tr><tr><td>Poner los estudios más antiguos arriba (desde Primaria)</td><td>Usar siempre <strong>orden cronológico inverso</strong> (primero tu título de FP Básica, nunca el colegio de Primaria).</td></tr><tr><td>Dejar el «Perfil profesional» igual para todo o poner «sin experiencia»</td><td>Adaptar esas 2–3 líneas al puesto y destacar tus <strong>prácticas reales en empresa y taller</strong>.</td></tr><tr><td>Poner una foto cortada de una fiesta, con gafas de sol o filtro</td><td>Foto de frente, fondo liso, buena luz y ropa arreglada (o no poner foto si el portal no la pide).</td></tr><tr><td>Mentir sobre idiomas, carnets o programas que no dominas</td><td>Ser honesto: indica tu nivel real y destaca tu rapidez para aprender y tu formación en PRL.</td></tr></tbody></table></div>
 <blockquote class="callout"><strong>Ejemplo en FP Básica (Servicios Administrativos / Peluquería y Estética):</strong> Claudia, alumna de Peluquería y Estética, tenía un CV de 2 páginas donde explicaba su paso por Educación Primaria y dejaba media hoja en blanco. Lo rehace en 1 página con una plantilla limpia: arriba coloca su titular (<em>Técnico Básico en Peluquería y Estética</em>), en <strong>Experiencia</strong> detalla sus tareas reales en prácticas (<em>lavado, aplicación de tinte bajo supervisión, limpieza de herramientas y atención en recepción</em>) y exporta <code>CV_Claudia_Ruiz.pdf</code>. En su centro de prácticas le felicitan por la claridad.</blockquote>
-<blockquote class="callout"><strong>¡Regla de oro!</strong> Antes de enviar tu CV, ábrelo en el móvil y haz la <strong>prueba de los 15 segundos</strong>: si de un solo vistazo se distinguen tu nombre, teléfono, titulación de FP Básica y qué tareas sabes hacer, está listo.</blockquote></div></section>
+<blockquote class="callout"><strong>¡Regla de oro!</strong> Antes de enviar tu CV, ábrelo en el móvil y haz la <strong>prueba de los 15 segundos</strong>: si de un solo vistazo se distinguen tu nombre, teléfono, titulación de FP Básica y qué tareas sabes hacer, está listo.</blockquote>
+<h3>Qué son los filtros automáticos (ATS) y qué verbos hacen brillar tu CV</h3>
+<p>Muchas empresas medianas y grandes utilizan programas llamados <strong>ATS</strong> (<em>Applicant Tracking System</em>) que leen el texto del CV antes de que lo vea una persona. Para que tu CV pase tanto el filtro automático como el humano:</p>
+<ul>
+<li><strong>Evita PDF escaneados como foto</strong>, barras de porcentaje inventadas (<em>«Word 80 %»</em>) o tablas muy complicadas que desordenan el texto.</li>
+<li><strong>Usa tipografía limpia</strong> (Arial, Calibri o Inter a 10–11 pt), apartados claros y <strong>palabras clave reales de la oferta</strong>.</li>
+<li><strong>Empieza cada tarea con un verbo de acción concreto</strong> en lugar de poner frases vagas:</li>
+</ul>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>En lugar de escribir algo vago…</th><th>Escribe con verbo de acción concreto</th></tr></thead><tbody><tr><td><em>«Estuve ayudando en un taller»</em></td><td><em>«Colaboré en el mantenimiento básico de vehículos (cambios de aceite, filtros y presiones) aplicando PRL».</em></td></tr><tr><td><em>«Hacía cosas con papeles en la oficina»</em></td><td><em>«Clasifiqué y archivé facturas digitales, atendí llamadas y registré pedidos en hojas de cálculo».</em></td></tr><tr><td><em>«Estaba en la tienda mirando»</em></td><td><em>«Repuse mercancía en lineales, controlé caducidades, etiqueté precios y atendí al público en caja».</em></td></tr></tbody></table></div></div></section>
 <section id="3-la-carta-de-presentaci-n-breve-en-3-p-rrafos" class="card border-0 shadow-sm mb-4 section-card "><div class="card-body p-4"><h2><i class="bi bi-bookmark-fill text-primary"></i> <span>3. La carta de presentación breve en 3 párrafos</span></h2><p>La <strong>carta de presentación</strong> acompaña al CV (normalmente escrita directamente en el cuerpo del correo electrónico o en un PDF breve adjunto) y responde en 15 líneas a dos preguntas: <em>¿por qué me interesa esta empresa concreta?</em> y <em>¿qué puedo aportar desde el primer día?</em></p>
 <h3>Plantilla modelo de carta de presentación (3 párrafos)</h3>
 <blockquote class="callout"><strong>Asunto:</strong> Candidatura a [Nombre del puesto] — [Tu Nombre y Apellidos]<br><strong>Estimado/a responsable de selección (o nombre de la empresa):</strong><br><strong>Párrafo 1 (Motivo — ¿por qué escribo y por qué a vosotros?):</strong> Les escribo interesado/a en su oferta para el puesto de [nombre del puesto] (o para presentar mi candidatura espontánea en [Nombre de la empresa], cuyo trabajo en [sector/localidad] conozco y valoro). Este curso finalizo el título de Técnico Básico en [tu especialidad de FP Básica].<br><strong>Párrafo 2 (Valor — ¿qué sé hacer y qué aporto?):</strong> Durante mi formación práctica en el instituto y mi estancia en empresa en [nombre o tipo de empresa] he realizado tareas de [2 o 3 tareas concretas del puesto], además de contar con formación básica en Prevención de Riesgos Laborales (PRL). Destaco por mi puntualidad, orden, trato educado y disposición para aprender rápido.<br><strong>Párrafo 3 (Cierre — invitación cordial):</strong> Adjunto mi currículum en formato PDF y quedo a su entera disposición para ampliar cualquier información en una entrevista presencial o telefónica. Muchas gracias por su atención.<br><strong>Un cordial saludo,</strong><br>[Tu Nombre y Apellidos] · Tel.: [600 000 000] · [Localidad]</blockquote>
@@ -242,6 +258,15 @@
 <div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Pregunta del entrevistador</th><th>Respuesta que te hace perder puntos</th><th>Respuesta modelo ganadora en FP Básica</th></tr></thead><tbody><tr><td><strong>1. «Háblame un poco de ti.»</strong></td><td><em>«Pues no sé, tengo 17 años, me gusta jugar a la consola y busco dinero para el verano.»</em></td><td><em>«Acabo de titularme en FP Básica de [ciclo]. Durante mis prácticas en [empresa] he trabajado en [2 tareas reales]. Soy puntual, me gusta aprender y busco una primera oportunidad donde aportar y seguir creciendo en el oficio.»</em></td></tr><tr><td><strong>2. «¿Por qué quieres trabajar con nosotros?»</strong></td><td><em>«Porque me pilla al lado de casa y necesitaba trabajar de lo que sea.»</em></td><td><em>«Conozco vuestra empresa en [localidad], sé que trabajáis [actividad] y me interesa mucho porque encaja con lo que he practicado en el instituto y en prácticas, y quiero aprender en un equipo serio.»</em></td></tr><tr><td><strong>3. «Dime 2 puntos fuertes y 1 aspecto a mejorar.»</strong></td><td><em>«Soy perfecto, no tengo defectos»</em> o <em>«Soy muy vago por las mañanas»</em>.</td><td><em>«Mis puntos fuertes son la puntualidad y el orden al trabajar. Como aspecto a mejorar, al principio me ponía nervioso al hablar con clientes, pero en prácticas me ofrecí a atender primero con supervisión y ahora me siento mucho más seguro.»</em></td></tr><tr><td><strong>4. «Tienes poca experiencia, ¿por qué deberíamos contratarte?»</strong></td><td><em>«Ya, es verdad, pero si no me dais oportunidad nunca tendré experiencia.»</em></td><td><em>«Aunque estoy empezando, ya tengo formación práctica en taller y en empresa, base de Prevención de Riesgos Laborales y muchas ganas de adaptarme a vuestra forma de trabajar desde el primer día sin malas costumbres.»</em></td></tr><tr><td><strong>5. «¿Qué haces si no sabes realizar una tarea que te encargan?»</strong></td><td><em>«Me la invento sobre la marcha para no molestar»</em> o <em>«Me quedo mirando el móvil»</em>.</td><td><em>«Primero reviso las instrucciones o normas de seguridad y, si sigo con dudas, pregunto con educación al encargado antes de estropear material o cometer un fallo de seguridad.»</em></td></tr><tr><td><strong>6. «¿Cómo reaccionas si un cliente se queja o hay un pico de trabajo?»</strong></td><td><em>«Si me grita le contesto igual»</em> o <em>«Me bloqueo y me voy»</em>.</td><td><em>«Mantengo la calma, escucho con respeto al cliente sin discutir, intento darle una solución si está en mi mano y, si es algo que requiere autorización, aviso enseguida a mi responsable.»</em></td></tr><tr><td><strong>7. «¿Tienes alguna pregunta para nosotros?»</strong></td><td><em>«No, ninguna. ¿Cuándo cobro?»</em> (preguntar solo por dinero/vacaciones al final).</td><td><em>«Sí, muchas gracias: ¿cómo suele ser el día a día de este puesto en las primeras semanas y qué esperan de alguien que empieza?»</em></td></tr></tbody></table></div>
 <blockquote class="callout"><strong>Ejemplo en FP Básica (Comercio y Marketing / Cocina y Restauración):</strong> En una entrevista para dependiente/reponedor, a Youssef le preguntan qué haría si ve dos cajas rotas en el almacén mientras atiende a un cliente. Responde tranquilo: <em>«Termino de atender con amabilidad al cliente para no dejarle esperando, señalizo o aparto las cajas si pueden causar un tropiezo y aviso al encargado para retirarlas de forma segura»</em>. Esa respuesta une atención al cliente y PRL, y consigue el puesto.</blockquote>
 <blockquote class="callout"><strong>¡Regla de oro!</strong> Nunca hables mal en una entrevista de antiguos profesores, compañeros o jefes de prácticas: quien escucha pensará que mañana hablarás igual de su empresa.</blockquote>
+<h3>El método CAR para responder con ejemplos y el mensaje tras la entrevista</h3>
+<p>Cuando en una entrevista te pregunten por tus puntos fuertes o por cómo resolviste un problema, no respondas con palabras sueltas (<em>«soy muy trabajador»</em>): demuestra lo que dices en <strong>30 segundos</strong> con el <strong>método CAR</strong>:</p>
+<ul>
+<li><strong>C (Contexto):</strong> Dónde ocurrió (<em>«Durante mis prácticas de 2.º en el restaurante...»</em>).</li>
+<li><strong>A (Acción):</strong> Qué hiciste exactamente tú (<em>«...vi un derrame de aceite junto a los fogones en hora punta, lo limpié al momento, puse la señal y avisé al equipo»</em>).</li>
+<li><strong>R (Resultado):</strong> Qué se logró (<em>«...evitamos caídas en el servicio y el jefe de cocina me felicitó por la iniciativa»</em>).</li>
+</ul>
+<p><strong>¿Y después de la entrevista?</strong> Un detalle que diferencia mucho a un candidato profesional es enviar al día siguiente un <strong>mensaje breve de agradecimiento</strong> (solo si ya tenías su correo de contacto):</p>
+<blockquote class="callout"><em>«Buenos días, [Nombre]: Muchas gracias por su tiempo en la entrevista de ayer para el puesto de [puesto]. Tras conocer cómo trabajan, confirmo aún más mi interés y disponibilidad para incorporarme y aportar desde el primer día. Un cordial saludo, [Tu Nombre].»</em></blockquote>
 <h3>En tu estancia en empresa (Dualización — CE 8.d: 2,50 %)</h3>
 <p>En el 3.er trimestre pondrás a prueba todas tus herramientas ante un profesional real del sector (<strong>Actividad 10</strong>):</p>
 <ol>
@@ -496,13 +521,44 @@ function toggleTheme() {
   if (btn) btn.innerHTML = next === 'dark' ? '<i class="bi bi-sun-fill"></i>' : '<i class="bi bi-moon-stars-fill"></i>';
 }
 
+function applySolutionsState(show) {
+  document.body.classList.toggle('hide-solutions', !show);
+  document.querySelectorAll('details.solutions').forEach(d => { d.open = show; });
+  const btn = document.getElementById('solutions-toggle');
+  if (btn) {
+    btn.classList.toggle('btn-warning', show);
+    btn.classList.toggle('text-dark', show);
+    btn.classList.toggle('btn-outline-light', !show);
+    btn.innerHTML = show
+      ? '<i class="bi bi-eye-fill me-1"></i>Soluciones: ON'
+      : '<i class="bi bi-eye-slash-fill me-1"></i>Soluciones: OFF';
+    btn.title = show ? 'Ocultar soluciones y pautas docentes' : 'Mostrar soluciones y pautas docentes';
+  }
+}
+
+(function initSolutions() {
+  const params = new URLSearchParams(window.location.search);
+  let show = localStorage.getItem('ipe-solutions') === '1';
+  if (params.get('soluciones') === '1') show = true;
+  else if (params.get('soluciones') === '0') show = false;
+  applySolutionsState(show);
+})();
+
+function toggleSolutions() {
+  const show = document.body.classList.contains('hide-solutions');
+  localStorage.setItem('ipe-solutions', show ? '1' : '0');
+  applySolutionsState(show);
+}
+
 function toggleAllSolutions(openState) {
-  document.querySelectorAll('details.solutions').forEach(d => { d.open = openState; });
+  applySolutionsState(Boolean(openState));
 }
 
 function printDocument(includeSolutions) {
-  if (typeof includeSolutions === 'boolean') toggleAllSolutions(includeSolutions);
+  const prevShow = !document.body.classList.contains('hide-solutions');
+  if (typeof includeSolutions === 'boolean') applySolutionsState(includeSolutions);
   window.print();
+  if (typeof includeSolutions === 'boolean') applySolutionsState(prevShow);
 }
 
 // Barra de progreso de lectura + TOC activo + botón volver arriba

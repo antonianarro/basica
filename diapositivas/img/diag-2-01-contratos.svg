@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eff6ff"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-6%" y="-6%" width="112%" height="114%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.09"/>
+    </filter>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bgGrad)"/>
+  <text x="400" y="38" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="800" fill="#0f172a">Contratos vigentes, Periodo de prueba y Portal Import@ss</text>
+  <rect x="30" y="68" width="355" height="224" rx="14" fill="#ffffff" stroke="#1e3a8a" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="30" y="68" width="355" height="34" rx="14" fill="#1e3a8a"/>
+  <rect x="30" y="88" width="355" height="14" fill="#1e3a8a"/>
+  <text x="207" y="90" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">MODALIDADES BÁSICAS DE CONTRATO</text>
+  <text x="44" y="126" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Indefinido ordinario: regla general, sin fin.</text>
+  <text x="44" y="147" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Fijo-discontinuo: campañas/temporadas</text>
+  <text x="44" y="168" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">  (no te despiden, te llaman cada campaña).</text>
+  <text x="44" y="189" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Formativos:</text>
+  <text x="44" y="210" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">  - Alternancia (estudios + trabajo pagado).</text>
+  <text x="44" y="231" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">  - Práctica profesional (6-12 m tras título).</text>
+  <text x="44" y="252" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Temporales: SOLO por causa real (pico</text>
+  <text x="44" y="273" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">  producción o sustitución). Sin causa = fijo.</text>
+  <rect x="415" y="68" width="355" height="224" rx="14" fill="#ffffff" stroke="#0f766e" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="415" y="68" width="355" height="34" rx="14" fill="#0f766e"/>
+  <rect x="415" y="88" width="355" height="14" fill="#0f766e"/>
+  <text x="592" y="90" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">PERIODO DE PRUEBA Y ALTA EN SS</text>
+  <text x="429" y="126" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Periodo de prueba: SOLO válido si está</text>
+  <text x="429" y="147" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">  POR ESCRITO en el contrato.</text>
+  <text x="429" y="168" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Cobras sueldo entero y cotizas día 1.</text>
+  <text x="429" y="189" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Alta en Seguridad Social (TGSS):</text>
+  <text x="429" y="210" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">  - Llega SMS oficial de confirmación.</text>
+  <text x="429" y="231" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">  - Compruébalo en Import@ss + Vida Laboral.</text>
+  <text x="429" y="252" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Cubre bajas, accidente laboral desde</text>
+  <text x="429" y="273" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">  día 1 y paro (con 360 días cotizados).</text>
+  <rect x="30" y="308" width="740" height="106" rx="14" fill="#fef3c7" stroke="#d97706" stroke-width="2" filter="url(#cardShadow)"/>
+  <text x="400" y="336" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#92400e">7 CASILLAS ANTES DE FIRMAR: Datos • Tipo/Causa • Grupo • Jornada • Bruto (12/14) • Prueba • Convenio</text>
+  <text x="400" y="366" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#78350f">PROHIBIDO «venir unos días a probar sin contrato» · Ojo con los falsos autónomos (dependencia + horario = laboral)</text>
+  <text x="400" y="392" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#92400e">5 requisitos relación laboral: Personal + Voluntario + Retribuido + Cuenta ajena + Dependiente</text>
+</svg>

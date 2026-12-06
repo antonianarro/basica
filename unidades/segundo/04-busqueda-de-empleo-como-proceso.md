@@ -54,6 +54,10 @@ En este mercado, **buscar trabajo también es un trabajo**: quien manda un curr�
 
 > **¡Regla de oro!** Antes de enviar un solo currículum, responde por escrito a tres preguntas: **¿qué puesto quiero?, ¿dónde puedo llegar cada día a tiempo? y ¿qué tareas reales sé hacer ya gracias a mis prácticas?**
 
+### Búsqueda pasiva vs. búsqueda activa (y cómo no desanimarte)
+
+No basta con subir tu CV a un portal y mirar el móvil esperando milagros: eso es **búsqueda pasiva** (solo reaccionas a lo que aparece). La **búsqueda activa** significa fijarte pequeñas metas semanales bajo tu control —por ejemplo, *«entregar 3 CV esta semana en mano y actualizar mi lista de 15 talleres»*—, porque controlar tu esfuerzo diario reduce los nervios aunque la empresa tarde 10 días en contestar.
+
 ---
 
 ## 2. Planificación, objetivos profesionales y hoja de control
@@ -90,6 +94,13 @@ Si envías candidaturas y no las apuntas, cuando te llamen por teléfono no sabr
 > **Ejemplo en FP Básica (Servicios Administrativos):** Sofía guarda en una carpeta de Google Drive todas las ofertas a las que se inscribe en PDF o captura de pantalla junto con su tabla de registro. Cuando la llaman cinco días después de una asesoría laboral, abre su nota en el móvil en 5 segundos y contesta con seguridad sabiendo exactamente qué funciones pedía el puesto.
 
 > **Ojo con los errores frecuentes:** El error número uno al buscar empleo es el *«envío masivo sin control»* (mandar el mismo CV a 40 empresas de sectores opuestos sin asunto ni registro). Eso no multiplica tus opciones: te deja en evidencia si te llaman y no recuerdas el puesto.
+
+### Cómo crear tu mapa de empresas locales en 20 minutos
+
+Antes de salir a repartir currículums o escribir correos, haz un **listado propio de empresas reales** cerca de tu localidad:
+1. Abre **Google Maps** o el directorio del polígono industrial de tu comarca y busca palabras de tu oficio (*«taller mecánico», «gestoría», «peluquería», «tienda informática», «instalaciones eléctricas», «restaurante»*).
+2. Filtra por transporte público o distancia asumible para ti (máximo 30–40 minutos de trayecto).
+3. Entra 2 minutos en la web o reseñas de cada empresa y apunta en tu libreta: **nombre, dirección, teléfono/correo profesional, horario tranquilo y qué servicio ofrecen**. Con 12 o 15 empresas seleccionadas ya tienes tu ruta real.
 
 ---
 
@@ -137,6 +148,13 @@ Antes de lanzarte solo a aplicaciones privadas, conviene activar los **recursos 
 | **Agencias de Desarrollo Local (ADL) y Bolsa del Instituto** | Ofertas de comercios, talleres y empresas de tu mismo municipio que buscan alumnado del centro. | Visita la web de tu ayuntamiento y consulta periódicamente a tu tutoría o departamento de orientación. |
 
 > **Ejemplo en FP Básica (Electricidad y Electrónica):** Al terminar 2.º en junio, Nerea se da de alta en el servicio autonómico de empleo de su comunidad y pide cita con su orientadora laboral. Gracias a esa inscripción, consigue plaza gratuita en un curso corto de **instalaciones fotovoltaicas básicas** de 60 horas en julio, que añade a su CV y le abre las puertas de una empresa instaladora en septiembre.
+
+### Pasos exactos para apuntarte al paro (DARDE) y a Garantía Juvenil
+
+Cuando termines 2.º curso y quieras trabajar (sin estar matriculado a tiempo completo en otro ciclo), sigue estos pasos gratuitos en orden:
+1. **Reúne tus datos:** DNI/NIE vigente, correo electrónico activo, teléfono móvil, título o resguardo de **Técnico Básico + ESO** y certificado de PRL/cursos.
+2. **Date de alta en tu Servicio Autonómico de Empleo:** Obtendrás tu **DARDE** (documento de alta y renovación de demanda de empleo) y entrarás en ofertas y cursos gratuitos; recuerda renovar («sellar») en la fecha indicada para no perder antigüedad.
+3. **Inscríbete en el Fichero de Garantía Juvenil (si tienes entre 16 y 29 años):** Se tramita gratis con **Cl@ve** o Certificado Digital en la sede del SEPE o con ayuda de tu orientador/ADL, y permite a las empresas contratarte con bonificaciones o incluirte en programas juveniles de formación remunerada.
 
 ### En tu estancia en empresa (Dualización — CE 8.a: 0,50 %)
 

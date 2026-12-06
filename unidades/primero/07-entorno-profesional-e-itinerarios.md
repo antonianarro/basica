@@ -86,6 +86,23 @@ Cuando apruebes 2.º curso y tengas tus dos títulos en la mano, se abren ante t
 
 > **Ejemplo en FP Básica (Mantenimiento de Vehículos):** Álvaro termina 2.º de FP Básica de Mantenimiento de Vehículos. Con su título de Técnico Básico entra de forma **directa** (sin hacer prueba) en el **Grado Medio de Electromecánica de Vehículos Automóviles**. Dos años después podrá incluso hacer un **Grado E** de especialización en vehículos eléctricos e híbridos.
 
+### La FP Dual en el nuevo sistema y tus derechos en prácticas
+
+Con la nueva Ley de FP, **todos los ciclos de Grado Básico y Grado Medio son duales**: aprendes una parte en el instituto y otra parte en una empresa real con tutor educativo y tutor de empresa. Existen dos modalidades que conviene conocer:
+
+| Aspecto | Régimen General (habitual en FPB y muchos GM) | Régimen Intensivo (sobre todo en GM/GS y proyectos duales) |
+| :--- | :--- | :--- |
+| **Tiempo en empresa** | Entre el **25 % y el 35 %** de la duración del ciclo (en FPB es más reducido en 1.º y mayor en 2.º). | A partir del **35 %** de la formación (con estancias largas desde el primer curso o segundo). |
+| **Contrato o remuneración** | **No** hay relación laboral (es periodo formativo; algunas comunidades o proyectos dan ayudas de transporte/beca). | Existe **contrato de formación en alternancia** con sueldo proporcional al tiempo trabajado (o beca regulada según comunidad). |
+| **Seguridad Social** | **¡Sí!** Desde 2024 todo el alumnado en prácticas formativas está dado de alta en la Seguridad Social (cubre contingencias y suma para tu vida laboral sin coste para ti). | Alta plena en Seguridad Social como persona trabajadora contratada. |
+
+### Acceso a Grado Medio, baremos y becas de estudio
+
+Aunque tu título de Técnico Básico te da **acceso directo** a Grado Medio sin examen, recuerda un detalle práctico importante: en ciclos muy solicitados donde hay menos plazas que aspirantes, los institutos ordenan las solicitudes aplicando **criterios de prioridad y nota media** (y reservan un porcentaje de plazas específico para titulados de FP Básica). Por eso conviene:
+- Sacar la **mejor nota media posible en 1.º y 2.º de FPB**.
+- Pedir siempre **varias opciones ordenadas** en tu solicitud (Plan A en 1.ª opción, Plan B en 2.ª y 3.ª).
+- Solicitar en primavera la **Beca del Ministerio de Educación** (cubre cuantías fijas por renta, residencia y excelencia, compatibles con ayudas autonómicas de transporte).
+
 ---
 
 ## 3. Formación permanente, acreditación de competencias y fuentes fiables
@@ -108,8 +125,8 @@ Empezar a trabajar a los 17 o 18 años **no significa cerrar los libros para sie
           +---> 4. ACREDITACIÓN DE COMPETENCIAS (validas años de experiencia sin título)
 ```
 
-- **Acreditación de competencias profesionales:** Es un procedimiento oficial gratuito (convocado de forma abierta y continua) que permite evaluar lo que has aprendido **trabajando en una empresa o con cursos no oficiales** para darte certificados oficiales (Grados A, B o C) o convalidar módulos de FP.
-- **Programa Erasmus+ en FP:** Si continúas tus estudios en Grado Medio (o en centros con proyectos para Grado Básico), **Erasmus+** ofrece **becas económicas** para hacer prácticas en empresas de otros países de la Unión Europea, mejorando tu currículum e idiomas.
+- **Acreditación de competencias profesionales:** Es un procedimiento oficial gratuito (convocado de forma abierta y continua) que permite evaluar lo que has aprendido **trabajando en una empresa o con cursos no oficiales** para darte certificados oficiales (Grados A, B o C) o convalidar módulos de FP. Tiene **tres fases** sencillas: 1) **Asesoramiento** (un asesor te ayuda a reunir tu historial y pruebas), 2) **Evaluación** (demuestras lo que sabes con entrevista o prueba práctica) y 3) **Acreditación y registro** (recibes los módulos acreditados oficiales).
+- **Programa Erasmus+ en FP:** Si continúas tus estudios en Grado Medio (o en centros con proyectos para Grado Básico), **Erasmus+** ofrece **becas económicas** para hacer prácticas en empresas de otros países de la Unión Europea, mejorando tu currículum e idiomas. Además, el portal europeo **Europass** permite crear tu CV y guardar tus certificados en un formato reconocido en toda Europa, y **EURES** ofrece orientación y ofertas seguras en países de la UE.
 
 ### Dónde buscar información oficial (y evitar rumores)
 

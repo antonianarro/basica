@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f0f9ff"/>
+      <stop offset="100%" stop-color="#e0e7ff"/>
+    </linearGradient>
+    <filter id="sh" x="-8%" y="-8%" width="116%" height="118%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#0f172a" flood-opacity="0.11"/>
+    </filter>
+  </defs>
+  <rect width="800" height="440" rx="22" fill="url(#bg)"/>
+  <circle cx="740" cy="60" r="85" fill="#ffffff" opacity="0.35"/>
+  <circle cx="70" cy="390" r="70" fill="#ffffff" opacity="0.30"/>
+  <text x="400" y="38" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="800" fill="#0f172a">Tres vías laborales y 5 criterios de la Relación Laboral</text>
+  <text x="400" y="59" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#475569">Personal · Voluntario · Retribuido · Por cuenta ajena · Dependiente (art. 1 ET)</text>
+
+  <g filter="url(#sh)">
+    <rect x="34" y="84" width="228" height="320" rx="18" fill="#ffffff" stroke="#1e3a8a" stroke-width="2.5"/>
+    <rect x="34" y="84" width="228" height="44" rx="18" fill="#1e3a8a"/>
+    <rect x="34" y="112" width="228" height="16" fill="#1e3a8a"/>
+    <text x="148" y="112" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14.5" font-weight="800" fill="#fff">POR CUENTA AJENA</text>
+    <text x="148" y="158" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#1e3a8a">Asalariado con contrato</text>
+    <text x="50" y="190" font-family="system-ui, sans-serif" font-size="12" fill="#334155">• Regulado por el ET</text>
+    <text x="50" y="214" font-family="system-ui, sans-serif" font-size="12" fill="#334155">• Sueldo mensual fijo</text>
+    <text x="50" y="238" font-family="system-ui, sans-serif" font-size="12" fill="#334155">• Vacaciones 30 días</text>
+    <text x="50" y="262" font-family="system-ui, sans-serif" font-size="12" fill="#334155">• Riesgo lo asume empresa</text>
+    <rect x="50" y="302" width="196" height="82" rx="10" fill="#fee2e2"/>
+    <text x="148" y="328" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#991b1b">OJO: Falso autónomo</text>
+    <text x="148" y="350" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" fill="#7f1d1d">Horario fijo + órdenes =</text>
+    <text x="148" y="368" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" fill="#7f1d1d">contrato laboral obligatorio</text>
+
+    <rect x="286" y="84" width="228" height="320" rx="18" fill="#ffffff" stroke="#d97706" stroke-width="2.5"/>
+    <rect x="286" y="84" width="228" height="44" rx="18" fill="#d97706"/>
+    <rect x="286" y="112" width="228" height="16" fill="#d97706"/>
+    <text x="400" y="112" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14.5" font-weight="800" fill="#fff">POR CUENTA PROPIA</text>
+    <text x="400" y="158" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#b45309">Trabajador autónomo</text>
+    <text x="302" y="190" font-family="system-ui, sans-serif" font-size="12" fill="#334155">• Organizas tu negocio</text>
+    <text x="302" y="214" font-family="system-ui, sans-serif" font-size="12" fill="#334155">• Facturas a tus clientes</text>
+    <text x="302" y="238" font-family="system-ui, sans-serif" font-size="12" fill="#334155">• Alta Hacienda y RETA</text>
+    <text x="302" y="262" font-family="system-ui, sans-serif" font-size="12" fill="#334155">• Asumes riesgo y cuotas</text>
+    <rect x="302" y="302" width="196" height="82" rx="10" fill="#fffbeb"/>
+    <text x="400" y="328" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#92400e">Exclusiones del ET:</text>
+    <text x="400" y="350" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" fill="#78350f">Voluntariado ONG, amistad</text>
+    <text x="400" y="368" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" fill="#78350f">o ayuda familiar sin sueldo</text>
+
+    <rect x="538" y="84" width="228" height="320" rx="18" fill="#ffffff" stroke="#0f766e" stroke-width="2.5"/>
+    <rect x="538" y="84" width="228" height="44" rx="18" fill="#0f766e"/>
+    <rect x="538" y="112" width="228" height="16" fill="#0f766e"/>
+    <text x="652" y="112" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14.5" font-weight="800" fill="#fff">EMPLEO PÚBLICO</text>
+    <text x="652" y="158" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#0f766e">Administraciones Públicas</text>
+    <text x="554" y="190" font-family="system-ui, sans-serif" font-size="12" fill="#334155">• Ayuntamiento / CC.AA.</text>
+    <text x="554" y="214" font-family="system-ui, sans-serif" font-size="12" fill="#334155">• Oposición o bolsa</text>
+    <text x="554" y="238" font-family="system-ui, sans-serif" font-size="12" fill="#334155">• Igualdad, mérito y cap.</text>
+    <text x="554" y="262" font-family="system-ui, sans-serif" font-size="12" fill="#334155">• Gran estabilidad laboral</text>
+    <rect x="554" y="302" width="196" height="82" rx="10" fill="#f0fdfa"/>
+    <text x="652" y="328" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#065f46">Con Técnico Básico/ESO:</text>
+    <text x="652" y="350" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" fill="#115e59">Acceso a plazas de apoyo,</text>
+    <text x="652" y="368" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" fill="#115e59">mantenimiento y subalterno</text>
+  </g>
+
+</svg>

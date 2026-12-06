@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eff6ff"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-6%" y="-6%" width="112%" height="114%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.09"/>
+    </filter>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bgGrad)"/>
+  <text x="400" y="38" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="800" fill="#0f172a">Protección a menores (&lt; 18) y 4 Derechos Fundamentales</text>
+  <rect x="30" y="68" width="355" height="348" rx="14" fill="#ffffff" stroke="#d97706" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="30" y="68" width="355" height="34" rx="14" fill="#d97706"/>
+  <rect x="30" y="88" width="355" height="14" fill="#d97706"/>
+  <text x="207" y="90" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">PROTECCIÓN MENORES (16–17 años)</text>
+  <text x="44" y="126" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Prohibido trabajar a menores de 16 años.</text>
+  <text x="44" y="147" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Autorización de madre/padre/tutor.</text>
+  <text x="44" y="168" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• PROHIBIDO trabajo nocturno (22:00–06:00).</text>
+  <text x="44" y="189" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• PROHIBIDAS horas extraordinarias.</text>
+  <text x="44" y="210" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• PROHIBIDOS trabajos peligrosos/insalubres.</text>
+  <text x="44" y="231" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Máximo 8 horas diarias (sumando formación).</text>
+  <text x="44" y="252" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Descanso 30 min si &gt; 4 h 30 min seguidas.</text>
+  <text x="44" y="273" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Descanso semanal: 2 DÍAS SEGUIDOS mínimo.</text>
+  <text x="44" y="294" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b"></text>
+  <text x="44" y="315" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">Deberes art. 5 ET: buena fe, PRL, EPIs,</text>
+  <text x="44" y="336" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">obediencia legítima y puntualidad.</text>
+  <rect x="415" y="68" width="355" height="348" rx="14" fill="#ffffff" stroke="#1e3a8a" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="415" y="68" width="355" height="34" rx="14" fill="#1e3a8a"/>
+  <rect x="415" y="88" width="355" height="14" fill="#1e3a8a"/>
+  <text x="592" y="90" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">4 DERECHOS FUNDAMENTALES (CE y ET)</text>
+  <text x="429" y="126" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">1. IGUALDAD Y NO DISCRIMINACIÓN:</text>
+  <text x="429" y="147" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">   Mismo salario y trato sin sesgos.</text>
+  <text x="429" y="168" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">2. INTIMIDAD Y CÁMARAS:</text>
+  <text x="429" y="189" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">   Cámaras solo con aviso y nunca en</text>
+  <text x="429" y="210" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">   vestuarios, aseos o zonas de descanso.</text>
+  <text x="429" y="231" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">3. DESCONEXIÓN DIGITAL:</text>
+  <text x="429" y="252" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">   Derecho a NO responder mensajes ni</text>
+  <text x="429" y="273" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">   llamadas fuera de tu horario.</text>
+  <text x="429" y="294" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">4. DIGNIDAD Y ANTI-ACOSO:</text>
+  <text x="429" y="315" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">   Protocolo frente a mobbing o acoso.</text>
+  <text x="429" y="336" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">   Guarda pruebas -&gt; Inspección / Comité.</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eff6ff"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-6%" y="-6%" width="112%" height="114%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.09"/>
+    </filter>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bgGrad)"/>
+  <text x="400" y="38" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="800" fill="#0f172a">Pirámide preventiva de Heinrich y 4 criterios in itinere</text>
+  <polygon points="220,76 300,152 140,152" fill="#dc2626" opacity="0.95"/>
+  <text x="220" y="136" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#fff">1 GRAVE</text>
+  <polygon points="140,158 300,158 340,224 100,224" fill="#ea580c" opacity="0.92"/>
+  <text x="220" y="198" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#fff">10 ACCIDENTES LEVES</text>
+  <polygon points="100,230 340,230 378,296 62,296" fill="#d97706" opacity="0.90"/>
+  <text x="220" y="269" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#fff">30–60 INCIDENTES («casi accidentes»)</text>
+  <polygon points="62,302 378,302 414,368 26,368" fill="#0f766e" opacity="0.92"/>
+  <text x="220" y="341" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#fff">CIENTOS DE CONDICIONES INSEGURAS</text>
+  <rect x="26" y="382" width="388" height="36" rx="10" fill="#e0f2fe" stroke="#0284c7"/>
+  <text x="220" y="405" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#0c4a6e">Si corriges la base a tiempo, evitas la punta</text>
+  <rect x="445" y="76" width="330" height="342" rx="14" fill="#ffffff" stroke="#1e3a8a" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="445" y="76" width="330" height="34" rx="14" fill="#1e3a8a"/>
+  <rect x="445" y="96" width="330" height="14" fill="#1e3a8a"/>
+  <text x="610" y="98" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">Accidente IN ITINERE (4 criterios)</text>
+  <text x="459" y="134" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">1. Finalidad laboral (ir o volver del trabajo)</text>
+  <text x="459" y="155" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">   Sin recados ni desvíos personales.</text>
+  <text x="459" y="176" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">2. Tiempo lógico y directo (cronológico)</text>
+  <text x="459" y="197" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">   Margen normal antes/después de turno.</text>
+  <text x="459" y="218" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">3. Trayecto habitual (topográfico)</text>
+  <text x="459" y="239" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">   Ruta ordinaria domicilio &lt;-&gt; empresa.</text>
+  <text x="459" y="260" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">4. Medio adecuado (mecánico)</text>
+  <text x="459" y="281" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">   A pie, bus, bici, patinete o coche legal.</text>
+  <text x="459" y="302" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b"></text>
+  <text x="459" y="323" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">Si ocurre en jornada yendo a un cliente:</text>
+  <text x="459" y="344" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">-&gt; Accidente EN MISIÓN (trabajo pleno).</text>
+</svg>

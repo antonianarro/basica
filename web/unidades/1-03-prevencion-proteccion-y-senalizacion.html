@@ -8,7 +8,7 @@
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
   <link rel="stylesheet" href="../estilos.css">
 </head>
-<body>
+<body class="hide-solutions">
   <div id="read-progress" class="no-print"></div>
   <nav class="navbar navbar-expand-lg navbar-dark ipe-navbar sticky-top shadow-sm no-print">
     <div class="container-xl">
@@ -60,6 +60,9 @@
           </ul>
         </li>
           <li class="nav-item ms-lg-2 mt-2 mt-lg-0 d-flex flex-wrap gap-1">
+            <button id="solutions-toggle" class="btn btn-sm btn-outline-light" onclick="toggleSolutions()" title="Mostrar u ocultar soluciones y pautas docentes">
+              <i class="bi bi-eye-slash-fill me-1"></i>Soluciones: OFF
+            </button>
             <button class="btn btn-sm btn-outline-light" onclick="printDocument(false)" title="Imprimir o guardar PDF sin soluciones">
               <i class="bi bi-printer me-1"></i>PDF
             </button>
@@ -183,12 +186,13 @@
 <li><strong>Prevención:</strong> Actúa sobre el peligro <strong>antes</strong> de que pueda ocurrir nada para eliminarlo o reducirlo desde la raíz. Por ejemplo: cambiar un producto muy tóxico por otro seguro, reparar un cable pelado o rediseñar una mesa para no doblar la espalda.</li>
 <li><strong>Protección:</strong> Cuando el peligro no se ha podido quitar del todo, <strong>pone una barrera</strong> entre el peligro y las personas para evitar el daño o hacerlo mucho menor.</li>
 </ul>
-<p>Para prevenir de forma ordenada, existen <strong>cinco especialidades técnicas</strong> que trabajan en equipo en las empresas:</p>
+<p>Para prevenir de forma ordenada, existen <strong>cinco disciplinas o especialidades preventivas</strong> que trabajan en equipo en las empresas:</p>
 <ul>
-<li><strong>Seguridad en el Trabajo:</strong> Evita accidentes (caídas, cortes, golpes, incendios, descargas eléctricas).</li>
-<li><strong>Higiene Industrial:</strong> Controla los contaminantes del ambiente (ruido, polvo, gases, vapores, bacterias).</li>
-<li><strong>Ergonomía y Psicosociología:</strong> Adapta el puesto al cuerpo (cargas, posturas, pantallas) y cuida la organización y el ambiente humano.</li>
-<li><strong>Medicina del Trabajo:</strong> Vigila la salud con reconocimientos médicos y primeros auxilios.</li>
+<li><strong>Seguridad en el Trabajo:</strong> Evita accidentes súbitos (caídas, cortes, golpes, incendios, atrapamientos o descargas eléctricas).</li>
+<li><strong>Higiene Industrial:</strong> Mide y controla los contaminantes del ambiente para prevenir enfermedades profesionales (ruido, polvo, gases, vapores, vibraciones o agentes biológicos).</li>
+<li><strong>Ergonomía:</strong> Adapta el puesto, las herramientas, las mesas, las pantallas y los pesos a las medidas y capacidades del cuerpo humano.</li>
+<li><strong>Psicosociología Aplicada:</strong> Cuida la organización del tiempo, el ritmo, los turnos, la carga mental, el estilo de mando y el buen clima laboral.</li>
+<li><strong>Medicina del Trabajo:</strong> Vigila la salud del personal mediante reconocimientos médicos, vacunaciones, estudios epidemiológicos y primeros auxilios.</li>
 </ul>
 <p>La Ley de PRL obliga a seguir siempre este <strong>orden de prioridad</strong> (de lo más eficaz a lo último):</p>
 <pre class="schema"><code>  1. EVITAR EL RIESGO                  (quitar el peligro por completo)
@@ -208,7 +212,15 @@
 <div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Tipo de protección</th><th>¿A quién protege?</th><th>Prioridad legal</th><th>Ejemplos reales en FP Básica</th></tr></thead><tbody><tr><td><strong>Protección colectiva</strong></td><td>A <strong>todas las personas</strong> del aula, taller o empresa al mismo tiempo, sin tener que ponerse nada encima.</td><td><strong>1.ª (Prioritaria)</strong></td><td>• Barandillas en escaleras y plataformas.<br>• Campana extractora de humos en cocina o taller.<br>• Carcasa o resguardo protector en sierra o taladro.<br>• Interruptor diferencial eléctrico.<br>• Alfombrillas antideslizantes en zona de lavado.</td></tr><tr><td><strong>Protección individual (EPI)</strong></td><td>Solo a <strong>la persona que lo lleva puesto</strong> correctamente.</td><td><strong>2.ª (Complemento o último recurso)</strong></td><td>• Gafas integrales o pantalla facial.<br>• Guantes anticorte, dieléctricos, térmicos o de nitrilo.<br>• Casco de seguridad y calzado con puntera reforzada.<br>• Mascarilla FFP2/FFP3 y orejeras antirruido.<br>• Delantal ignífugo o arnés anticaídas.</td></tr></tbody></table></div>
 <blockquote class="callout"><strong>¡Regla de oro!</strong> Nunca sustituyas una protección colectiva por un EPI para ahorrar dinero o tiempo. Si en una cocina falta el extractor de humos, la solución legal es instalar el extractor (colectiva), no repartir mascarillas para aguantar el humo.</blockquote>
 <blockquote class="callout"><strong>Ejemplo en FP Básica (Mantenimiento de Vehículos):</strong> En un taller de coches donde se arrancan motores, primero se conecta la <strong>manguera extractora de gases de escape</strong> al tubo (protección colectiva para todo el taller); después, si se va a lijar pintura, el operario se pone además <strong>gafas y mascarilla FFP2</strong> (EPI individual).</blockquote>
-<blockquote class="callout"><strong>Ejemplo en FP Básica (Cocina y Restauración):</strong> Al trabajar en la zona de planchas y freidoras, la <strong>campana extractora</strong> y las <strong>losetas antideslizantes</strong> protegen a todo el equipo a la vez (colectiva), mientras que los <strong>guantes térmicos</strong> para sacar bandejas y el <strong>calzado cerrado antideslizante</strong> protegen a cada cocinero (EPI).</blockquote></div></section>
+<blockquote class="callout"><strong>Ejemplo en FP Básica (Cocina y Restauración):</strong> Al trabajar en la zona de planchas y freidoras, la <strong>campana extractora</strong> y las <strong>losetas antideslizantes</strong> protegen a todo el equipo a la vez (colectiva), mientras que los <strong>guantes térmicos</strong> para sacar bandejas y el <strong>calzado cerrado antideslizante</strong> protegen a cada cocinero (EPI).</blockquote>
+<h3>Cómo funciona la protección colectiva en los talleres de FP Básica</h3>
+<p>Aunque a veces pasa desapercibida porque ya viene instalada, la protección colectiva funciona de cuatro maneras principales:</p>
+<ul>
+<li><strong>Separación mecánica (resguardos y carcasas):</strong> Tapas transparentes en sierras o taladros que impiden meter la mano, o interruptores de seguridad que paran la máquina en cuanto abres la puerta (<em>enclavamiento</em>).</li>
+<li><strong>Corte automático eléctrico:</strong> El <strong>interruptor diferencial</strong> corta la luz en milésimas de segundo si nota una fuga de corriente hacia una persona, evitando una electrocución mortal; la <strong>toma de tierra</strong> desvía esa corriente peligrosa al suelo.</li>
+<li><strong>Captación en origen (extracción localizada):</strong> Brazos aspiradores junto a soldadores o mesas de lijado y campanas extractoras que recogen el humo o vapor justo donde nace, antes de que llegue a tu cara.</li>
+<li><strong>Seguridad estructural y de paso:</strong> Barandillas firmes de al menos 90 cm en altillos, redes de seguridad, pasillos pintados y suelos antideslizantes.</li>
+</ul></div></section>
 <section id="2-los-equipos-de-protecci-n-individual-epi-elecc" class="card border-0 shadow-sm mb-4 section-card "><div class="card-body p-4"><h2><i class="bi bi-bookmark-fill text-primary"></i> <span>2. Los Equipos de Protección Individual (EPI): elección, uso y mantenimiento</span></h2><p>Un <strong>EPI</strong> es cualquier equipo pensado para que lo lleve o sujete la persona trabajadora con el fin de protegerse frente a uno o varios riesgos concretos.</p>
 <p><em>(¡Atención! Una bata de tela normal, un pantalón de trabajo corriente o una gorra para no mancharse el pelo <strong>NO son un EPI</strong>, porque no protegen frente a un riesgo de accidente o enfermedad).</em></p>
 <h3>Cómo elegir, revisar y cuidar tus EPIs paso a paso</h3>
@@ -224,7 +236,11 @@
 <div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Error frecuente</th><th>Práctica correcta</th></tr></thead><tbody><tr><td>Llevar las gafas de seguridad subidas en la frente «como una diadema».</td><td>Llevarlas puestas sobre los ojos <strong>durante todo el tiempo</strong> que dure la tarea con riesgo.</td></tr><tr><td>Usar unos guantes de látex finos para manejar disolventes o cuchillos afilados.</td><td>Elegir el guante certificado para cada peligro (nitrilo/químico o malla/anticorte).</td></tr><tr><td>Seguir usando un casco golpeado o unas gafas rotas «hasta que acabe la semana».</td><td>Retirar el EPI dañado al momento y solicitar uno nuevo gratuito al tutor o encargado.</td></tr><tr><td>Guardar la mascarilla sucia en el bolsillo junto a las llaves o el móvil.</td><td>Guardarla en una funda o caja limpia y seca separada de polvo o grasa.</td></tr></tbody></table></div>
 <blockquote class="callout"><strong>Ojo en el taller / empresa:</strong> El uso de los EPIs obligatorios es un <strong>deber legal</strong> del trabajador y del alumnado en prácticas. Quitárselos «porque dan calor» o «porque solo es un momento» te deja sin protección y supone incumplir las normas de seguridad del centro.</blockquote>
 <blockquote class="callout"><strong>Ejemplo en FP Básica (Peluquería y Estética):</strong> Al aplicar tintes y decolorantes, la alumna usa <strong>guantes de nitrilo ajustados a su talla</strong> (no valen los de plástico sueltos que se rompen ni prestar los usados) y, si mezcla polvos decolorantes que sueltan nube fina, se coloca mascarilla adecuada mientras funciona la ventilación del local.</blockquote>
-<blockquote class="callout"><strong>Ejemplo en FP Básica (Electricidad y Electrónica):</strong> Para comprobar un cuadro eléctrico que pudiera tener tensión residual o hacer rozas en pared, se usan <strong>guantes dieléctricos</strong> (aislantes) o <strong>calzado de seguridad aislante</strong> y <strong>gafas antichispas</strong>. Unos guantes húmedos o con un pequeño pinchazo pierden su capacidad aislante y deben desecharse al instante.</blockquote></div></section>
+<blockquote class="callout"><strong>Ejemplo en FP Básica (Electricidad y Electrónica):</strong> Para comprobar un cuadro eléctrico que pudiera tener tensión residual o hacer rozas en pared, se usan <strong>guantes dieléctricos</strong> (aislantes) o <strong>calzado de seguridad aislante</strong> y <strong>gafas antichispas</strong>. Unos guantes húmedos o con un pequeño pinchazo pierden su capacidad aislante y deben desecharse al instante.</blockquote>
+<h3>Categorías de EPI y qué debes revisar en su etiqueta</h3>
+<p>No todos los peligros tienen la misma gravedad; por eso la normativa europea clasifica los EPI en <strong>tres categorías</strong> según el riesgo frente al que protegen:</p>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Categoría</th><th>Nivel de riesgo</th><th>Ejemplos habituales</th><th>Qué exige además</th></tr></thead><tbody><tr><td><strong>Categoría I</strong></td><td><strong>Riesgos mínimos</strong> (molestias superficiales)</td><td>Guantes de jardinería ligera o dediles frente a limpieza suave.</td><td>Marcado <strong>CE</strong> del fabricante.</td></tr><tr><td><strong>Categoría II</strong></td><td><strong>Riesgos medios o graves</strong> (pero no mortales directos)</td><td>Casco de obra, calzado con puntera, gafas contra impactos, guantes anticorte.</td><td>Marcado <strong>CE</strong> + examen de un laboratorio europeo autorizado.</td></tr><tr><td><strong>Categoría III</strong></td><td><strong>Riesgos mortales o daños irreversibles</strong></td><td>Arnés anticaídas, guantes dieléctricos de alta tensión, mascarillas FFP3 frente a tóxicos/amianto, orejeras para ruido extremo.</td><td>Marcado <strong>CE + 4 números</strong> (código del organismo que controla la calidad) + <strong>formación práctica obligatoria</strong> antes de usarlos.</td></tr></tbody></table></div>
+<blockquote class="callout"><strong>Fíjate siempre en el folleto informativo:</strong> Todo EPI homologado trae instrucciones en español donde indica exactamente qué talla es, cómo limpiarlo, si caduca (¡los cascos de plástico y filtros químicos caducan aunque parezcan nuevos!) y frente a qué riesgos protege y frente a cuáles NO.</blockquote></div></section>
 <section id="3-se-alizaci-n-de-seguridad-en-el-trabajo-y-pict" class="card border-0 shadow-sm mb-4 section-card "><div class="card-body p-4"><h2><i class="bi bi-bookmark-fill text-primary"></i> <span>3. Señalización de seguridad en el trabajo y pictogramas químicos</span></h2><p>La <strong>señalización de seguridad</strong> es un conjunto de carteles, colores y avisos iguales en toda Europa. Su función es <strong>llamar la atención rápido</strong> sobre un riesgo, prohibir acciones peligrosas, obligar a usar EPIs o guiar hacia salidas y equipos de emergencia.</p>
 <p><strong>¡Importante!</strong> Una señal <strong>nunca elimina el peligro por sí sola</strong>: si pones un cartel de «Suelo resbaladizo» pero dejas un charco de aceite tres días sin limpiar, el peligro sigue ahí.</p>
 <pre class="schema"><code>   FORMA Y COLOR DE LAS SEÑALES DE SEGURIDAD EN EUROPA
@@ -238,7 +254,8 @@
 <p>Además de los carteles en la pared, existen <strong>señales luminosas</strong> (luces intermitentes en puertas de carga o emergencias), <strong>señales acústicas</strong> (sirena de evacuación o pitido de marcha atrás en carretillas) y <strong>señales gestuales</strong> (movimientos codificados de manos para guiar una grúa o vehículo).</p>
 <h3>Pictogramas en envases químicos (etiqueta CLP)</h3>
 <p>En productos de limpieza, peluquería, cocina o taller de pintura verás <strong>rombos blancos con borde rojo</strong> (sistema europeo CLP). Reconocerlos evita quemaduras e intoxicaciones:</p>
-<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Pictograma (dibujo en el rombo rojo)</th><th>Significado</th><th>Peligro principal</th><th>Ejemplos habituales</th></tr></thead><tbody><tr><td><strong>Llama</strong></td><td><strong>Inflamable</strong></td><td>Arde con facilidad cerca de chispas o calor.</td><td>Alcohol, disolventes, aerosoles, laca.</td></tr><tr><td><strong>Tubo echando gotas en mano y metal</strong></td><td><strong>Corrosivo</strong></td><td>Quema gravemente piel, ojos y corroe metales.</td><td>Desatascadores, sosa, ácidos, lejía concentrada.</td></tr><tr><td><strong>Signo de exclamación (<code>!</code>)</strong></td><td><strong>Irritante / Nocivo</strong></td><td>Irrita ojos, piel o garganta si se toca o respira.</td><td>Detergentes industriales, amoniaco doméstico, tintes.</td></tr><tr><td><strong>Calavera y tibias</strong></td><td><strong>Tóxico agudo</strong></td><td>Puede causar daño mortal si se traga, inhala o absorbe.</td><td>Disolventes fuertes, productos fitosanitarios.</td></tr><tr><td><strong>Silueta humana con estrella en pecho</strong></td><td><strong>Peligro grave para la salud</strong></td><td>Daños serios a largo plazo (alergias respiratorias, cáncer).</td><td>Algunas resinas, barnices y combustibles.</td></tr></tbody></table></div>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Pictograma (dibujo en el rombo rojo)</th><th>Significado</th><th>Peligro principal</th><th>Ejemplos habituales</th></tr></thead><tbody><tr><td><strong>Llama</strong></td><td><strong>Inflamable</strong></td><td>Arde con facilidad cerca de chispas o calor.</td><td>Alcohol, disolventes, aerosoles, laca.</td></tr><tr><td><strong>Tubo echando gotas en mano y metal</strong></td><td><strong>Corrosivo</strong></td><td>Quema gravemente piel, ojos y corroe metales.</td><td>Desatascadores, sosa, ácidos, lejía concentrada.</td></tr><tr><td><strong>Signo de exclamación (<code>!</code>)</strong></td><td><strong>Irritante / Nocivo</strong></td><td>Irrita ojos, piel o garganta si se toca o respira.</td><td>Detergentes industriales, amoniaco doméstico, tintes.</td></tr><tr><td><strong>Calavera y tibias</strong></td><td><strong>Tóxico agudo</strong></td><td>Puede causar daño mortal si se traga, inhala o absorbe.</td><td>Disolventes fuertes, productos fitosanitarios.</td></tr><tr><td><strong>Silueta humana con estrella en pecho</strong></td><td><strong>Peligro grave para la salud</strong></td><td>Daños serios a largo plazo (alergias respiratorias, cáncer).</td><td>Algunas resinas, barnices y combustibles.</td></tr><tr><td><strong>Llama sobre un círculo (<code>O</code>)</strong></td><td><strong>Comburente</strong></td><td>Aporta oxígeno y hace arder con violencia otros materiales.</td><td>Agua oxigenada concentrada, decolorantes fuertes, oxígeno medicinal.</td></tr><tr><td><strong>Bombona de gas</strong></td><td><strong>Gas a presión</strong></td><td>Puede explotar si se calienta o caer causando quemaduras por frío.</td><td>Botellas de aire comprimido, gas de soldadura o refrigerantes.</td></tr><tr><td><strong>Árbol y pez muertos</strong></td><td><strong>Peligroso para el medio ambiente</strong></td><td>Contamina ríos, suelos y fauna; <strong>prohibido tirarlo por el desagüe</strong>.</td><td>Restos de pintura al disolvente, aceites usados de motor, biocidas.</td></tr><tr><td><strong>Bomba explotando</strong></td><td><strong>Explosivo</strong></td><td>Puede explotar por calor, golpe, chispa o roce.</td><td>Pirotecnia, ciertos sprays o reactivos inestables.</td></tr></tbody></table></div>
+<blockquote class="callout"><strong>¿Y si una señal es una luz o un sonido?</strong> En una alarma <strong>luminosa</strong> (baliza naranja giratoria en un toro mecánico o luz roja en cabina de pintura), el color sigue las mismas reglas (rojo = peligro/parar, amarillo = precaución, verde = seguro). En una <strong>acústica</strong> (sirena), el sonido continuo suele pedir <strong>evacuación inmediata</strong> y el intermitente <strong>aviso o marcha atrás</strong>. En <strong>señales gestuales</strong> (por ejemplo, dirigir una furgoneta dando marcha atrás en un muelle de carga), el compañero guía debe estar siempre visible para el conductor y con movimientos amplios y claros.</blockquote>
 <h3>Errores frecuentes frente a buenas prácticas en señalización</h3>
 <div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Error frecuente</th><th>Práctica correcta</th></tr></thead><tbody><tr><td>Tapar un extintor o una señal verde de salida con palés o percheros.</td><td>Mantener todas las señales <strong>visibles, iluminadas y con acceso libre</strong>.</td></tr><tr><td>Confundir la señal roja circular (prohibición) con la roja cuadrada (incendios).</td><td>Recordar la forma: <strong>círculo rojo = prohibido</strong>; <strong>cuadrado rojo = fuego/extintor</strong>.</td></tr><tr><td>Usar un producto químico sin mirar el rombo rojo de la etiqueta.</td><td>Leer los pictogramas antes de abrir el bote para elegir guantes, gafas y ventilación.</td></tr></tbody></table></div>
 <blockquote class="callout"><strong>Ejemplo en FP Básica (Comercio y Marketing):</strong> En el almacén de un supermercado hay una señal <strong>amarilla triangular</strong> de «Carretillas elevadoras en movimiento» y un <strong>círculo azul</strong> de «Uso obligatorio de calzado de seguridad». Además, los pasillos pintados con líneas amarillas en el suelo separan por dónde van las personas y por dónde circulan los palés.</blockquote>
@@ -523,13 +540,44 @@ function toggleTheme() {
   if (btn) btn.innerHTML = next === 'dark' ? '<i class="bi bi-sun-fill"></i>' : '<i class="bi bi-moon-stars-fill"></i>';
 }
 
+function applySolutionsState(show) {
+  document.body.classList.toggle('hide-solutions', !show);
+  document.querySelectorAll('details.solutions').forEach(d => { d.open = show; });
+  const btn = document.getElementById('solutions-toggle');
+  if (btn) {
+    btn.classList.toggle('btn-warning', show);
+    btn.classList.toggle('text-dark', show);
+    btn.classList.toggle('btn-outline-light', !show);
+    btn.innerHTML = show
+      ? '<i class="bi bi-eye-fill me-1"></i>Soluciones: ON'
+      : '<i class="bi bi-eye-slash-fill me-1"></i>Soluciones: OFF';
+    btn.title = show ? 'Ocultar soluciones y pautas docentes' : 'Mostrar soluciones y pautas docentes';
+  }
+}
+
+(function initSolutions() {
+  const params = new URLSearchParams(window.location.search);
+  let show = localStorage.getItem('ipe-solutions') === '1';
+  if (params.get('soluciones') === '1') show = true;
+  else if (params.get('soluciones') === '0') show = false;
+  applySolutionsState(show);
+})();
+
+function toggleSolutions() {
+  const show = document.body.classList.contains('hide-solutions');
+  localStorage.setItem('ipe-solutions', show ? '1' : '0');
+  applySolutionsState(show);
+}
+
 function toggleAllSolutions(openState) {
-  document.querySelectorAll('details.solutions').forEach(d => { d.open = openState; });
+  applySolutionsState(Boolean(openState));
 }
 
 function printDocument(includeSolutions) {
-  if (typeof includeSolutions === 'boolean') toggleAllSolutions(includeSolutions);
+  const prevShow = !document.body.classList.contains('hide-solutions');
+  if (typeof includeSolutions === 'boolean') applySolutionsState(includeSolutions);
   window.print();
+  if (typeof includeSolutions === 'boolean') applySolutionsState(prevShow);
 }
 
 // Barra de progreso de lectura + TOC activo + botón volver arriba

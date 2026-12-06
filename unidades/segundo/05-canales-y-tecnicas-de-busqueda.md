@@ -31,6 +31,15 @@ Quien busca trabajo mirando únicamente una aplicación del móvil se pierde má
 
 > **¡Regla de oro!** Si una ETT o cualquier intermediario te dice que te cobra una comisión por buscarte trabajo o te paga por debajo del convenio de la empresa usuaria, **desconfía**: en España la intermediación de las ETT es gratuita para el trabajador y rige la igualdad salarial.
 
+### Qué derechos tienes en una ETT y cómo preparar LinkedIn en FP Básica
+
+- **Tus derechos si te contrata una ETT:** La ETT firma tu contrato y te paga la nómina, pero tú trabajas en la *empresa usuaria* con **las mismas condiciones esenciales** que un trabajador contratado directamente por esa empresa (salario según su convenio, descansos, vacaciones proporcionales y **equipos de protección / PRL gratuitos**). Además, la ETT **nunca** puede descontarte dinero por gestionarte el contrato ni enviarte a sustituir trabajadores en huelga.
+- **Checklist exprés de LinkedIn para empezar con 16–18 años:**
+  1. **Foto clara y sonriente** con fondo neutro (nada de gafas de sol o recortes de fiesta).
+  2. **Titular profesional claro:** por ejemplo, *«Técnico Básico en Informática de Oficina | Prácticas en soporte técnico y gestión documental | PRL Básico»*.
+  3. **Acerca de (3–4 líneas):** qué has estudiado, qué hiciste en prácticas, qué puntos fuertes tienes y qué puestos buscas.
+  4. **Experiencia y Educación:** incluye tu estancia en empresa como experiencia real con 2–3 tareas concretas y sigue a empresas locales de tu sector.
+
 ---
 
 ## 2. El mercado oculto: *networking* y autocandidatura paso a paso
@@ -67,6 +76,10 @@ La **autocandidatura** consiste en ofrecer tu CV a 10–15 empresas reales de tu
 > **Ejemplo en FP Básica (Peluquería y Estética / Electricidad y Electrónica):** Un alumno de Electricidad busca en Google Maps todas las empresas instaladoras y de mantenimiento en un radio de 15 km de su localidad. Selecciona 12, prepara un listado con su dirección y correo, visita 4 en mano entre las 09:30 y las 11:00 con su CV en carpeta y envía correo profesional a las 8 restantes. Dos semanas después una de ellas lo llama para cubrir una baja sin haber publicado anuncio en ningún portal.
 
 > **Ojo con los errores frecuentes:** En autocandidatura presencial, **nunca vayas en hora punta** (por ejemplo, a las 14:00 en un restaurante o un sábado por la tarde en una tienda llena) ni entregues el currículum doblado en el bolsillo o con manchas. Tampoco envíes un correo vacío con solo el archivo adjunto.
+
+### Cómo hacer una ruta física de autocandidatura eficaz (sin perder la mañana)
+
+Si vas a salir a dejar CV en mano por un polígono industrial o calle comercial, organiza la salida como un profesional: lleva **8–10 copias impresas** en una carpeta rígida (sin grapas sueltas ni arrugas), bolígrafo y una libreta; pregunta con educación *«¿Podría hablar un momento con la persona encargada o de selección?»*; sonríe, entrega tu **pitch de 20 segundos**, y nada más salir a la calle apunta en tu libreta **con quién hablaste y qué te respondió** para poder hacer seguimiento si te indican volver otro día.
 
 ---
 
@@ -126,6 +139,14 @@ En redes sociales, mensajería y algunos portales no verificados circulan anunci
 > **Ejemplo en FP Básica (Cocina y Restauración):** A Lucía le llega por un grupo de mensajería un enlace que promete *«Trabajo de ayudante en hotel 5 estrellas: 2.200 € netos, incorporación inmediata sin entrevista. Paga 29 € por Bizum para tramitar tu carnet de manipulador express y envía foto de tu DNI»*. Lucía detecta tres alertas rojas seguidas (sueldo irreal sin entrevista, pago previo por Bizum y petición de DNI por chat), bloquea el contacto y avisa a sus compañeros en clase para que nadie caiga.
 
 > **Ojo con las ofertas falsas:** Ninguna empresa seria te pedirá pagar por trabajar ni te exigirá copia completa de tu DNI, tarjeta sanitaria o número de cuenta bancaria **antes de haber superado la selección y tener un contrato real sobre la mesa**.
+
+### Cuatro trampas digitales frecuentes en jóvenes (y cómo frenarlas)
+
+Además del cobro por Bizum, vigila estas **4 señales de alerta** en redes sociales y chats:
+1. **Ofertas solo a comisión sin contrato ni alta en Seguridad Social:** prometen ganar miles de euros vendiendo productos o captando gente, pero no hay salario fijo ni alta en Seguridad Social (o te obligan a pagar un «kit de inicio» caro).
+2. **Falsos SMS o correos del SEPE / paquetería / bancos (*smishing*):** enlaces raros acortados que imitan un logo oficial pidiendo confirmar datos bancarios con urgencia; la Administración **nunca** pide claves ni tarjetas por enlace SMS.
+3. **Recoger paquetes o recibir transferencias en tu cuenta («mulas bancarias»):** es un **delito grave de blanqueo** disfrazado de «trabajo fácil desde casa»; jamás prestes tu cuenta bancaria ni tu identidad para mover dinero de desconocidos.
+4. **Falsos autónomos en reparto o plataformas:** te prometen trabajo rápido si te das de alta como autónomo el primer día, asumiendo tú cuotas, gasolina y riesgos bajo horarios rígidos de una sola empresa.
 
 ### En tu estancia en empresa (Dualización — CE 8.b y 8.c: 2,00 %)
 

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eff6ff"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-6%" y="-6%" width="112%" height="114%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.09"/>
+    </filter>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bgGrad)"/>
+  <text x="400" y="38" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="800" fill="#0f172a">4 caminos tras 2.º de FPB y Modalidades de FP Dual</text>
+  <rect x="30" y="68" width="355" height="348" rx="14" fill="#ffffff" stroke="#1e3a8a" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="30" y="68" width="355" height="34" rx="14" fill="#1e3a8a"/>
+  <rect x="30" y="88" width="355" height="14" fill="#1e3a8a"/>
+  <text x="207" y="90" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">TUS 4 CAMINOS TRAS TITULAR</text>
+  <text x="44" y="126" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">1. GRADO MEDIO (Acceso directo sin examen)</text>
+  <text x="44" y="147" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">   Misma familia u otra; opción Erasmus+.</text>
+  <text x="44" y="168" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b"></text>
+  <text x="44" y="189" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">2. EMPLEO DIRECTO</text>
+  <text x="44" y="210" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">   Con Técnico Básico, prácticas y PRL.</text>
+  <text x="44" y="231" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b"></text>
+  <text x="44" y="252" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">3. TRABAJAR + FORMACIÓN FLEXIBLE</text>
+  <text x="44" y="273" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">   FP online, matrícula parcial o Grados A-B-C.</text>
+  <text x="44" y="294" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b"></text>
+  <text x="44" y="315" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">4. BACHILLERATO</text>
+  <text x="44" y="336" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">   Con tu título de Graduado en ESO.</text>
+  <text x="44" y="357" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">Fuentes fiables: Orientación, TodoFP, SEPE.</text>
+  <rect x="415" y="68" width="355" height="348" rx="14" fill="#ffffff" stroke="#0f766e" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="415" y="68" width="355" height="34" rx="14" fill="#0f766e"/>
+  <rect x="415" y="88" width="355" height="14" fill="#0f766e"/>
+  <text x="592" y="90" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">CARÁCTER DUAL DE TODA LA FP</text>
+  <text x="429" y="126" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Régimen GENERAL (25–35 % en empresa):</text>
+  <text x="429" y="147" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">  Estancia formativa con tutoría y</text>
+  <text x="429" y="168" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">  ALTA en Seguridad Social desde 2024.</text>
+  <text x="429" y="189" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b"></text>
+  <text x="429" y="210" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Régimen INTENSIVO (desde 35 % empresa):</text>
+  <text x="429" y="231" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">  Contrato de formación en alternancia</text>
+  <text x="429" y="252" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">  con salario o beca regulada.</text>
+  <text x="429" y="273" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b"></text>
+  <text x="429" y="294" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">Acreditación de competencias (3 fases):</text>
+  <text x="429" y="315" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">1) Asesoramiento -&gt; 2) Evaluación -&gt; 3) Registro.</text>
+  <text x="429" y="336" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">¡Atento a becas MEFP en primavera!</text>
+</svg>

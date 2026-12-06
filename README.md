@@ -47,17 +47,21 @@ Apuntes completos del módulo profesional transversal **Itinerario Personal para
 
 | Formato | Carpeta / Archivo | Cómo usarlo |
 | :--- | :--- | :--- |
-| **Web HTML interactiva** | [`web/index.html`](./web/index.html) | Pestañas para **1.º y 2.º curso**, tests autocorregibles y laboratorio RIASEC/DAFO en 1.º Tema 5. |
-| **Cuadernillos para PDF** | [`web/cuadernillo-1-primero.html`](./web/cuadernillo-1-primero.html) / [`web/cuadernillo-2-segundo.html`](./web/cuadernillo-2-segundo.html) | Pulsa **Guardar PDF (alumnado)** o **Guardar PDF (docente, con soluciones)**. |
-| **Diapositivas 16:9** | [`diapositivas/index.html`](./diapositivas/index.html) | Presentaciones offline por tema (`←`, `→`, `Espacio` y `F`). |
+| **Web HTML interactiva** | [`web/index.html`](./web/index.html) | Pestañas para **1.º y 2.º curso**, tests autocorregibles, laboratorio RIASEC/DAFO en 1.º Tema 5 e interruptor **Soluciones: OFF / ON** (o `?soluciones=1`). |
+| **Cuadernillos para PDF** | [`web/cuadernillo-1-primero.html`](./web/cuadernillo-1-primero.html) / [`web/cuadernillo-2-segundo.html`](./web/cuadernillo-2-segundo.html) | Pulsa **Guardar PDF (alumnado, sin soluciones)**, **Guardar PDF (docente, con soluciones)** o **Mostrar / ocultar soluciones**. |
+| **Diapositivas 16:9** | [`diapositivas/index.html`](./diapositivas/index.html) | Presentaciones offline por tema (`←`, `→`, `Espacio`, `F` pantalla completa y **`S`** para mostrar/ocultar soluciones). |
 | **LibreOffice Writer (`.odt`)** | [`documentos/odt/primero/`](./documentos/odt/primero/) y [`documentos/odt/segundo/`](./documentos/odt/segundo/) | Un archivo editable por tema + cuadernillo completo de cada curso. |
 | **Microsoft Word (`.docx`)** | [`documentos/docx/primero/`](./documentos/docx/primero/) y [`documentos/docx/segundo/`](./documentos/docx/segundo/) | Un archivo editable por tema + cuadernillo completo de cada curso. |
-| **Paquete Aules / Moodle** | [`documentos/aules-moodle/`](./documentos/aules-moodle/) | • `IPE_FP_Basica_Aules_Paquete_HTML.zip`: paquete HTML autocontenido.<br>• `IPE_1_FPB_Preguntas_GIFT.txt` (80 preg.), `IPE_2_FPB_Preguntas_GIFT.txt` (60 preg.) y `IPE_FP_Basica_Preguntas_GIFT.txt` (140 preg.). |
+| **Paquete Aules / Moodle** | [`documentos/aules-moodle/`](./documentos/aules-moodle/) | • `IPE_FP_Basica_Aules_Paquete_HTML.zip`: paquete HTML autocontenido.<br>• `IPE_1_FPB_Preguntas_GIFT.txt`, `IPE_2_FPB_Preguntas_GIFT.txt` y `IPE_FP_Basica_Preguntas_GIFT.txt`. |
 
 ### Regenerar todo tras editar algún `.md`
 
 ```bash
+# Modo por defecto: incluye las soluciones con opción de mostrarlas u ocultarlas en web, PDF y diapositivas
 python3 scripts/generar_materiales.py
+
+# Opcional: generar todos los archivos (web, diapositivas, .odt, .docx y ZIP) eliminando las soluciones
+python3 scripts/generar_materiales.py --sin-soluciones
 ```
 
 ---

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eff6ff"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-6%" y="-6%" width="112%" height="114%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.09"/>
+    </filter>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bgGrad)"/>
+  <text x="400" y="38" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="800" fill="#0f172a">Los 4 grandes grupos de factores de riesgo laboral</text>
+  <rect x="30" y="68" width="355" height="165" rx="14" fill="#ffffff" stroke="#dc2626" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="30" y="68" width="355" height="34" rx="14" fill="#dc2626"/>
+  <rect x="30" y="88" width="355" height="14" fill="#dc2626"/>
+  <text x="207" y="90" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">A) SEGURIDAD (provocan accidentes)</text>
+  <text x="44" y="126" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Suelos con grasa/agua, pasillos bloqueados.</text>
+  <text x="44" y="147" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Máquinas sin resguardo, cortes y golpes.</text>
+  <text x="44" y="168" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Electricidad: contacto directo o indirecto.</text>
+  <text x="44" y="189" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Incendios: envases o regletas sobrecargadas.</text>
+  <rect x="415" y="68" width="355" height="165" rx="14" fill="#ffffff" stroke="#0f766e" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="415" y="68" width="355" height="34" rx="14" fill="#0f766e"/>
+  <rect x="415" y="88" width="355" height="14" fill="#0f766e"/>
+  <text x="592" y="90" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">B) MEDIOAMBIENTALES (Higiene Industrial)</text>
+  <text x="429" y="126" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Físicos: ruido (&gt;80/85 dB), calor, luz.</text>
+  <text x="429" y="147" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Químicos: disolventes, tintes, polvos (FDS).</text>
+  <text x="429" y="168" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Biológicos: hongos, bacterias en útiles/restos.</text>
+  <text x="429" y="189" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Entran por nariz, piel, boca o heridas.</text>
+  <rect x="30" y="252" width="355" height="165" rx="14" fill="#ffffff" stroke="#2563eb" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="30" y="252" width="355" height="34" rx="14" fill="#2563eb"/>
+  <rect x="30" y="272" width="355" height="14" fill="#2563eb"/>
+  <text x="207" y="274" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">C) ERGONÓMICOS (carga física/mental)</text>
+  <text x="44" y="310" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Cargas: doblar rodillas, espalda recta.</text>
+  <text x="44" y="331" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Pantallas (PVD): ojos a altura superior, 40–60 cm.</text>
+  <text x="44" y="352" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Movimientos repetitivos o estar 7 h de pie.</text>
+  <text x="44" y="373" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Carga mental por multitarea continua.</text>
+  <rect x="415" y="252" width="355" height="165" rx="14" fill="#ffffff" stroke="#9333ea" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="415" y="252" width="355" height="34" rx="14" fill="#9333ea"/>
+  <rect x="415" y="272" width="355" height="14" fill="#9333ea"/>
+  <text x="592" y="274" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">D) PSICOSOCIALES (organización)</text>
+  <text x="429" y="310" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Prisas imposibles, falta de pausas, turnos.</text>
+  <text x="429" y="331" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Órdenes contradictorias o falta de apoyo.</text>
+  <text x="429" y="352" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Monotonía extrema sin rotación.</text>
+  <text x="429" y="373" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#1e293b">• Mal clima, estrés, burnout o acoso (mobbing).</text>
+</svg>

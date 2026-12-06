@@ -73,6 +73,15 @@ Cuando dudas entre dos o tres caminos parecidos, una **matriz de decisión** te 
 
 > **Ejemplo en FP Básica (Comercio y Marketing / Mantenimiento de Vehículos):** A Pablo le encantan los coches, pero duda entre el Grado Medio de Electromecánica (en un instituto a 20 minutos en tren) o apuntarse con sus dos mejores amigos al Grado Medio de Gestión Administrativa (al lado de casa), aunque odia estar sentado frente a papeles todo el día. Al hacer la **matriz de decisión**, ve que Electromecánica suma 18 puntos y Administración solo 11. Elige Electromecánica pidiendo beca de transporte.
 
+### Cuatro sesgos mentales que te pueden hacer decidir mal
+
+Antes de firmar tu preinscripción o rechazar una oportunidad, comprueba si te está frenando alguno de estos **sesgos**:
+
+- **Efecto rebaño:** Apuntarte a algo *«porque va mi mejor amigo»* o porque está de moda en redes, sin mirar si te gusta ese trabajo diario.
+- **Cortoplacismo:** Elegir un empleo precario y sin formación solo por ganar 200 € rápido este verano, renunciando a un Grado Medio que multiplicaría tu salario y estabilidad en dos años.
+- **Miedo al cambio (zona de confort):** Descartar un ciclo que te encanta solo porque tienes que coger el autobús 20 minutos o conocer compañeros nuevos.
+- **Etiqueta negativa del pasado:** Pensar *«como me costó la ESO antes, ya no valgo para estudiar Grado Medio»*, olvidando que en FP Básica ya estás demostrando que en un oficio práctico sí aprendes y avanzas.
+
 ---
 
 ## 3. Diseño de tu Proyecto Profesional Personal
@@ -119,6 +128,23 @@ Observa el proyecto real de **Mateo**, alumno de 1.º de FP Básica de **Inform�
 | Presentar solicitud de plaza (Plan A + 2.ª opción Plan B) y beca | Junio – Julio | DNI, certificado académico y ayuda de secretaría | Resguardo oficial guardado en PDF |
 
 > **Ejemplo en FP Básica (Peluquería y Estética):** **Paula** sabe que su Plan A es el Grado Medio de Peluquería y Cosmética Capilar, pero por si la nota de acceso se quedara justa en su ciudad, incluye en la misma solicitud como **Plan B** el Grado Medio de Estética y Belleza en el centro vecino y revisa los plazos de beca en abril junto a su tutora.
+
+### Cómo activar tu Plan B si surge un imprevisto (escenarios reales)
+
+Un buen Plan B no es improvisar en septiembre: es saber exactamente qué botón pulsar si cambia el guion:
+
+- **Si quedas en lista de espera de tu Plan A en julio:** No renuncies a las resultas de septiembre ni te quedes parado: matricúlate provisionalmente en tu **2.ª opción (Plan B)** dentro de plazo para no perder la plaza pública mientras esperas las listas de vacantes.
+- **Si surge una necesidad económica en casa:** No abandones la formación del todo. Busca un contrato a media jornada o fin de semana y cambia a **FP presencial vespertina, FP online o matrícula parcial de 2–3 módulos** (o un Certificado Profesional de Grado C).
+- **Si descubres durante las prácticas que esa familia no es lo tuyo:** Con tu **Graduado en ESO / Técnico Básico** obtenido en 2.º puedes cambiar de familia profesional al entrar a Grado Medio (por ejemplo, pasar de Administración a Cocina o de Electricidad a Comercio) sin repetir cursos de atrás.
+
+### Calendario práctico de primavera a septiembre (tu hoja de ruta real)
+
+| Periodo del año | Qué debes hacer sin falta | Dónde / Con quién |
+| :--- | :--- | :--- |
+| **Marzo – Abril** | Revisar ciclos de tu zona, comparar salidas y abrir la solicitud de **Beca MEFP** (aunque aún no tengas nota final). | Tutoría, Departamento de Orientación y web de Becas. |
+| **Mayo – Junio** | Presentar la **preinscripción oficial a Grado Medio** poniendo Plan A (1.ª opción) + Plan B (2.ª y 3.ª opciones). | Secretaría del centro / Sede electrónica autonómica. |
+| **Julio** | Consultar listas provisionales/definitivas y **formalizar matrícula** en el plazo exacto (si faltas un día, pierdes la plaza). | Web Consejería y secretaría del nuevo centro. |
+| **Septiembre** | Atender adjudicaciones extraordinarias / vacantes o inscribirte en cursos **Grado C / Garantía Juvenil** si buscas empleo. | Orientación, SEPE o centro integrado de FP. |
 
 ---
 

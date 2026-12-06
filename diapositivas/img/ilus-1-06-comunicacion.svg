@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f0f9ff"/>
+      <stop offset="100%" stop-color="#e0e7ff"/>
+    </linearGradient>
+    <filter id="sh" x="-8%" y="-8%" width="116%" height="118%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#0f172a" flood-opacity="0.11"/>
+    </filter>
+  </defs>
+  <rect width="800" height="440" rx="22" fill="url(#bg)"/>
+  <circle cx="740" cy="60" r="85" fill="#ffffff" opacity="0.35"/>
+  <circle cx="70" cy="390" r="70" fill="#ffffff" opacity="0.30"/>
+  <text x="400" y="38" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="800" fill="#0f172a">Comunicación profesional: cuerpo, voz y mensajes escritos</text>
+  <text x="400" y="59" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#475569">«Contratamos por lo que sabes, mantenemos por cómo tratas y colaboras»</text>
+
+  <g filter="url(#sh)">
+    <rect x="34" y="84" width="352" height="324" rx="18" fill="#ffffff" stroke="#1e3a8a" stroke-width="2"/>
+    <text x="210" y="116" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="800" fill="#1e3a8a">ESCUCHA ACTIVA Y CUERPO</text>
+    <rect x="54" y="136" width="312" height="58" rx="10" fill="#eff6ff"/>
+    <text x="70" y="160" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#1e40af">✓ Mirada atenta y móvil guardado</text>
+    <text x="70" y="180" font-family="system-ui, sans-serif" font-size="12" fill="#334155">Confirma con tus palabras lo que entendiste.</text>
+    <rect x="54" y="206" width="312" height="58" rx="10" fill="#eff6ff"/>
+    <text x="70" y="230" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#1e40af">✓ Postura abierta y tono calmado</text>
+    <text x="70" y="250" font-family="system-ui, sans-serif" font-size="12" fill="#334155">Evita cruzar brazos, resoplar o gritar.</text>
+    <rect x="54" y="276" width="312" height="110" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="210" y="302" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="800" fill="#0f172a">PRESENTACIÓN ORAL EN 3 PARTES</text>
+    <text x="70" y="326" font-family="system-ui, sans-serif" font-size="12.5" fill="#334155">1. Inicio (15 %): Saluda, nombre y tema.</text>
+    <text x="70" y="348" font-family="system-ui, sans-serif" font-size="12.5" fill="#334155">2. Desarrollo (70 %): 3 ideas + ejemplos.</text>
+    <text x="70" y="370" font-family="system-ui, sans-serif" font-size="12.5" fill="#334155">3. Cierre (15 %): Resumen, gracias y dudas.</text>
+
+    <rect x="414" y="84" width="352" height="324" rx="18" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+    <text x="590" y="116" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="800" fill="#0f766e">CORREO Y WHATSAPP CON TUTOR</text>
+    <rect x="434" y="136" width="312" height="84" rx="10" fill="#fee2e2" stroke="#dc2626"/>
+    <text x="450" y="160" font-family="system-ui, sans-serif" font-size="12.5" font-weight="800" fill="#991b1b">✗ EVITAR SIEMPRE:</text>
+    <text x="450" y="182" font-family="system-ui, sans-serif" font-size="12" fill="#7f1d1d">«ola javi xq yego tarde??», SIN ASUNTO,</text>
+    <text x="450" y="202" font-family="system-ui, sans-serif" font-size="12" fill="#7f1d1d">TODO EN MAYÚSCULAS o audios a las 23:30.</text>
+    <rect x="434" y="234" width="312" height="152" rx="10" fill="#dcfce7" stroke="#16a34a"/>
+    <text x="450" y="258" font-family="system-ui, sans-serif" font-size="12.5" font-weight="800" fill="#166534">✓ MODELO CORRECTO:</text>
+    <text x="450" y="280" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#14532d">Asunto: Aviso retraso médico — Laura Gómez</text>
+    <text x="450" y="302" font-family="system-ui, sans-serif" font-size="12" fill="#14532d">«Buenos días, Javier: Le aviso de que mañana</text>
+    <text x="450" y="322" font-family="system-ui, sans-serif" font-size="12" fill="#14532d">llegaré a las 10:30 por cita médica. Llevaré</text>
+    <text x="450" y="342" font-family="system-ui, sans-serif" font-size="12" fill="#14532d">justificante. Un saludo, Laura (1.º FPB).»</text>
+    <text x="450" y="368" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#0f766e">Barreras a evitar: ruido, jerga, prejuicios.</text>
+  </g>
+
+</svg>
