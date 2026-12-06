@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eff6ff"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" rx="22" fill="url(#bgGrad)"/>
+  
+  <g font-family="system-ui, -apple-system, sans-serif">
+    <text x="40" y="50" font-size="24" font-weight="800" fill="#1e3a8a">Representación y Convenio Colectivo</text>
+    <text x="40" y="76" font-size="14" fill="#475569">Libertad sindical, delegados/comité y mejoras del convenio sobre el Estatuto</text>
+
+    <!-- Izquierda: Representación unitaria -->
+    <g filter="url(#cardShadow)">
+      <rect x="40" y="102" width="340" height="352" rx="16" fill="#ffffff" stroke="#bfdbfe" stroke-width="2"/>
+      <text x="210" y="135" text-anchor="middle" font-size="16" font-weight="800" fill="#1e3a8a">¿Quién defiende a la plantilla?</text>
+
+      <rect x="64" y="156" width="292" height="84" rx="12" fill="#eff6ff" stroke="#93c5fd"/>
+      <text x="82" y="182" font-size="14" font-weight="800" fill="#1d4ed8">Delegados/as de Personal</text>
+      <text x="82" y="203" font-size="12.5" fill="#334155">Empresas pequeñas/medianas (6–49 pers.)</text>
+      <text x="82" y="223" font-size="12" fill="#475569">• 6–10 (voluntario): 1 · 11–30: 1 · 31–49: 3</text>
+
+      <rect x="64" y="254" width="292" height="84" rx="12" fill="#f0fdfa" stroke="#5eead4"/>
+      <text x="82" y="280" font-size="14" font-weight="800" fill="#0f766e">Comité de Empresa</text>
+      <text x="82" y="301" font-size="12.5" fill="#334155">Centros con 50 o más trabajadores</text>
+      <text x="82" y="321" font-size="12" fill="#475569">• Mínimo 5 miembros elegidos cada 4 años</text>
+
+      <rect x="64" y="352" width="292" height="80" rx="12" fill="#fef3c7" stroke="#fcd34d"/>
+      <text x="82" y="378" font-size="14" font-weight="800" fill="#92400e">Sindicatos y Derecho de Huelga</text>
+      <text x="82" y="399" font-size="12.5" fill="#334155">Afiliación libre · Preaviso y servicios mínimos</text>
+      <text x="82" y="418" font-size="12" fill="#475569">Prohibido despedir por afiliarse o hacer huelga</text>
+    </g>
+
+    <!-- Derecha: Jerarquía Convenio mejora Estatuto -->
+    <g filter="url(#cardShadow)">
+      <rect x="405" y="102" width="355" height="352" rx="16" fill="#ffffff" stroke="#99f6e4" stroke-width="2"/>
+      <text x="582" y="135" text-anchor="middle" font-size="16" font-weight="800" fill="#0f766e">¿Qué hace el Convenio Colectivo?</text>
+
+      <rect x="430" y="158" width="305" height="62" rx="12" fill="#e2e8f0"/>
+      <text x="582" y="185" text-anchor="middle" font-size="14" font-weight="800" fill="#1e293b">ESTATUTO DE LOS TRABAJADORES</text>
+      <text x="582" y="205" text-anchor="middle" font-size="12" fill="#475569">Suelo mínimo legal obligatorio en España</text>
+
+      <path d="M582 224 L582 252 M572 242 L582 254 L592 242" fill="none" stroke="#0f766e" stroke-width="3.5" stroke-linecap="round"/>
+
+      <rect x="430" y="258" width="305" height="174" rx="12" fill="#0f766e"/>
+      <text x="582" y="286" text-anchor="middle" font-size="15" font-weight="800" fill="#ffffff">CONVENIO COLECTIVO (MEJORA)</text>
+      <text x="452" y="316" font-size="13" fill="#ecfeff">✓ Tablas salariales por categoría y pluses</text>
+      <text x="452" y="341" font-size="13" fill="#ecfeff">✓ Jornada anual inferior y turnos del sector</text>
+      <text x="452" y="366" font-size="13" fill="#ecfeff">✓ Días extra de vacaciones y permisos</text>
+      <text x="452" y="391" font-size="13" fill="#ecfeff">✓ Pagas extraordinarias (12 o 14 al año)</text>
+      <text x="452" y="416" font-size="12.5" font-weight="700" fill="#99f6e4">¡Tu contrato nunca puede empeorarlo!</text>
+    </g>
+  </g>
+
+</svg>

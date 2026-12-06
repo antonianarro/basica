@@ -13,7 +13,7 @@
       <a href="index.html">Todos los temas</a>
       <a href="../web/unidades/2-04-busqueda-de-empleo-como-proceso.html">Apuntes</a>
       <button onclick="prevSlide()">←</button>
-      <span id="counter" style="min-width:56px;text-align:center;">1 / 13</span>
+      <span id="counter" style="min-width:56px;text-align:center;">1 / 21</span>
       <button onclick="nextSlide()">→</button>
       <button onclick="toggleFullscreen()">Pantalla completa (F)</button>
       <button onclick="window.print()">Imprimir / PDF</button>
@@ -22,146 +22,280 @@
   <div class="progress"><div class="progress-fill" id="progress-fill"></div></div>
   <main class="stage">
     <section class="slide title-slide active">
-              <span class="tag">IPE · 2.º FP Básica · Tema 4</span>
-              <h1>La búsqueda de empleo como proceso</h1>
-              <p>Resultado de Aprendizaje 8 (RA 8 — Parte 1 · 2.º trimestre): Analiza la búsqueda de empleo como un proceso organizado por fases y conoce cómo seleccionan personal las empresas del sector. | Evaluación: 12,00 %+ aula / 0,50 % empresa (RA8.a: 12,50 % + intro RA8.b).</p>
-              <p style="margin-top:2rem;font-size:0.95rem;opacity:0.8;">Usa las flechas ← → o Espacio para avanzar · Pulsa F para pantalla completa</p>
-            </section><section class="slide"><h2>¿Qué vas a aprender en este tema?</h2><ol>
-<li>Entender la estructura básica del <strong>mercado de trabajo</strong> actual (oferta, demanda y qué buscan las empresas en FP Básica).</li>
-<li>Dejar de buscar empleo «a suerte» y organizar la <strong>búsqueda como un proceso por fases</strong>.</li>
-<li>Fijar tus <strong>objetivos profesionales</strong> realistas al acabar 2.º de FP Básica.</li>
-<li>Planificar tu semana y llevar una <strong>agenda o registro de candidaturas</strong>.</li>
-<li>Conocer <strong>cómo seleccionan personal las empresas</strong> desde dentro (entrevistando a tu tutor o RR. HH.).</li>
-</ol></section><section class="slide"><h2>1. El mercado de trabajo y la búsqueda por fases</h2><p>El <strong>mercado de trabajo</strong> es el punto de encuentro entre las <strong>empresas que ofrecen empleo</strong> (necesitan trabajadores) y las <strong>personas que buscan empleo</strong> (ofrecen su formación, tiempo y capacidades).</p>
-<p>En este mercado, <strong>buscar trabajo también es un trabajo</strong>: quien manda un currículum al azar una vez al mes tarda mucho más en encontrar puesto que quien se organiza por fases.</p>
-<pre class="schema"><code>  FASE 1: OBJETIVO        --&gt; ¿Qué puestos busco según mi ciclo y localidad?
+              <div class="title-slide-grid">
+                <div>
+                  <span class="tag">IPE · 2.º FP Básica · Tema 4</span>
+                  <h1>La búsqueda de empleo como proceso</h1>
+                  <p>Resultado de Aprendizaje 8 (RA 8 — Parte 1 · 2.º trimestre): Analiza la búsqueda de empleo como un proceso organizado por fases y conoce cómo seleccionan personal las empresas del sector. | Evaluación: 12,00 %+ aula / 0,50 % empresa (RA8.a: 12,50 % + intro RA8.b).</p>
+                  <p style="margin-top:1.6rem;font-size:0.95rem;opacity:0.85;">Usa las flechas ← → o Espacio para avanzar · Pulsa F para pantalla completa</p>
+                </div>
+                <div class="title-slide-visual"><img src="img/2-04.jpg" alt="Ilustración de La búsqueda de empleo como proceso"></div>
+              </div>
+            </section><section class="slide"><h2>¿Qué vas a aprender en este tema?</h2><div class="slide-split"><div><ol>
+<li>Entender cómo funciona el <strong>mercado de trabajo</strong> actual (oferta laboral, demanda y qué buscan las pymes en personas tituladas en FP Básica).</li>
+<li>Dejar de buscar empleo «a suerte» y organizar la <strong>búsqueda como un proceso en cuatro fases</strong>.</li>
+<li>Fijar <strong>objetivos profesionales realistas</strong> según tu familia profesional, tu localidad y tus opciones de movilidad.</li>
+<li>Planificar tu semana de búsqueda activa con una <strong>agenda realista</strong> y una <strong>hoja de control de candidaturas</strong>.</li>
+<li>Conocer <strong>cómo seleccionan personal las empresas</strong> paso a paso (filtrado de CV, llamada telefónica, entrevista y periodo de prueba) y qué recursos gratuitos ofrecen el <strong>SEPE</strong> y los servicios autonómicos.</li>
+<li>Investigar directamente en tu estancia en empresa los <strong>criterios reales de selección</strong> de tu sector mediante una entrevista breve a tu tutor o responsable de RR. HH.</li>
+</ol></div><figure class="slide-visual-card"><img src="img/2-04.jpg" alt="La búsqueda de empleo como proceso"><figcaption class="slide-visual-caption">Mapa visual del tema</figcaption></figure></div></section><section class="slide"><h2>1. El mercado de trabajo: cómo funciona y qué buscan las empresas</h2><p>El <strong>mercado de trabajo</strong> es el espacio donde se encuentran dos partes que se necesitan mutuamente:</p>
+<ul>
+<li><strong>Oferta de empleo:</strong> las <strong>empresas y entidades</strong> que necesitan contratar trabajadores para cubrir puestos de trabajo.</li>
+<li><strong>Demanda de empleo:</strong> las <strong>personas</strong> que buscan trabajo y ofrecen su formación, habilidades, tiempo y actitud.</li>
+</ul>
+<p><em>(Ojo con no confundir los términos: en economía laboral, quienes «ofertan empleo» son las empresas con vacantes, y quienes «demandan empleo» son las personas trabajadoras, por eso al apuntarte al paro te llaman <strong>demandante de empleo</strong>).</em></p>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Elemento del mercado</th><th>¿Qué significa en la práctica?</th><th>Qué ocurre en sectores de FP Básica</th></tr></thead><tbody><tr><td><strong>Empresas (ofertan puestos)</strong></td><td>Pymes, talleres, comercios, bares, peluquerías u oficinas que necesitan apoyo operativo diario.</td><td>Suelen buscar perfiles prácticos, puntuales, con base técnica y <strong>Prevención de Riesgos Laborales (PRL)</strong> básica.</td></tr><tr><td><strong>Personas candidatas (demandan empleo)</strong></td><td>Alumnado recién titulado en FP Básica y trabajadores con experiencia previa.</td><td>Quien organiza su búsqueda y cuida su imagen profesional destaca frente a quien improvisa.</td></tr><tr><td><strong>Condiciones del puesto</strong></td><td>Salario según convenio colectivo, jornada, horario, tipo de contrato y ubicación.</td><td>Los primeros contratos suelen ser formativos, temporales de inicio o tras buenas prácticas.</td></tr></tbody></table></div>
+<p>En este mercado, <strong>buscar trabajo también es un trabajo</strong>: quien manda un currículum al azar una vez al mes tarda mucho más en encontrar puesto que quien sigue un método ordenado.</p>
+<pre class="schema"><code>  +-------------------------------------------------------------------+
+  |             EL PROCESO DE BÚSQUEDA EN 4 FASES                     |
+  +-------------------------------------------------------------------+
+
+  FASE 1: OBJETIVO        --&gt; ¿Qué puestos busco según mi ciclo y zona?
           |
           v
-  FASE 2: PREPARACIÓN     --&gt; Preparar CV, carta, correo serio y huella digital.
-          |
+  FASE 2: PREPARACIÓN     --&gt; Correo serio, huella digital limpia,
+          |                   CV de 1 página y carta de presentación.
           v
-  FASE 3: PLANIFICACIÓN   --&gt; Dedicar tiempo fijo semanal y usar varios canales.
-          |
+  FASE 3: PLANIFICACIÓN   --&gt; Horario fijo semanal + combinar canales
+          |                   (portales, SEPE, contactos, autocandidatura).
           v
-  FASE 4: SEGUIMIENTO     --&gt; Anotar envíos en una tabla, responder rápido y mejorar
-                              tras cada entrevista o rechazo.</code></pre>
-<blockquote class="callout"><strong>Ejemplo en FP Básica (Mantenimiento de Vehículos / Administración):</strong> Al terminar 2.º, Marta no dice <em>«busco de lo que salga»</em>. Define un <strong>objetivo claro</strong> (<em>«Auxiliar administrativo o recepción en gestorías y empresas de mi comarca»</em>), prepara su CV adaptado a ese puesto, organiza 3 mañanas a la semana para buscar y anota cada candidatura.</blockquote></section><section class="slide"><h2>2. Planificación, objetivos profesionales y fuentes iniciales — Cómo planificar una semana de búsqueda activa (sin agobiarte)</h2><div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Día / Bloque</th><th>Tarea concreta</th><th>Objetivo de seguimiento</th></tr></thead><tbody><tr><td><strong>Lunes (45 min)</strong></td><td>Revisar portales (SEPE/Empléate, servicio autonómico, InfoJobs, Indeed).</td><td>Elegir 2–3 ofertas reales que encajen con tu perfil.</td></tr><tr><td><strong>Martes (30 min)</strong></td><td>Adaptar CV/carta y enviar candidaturas a esas ofertas.</td><td>Anotar empresa, puesto y fecha en tu tabla de control.</td></tr><tr><td><strong>Miércoles (45 min)</strong></td><td><strong>Autocandidatura</strong> en empresas de tu polígono o localidad.</td><td>Entregar 2 CV en mano o vía web («Trabaja con nosotros»).</td></tr><tr><td><strong>Jueves (30 min)</strong></td><td>Mover <strong>red de contactos</strong> y seguir formación corta (idiomas, carnet, curso SEPE).</td><td>Avisar a excompañeros, tutores y conocidos; sumar valor al CV.</td></tr><tr><td><strong>Viernes (20 min)</strong></td><td>Revisar correo, llamadas perdidas y actualizar la tabla de registro.</td><td>Comprobar si conviene hacer seguimiento cordial a alguna empresa.</td></tr></tbody></table></div></section><section class="slide"><h2>2. Planificación, objetivos profesionales y fuentes iniciales — Cómo deciden realmente las empresas a quién contratar</h2><p>Cuando una empresa recibe 40 currículums para un puesto junior o de FP Básica, suele seguir estos filtros:</p>
+  FASE 4: SEGUIMIENTO     --&gt; Anotar todo en una hoja de control, atender
+                              llamadas con profesionalidad y mejorar tras
+                              cada entrevista o respuesta.</code></pre>
+<blockquote class="callout"><strong>Ejemplo en FP Básica (Mantenimiento de Vehículos):</strong> Al terminar 2.º, Hugo no dice <em>«busco de lo que salga»</em>. Define un objetivo concreto: <em>«Ayudante de taller mecánico o cambio rápido de neumáticos y mantenimiento básico en talleres y concesionarios a menos de 20 km de mi pueblo, aprovechando que tengo permiso AM/B o línea de autobús directa»</em>.</blockquote>
+<blockquote class="callout"><strong>¡Regla de oro!</strong> Antes de enviar un solo currículum, responde por escrito a tres preguntas: <strong>¿qué puesto quiero?, ¿dónde puedo llegar cada día a tiempo? y ¿qué tareas reales sé hacer ya gracias a mis prácticas?</strong></blockquote></section><section class="slide"><h2>2. Planificación, objetivos profesionales y hoja de control — Paso 1: Define tu objetivo profesional realista</h2><p>Un buen objetivo profesional tras 2.º de FP Básica debe ser <strong>concreto, alcanzable y flexible</strong>:</p>
+<ul>
+<li><strong>Puestos diana (2 o 3 ocupaciones reales):</strong> usa los nombres que utilizan las empresas (por ejemplo, <em>auxiliar de cocina</em>, <em>ayudante de peluquería</em>, <em>mozo de almacén y reposición</em>, <em>auxiliar administrativo</em>, <em>peón instalador eléctrico</em>, <em>técnico de soporte microinformático junior</em>).</li>
+<li><strong>Radio geográfico real:</strong> calcula cuánto tardas en transporte público, bicicleta, ciclomotor o coche. Nunca te apuntes a una oferta a la que no podrías llegar puntual a las 08:00.</li>
+<li><strong>Disponibilidad y puente formativo:</strong> decide si buscas jornada completa o media jornada para compaginarlo con un <strong>Grado Medio</strong> o cursos certificados.</li>
+</ul></section><section class="slide"><h2>2. Planificación, objetivos profesionales y hoja de control — Paso 2: Agenda semanal modelo de búsqueda activa (sin agobiarte)</h2><p>No hace falta estar 6 horas al día frente a la pantalla; es mucho más eficaz dedicar <strong>3 o 4 bloques fijos a la semana</strong> (alrededor de 3 horas en total) con tareas claras:</p>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Día / Bloque</th><th>Tarea concreta</th><th>Objetivo de control</th></tr></thead><tbody><tr><td><strong>Lunes (45 min)</strong></td><td>Revisar portales (<code>Empléate</code>, servicio autonómico, InfoJobs, Indeed) y tablón del instituto.</td><td>Seleccionar 2–3 ofertas reales que encajen con tus puestos diana.</td></tr><tr><td><strong>Martes (30 min)</strong></td><td>Adaptar el perfil del CV y redactar un breve correo/carta personalizada para esas ofertas.</td><td>Enviar candidaturas limpias en PDF y registrarlas al instante.</td></tr><tr><td><strong>Miércoles (45 min)</strong></td><td><strong>Autocandidatura</strong> en empresas de tu barrio o polígono industrial.</td><td>Entregar 2 CV en mano en horario tranquilo o usar su web (<em>«Trabaja con nosotros»</em>).</td></tr><tr><td><strong>Jueves (30 min)</strong></td><td>Mover <strong>red de contactos</strong> y revisar cursos gratuitos cortos (carnet manipulador, carretillero, inglés, ofimática).</td><td>Avisar a excompañeros, tutores y conocidos; sumar valor real a tu perfil.</td></tr><tr><td><strong>Viernes (20 min)</strong></td><td>Revisar correo (incluida la carpeta de <em>spam</em>), llamadas perdidas y actualizar tu tabla de control.</td><td>Comprobar si conviene hacer seguimiento cordial a candidaturas de hace 10–15 días.</td></tr></tbody></table></div></section><section class="slide"><h2>2. Planificación, objetivos profesionales y hoja de control — Paso 3: Hoja de control o registro de candidaturas</h2><p>Si envías candidaturas y no las apuntas, cuando te llamen por teléfono no sabrás ni qué empresa es. Lleva siempre una tabla como esta (en libreta o en hoja de cálculo):</p>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Fecha</th><th>Empresa y localidad</th><th>Puesto solicitado</th><th>Canal utilizado</th><th>Persona / Teléfono / Correo</th><th>Estado y próximo paso</th></tr></thead><tbody><tr><td>12/05</td><td>Gestoría Levante (Elche)</td><td>Auxiliar administrativo</td><td>Web «Trabaja con nosotros»</td><td><code>rrhh@gestorialevante.es</code></td><td>CV enviado. Revisar respuesta el 22/05.</td></tr><tr><td>14/05</td><td>Supermercados Plaza</td><td>Auxiliar de caja y reposición</td><td>Entrega en mano (encargada)</td><td>Ana (encargada) · 600 111 222</td><td>Entrevista el 19/05 a las 10:30.</td></tr><tr><td>15/05</td><td>Talleres Norte</td><td>Ayudante de mantenimiento</td><td>Portal autonómico</td><td>Ref. oferta #4821</td><td>Preseleccionado en portal. Esperando llamada.</td></tr></tbody></table></div>
+<blockquote class="callout"><strong>Ejemplo en FP Básica (Servicios Administrativos):</strong> Sofía guarda en una carpeta de Google Drive todas las ofertas a las que se inscribe en PDF o captura de pantalla junto con su tabla de registro. Cuando la llaman cinco días después de una asesoría laboral, abre su nota en el móvil en 5 segundos y contesta con seguridad sabiendo exactamente qué funciones pedía el puesto.</blockquote>
+<blockquote class="callout"><strong>Ojo con los errores frecuentes:</strong> El error número uno al buscar empleo es el <em>«envío masivo sin control»</em> (mandar el mismo CV a 40 empresas de sectores opuestos sin asunto ni registro). Eso no multiplica tus opciones: te deja en evidencia si te llaman y no recuerdas el puesto.</blockquote></section><section class="slide"><h2>3. Cómo seleccionan personal las empresas por dentro</h2><p>Entender qué ocurre al otro lado de la mesa te da una ventaja enorme. Cuando una pyme necesita contratar a alguien de FP Básica o nivel inicial, suele pasar por un <strong>embudo de selección</strong> parecido a este:</p>
+<pre class="schema"><code>  [ 40 candidaturas recibidas ]
+              |
+              v   1. Cribado rápido (15-30 segundos por CV)
+  [ 10 perfiles pasan el corte ]
+              |
+              v   2. Llamada telefónica breve (2-4 minutos)
+  [  4 personas citadas ]
+              |
+              v   3. Entrevista + prueba práctica o visita al taller/local
+  [  1 persona contratada ]  --&gt; Periodo de prueba (15 días - 2 meses)</code></pre>
+<h3>Los 4 filtros reales de las pymes</h3>
 <ol>
-<li><strong>Filtro rápido de CV (15–30 segundos):</strong> Busca claridad, buena ortografía, título/prácticas afines, cercanía geográfica o carnet/disponibilidad.</li>
-<li><strong>Llamada telefónica breve:</strong> Comprueba educación al hablar, si sabes a qué puesto te presentaste y tu disponibilidad real.</li>
-<li><strong>Entrevista y prueba práctica o periodo de prueba:</strong> Valora puntualidad, respeto, ganas de aprender y encaje con el equipo actual.</li>
-</ol></section><section class="slide"><h2>2. Planificación, objetivos profesionales y fuentes iniciales — Primeras fuentes de información oficial sobre empleo</h2><p>Antes de lanzarte, conviene darte de alta como demandante de empleo en el <strong>SEPE (<code>sepe.es</code>) y en tu servicio autonómico de empleo</strong> (Labora, SAE, SOC, Lanbide, etc.) y acudir a las bolsas de empleo de tu ayuntamiento o del propio instituto.</p></section><section class="slide"><h2>2. Planificación, objetivos profesionales y fuentes iniciales — En tu estancia en empresa (Dualización — CE 8.a: 0,50 %)</h2><p>En el 2.º trimestre realizarás una <strong>breve entrevista (5–10 minutos) a tu tutor de empresa o responsable de Recursos Humanos</strong> para descubrir de primera mano <strong>cómo selecciona personal esa empresa</strong>, qué valoran más en alguien de FP Básica y qué errores descartan a un candidato. Lo recogerás en el <strong>registro de entrevista breve</strong>.</p></section><section class="slide"><h2>Actividades prácticas — Actividad 1: Define tu objetivo profesional y agenda de búsqueda</h2><p>Completa tu ficha personal de arranque de búsqueda:</p>
+<li><strong>Filtro rápido del CV (15–30 segundos):</strong> El responsable mira el titular, si vives cerca, si tienes la formación básica o prácticas afines, si hay faltas de ortografía y si el correo es serio.</li>
+<li><strong>Llamada telefónica filtro:</strong> Antes de citarte, te llaman para comprobar tu educación, disponibilidad horaria, si sabes a qué puesto optas y cómo te expresas.</li>
+<li class="subitem">Si estás en el autobús, en clase o con mucho ruido, <strong>no improvises gritando</strong>: saluda con educación, di <em>«Disculpe, ahora mismo estoy en un lugar con ruido / en clase; ¿le importa si le devuelvo la llamada en 10 minutos desde un sitio tranquilo?»</em>.</li>
+<li class="subitem">Si tienes una <strong>llamada perdida</strong> de un número desconocido mientras buscas trabajo, devuelve la llamada desde un sitio silencioso diciendo: <em>«Buenos días, soy [Nombre y Apellido], tenía una llamada perdida de este número y estoy en proceso de búsqueda de empleo»</em>.</li>
+<li><strong>Entrevista presencial o prueba práctica:</strong> En FP Básica muchas empresas hacen una <strong>entrevista corta</strong> acompañada de una demostración real (doblar ropa, atender un pedido, cablear un cuadro sencillo, preparar una base en cocina o redactar un correo/hoja de cálculo).</li>
+<li><strong>Periodo de prueba:</strong> Los primeros días tras firmar contrato sirven para confirmar lo que prometiste en la entrevista: puntualidad, trato respetuoso al equipo y clientes, respeto a las normas de seguridad (PRL) y ganas reales de aprender.</li>
+</ol>
+<blockquote class="callout"><strong>Ejemplo en FP Básica (Cocina y Restauración):</strong> En un restaurante familiar de 12 empleados, el jefe de cocina recibe 25 currículums para ayudante de cocina. Descarta 15 de golpe por venir sin teléfono actualizado, con faltas graves o direcciones de correo poco serias. Llama a 6; dos contestan de malas maneras (<em>«¿Quién eres y de qué bar me hablas?»</em>). Cita a los 4 restantes a una prueba de 30 minutos cortando verdura y manteniendo limpio el puesto. Contrata a Marcos, alumno de FP Básica, porque llegó 10 minutos antes, trajo su uniforme limpio y preguntó con educación dónde tirar cada residuo.</blockquote>
+<blockquote class="callout"><strong>¡Regla de oro!</strong> En un perfil inicial de FP Básica, las empresas <strong>no esperan 5 años de experiencia</strong>: buscan a alguien <strong>fiable, puntual, educado, que escuche sin chulería y que cuide las herramientas y a los clientes</strong>.</blockquote></section><section class="slide"><h2>4. Servicios Públicos de Empleo y primeros recursos gratuitos</h2><p>Antes de lanzarte solo a aplicaciones privadas, conviene activar los <strong>recursos públicos gratuitos</strong> que existen para jóvenes de 16 a 29 años:</p>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Recurso oficial</th><th>Qué te ofrece gratuitamente</th><th>Cuándo y cómo usarlo</th></tr></thead><tbody><tr><td><strong>SEPE (<code>sepe.es</code>) y portal <code>Empléate</code></strong></td><td>Ofertas verificadas de todo el país, información sobre contratos y ayudas.</td><td>Al finalizar tu curso o si buscas empleo compatibilizable.</td></tr><tr><td><strong>Servicio Autonómico de Empleo</strong> (Labora, SAE, SOC, Lanbide, SEF, etc.)</td><td>Inscripción como demandante de empleo, citas con orientadores laborales y cursos gratuitos con certificado.</td><td>Pide cita presencial o tramita el alta con <strong>Cl@ve</strong> tras cumplir 16 años y terminar/compaginar estudios.</td></tr><tr><td><strong>Sistema Nacional de Garantía Juvenil</strong></td><td>Programas específicos de contratación juvenil, prácticas remuneradas y formación para jóvenes de 16 a 29 años.</td><td>Inscripción gratuita online cuando no estés cursando estudios reglados a tiempo completo (al acabar FPB si buscas empleo).</td></tr><tr><td><strong>Agencias de Desarrollo Local (ADL) y Bolsa del Instituto</strong></td><td>Ofertas de comercios, talleres y empresas de tu mismo municipio que buscan alumnado del centro.</td><td>Visita la web de tu ayuntamiento y consulta periódicamente a tu tutoría o departamento de orientación.</td></tr></tbody></table></div>
+<blockquote class="callout"><strong>Ejemplo en FP Básica (Electricidad y Electrónica):</strong> Al terminar 2.º en junio, Nerea se da de alta en el servicio autonómico de empleo de su comunidad y pide cita con su orientadora laboral. Gracias a esa inscripción, consigue plaza gratuita en un curso corto de <strong>instalaciones fotovoltaicas básicas</strong> de 60 horas en julio, que añade a su CV y le abre las puertas de una empresa instaladora en septiembre.</blockquote>
+<h3>En tu estancia en empresa (Dualización — CE 8.a: 0,50 %)</h3>
+<p>Durante el 2.º trimestre en tu empresa de prácticas tendrás una oportunidad única: <strong>ver cómo funciona la selección de personal desde dentro</strong>. Para aprovecharla al máximo:</p>
 <ol>
-<li><strong>3 puestos concretos</strong> a los que puedes optar al terminar tu FP Básica (por nombre real de ocupación).</li>
-<li><strong>Tu zona geográfica</strong> de búsqueda (municipios y si dispones de transporte propio o autobús).</li>
-<li><strong>Tu horario semanal fijo</strong> de búsqueda activa (al menos 3 bloques de 30–45 minutos a la semana) y una <strong>tabla de seguimiento</strong> con 5 columnas (<code>Fecha | Empresa | Puesto | Canal usado | Estado</code>).</li>
-</ol></section><section class="slide"><h2>Actividades prácticas — Actividad 2: Estudio de casos — «El error de los 50 currículums iguales»</h2><blockquote class="callout">Pablo termina 2.º de FPB de Comercio y envía el mismo domingo por la noche 50 correos seguidos con el mismo CV genérico a empresas de todo tipo (desde fábricas químicas hasta clínicas dentales), sin asunto en el correo y sin apuntar a qué empresa escribió. Tres días después le llaman de una tienda preguntándole por el puesto de <em>Auxiliar de almacén</em> y Pablo contesta: <em>«¿De qué tienda me habla? Es que envié muchos y no me acuerdo»</em>.</blockquote>
-<p>Responde:</p>
+<li><strong>Prepara la cita con antelación:</strong> pregunta a tu tutor de empresa cuándo le viene bien dedicarte <strong>5–10 minutos tranquilos</strong> (nunca en mitad de una urgencia o pico de clientes).</li>
+<li><strong>Escucha y toma notas reales:</strong> anota palabras exactas que use tu tutor o el responsable de RR. HH. (por ejemplo, si valoran más el carnet B, la puntualidad a primera hora o el trato al cliente).</li>
+<li><strong>Pide revisión y firma:</strong> al terminar, completa la ficha oficial de la <strong>Actividad 10</strong> y pide al tutor/a que la vise con fecha y firma. Esa información te servirá directamente en el Tema 6 para mejorar tu CV y preparar tu entrevista real.</li>
+</ol></section><section class="slide"><h2>Actividades prácticas — Actividad 1: Diccionario visual del mercado de trabajo</h2><p><strong>Modalidad y tiempo estimado:</strong> Individual · 20 minutos. <strong>Criterio de Evaluación (CE):</strong> CE 8.a (comprensión del mercado laboral y del proceso de búsqueda).</p>
+<p>Relaciona en tu cuaderno cada concepto con su definición correcta y redacta <strong>un ejemplo aplicado a tu familia profesional de FP Básica</strong>:</p>
 <ol>
-<li>Señala <strong>3 fallos graves</strong> en el proceso de búsqueda de Pablo.</li>
-<li>¿Qué impresión crees que dio al responder así por teléfono?</li>
-<li>Reorganiza el método de Pablo usando las <strong>4 fases del proceso de búsqueda</strong>.</li>
-</ol></section><section class="slide"><h2>Actividades prácticas — Actividad 3: Registro de entrevista breve al tutor o RR. HH. (Dualización · CE 8.a)</h2><p>Prepara y realiza en tu estancia en empresa esta <strong>entrevista breve (5 preguntas)</strong> a tu tutor o responsable de personal:</p>
-<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Pregunta al tutor de empresa / RR. HH.</th><th>Respuesta resumida</th></tr></thead><tbody><tr><td>1. Cuando necesitan contratar personal de entrada, ¿dónde publican la oferta o cómo buscan candidatos?</td><td></td></tr><tr><td>2. ¿En qué es lo primero que se fijan al mirar un currículum?</td><td></td></tr><tr><td>3. ¿Qué actitud o cualidad valoran más en alguien recién salido de FP Básica?</td><td></td></tr><tr><td>4. ¿Cuál es el error que más hace descartar a un candidato joven en la entrevista?</td><td></td></tr><tr><td>5. ¿Tienen en cuenta el buen desempeño previo en prácticas para futuras contrataciones?</td><td></td></tr></tbody></table></div>
-<p><em>Registro revisado por el tutor de empresa (CE 8.a · 0,50 %):</em> Fecha: __________ · Firma tutor/a: _______________</p>
+<li><em>Oferta de empleo</em> — 2. <em>Demandante de empleo</em> — 3. <em>Cribado de CV</em> — 4. <em>Periodo de prueba</em> — 5. <em>Registro de candidaturas</em> — 6. <em>Garantía Juvenil</em>.</li>
+</ol>
+<ul>
+<li><strong>A.</strong> Primera etapa del contrato para comprobar en el puesto real si trabajador y empresa encajan.</li>
+<li><strong>B.</strong> Puesto vacante que necesita cubrir una empresa.</li>
+<li><strong>C.</strong> Lectura rápida de 15–30 segundos para descartar o preseleccionar currículums.</li>
+<li><strong>D.</strong> Tabla donde anotas fecha, empresa, puesto, canal y estado de cada solicitud.</li>
+<li><strong>E.</strong> Programa europeo gratuito de empleo y formación para jóvenes de 16 a 29 años.</li>
+<li><strong>F.</strong> Persona inscrita en el servicio público de empleo porque busca trabajo.</li>
+</ul></section><section class="slide"><h2>Actividades prácticas — Actividad 2: Cuadro comparativo — Búsqueda improvisada vs. búsqueda planificada</h2><p><strong>Modalidad y tiempo estimado:</strong> En parejas · 25 minutos. <strong>Criterio de Evaluación (CE):</strong> CE 8.a (análisis de la búsqueda como proceso por fases).</p>
+<p>Copia y completa esta tabla comparando cómo actúa alguien que busca empleo «a suerte» frente a alguien que sigue las <strong>4 fases del tema</strong>:</p>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Aspecto del proceso</th><th>Búsqueda improvisada («a lo que salga»)</th><th>Búsqueda planificada en 4 fases</th></tr></thead><tbody><tr><td><strong>Objetivo profesional</strong></td><td></td><td></td></tr><tr><td><strong>Preparación del CV y correo</strong></td><td></td><td></td></tr><tr><td><strong>Tiempo dedicado a la semana</strong></td><td></td><td></td></tr><tr><td><strong>Canales utilizados</strong></td><td></td><td></td></tr><tr><td><strong>Control al recibir una llamada</strong></td><td></td><td></td></tr><tr><td><strong>Qué hace tras un «no» o silencio</strong></td><td></td><td></td></tr></tbody></table></div></section><section class="slide"><h2>Actividades prácticas — Actividad 3: Detecta el error — «¿Qué falla en esta llamada y en este registro?»</h2><p><strong>Modalidad y tiempo estimado:</strong> Individual o en parejas · 25 minutos. <strong>Criterio de Evaluación (CE):</strong> CE 8.a (criterios de selección en pymes y seguimiento).</p>
+<p>Lee estas dos situaciones y localiza <strong>al menos 5 errores graves</strong> en total. Luego reescribe cómo debería haber actuado el candidato:</p>
+<blockquote class="callout"><strong>Situación A (Llamada telefónica):</strong> Suena el móvil de Iván a las 11:15 mientras está con música alta en el parque con amigos. Contesta sin quitar los cascos: <em>«¿Sí? ¿Quién es?... Ah, vale, ¿una peluquería? Pues no sé cuál, tiré papeles por todo el centro. Oye, ¿pagáis mucho o qué? Bueno, llámame luego que ahora estoy liado».</em><br><strong>Situación B (Seguimiento):</strong> Lucía envió 12 correos hace tres semanas desde <code>lulu_fire99@gmail.com</code>. No recuerda a qué empresas escribió, no ha vuelto a abrir su bandeja de entrada ni la carpeta de <em>spam</em> y tiene el buzón de voz lleno.</blockquote>
+<ul>
+<li><strong>Ayuda / Pista de apoyo:</strong> Fíjate en el tono y lugar de la llamada, en la pregunta sobre el salario en el segundo 10, en la falta de tabla de registro, en el nombre del correo y en la revisión del correo/spam.</li>
+<li><strong>Reto extra:</strong> Redacta un <strong>guion breve de 4 líneas</strong> para devolver una llamada perdida de una empresa de tu sector con total naturalidad.</li>
+</ul></section><section class="slide"><h2>Actividades prácticas — Actividad 4: Estudio de caso — «El error de los 50 currículums iguales»</h2><p><strong>Modalidad y tiempo estimado:</strong> Individual · 30 minutos. <strong>Criterio de Evaluación (CE):</strong> CE 8.a (organización por fases y criterios empresariales).</p>
+<blockquote class="callout">Pablo termina 2.º de FPB de Comercio y Marketing y envía el mismo domingo a las 02:30 de la madrugada <strong>50 correos seguidos</strong> con el mismo CV genérico en Word a empresas de todo tipo (desde fábricas químicas hasta clínicas dentales), sin texto en el cuerpo del correo, sin asunto y sin apuntar a qué empresa escribió. Tres días después le llaman de una tienda de deporte preguntándole por el puesto de <em>Auxiliar de almacén y reposición</em> y Pablo contesta: <em>«¿De qué tienda me habla? Es que envié muchos y no me acuerdo»</em>.</blockquote>
+<p>Responde paso a paso:</p>
+<ol>
+<li>Señala <strong>4 fallos graves</strong> en el proceso de búsqueda de Pablo.</li>
+<li>¿Qué impresión crees que se llevó la encargada de la tienda tras esa respuesta telefónica?</li>
+<li>Reorganiza el método completo de Pablo aplicando las <strong>4 fases del proceso de búsqueda</strong> (Objetivo → Preparación → Planificación → Seguimiento).</li>
+</ol></section><section class="slide"><h2>Actividades prácticas — Actividad 5: Producto visual — Mi mapa de objetivo profesional y checklist de arranque</h2><p><strong>Modalidad y tiempo estimado:</strong> Individual · 30 minutos. <strong>Criterio de Evaluación (CE):</strong> CE 8.a (definición de objetivo profesional realista).</p>
+<p>Crea en una hoja o documento digital una <strong>ficha visual de arranque</strong> con cuatro recuadros claros:</p>
+<ol>
+<li><strong>Mis 3 puestos diana</strong> (nombres reales de ocupaciones de tu familia profesional).</li>
+<li><strong>Mi mapa de movilidad</strong> (municipios alcanzables en menos de 35–40 minutos, medios de transporte y horarios disponibles).</li>
+<li><strong>Mis puntos fuertes ya demostrados</strong> (2 tareas técnicas de taller/prácticas + 2 actitudes personales + curso PRL).</li>
+<li><strong>Checklist de preparación inicial</strong> (5 casillas <code>[ ]</code> con lo que debes tener listo antes de empezar a enviar CV).</li>
+</ol></section><section class="slide"><h2>Actividades prácticas — Actividad 6: Role-playing — «¡Ring, ring! Te llaman de la empresa»</h2><p><strong>Modalidad y tiempo estimado:</strong> Por parejas · 30 minutos. <strong>Criterio de Evaluación (CE):</strong> CE 8.a (comunicación en el primer filtro telefónico).</p>
+<p>Por parejas, uno hace de <strong>responsable de tienda/taller/restaurante</strong> y el otro de <strong>persona candidata de FP Básica</strong>, y luego intercambiáis los papeles:</p>
+<ul>
+<li><strong>Escena 1:</strong> Te llaman para confirmar disponibilidad y preguntarte por qué te interesa el puesto.</li>
+<li><strong>Escena 2:</strong> Te llaman justo cuando vas en el autobús con mucho ruido; debes pedir devolver la llamada en 5–10 minutos con educación y luego devolverla correctamente.</li>
+<li><strong>Escena 3:</strong> Tenías una llamada perdida de un número desconocido hace 2 horas y llamas tú.</li>
+</ul>
+<p>Al terminar, tu pareja valora del 1 al 5: <em>saludo, claridad al hablar, conocimiento del puesto y cortesía al despedirse</em>.</p>
+<ul>
+<li><strong>Ayuda / Pista de apoyo:</strong> Ten delante un guion de apoyo con 3 frases clave (<em>«Buenos días, soy [Nombre]»</em>, <em>«Me presenté al puesto de...»</em>, <em>«¿Le viene bien que le devuelva la llamada en 5 minutos?»</em>).</li>
+<li><strong>Reto extra:</strong> Simula que la empresa pregunta por tu <strong>disponibilidad para hacer turnos partidos o fines de semana</strong> y negocia una respuesta honesta y educada.</li>
+</ul></section><section class="slide"><h2>Actividades prácticas — Actividad 7: Trabajo cooperativo y debate — «Comité de selección de una pyme»</h2><p><strong>Modalidad y tiempo estimado:</strong> Grupos de 4 personas · 35 minutos. <strong>Criterio de Evaluación (CE):</strong> CE 8.a (criterios reales de selección en pymes).</p>
+<p>Vuestro grupo dirige una <strong>pequeña empresa de vuestro sector</strong> y necesita contratar a 1 ayudante recién salido de FP Básica. Tenéis 3 candidatos que pasaron el primer filtro:</p>
+<ul>
+<li><strong>Candidato A:</strong> Muy buenas notas técnicas en taller, pero llegó 15 minutos tarde a la entrevista sin avisar y miró el móvil dos veces.</li>
+<li><strong>Candidato B:</strong> Notas normales, hizo sus prácticas con buena valoración de puntualidad, preguntó dudas con educación y vive a 10 minutos andando.</li>
+<li><strong>Candidato C:</strong> Tiene 1 año de experiencia en otro oficio distinto, pero habló mal de su antiguo jefe durante la entrevista y no sabe qué hace vuestra empresa.</li>
+</ul>
+<p>Decidid en grupo <strong>a quién contratáis</strong>, justificad por qué descartáis a los otros dos y exponed al resto de la clase las <strong>3 cualidades que más pesaron en vuestra decisión</strong>.</p></section><section class="slide"><h2>Actividades prácticas — Actividad 8: Supuesto práctico aplicado — Tu agenda semanal y hoja de control</h2><p><strong>Modalidad y tiempo estimado:</strong> Individual · 30 minutos. <strong>Criterio de Evaluación (CE):</strong> CE 8.a (planificación temporal y registro de candidaturas).</p>
+<ol>
+<li>Diseña tu <strong>agenda semanal realista de búsqueda</strong> (3 o 4 bloques fijos de 30–45 minutos compatibles con tu horario actual de clases, prácticas o descanso).</li>
+<li>Crea tu <strong>hoja de control</strong> en hoja de cálculo o libreta con las 6 columnas del apartado 2 (<code>Fecha | Empresa y localidad | Puesto | Canal | Contacto | Estado y próximo paso</code>) y rellena <strong>3 filas modelo</strong> con empresas reales de tu comarca a las que podrías presentarte al terminar 2.º.</li>
+</ol></section><section class="slide"><h2>Actividades prácticas — Actividad 9: Reto digital / Portfolio — Ruta oficial en el SEPE y servicio autonómico</h2><p><strong>Modalidad y tiempo estimado:</strong> Individual · 30 minutos (con móvil u ordenador del aula). <strong>Criterio de Evaluación (CE):</strong> CE 8.a (fuentes oficiales de empleo y formación complementaria).</p>
+<p>Entra en la web oficial del <strong>SEPE</strong> (<code>sepe.es</code>), en el portal <strong><code>Empléate</code></strong> y en la web del <strong>Servicio Público de Empleo de tu comunidad autónoma</strong> y elabora una mini-guía para tu portfolio personal respondiendo:</p>
+<ol>
+<li>¿Cómo se llama el servicio autonómico de empleo de tu comunidad y qué requisitos piden para darte de alta como demandante (edad, DNI/NIE, citas)?</li>
+<li>Localiza <strong>1 oferta real</strong> de tu nivel o sector en <code>Empléate</code> o en tu portal autonómico (anota puesto, localidad y requisitos).</li>
+<li>Localiza <strong>1 curso gratuito</strong> para jóvenes o desempleados que complemente tu título de FP Básica (ej. carnet de manipulador de alimentos, carretilla elevadora, PRL ampliado, ofimática o idiomas).</li>
+</ol></section><section class="slide"><h2>Actividades prácticas — Actividad 10: Registro de entrevista breve al tutor o RR. HH. (Dualización · CE 8.a)</h2><p><strong>Modalidad y tiempo estimado:</strong> Individual en empresa · 15 minutos (5–10 min de entrevista + registro). <strong>Criterio de Evaluación (CE):</strong> CE 8.a (0,50 % evaluación en empresa).</p>
+<p>Prepara y realiza en tu estancia en empresa esta <strong>entrevista breve</strong> a tu tutor de empresa o responsable de personal y completa la ficha oficial:</p>
+<div class="table-responsive my-3"><table class="table table-hover table-bordered align-middle mb-0"><thead class="table-primary"><tr><th>Pregunta al tutor de empresa / RR. HH.</th><th>Respuesta resumida recogida en la empresa</th></tr></thead><tbody><tr><td><strong>1. Cuando necesitáis contratar personal de entrada, ¿dónde publicáis la oferta o cómo buscáis candidatos?</strong></td><td></td></tr><tr><td><strong>2. ¿En qué es lo primero que os fijáis al mirar un currículum durante los primeros segundos?</strong></td><td></td></tr><tr><td><strong>3. ¿Qué actitud o cualidad valoráis más en alguien recién salido de FP Básica?</strong></td><td></td></tr><tr><td><strong>4. ¿Cuál es el error que más hace descartar a un candidato joven en la llamada o en la entrevista?</strong></td><td></td></tr><tr><td><strong>5. ¿Tenéis en cuenta el buen desempeño previo en prácticas para futuras contrataciones?</strong></td><td></td></tr></tbody></table></div>
+<p><strong>Conclusión personal (2 líneas):</strong> ¿Qué aspecto concreto de tu CV o de tu actitud debes reforzar después de escuchar esta entrevista? ____________________________________________________________________________________________________</p>
+<p><em>Registro revisado por el tutor de empresa (CE 8.a · 0,50 %):</em> Fecha: ______________ · Nombre y firma tutor/a: __________________________</p>
 <details class="solutions card border-success-subtle bg-success-subtle bg-opacity-10 p-3 my-3"><summary class="fw-bold text-success-emphasis">Pauta de corrección y criterios de logro (docente)</summary><div class="solutions-body mt-2"><ul>
-<li><strong>Actividad 1:</strong> Puestos coherentes con su familia profesional de FPB, radio realista según transporte y tabla de seguimiento completa.</li>
-<li><strong>Actividad 2:</strong> 1) Enviar de forma indiscriminada sin filtrar puestos, correo sin asunto ni personalización, falta de tabla de registro; 2) Transmite desinterés y desorganización; 3) Aplicar las 4 fases: objetivo definido → preparar materiales → planificar canales → llevar registro de seguimiento.</li>
-<li><strong>Actividad 3 (Dualizada):</strong> Recoge las 5 respuestas de su entrevista breve visadas por el tutor o RR. HH. (0,50 %).</li>
-</ul></div></details></section><section class="slide"><h2>Test de autoevaluación</h2><p><strong>1. ¿Por qué se dice que «buscar empleo es un trabajo»?</strong></p>
+<li><strong>Actividad 1:</strong> Emparejamiento correcto (<code>1-B, 2-F, 3-C, 4-A, 5-D, 6-E</code>) y ejemplo coherente con su familia profesional en cada término.</li>
+<li><strong>Actividad 2:</strong> Contrasta con claridad improvisación frente a método (objetivo definido, CV en PDF adaptado, bloques semanales, multicanal, tabla de control y aprendizaje tras el rechazo).</li>
+<li><strong>Actividad 3:</strong> Identifica al menos 5 fallos (ruido/cascos, desconocer la empresa, preguntar por el salario de malas maneras al principio, cortar la llamada, correo informal, no revisar spam, buzón lleno, ausencia de registro) y redacta un guion cordial de devolución de llamada.</li>
+<li><strong>Actividad 4:</strong> Señala 4 fallos (envío nocturno sin filtrar sectores, Word en vez de PDF, sin asunto ni cuerpo, sin tabla de control), explica la mala imagen dada y aplica correctamente las 4 fases.</li>
+<li><strong>Actividad 5:</strong> Puestos reales de su especialidad, radio viable con tiempo/transporte real, fortalezas concretas y checklist completa.</li>
+<li><strong>Actividad 6:</strong> Role-playing fluido con saludo profesional, gestión adecuada del ruido/llamada perdida y trato respetuoso.</li>
+<li><strong>Actividad 7:</strong> Elige al Candidato B justificando que puntualidad, interés real, respeto y cercanía superan a una mala actitud (A) o falta de discreción y preparación (C).</li>
+<li><strong>Actividad 8:</strong> Agenda compatible con su horario real (mínimo 3 bloques/semana) y tabla de control completa con 3 empresas reales de su comarca.</li>
+<li><strong>Actividad 9:</strong> Identifica correctamente el servicio autonómico de empleo, requisitos reales de alta, 1 oferta real y 1 curso gratuito pertinente para su perfil.</li>
+<li><strong>Actividad 10 (Dualizada · 0,50 %):</strong> Recoge las 5 respuestas de su entrevista breve en empresa, añade su conclusión personal de mejora y presenta fecha y firma del tutor o RR. HH.</li>
+</ul></div></details></section><section class="slide"><h2>Test de autoevaluación</h2><p><strong>1. ¿Qué significan los términos «oferta de empleo» y «demandante de empleo» en el mercado laboral?</strong></p>
+<ul>
+<li>a) La oferta son los trabajadores y la demanda son las tiendas.</li>
+<li>b) Las empresas ofertan puestos vacantes y las personas que buscan trabajo son demandantes de empleo.</li>
+<li>c) Ambos términos significan exactamente lo mismo.</li>
+<li>d) Solo existen ofertas de empleo en los organismos públicos.</li>
+</ul>
+<p><strong>2. ¿Por qué se dice que «buscar empleo es un trabajo»?</strong></p>
 <ul>
 <li>a) Porque hay que pagar dinero para enviar currículums.</li>
 <li>b) Porque requiere fijar objetivos, planificar tiempo semanal, usar varios canales y llevar seguimiento.</li>
 <li>c) Porque solo consiste en esperar a que te llame un amigo.</li>
-<li>d) Porque dura exactamente 8 horas seguidas todos los domingos.</li>
+<li>d) Porque obliga a estar 8 horas seguidas frente al ordenador cada domingo.</li>
 </ul>
-<p><strong>2. ¿Cuál debe ser la PRIMERA fase al iniciar un proceso de búsqueda de empleo?</strong></p>
+<p><strong>3. ¿Cuál debe ser la PRIMERA fase al iniciar un proceso de búsqueda de empleo?</strong></p>
 <ul>
 <li>a) Enviar el mismo CV a mil empresas distintas sin leer qué hacen.</li>
-<li>b) Definir tu objetivo profesional (qué puestos buscas, dónde y con qué perfil).</li>
+<li>b) Definir tu objetivo profesional (qué puestos buscas, en qué zona y con qué disponibilidad).</li>
 <li>c) Comprar ropa antes de saber de qué quieres trabajar.</li>
 <li>d) Borrar tu correo electrónico.</li>
 </ul>
-<p><strong>3. ¿Para qué sirve llevar una tabla o agenda de registro de candidaturas?</strong></p>
+<p><strong>4. ¿Para qué sirve llevar una hoja de control o registro de candidaturas?</strong></p>
 <ul>
-<li>a) Para saber al instante qué puesto ofrecía la empresa cuando te llamen por teléfono y controlar tus avances.</li>
+<li>a) Para saber al instante qué puesto ofrecía la empresa cuando te llamen y controlar tus avances.</li>
 <li>b) Para enseñársela al médico en el reconocimiento.</li>
 <li>c) Para sustituir al título de FP Básica.</li>
-<li>d) No sirve para nada práctico.</li>
+<li>d) No sirve para nada práctico si ya tienes WhatsApp.</li>
 </ul>
-<p><strong>4. ¿Qué dos partes forman el mercado de trabajo?</strong></p>
+<p><strong>5. Cuando una pyme hace el primer cribado rápido de currículums, suele dedicar a cada uno:</strong></p>
 <ul>
-<li>a) Los institutos y los bancos.</li>
-<li>b) Las empresas que ofrecen empleo y las personas que buscan empleo.</li>
-<li>c) Únicamente las tiendas del centro comercial.</li>
-<li>d) Solo el empleo público.</li>
+<li>a) Entre 2 y 3 horas leyendo cada hoja con lupa.</li>
+<li>b) Entre 15 y 30 segundos mirando titular, claridad, localidad y formación o prácticas afines.</li>
+<li>c) Todo el fin de semana completo.</li>
+<li>d) Solo mira el color del borde.</li>
 </ul>
-<p><strong>5. Cuando un departamento de RR. HH. hace un primer filtrado rápido de currículums, suele dedicar a cada uno:</strong></p>
-<ul>
-<li>a) Entre 2 y 3 horas leyendo cada hoja.</li>
-<li>b) Entre 15 y 30 segundos mirando claridad, formación, experiencia/prácticas y datos básicos.</li>
-<li>c) Todo el fin de semana.</li>
-<li>d) Solo mira el color del fondo.</li>
-</ul>
-<p><strong>6. ¿Qué es lo más recomendable si una empresa te llama por teléfono y te pilla en un sitio muy ruidoso o conduciendo?</strong></p>
+<p><strong>6. ¿Qué es lo más recomendable si una empresa te llama por teléfono y te pilla en un sitio muy ruidoso?</strong></p>
 <ul>
 <li>a) Colgar sin decir nada.</li>
-<li>b) Saludar con educación, decir que estás en un lugar con ruido y preguntar si puedes devolver la llamada en 5 minutos desde un sitio tranquilo.</li>
+<li>b) Saludar con educación, explicar que estás en un lugar con ruido y pedir devolver la llamada en 5–10 minutos desde un sitio tranquilo.</li>
 <li>c) Gritar mientras pasa un camión.</li>
-<li>d) Contestar enfadado.</li>
+<li>d) Contestar enfadado preguntando cuánto pagan antes de saludar.</li>
 </ul>
-<p><strong>7. ¿Qué organismo público gestiona tu inscripción como demandante de empleo para acceder a ofertas, cursos y orientación gratuita?</strong></p>
+<p><strong>7. Si ves una llamada perdida de un número desconocido mientras buscas trabajo, ¿qué conviene hacer?</strong></p>
+<ul>
+<li>a) Bloquear el número por si acaso.</li>
+<li>b) Devolver la llamada desde un lugar silencioso presentándote con educación y explicando que estás buscando empleo.</li>
+<li>c) Mandar un emoji por WhatsApp.</li>
+<li>d) No hacer nada nunca.</li>
+</ul>
+<p><strong>8. ¿Qué organismo público gestiona tu inscripción oficial como demandante de empleo para acceder a ofertas, orientación y cursos gratuitos?</strong></p>
 <ul>
 <li>a) El SEPE y el servicio autonómico de empleo de tu comunidad.</li>
 <li>b) La Dirección General de Tráfico.</li>
-<li>c) Una tienda de telefonía.</li>
-<li>d) Europass.</li>
+<li>c) Una tienda de telefonía móvil.</li>
+<li>d) Únicamente una red social de vídeos.</li>
 </ul>
-<p><strong>8. ¿Cuál es un error típico en la fase de seguimiento tras enviar un CV?</strong></p>
+<p><strong>9. ¿Qué es el Sistema Nacional de Garantía Juvenil?</strong></p>
+<ul>
+<li>a) Un descuento para comprar consolas.</li>
+<li>b) Una iniciativa pública gratuita que facilita formación, orientación y oportunidades de empleo a jóvenes de 16 a 29 años.</li>
+<li>c) Una multa por llegar tarde a las prácticas.</li>
+<li>d) Un tipo de contrato sin salario.</li>
+</ul>
+<p><strong>10. ¿Cuál es un error típico en la fase de seguimiento tras enviar un CV?</strong></p>
 <ul>
 <li>a) Guardar una copia de la oferta a la que te inscribiste.</li>
-<li>b) Revisar la carpeta de correo no deseado (spam) por si llegó una respuesta.</li>
-<li>c) No volver a mirar el correo ni contestar llamadas de números desconocidos durante días.</li>
+<li>b) Revisar la carpeta de correo no deseado (<em>spam</em>) por si llegó una respuesta.</li>
+<li>c) No volver a mirar el correo ni revisar llamadas perdidas durante semanas.</li>
 <li>d) Anotar qué preguntas te costaron en una entrevista para mejorarlas.</li>
 </ul>
-<p><strong>9. Para un puesto de entrada tras la FP Básica, las empresas suelen valorar muchísimo junto a la formación técnica:</strong></p>
+<p><strong>11. Para un puesto de entrada tras la FP Básica, ¿qué suelen valorar más las pymes junto con la formación básica?</strong></p>
 <ul>
 <li>a) Tener 20 años de experiencia directiva.</li>
-<li>b) Puntualidad, actitud responsable, buena comunicación y ganas de aprender.</li>
+<li>b) Puntualidad, actitud responsable, trato respetuoso, seguridad laboral (PRL) y ganas de aprender.</li>
 <li>c) Haber faltado mucho sin avisar.</li>
-<li>d) Tener muchos seguidores en TikTok.</li>
+<li>d) Tener muchos seguidores en redes sociales.</li>
 </ul>
-<p><strong>10. ¿Qué ventaja tiene conocer cómo selecciona personal la empresa donde haces las prácticas?</strong></p>
+<p><strong>12. ¿Para qué sirve entrevistar brevemente a tu tutor o RR. HH. sobre cómo seleccionan personal en tu empresa de prácticas?</strong></p>
 <ul>
-<li>a) Te permite adaptar tu CV y preparar mejor futuras entrevistas reales del mismo sector.</li>
-<li>b) Ninguna, cada empresa elige al azar con un sorteo.</li>
-<li>c) Sirve para evitar tener que hacer un currículum.</li>
-<li>d) Te exime de cumplir las normas de PRL.</li>
+<li>a) Para copiar su firma en otros documentos.</li>
+<li>b) Para conocer los criterios reales del sector y adaptar mejor tu futuro CV y tus entrevistas.</li>
+<li>c) Para evitar tener que hacer un currículum.</li>
+<li>d) Para saltarte el periodo de prueba.</li>
 </ul>
 <details class="solutions card border-success-subtle bg-success-subtle bg-opacity-10 p-3 my-3"><summary class="fw-bold text-success-emphasis">Ver soluciones del test (haz clic para desplegar)</summary><div class="solutions-body mt-2"><ol>
-<li><strong>b)</strong> La búsqueda organizada multiplica las oportunidades frente al envío improvisado.</li>
-<li><strong>b)</strong> Sin objetivo profesional definido es imposible adaptar el CV ni elegir bien las ofertas.</li>
-<li><strong>a)</strong> Evita situaciones incómodas al recibir llamadas y permite analizar qué canales funcionan mejor.</li>
-<li><strong>b)</strong> Demanda y oferta laboral interactúan en el mercado de trabajo.</li>
-<li><strong>b)</strong> Por eso la presentación limpia y la síntesis en 1 página son esenciales.</li>
-<li><strong>b)</strong> Mostrar calma y profesionalidad en la primera llamada da muy buena imagen.</li>
-<li><strong>a)</strong> Inscribirse como demandante da acceso oficial a intermediación laboral y formación gratuita.</li>
-<li><strong>c)</strong> Estar localizable y revisar correo/spam es clave durante procesos abiertos.</li>
-<li><strong>b)</strong> En perfiles junior la actitud y fiabilidad marcan la diferencia en la selección.</li>
-<li><strong>a)</strong> Entender el criterio real del empleador permite alinear tu candidatura con lo que buscan.</li>
-</ol></div></details></section><section class="slide"><h2>Resumen rápido del tema</h2><ul>
-<li>Buscar empleo funciona mejor como un <strong>proceso en 4 fases</strong>: <strong>Objetivo → Preparación → Planificación → Seguimiento</strong>.</li>
-<li>Define puestos concretos de tu familia profesional y organiza bloques semanales fijos de búsqueda.</li>
-<li>Lleva siempre una <strong>tabla de seguimiento</strong> para saber exactamente a qué empresas te presentaste.</li>
-<li>Inscríbete en el <strong>SEPE / servicio autonómico de empleo</strong> y comprende cómo filtran CV y llamadas las empresas.</li>
-<li>En tu empresa entrevistarás brevemente a tu tutor o RR. HH. sobre sus <strong>criterios reales de selección</strong>.</li>
-</ul></section><section class="slide"><h2>Glosario</h2><ul>
-<li><strong>Candidatura:</strong> Solicitud formal (CV + mensaje/carta) que presenta una persona para optar a un puesto de trabajo.</li>
+<li><strong>b)</strong> En el mercado laboral, las empresas ofertan puestos vacantes y las personas demandan empleo.</li>
+<li><strong>b)</strong> La búsqueda organizada en fases multiplica las oportunidades frente al envío improvisado.</li>
+<li><strong>b)</strong> Sin objetivo profesional definido es imposible elegir bien las ofertas ni adaptar el CV.</li>
+<li><strong>a)</strong> Evita contestar «no me acuerdo» al recibir llamadas y permite evaluar qué canales funcionan mejor.</li>
+<li><strong>b)</strong> Por eso la claridad visual, la buena ortografía y la síntesis en 1 página son esenciales.</li>
+<li><strong>b)</strong> Mostrar calma y educación en la primera llamada da muy buena imagen profesional.</li>
+<li><strong>b)</strong> Devolver la llamada con educación evita perder citas de entrevista importantes.</li>
+<li><strong>a)</strong> El SEPE (<code>Empléate</code>) y el servicio autonómico ofrecen intermediación laboral y formación gratuita.</li>
+<li><strong>b)</strong> Está orientado precisamente a apoyar la inserción laboral de jóvenes menores de 30 años.</li>
+<li><strong>c)</strong> Estar localizable y revisar correo y <em>spam</em> es clave cuando tienes candidaturas abiertas.</li>
+<li><strong>b)</strong> En puestos iniciales la fiabilidad, el respeto y la actitud marcan la diferencia en la selección.</li>
+<li><strong>b)</strong> Entender el criterio real de las empresas del sector alinea tu candidatura con lo que buscan.</li>
+</ol></div></details></section><section class="slide"><h2>Resumen rápido del tema</h2><div class="slide-split"><div><ul>
+<li>En el <strong>mercado de trabajo</strong>, las <strong>empresas ofertan vacantes</strong> y las <strong>personas demandan empleo</strong>; buscar trabajo de forma organizada ahorra tiempo y multiplica resultados.</li>
+<li>Aplica siempre el <strong>proceso en 4 fases</strong>: <strong>Objetivo → Preparación → Planificación → Seguimiento</strong>.</li>
+<li>Fija <strong>2 o 3 puestos diana</strong> de tu familia profesional, calcula un <strong>radio geográfico realista</strong> y dedica <strong>3 o 4 bloques fijos semanales</strong>.</li>
+<li>Registra cada solicitud en una <strong>hoja de control</strong> para saber en segundos qué empresa te llama y hacer seguimiento.</li>
+<li>Las pymes filtran en cuatro pasos: <strong>cribado rápido de CV (15–30 s)</strong>, <strong>llamada telefónica</strong>, <strong>entrevista/prueba práctica</strong> y <strong>periodo de prueba</strong>.</li>
+<li>Apóyate en los <strong>Servicios Públicos de Empleo</strong> (<strong>SEPE / Empléate</strong>, servicio autonómico, <strong>Garantía Juvenil</strong>, ADL y bolsa del centro).</li>
+<li>En tu estancia en empresa entrevistarás a tu tutor o RR. HH. para conocer sus <strong>criterios reales de selección</strong> (<strong>CE 8.a</strong>).</li>
+</ul></div><figure class="slide-visual-card"><img src="img/2-04.jpg" alt="La búsqueda de empleo como proceso"><figcaption class="slide-visual-caption">Ideas clave del tema</figcaption></figure></div></section><section class="slide"><h2>Glosario</h2><ul>
+<li><strong>Agenda de búsqueda:</strong> Horario semanal fijo que reservas para revisar ofertas, adaptar envíos, mover contactos y hacer seguimiento.</li>
+<li><strong>Candidatura:</strong> Solicitud formal (CV + mensaje o carta) que presenta una persona para optar a un puesto de trabajo.</li>
+<li><strong>Cribado de CV:</strong> Primera selección rápida (15–30 segundos) que hace una empresa para descartar o preseleccionar currículums.</li>
 <li><strong>Demandante de empleo:</strong> Persona inscrita oficialmente en los servicios públicos de empleo porque busca trabajo o mejorar el actual.</li>
-<li><strong>Mercado de trabajo:</strong> Conjunto de relaciones entre empresas que necesitan trabajadores y personas que buscan empleo.</li>
-<li><strong>Proceso de selección:</strong> Serie de pasos (filtrado de CV, entrevista, prueba práctica) que sigue una empresa para elegir al candidato adecuado.</li>
-<li><strong>Registro de candidaturas:</strong> Cuadro de control personal donde anotas fechas, empresas, puestos, canal utilizado y respuestas recibidas.</li>
-<li><strong>Servicio Público de Empleo:</strong> Organismo oficial (SEPE y servicio autonómico) que gestiona ofertas, orientación y cursos gratuitos.</li>
+<li><strong>Garantía Juvenil:</strong> Programa público gratuito dirigido a jóvenes de 16 a 29 años para facilitar formación, orientación y contratación.</li>
+<li><strong>Mercado de trabajo:</strong> Conjunto de relaciones entre empresas que ofertan puestos vacantes y personas que demandan empleo.</li>
+<li><strong>Objetivo profesional:</strong> Meta laboral concreta (puestos diana, zona geográfica y disponibilidad) que guía tu búsqueda.</li>
+<li><strong>Periodo de prueba:</strong> Tramo inicial de un contrato en el que empresa y trabajador comprueban en la práctica si el puesto encaja.</li>
+<li><strong>Registro de candidaturas (hoja de control):</strong> Tabla personal donde anotas fechas, empresas, puestos, canal usado, contactos y estado de cada solicitud.</li>
+<li><strong>Servicio Público de Empleo:</strong> Organismo oficial gratuito (<strong>SEPE</strong> y servicio autonómico) que gestiona ofertas, orientación laboral y cursos formativos.</li>
 </ul></section>
   </main>
   <script>const slides = Array.from(document.querySelectorAll('.slide'));

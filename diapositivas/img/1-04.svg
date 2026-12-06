@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eff6ff"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" rx="22" fill="url(#bgGrad)"/>
+  
+  <g font-family="system-ui, -apple-system, sans-serif">
+    <text x="40" y="50" font-size="24" font-weight="800" fill="#1e3a8a">Emergencias, Fuego y Primeros Auxilios</text>
+    <text x="40" y="76" font-size="14" fill="#475569">Evacuación segura, extinción de conatos y conducta P.A.S.</text>
+
+    <!-- Bloque 1: Triángulo del fuego y extintor -->
+    <g filter="url(#cardShadow)">
+      <rect x="40" y="102" width="340" height="352" rx="16" fill="#ffffff" stroke="#fecaca" stroke-width="2"/>
+      <text x="210" y="134" text-anchor="middle" font-size="16" font-weight="800" fill="#b91c1c">Triángulo del Fuego y Extinción</text>
+
+      <polygon points="210,160 120,300 300,300" fill="#fff7ed" stroke="#ea580c" stroke-width="4" stroke-linejoin="round"/>
+      <text x="210" y="255" text-anchor="middle" font-size="18" font-weight="800" fill="#c2410c">FUEGO</text>
+      <rect x="148" y="142" width="124" height="28" rx="8" fill="#ea580c"/>
+      <text x="210" y="161" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">COMBURENTE (O₂)</text>
+      <rect x="65" y="294" width="125" height="28" rx="8" fill="#dc2626"/>
+      <text x="127" y="313" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">COMBUSTIBLE</text>
+      <rect x="230" y="294" width="125" height="28" rx="8" fill="#f59e0b"/>
+      <text x="292" y="313" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">CALOR</text>
+
+      <rect x="62" y="342" width="296" height="92" rx="12" fill="#fef2f2" stroke="#fca5a5"/>
+      <text x="210" y="366" text-anchor="middle" font-size="13" font-weight="800" fill="#991b1b">¡NUNCA agua en electricidad ni aceite!</text>
+      <text x="210" y="388" text-anchor="middle" font-size="12" fill="#334155">• Polvo ABC: general · CO₂: cuadros eléctricos</text>
+      <text x="210" y="408" text-anchor="middle" font-size="12" fill="#334155">• Apunta siempre a la BASE de la llama</text>
+      <text x="210" y="426" text-anchor="middle" font-size="12" fill="#334155">• Salida siempre a tu espalda · Evacua sin ascensor</text>
+    </g>
+
+    <!-- Bloque 2: Conducta PAS -->
+    <g filter="url(#cardShadow)">
+      <rect x="405" y="102" width="355" height="352" rx="16" fill="#ffffff" stroke="#99f6e4" stroke-width="2"/>
+      <text x="582" y="134" text-anchor="middle" font-size="16" font-weight="800" fill="#0f766e">Conducta P.A.S. (Orden obligatorio)</text>
+
+      <rect x="430" y="155" width="305" height="72" rx="12" fill="#eff6ff" stroke="#93c5fd"/>
+      <circle cx="465" cy="191" r="20" fill="#1d4ed8"/>
+      <text x="465" y="197" text-anchor="middle" font-size="18" font-weight="800" fill="#ffffff">P</text>
+      <text x="498" y="184" font-size="14.5" font-weight="800" fill="#1e3a8a">PROTEGER</text>
+      <text x="498" y="205" font-size="12" fill="#334155">Asegura la zona, corta corriente o tráfico</text>
+
+      <rect x="430" y="242" width="305" height="72" rx="12" fill="#fef2f2" stroke="#fca5a5"/>
+      <circle cx="465" cy="278" r="20" fill="#dc2626"/>
+      <text x="465" y="284" text-anchor="middle" font-size="18" font-weight="800" fill="#ffffff">A</text>
+      <text x="498" y="271" font-size="14.5" font-weight="800" fill="#991b1b">AVISAR AL 112</text>
+      <text x="498" y="292" font-size="12" fill="#334155">Dónde, qué ha pasado, heridos y estado</text>
+
+      <rect x="430" y="329" width="305" height="105" rx="12" fill="#f0fdf4" stroke="#86efac"/>
+      <circle cx="465" cy="368" r="20" fill="#16a34a"/>
+      <text x="465" y="374" text-anchor="middle" font-size="18" font-weight="800" fill="#ffffff">S</text>
+      <text x="498" y="359" font-size="14.5" font-weight="800" fill="#166534">SOCORRER</text>
+      <text x="498" y="380" font-size="12" fill="#334155">• Respira sí → PLS · No respira → RCP + DESA</text>
+      <text x="498" y="399" font-size="12" fill="#334155">• Atragantamiento → 5 espalda + 5 Heimlich</text>
+      <text x="498" y="418" font-size="12" fill="#334155">• Botiquín verde: gasas, suero, antiséptico</text>
+    </g>
+  </g>
+
+</svg>

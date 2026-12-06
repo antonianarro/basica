@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eff6ff"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" rx="22" fill="url(#bgGrad)"/>
+  
+  <g font-family="system-ui, -apple-system, sans-serif">
+    <text x="40" y="50" font-size="24" font-weight="800" fill="#1e3a8a">CV, Carta de Presentación y Entrevista</text>
+    <text x="40" y="76" font-size="14" fill="#475569">Tu kit profesional para superar la preselección y destacar en la entrevista</text>
+
+    <!-- CV 1 página -->
+    <g filter="url(#cardShadow)">
+      <rect x="40" y="102" width="225" height="352" rx="16" fill="#ffffff" stroke="#bfdbfe" stroke-width="2"/>
+      <text x="152" y="132" text-anchor="middle" font-size="15.5" font-weight="800" fill="#1e3a8a">1. CV en 1 página</text>
+      <rect x="64" y="148" width="177" height="236" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+      <rect x="64" y="148" width="177" height="44" rx="8" fill="#1e3a8a"/>
+      <circle cx="90" cy="170" r="13" fill="#93c5fd"/>
+      <rect x="112" y="160" width="108" height="8" rx="4" fill="#ffffff"/>
+      <rect x="112" y="174" width="76" height="6" rx="3" fill="#bfdbfe"/>
+      <text x="76" y="214" font-size="11" font-weight="700" fill="#0f766e">PERFIL (2-3 líneas)</text>
+      <rect x="76" y="222" width="150" height="6" rx="3" fill="#cbd5e1"/>
+      <rect x="76" y="233" width="130" height="6" rx="3" fill="#cbd5e1"/>
+      <text x="76" y="260" font-size="11" font-weight="700" fill="#1d4ed8">FORMACIÓN (inversa)</text>
+      <rect x="76" y="268" width="145" height="6" rx="3" fill="#cbd5e1"/>
+      <text x="76" y="295" font-size="11" font-weight="700" fill="#1d4ed8">PRÁCTICAS / EMPRESA</text>
+      <rect x="76" y="303" width="150" height="6" rx="3" fill="#cbd5e1"/>
+      <rect x="76" y="314" width="120" height="6" rx="3" fill="#cbd5e1"/>
+      <text x="76" y="341" font-size="11" font-weight="700" fill="#1d4ed8">COMPETENCIAS E IDIOMAS</text>
+      <rect x="76" y="349" width="140" height="6" rx="3" fill="#cbd5e1"/>
+      <rect x="64" y="398" width="177" height="36" rx="8" fill="#eff6ff"/>
+      <text x="152" y="421" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1e3a8a">PDF: CV_Nombre_Apellido</text>
+    </g>
+
+    <!-- Carta y Huella digital -->
+    <g filter="url(#cardShadow)">
+      <rect x="287" y="102" width="226" height="352" rx="16" fill="#ffffff" stroke="#99f6e4" stroke-width="2"/>
+      <text x="400" y="132" text-anchor="middle" font-size="15.5" font-weight="800" fill="#0f766e">2. Carta e Identidad</text>
+
+      <rect x="307" y="152" width="186" height="142" rx="12" fill="#f0fdfa" stroke="#5eead4"/>
+      <text x="400" y="176" text-anchor="middle" font-size="13" font-weight="800" fill="#0f766e">Carta en 3 párrafos</text>
+      <text x="320" y="202" font-size="12" fill="#334155">1. Motivo y puesto</text>
+      <text x="320" y="226" font-size="12" fill="#334155">2. Qué aporto (prácticas)</text>
+      <text x="320" y="250" font-size="12" fill="#334155">3. Cierre y disponibilidad</text>
+      <text x="320" y="276" font-size="11.5" font-weight="700" fill="#0f766e">Asunto claro y sin faltas</text>
+
+      <rect x="307" y="308" width="186" height="126" rx="12" fill="#eff6ff" stroke="#93c5fd"/>
+      <text x="400" y="334" text-anchor="middle" font-size="13" font-weight="800" fill="#1e3a8a">Identidad digital</text>
+      <text x="320" y="360" font-size="12" fill="#334155">• Correo profesional</text>
+      <text x="320" y="382" font-size="12" fill="#334155">• Redes privadas / cuidadas</text>
+      <text x="320" y="404" font-size="12" fill="#334155">• Cl@ve e Import@ss activos</text>
+    </g>
+
+    <!-- Entrevista -->
+    <g filter="url(#cardShadow)">
+      <rect x="535" y="102" width="225" height="352" rx="16" fill="#ffffff" stroke="#fde68a" stroke-width="2"/>
+      <text x="647" y="132" text-anchor="middle" font-size="15.5" font-weight="800" fill="#b45309">3. La Entrevista</text>
+
+      <rect x="555" y="152" width="185" height="84" rx="12" fill="#fef3c7"/>
+      <text x="570" y="176" font-size="13" font-weight="800" fill="#92400e">ANTES</text>
+      <text x="570" y="198" font-size="11.8" fill="#334155">Investiga la empresa</text>
+      <text x="570" y="218" font-size="11.8" fill="#334155">Llega 10 min antes</text>
+
+      <rect x="555" y="248" width="185" height="106" rx="12" fill="#eff6ff"/>
+      <text x="570" y="272" font-size="13" font-weight="800" fill="#1e3a8a">DURANTE</text>
+      <text x="570" y="294" font-size="11.8" fill="#334155">Móvil en silencio total</text>
+      <text x="570" y="314" font-size="11.8" fill="#334155">Mira a los ojos y postura</text>
+      <text x="570" y="334" font-size="11.8" fill="#334155">Haz 1 pregunta final</text>
+
+      <rect x="555" y="366" width="185" height="68" rx="12" fill="#f0fdf4"/>
+      <text x="570" y="390" font-size="13" font-weight="800" fill="#166534">DESPUÉS</text>
+      <text x="570" y="412" font-size="11.8" fill="#334155">Agradece y anota mejoras</text>
+    </g>
+  </g>
+
+</svg>

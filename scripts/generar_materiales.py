@@ -1349,7 +1349,77 @@ body {
   color: #fff;
   justify-content: center;
   text-align: left;
-  padding: 3.2rem 3.8rem;
+  padding: 2.6rem 3.2rem;
+}
+.title-slide-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 2rem;
+  align-items: center;
+  width: 100%;
+}
+.title-slide-visual {
+  background: rgba(255, 255, 255, 0.96);
+  border-radius: 16px;
+  padding: 0.8rem;
+  box-shadow: 0 14px 36px rgba(2, 6, 23, 0.32);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.title-slide-visual img {
+  width: 100%;
+  max-height: 360px;
+  object-fit: contain;
+  border-radius: 10px;
+  display: block;
+}
+.slide-split {
+  display: grid;
+  grid-template-columns: 1.12fr 0.88fr;
+  gap: 1.5rem;
+  align-items: center;
+  margin-top: 0.35rem;
+}
+.slide-visual-card {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 14px;
+  padding: 0.75rem;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.06);
+  text-align: center;
+}
+.slide-visual-card img {
+  width: 100%;
+  max-height: 340px;
+  object-fit: contain;
+  border-radius: 10px;
+  display: block;
+}
+.slide-visual-caption {
+  font-size: 0.82rem;
+  color: #475569;
+  margin-top: 0.45rem;
+  font-weight: 600;
+}
+.slide-diagram {
+  margin: 0.85rem 0 0;
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 14px;
+  padding: 0.75rem;
+  text-align: center;
+}
+.slide-diagram img {
+  max-width: 100%;
+  max-height: 330px;
+  object-fit: contain;
+  border-radius: 10px;
+  display: block;
+  margin: 0 auto;
+}
+@media (max-width: 860px) {
+  .title-slide-grid, .slide-split { grid-template-columns: 1fr; }
 }
 .slide.title-slide .tag {
   display: inline-block;
@@ -1495,6 +1565,39 @@ def split_unit_into_slides(u: UnitDoc) -> List[Tuple[str, str]]:
     return slides
 
 
+def _resolve_slide_cover(u: UnitDoc) -> str:
+    """Devuelve la ruta relativa de la ilustración de portada de la unidad si existe."""
+    img_dir = SLIDES_DIR / "img"
+    for ext in ("jpg", "png", "svg", "webp"):
+        cand = img_dir / f"{u.course}-{u.num:02d}.{ext}"
+        if cand.is_file():
+            return f"img/{cand.name}"
+    return ""
+
+
+def _match_slide_diagram(u: UnitDoc, slide_title: str) -> str:
+    """Asocia diagramas visuales específicos a diapositivas teóricas clave del temario."""
+    lower = slide_title.lower()
+    if any(skip in lower for skip in ("actividades prácticas", "test de autoevaluación", "resumen rápido", "glosario", "dualización")):
+        return ""
+    diag = ""
+    if (u.course, u.num) == (1, 1) and "cinco palabras clave" in lower:
+        diag = "diag-1-01-prl.svg"
+    elif (u.course, u.num) == (1, 3) and ("colores y formas" in lower or ("señalización" in lower and "—" not in lower)):
+        diag = "diag-1-03-senales.svg"
+    elif (u.course, u.num) == (1, 4) and "conducta universal p.a.s." in lower:
+        diag = "diag-1-04-pas.svg"
+    elif (u.course, u.num) == (1, 5) and "análisis dafo personal" in lower and "came" in lower and ("—" not in lower or "estrategia came" in lower):
+        diag = "diag-1-05-dafo.svg"
+    elif (u.course, u.num) == (2, 3) and "nómina desglosada" in lower:
+        diag = "diag-2-03-nomina.svg"
+    elif (u.course, u.num) == (2, 6) and "estructura modelo de un cv" in lower:
+        diag = "diag-2-06-cv.svg"
+    if diag and (SLIDES_DIR / "img" / diag).is_file():
+        return f"img/{diag}"
+    return ""
+
+
 def generate_slides(units: List[UnitDoc]) -> None:
     SLIDES_DIR.mkdir(parents=True, exist_ok=True)
     for old_slide in SLIDES_DIR.glob("*.html"):
@@ -1502,17 +1605,52 @@ def generate_slides(units: List[UnitDoc]) -> None:
     (SLIDES_DIR / "slides.css").write_text(SLIDES_CSS, encoding="utf-8")
 
     for u in units:
+        cover_img = _resolve_slide_cover(u)
         slide_pairs = split_unit_into_slides(u)
+        cover_visual = (
+            f'<div class="title-slide-visual">'
+            f'<img src="{cover_img}" alt="Ilustración de {html.escape(u.short_title)}">'
+            f"</div>"
+            if cover_img
+            else ""
+        )
         slides_html: List[str] = [
             f"""<section class="slide title-slide active">
-              <span class="tag">IPE · {html.escape(u.course_label)} · Tema {u.num}</span>
-              <h1>{html.escape(u.short_title)}</h1>
-              <p>{html.escape(u.ra_text)}</p>
-              <p style="margin-top:2rem;font-size:0.95rem;opacity:0.8;">Usa las flechas ← → o Espacio para avanzar · Pulsa F para pantalla completa</p>
+              <div class="title-slide-grid">
+                <div>
+                  <span class="tag">IPE · {html.escape(u.course_label)} · Tema {u.num}</span>
+                  <h1>{html.escape(u.short_title)}</h1>
+                  <p>{html.escape(u.ra_text)}</p>
+                  <p style="margin-top:1.6rem;font-size:0.95rem;opacity:0.85;">Usa las flechas ← → o Espacio para avanzar · Pulsa F para pantalla completa</p>
+                </div>
+                {cover_visual}
+              </div>
             </section>"""
         ]
         for s_title, s_body in slide_pairs:
-            slides_html.append(f'<section class="slide"><h2>{html.escape(s_title)}</h2>{s_body}</section>')
+            lower_title = s_title.lower()
+            diag_img = _match_slide_diagram(u, s_title)
+            if cover_img and ("qué vas a aprender" in lower_title or "resumen rápido" in lower_title):
+                caption = "Mapa visual del tema" if "qué vas a aprender" in lower_title else "Ideas clave del tema"
+                body_out = (
+                    f'<div class="slide-split">'
+                    f"<div>{s_body}</div>"
+                    f'<figure class="slide-visual-card">'
+                    f'<img src="{cover_img}" alt="{html.escape(u.short_title)}">'
+                    f'<figcaption class="slide-visual-caption">{caption}</figcaption>'
+                    f"</figure></div>"
+                )
+            elif diag_img:
+                body_out = (
+                    f"{s_body}"
+                    f'<figure class="slide-diagram">'
+                    f'<img src="{diag_img}" alt="Esquema de {html.escape(s_title)}">'
+                    f'<figcaption class="slide-visual-caption">Esquema visual: {html.escape(s_title)}</figcaption>'
+                    f"</figure>"
+                )
+            else:
+                body_out = s_body
+            slides_html.append(f'<section class="slide"><h2>{html.escape(s_title)}</h2>{body_out}</section>')
 
         deck_html = f"""<!DOCTYPE html>
 <html lang="es">
@@ -1555,9 +1693,18 @@ def generate_slides(units: List[UnitDoc]) -> None:
         b_cls = "text-bg-primary" if c_num == 1 else "text-bg-success"
         for u in c_units:
             n_slides = len(split_unit_into_slides(u)) + 1
+            cover_img = _resolve_slide_cover(u)
+            thumb_html = (
+                f'<img src="{cover_img}" class="card-img-top" '
+                f'style="height:175px;object-fit:contain;background:#f8fafc;padding:0.5rem;border-bottom:1px solid #e2e8f0;" '
+                f'alt="{html.escape(u.short_title)}">'
+                if cover_img
+                else ""
+            )
             cards.append(
                 f"""<div class="col">
-                  <article class="card h-100 border-0 shadow-sm unit-card">
+                  <article class="card h-100 border-0 shadow-sm unit-card overflow-hidden">
+                    {thumb_html}
                     <div class="card-body d-flex flex-column">
                       <span class="badge {b_cls} align-self-start mb-2">{html.escape(u.course_label)} · Tema {u.num} · {n_slides} diapos</span>
                       <h3 class="h5 fw-bold mb-2">{html.escape(u.short_title)}</h3>

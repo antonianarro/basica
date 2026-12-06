@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" role="img">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eff6ff"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+  <rect width="800" height="420" rx="22" fill="url(#bgGrad)"/>
+  
+  <g font-family="system-ui, -apple-system, sans-serif">
+    <text x="400" y="48" text-anchor="middle" font-size="22" font-weight="800" fill="#1e3a8a">Reglas de Oro del CV de 1 Página para FP Básica</text>
+    <g filter="url(#cardShadow)">
+      <rect x="50" y="82" width="420" height="310" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+      <rect x="50" y="82" width="420" height="62" rx="14" fill="#1e3a8a"/>
+      <text x="74" y="110" font-size="16" font-weight="800" fill="#ffffff">ANA MARTÍNEZ LÓPEZ</text>
+      <text x="74" y="132" font-size="12" fill="#bfdbfe">Técnico Básico · 600 000 000 · ana.martinez@gmail.com</text>
+
+      <rect x="70" y="160" width="380" height="44" rx="8" fill="#f0fdfa" stroke="#5eead4"/>
+      <text x="84" y="180" font-size="12" font-weight="800" fill="#0f766e">1. PERFIL PROFESIONAL (2-3 líneas)</text>
+      <text x="84" y="196" font-size="11.5" fill="#334155">Qué sabes hacer + qué puesto buscas + actitud</text>
+
+      <rect x="70" y="214" width="380" height="48" rx="8" fill="#eff6ff" stroke="#93c5fd"/>
+      <text x="84" y="234" font-size="12" font-weight="800" fill="#1e3a8a">2. FORMACIÓN (Orden cronológico inverso)</text>
+      <text x="84" y="251" font-size="11.5" fill="#334155">Título FPB + PRL nivel básico (lo más reciente arriba)</text>
+
+      <rect x="70" y="272" width="380" height="50" rx="8" fill="#eff6ff" stroke="#93c5fd"/>
+      <text x="84" y="292" font-size="12" font-weight="800" fill="#1e3a8a">3. ESTANCIA EN EMPRESA / EXPERIENCIA</text>
+      <text x="84" y="309" font-size="11.5" fill="#334155">Tareas reales con verbos de acción (atender, montar, archivar)</text>
+
+      <rect x="70" y="332" width="380" height="44" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+      <text x="84" y="352" font-size="12" font-weight="800" fill="#334155">4. COMPETENCIAS, IDIOMAS Y OTROS DATOS</text>
+      <text x="84" y="368" font-size="11.5" fill="#475569">Digitales, personales, idiomas (A1-C2) y disponibilidad</text>
+
+      <!-- Checklist derecha -->
+      <rect x="495" y="82" width="255" height="310" rx="14" fill="#ffffff" stroke="#86efac" stroke-width="2"/>
+      <text x="622" y="114" text-anchor="middle" font-size="15.5" font-weight="800" fill="#166534">Checklist antes de enviar</text>
+      <text x="515" y="150" font-size="13" fill="#334155">✓ Exactamente 1 página</text>
+      <text x="515" y="182" font-size="13" fill="#334155">✓ Formato PDF obligatorio</text>
+      <text x="515" y="214" font-size="13" fill="#334155">✓ Nombre: CV_Nombre_Apellido</text>
+      <text x="515" y="246" font-size="13" fill="#334155">✓ Correo serio (sin motes)</text>
+      <text x="515" y="278" font-size="13" fill="#334155">✓ Cero faltas de ortografía</text>
+      <text x="515" y="310" font-size="13" fill="#334155">✓ Información 100 % veraz</text>
+      <text x="515" y="342" font-size="13" fill="#334155">✓ Adaptado a cada oferta</text>
+      <text x="515" y="374" font-size="12" font-weight="700" fill="#0f766e">Opción oficial: Europass PDF</text>
+    </g>
+  </g>
+
+</svg>

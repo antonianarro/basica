@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eff6ff"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" rx="22" fill="url(#bgGrad)"/>
+  
+  <g font-family="system-ui, -apple-system, sans-serif">
+    <text x="40" y="50" font-size="24" font-weight="800" fill="#1e3a8a">Factores de riesgo y Evaluación</text>
+    <text x="40" y="76" font-size="14" fill="#475569">Identificar peligros en el puesto para decidir qué corregir primero</text>
+
+    <!-- 4 tarjetas de factores de riesgo -->
+    <g filter="url(#cardShadow)">
+      <rect x="40" y="100" width="215" height="165" rx="16" fill="#ffffff" stroke="#bfdbfe" stroke-width="2"/>
+      <circle cx="80" cy="142" r="24" fill="#dbeafe"/>
+      <path d="M74 134 L86 134 L82 146 L89 146 L76 160 L80 148 L72 148 Z" fill="#1d4ed8"/>
+      <text x="115" y="140" font-size="16" font-weight="700" fill="#0f172a">Seguridad</text>
+      <text x="115" y="158" font-size="12" fill="#475569">Golpes y cortes</text>
+      <text x="58" y="192" font-size="12.5" fill="#334155">• Máquinas y herramientas</text>
+      <text x="58" y="213" font-size="12.5" fill="#334155">• Cables y electricidad</text>
+      <text x="58" y="234" font-size="12.5" fill="#334155">• Suelos y caídas</text>
+
+      <rect x="275" y="100" width="215" height="165" rx="16" fill="#ffffff" stroke="#99f6e4" stroke-width="2"/>
+      <circle cx="315" cy="142" r="24" fill="#ccfbf1"/>
+      <path d="M306 150 L315 128 L324 150 Z" fill="none" stroke="#0f766e" stroke-width="3"/>
+      <circle cx="315" cy="144" r="3" fill="#0f766e"/>
+      <text x="350" y="140" font-size="16" font-weight="700" fill="#0f172a">Ambientales</text>
+      <text x="350" y="158" font-size="12" fill="#475569">Físico, químico, bio</text>
+      <text x="293" y="192" font-size="12.5" fill="#334155">• Ruido y temperatura</text>
+      <text x="293" y="213" font-size="12.5" fill="#334155">• Tintes, humos, polvo</text>
+      <text x="293" y="234" font-size="12.5" fill="#334155">• Virus, hongos, bacterias</text>
+
+      <rect x="40" y="285" width="215" height="165" rx="16" fill="#ffffff" stroke="#fde68a" stroke-width="2"/>
+      <circle cx="80" cy="327" r="24" fill="#fef3c7"/>
+      <rect x="69" y="317" width="22" height="14" rx="3" fill="none" stroke="#d97706" stroke-width="2.5"/>
+      <line x1="80" y1="331" x2="80" y2="340" stroke="#d97706" stroke-width="2.5"/>
+      <line x1="72" y1="340" x2="88" y2="340" stroke="#d97706" stroke-width="2.5"/>
+      <text x="115" y="325" font-size="16" font-weight="700" fill="#0f172a">Ergonómicos</text>
+      <text x="115" y="343" font-size="12" fill="#475569">Carga y postura</text>
+      <text x="58" y="377" font-size="12.5" fill="#334155">• Levantar cargas</text>
+      <text x="58" y="398" font-size="12.5" fill="#334155">• Posturas forzadas</text>
+      <text x="58" y="419" font-size="12.5" fill="#334155">• Pantallas y repetitivos</text>
+
+      <rect x="275" y="285" width="215" height="165" rx="16" fill="#ffffff" stroke="#fecaca" stroke-width="2"/>
+      <circle cx="315" cy="327" r="24" fill="#fee2e2"/>
+      <circle cx="315" cy="327" r="11" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+      <path d="M315 320 L315 328 L321 331" fill="none" stroke="#dc2626" stroke-width="2.5" stroke-linecap="round"/>
+      <text x="350" y="325" font-size="16" font-weight="700" fill="#0f172a">Psicosociales</text>
+      <text x="350" y="343" font-size="12" fill="#475569">Organización</text>
+      <text x="293" y="377" font-size="12.5" fill="#334155">• Ritmo y prisas</text>
+      <text x="293" y="398" font-size="12.5" fill="#334155">• Turnos y nocturnidad</text>
+      <text x="293" y="419" font-size="12.5" fill="#334155">• Estrés o mal trato</text>
+    </g>
+
+    <!-- Matriz Probabilidad x Gravedad -->
+    <g filter="url(#cardShadow)">
+      <rect x="515" y="100" width="245" height="350" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+      <text x="637" y="132" text-anchor="middle" font-size="16" font-weight="800" fill="#1e3a8a">Evaluación de Riesgos</text>
+      <text x="637" y="153" text-anchor="middle" font-size="12.5" font-weight="600" fill="#0f766e">Riesgo = Probabilidad × Gravedad</text>
+
+      <text x="655" y="182" text-anchor="middle" font-size="11.5" font-weight="700" fill="#334155">GRAVEDAD DEL DAÑO</text>
+      <text x="583" y="202" text-anchor="middle" font-size="10.5" fill="#475569">Leve</text>
+      <text x="647" y="202" text-anchor="middle" font-size="10.5" fill="#475569">Grave</text>
+      <text x="711" y="202" text-anchor="middle" font-size="10.5" fill="#475569">Muy grave</text>
+
+      <text x="537" y="238" font-size="10.5" font-weight="700" fill="#475569">Baja</text>
+      <rect x="556" y="212" width="56" height="44" rx="6" fill="#dcfce7"/><text x="584" y="238" text-anchor="middle" font-size="10.5" font-weight="700" fill="#166534">Trivial</text>
+      <rect x="619" y="212" width="56" height="44" rx="6" fill="#fef9c3"/><text x="647" y="238" text-anchor="middle" font-size="10.5" font-weight="700" fill="#854d0e">Tolerable</text>
+      <rect x="682" y="212" width="58" height="44" rx="6" fill="#fed7aa"/><text x="711" y="238" text-anchor="middle" font-size="10.5" font-weight="700" fill="#9a3412">Moderado</text>
+
+      <text x="532" y="292" font-size="10.5" font-weight="700" fill="#475569">Media</text>
+      <rect x="556" y="264" width="56" height="44" rx="6" fill="#fef9c3"/><text x="584" y="290" text-anchor="middle" font-size="10.5" font-weight="700" fill="#854d0e">Tolerable</text>
+      <rect x="619" y="264" width="56" height="44" rx="6" fill="#fed7aa"/><text x="647" y="290" text-anchor="middle" font-size="10.5" font-weight="700" fill="#9a3412">Moderado</text>
+      <rect x="682" y="264" width="58" height="44" rx="6" fill="#fecaca"/><text x="711" y="290" text-anchor="middle" font-size="10" font-weight="700" fill="#991b1b">Importante</text>
+
+      <text x="537" y="344" font-size="10.5" font-weight="700" fill="#475569">Alta</text>
+      <rect x="556" y="316" width="56" height="44" rx="6" fill="#fed7aa"/><text x="584" y="342" text-anchor="middle" font-size="10.5" font-weight="700" fill="#9a3412">Moderado</text>
+      <rect x="619" y="316" width="56" height="44" rx="6" fill="#fecaca"/><text x="647" y="342" text-anchor="middle" font-size="10" font-weight="700" fill="#991b1b">Importante</text>
+      <rect x="682" y="316" width="58" height="44" rx="6" fill="#ef4444"/><text x="711" y="342" text-anchor="middle" font-size="9.5" font-weight="800" fill="#ffffff">Intolerable</text>
+
+      <rect x="535" y="378" width="205" height="54" rx="10" fill="#eff6ff" stroke="#bfdbfe"/>
+      <text x="637" y="400" text-anchor="middle" font-size="12" font-weight="700" fill="#1e3a8a">Prioridad de actuación</text>
+      <text x="637" y="418" text-anchor="middle" font-size="11.5" fill="#334155">Intolerable = parar y corregir ya</text>
+    </g>
+  </g>
+
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eff6ff"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" rx="22" fill="url(#bgGrad)"/>
+  
+  <g font-family="system-ui, -apple-system, sans-serif">
+    <text x="40" y="50" font-size="24" font-weight="800" fill="#1e3a8a">Mi Itinerario y Proyecto Profesional</text>
+    <text x="40" y="76" font-size="14" fill="#475569">Comparar alternativas, decidir con criterio y preparar Plan A + Plan B</text>
+
+    <!-- Brújula y pasos -->
+    <g filter="url(#cardShadow)">
+      <rect x="40" y="102" width="330" height="352" rx="16" fill="#ffffff" stroke="#bfdbfe" stroke-width="2"/>
+      <text x="205" y="135" text-anchor="middle" font-size="16" font-weight="800" fill="#1e3a8a">Cómo tomar una buena decisión</text>
+
+      <circle cx="205" cy="220" r="56" fill="#eff6ff" stroke="#1d4ed8" stroke-width="4"/>
+      <polygon points="205,176 218,220 205,212 192,220" fill="#0f766e"/>
+      <polygon points="205,264 218,220 205,228 192,220" fill="#94a3b8"/>
+      <circle cx="205" cy="220" r="6" fill="#0f172a"/>
+
+      <rect x="65" y="295" width="280" height="42" rx="10" fill="#f0fdfa" stroke="#5eead4"/>
+      <text x="205" y="321" text-anchor="middle" font-size="13" font-weight="700" fill="#0f766e">1. Qué me gusta + qué se me da bien</text>
+
+      <rect x="65" y="347" width="280" height="42" rx="10" fill="#eff6ff" stroke="#93c5fd"/>
+      <text x="205" y="373" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3a8a">2. Qué pide el mercado y requisitos</text>
+
+      <rect x="65" y="399" width="280" height="42" rx="10" fill="#fef3c7" stroke="#fcd34d"/>
+      <text x="205" y="425" text-anchor="middle" font-size="13" font-weight="700" fill="#92400e">3. Matriz de decisión + Plan B</text>
+    </g>
+
+    <!-- Rutas Plan A y Plan B -->
+    <g filter="url(#cardShadow)">
+      <rect x="395" y="102" width="365" height="166" rx="16" fill="#ffffff" stroke="#86efac" stroke-width="2"/>
+      <rect x="418" y="122" width="90" height="28" rx="14" fill="#0f766e"/>
+      <text x="463" y="141" text-anchor="middle" font-size="13" font-weight="800" fill="#ffffff">PLAN A</text>
+      <text x="522" y="141" font-size="15" font-weight="800" fill="#0f172a">Objetivo principal realista</text>
+      <text x="418" y="176" font-size="13" fill="#334155">• Grado Medio de mi familia profesional</text>
+      <text x="418" y="200" font-size="13" fill="#334155">• O incorporación a puesto de nivel básico</text>
+      <text x="418" y="224" font-size="13" fill="#334155">• Meta a corto (2.º) y medio plazo (2 años)</text>
+      <text x="418" y="248" font-size="12.5" font-weight="700" fill="#0f766e">→ Acciones semanales con fechas concretas</text>
+
+      <rect x="395" y="288" width="365" height="166" rx="16" fill="#ffffff" stroke="#fde68a" stroke-width="2"/>
+      <rect x="418" y="308" width="90" height="28" rx="14" fill="#d97706"/>
+      <text x="463" y="327" text-anchor="middle" font-size="13" font-weight="800" fill="#ffffff">PLAN B</text>
+      <text x="522" y="327" font-size="15" font-weight="800" fill="#0f172a">Alternativa segura sin bloqueo</text>
+      <text x="418" y="362" font-size="13" fill="#334155">• 2.ª opción de Grado Medio o Certificado C</text>
+      <text x="418" y="386" font-size="13" fill="#334155">• Empleo + formación modular nocturna/online</text>
+      <text x="418" y="410" font-size="13" fill="#334155">• Mejora de idiomas o carné profesional</text>
+      <text x="418" y="434" font-size="12.5" font-weight="700" fill="#b45309">→ Tener Plan B te da tranquilidad y margen</text>
+    </g>
+  </g>
+
+</svg>

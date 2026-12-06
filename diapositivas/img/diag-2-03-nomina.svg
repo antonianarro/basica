@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 390" width="800" height="390" role="img">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eff6ff"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+  <rect width="800" height="390" rx="22" fill="url(#bgGrad)"/>
+  
+  <g font-family="system-ui, -apple-system, sans-serif">
+    <text x="400" y="48" text-anchor="middle" font-size="22" font-weight="800" fill="#1e3a8a">Cálculo Paso a Paso del Salario Neto (Ejemplo Orientativo)</text>
+    <g filter="url(#cardShadow)">
+      <rect x="45" y="84" width="215" height="270" rx="16" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+      <text x="152" y="118" text-anchor="middle" font-size="16" font-weight="800" fill="#1e3a8a">TOTAL DEVENGADO</text>
+      <text x="152" y="140" text-anchor="middle" font-size="13" font-weight="700" fill="#1d4ed8">(Salario Bruto)</text>
+      <text x="65" y="182" font-size="13" fill="#1e293b">Salario base: 1.150,00 €</text>
+      <text x="65" y="210" font-size="13" fill="#1e293b">Pluses: + 90,00 €</text>
+      <text x="65" y="238" font-size="13" fill="#1e293b">Prorrata extra: + 191,67 €</text>
+      <line x1="65" y1="264" x2="240" y2="264" stroke="#2563eb" stroke-width="2"/>
+      <text x="152" y="302" text-anchor="middle" font-size="22" font-weight="800" fill="#1e3a8a">1.431,67 €</text>
+      <text x="152" y="328" text-anchor="middle" font-size="12" fill="#334155">Todo lo ganado antes de descuentos</text>
+
+      <text x="278" y="226" text-anchor="middle" font-size="34" font-weight="900" fill="#dc2626">−</text>
+
+      <rect x="298" y="84" width="215" height="270" rx="16" fill="#fee2e2" stroke="#dc2626" stroke-width="2.5"/>
+      <text x="405" y="118" text-anchor="middle" font-size="16" font-weight="800" fill="#991b1b">DEDUCCIONES</text>
+      <text x="405" y="140" text-anchor="middle" font-size="13" font-weight="700" fill="#b91c1c">(Total a deducir)</text>
+      <text x="318" y="182" font-size="13" fill="#1e293b">Seguridad Social (~6,47 %)</text>
+      <text x="318" y="206" font-size="13" font-weight="700" fill="#991b1b">− 92,63 €</text>
+      <text x="318" y="236" font-size="13" fill="#1e293b">Retención IRPF (ej. 4 %)</text>
+      <text x="318" y="260" font-size="13" font-weight="700" fill="#991b1b">− 57,27 €</text>
+      <line x1="318" y1="274" x2="493" y2="274" stroke="#dc2626" stroke-width="2"/>
+      <text x="405" y="306" text-anchor="middle" font-size="22" font-weight="800" fill="#991b1b">− 149,90 €</text>
+      <text x="405" y="330" text-anchor="middle" font-size="12" fill="#7f1d1d">Para sanidad, paro, pensión e IRPF</text>
+
+      <text x="532" y="226" text-anchor="middle" font-size="34" font-weight="900" fill="#0f766e">=</text>
+
+      <rect x="552" y="84" width="205" height="270" rx="16" fill="#0f766e"/>
+      <text x="654" y="124" text-anchor="middle" font-size="16" font-weight="800" fill="#ffffff">LÍQUIDO A PERCIBIR</text>
+      <text x="654" y="148" text-anchor="middle" font-size="13" font-weight="700" fill="#99f6e4">(Salario Neto)</text>
+      <text x="654" y="230" text-anchor="middle" font-size="30" font-weight="900" fill="#ffffff">1.281,77 €</text>
+      <text x="654" y="280" text-anchor="middle" font-size="12.5" fill="#ecfeff">Lo que entra realmente</text>
+      <text x="654" y="300" text-anchor="middle" font-size="12.5" fill="#ecfeff">en tu cuenta bancaria</text>
+      <text x="654" y="332" text-anchor="middle" font-size="11.5" font-weight="700" fill="#5eead4">12 o 14 pagas = mismo anual</text>
+    </g>
+  </g>
+
+</svg>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eff6ff"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" rx="22" fill="url(#bgGrad)"/>
+  
+  <g font-family="system-ui, -apple-system, sans-serif">
+    <text x="40" y="50" font-size="24" font-weight="800" fill="#1e3a8a">Prevención, EPI y Señalización</text>
+    <text x="40" y="76" font-size="14" fill="#475569">1.º Eliminar peligro · 2.º Protección colectiva · 3.º EPI gratuito · 4.º Señalizar</text>
+
+    <!-- Jerarquía izquierda -->
+    <g filter="url(#cardShadow)">
+      <rect x="40" y="102" width="340" height="352" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+      <text x="210" y="134" text-anchor="middle" font-size="16" font-weight="800" fill="#0f766e">Orden de prioridad en PRL</text>
+
+      <rect x="64" y="152" width="292" height="56" rx="10" fill="#0f766e"/>
+      <text x="80" y="176" font-size="14" font-weight="800" fill="#ffffff">1. PREVENCIÓN EN EL ORIGEN</text>
+      <text x="80" y="195" font-size="12" fill="#ccfbf1">Cambiar máquina o producto peligroso</text>
+
+      <rect x="64" y="220" width="292" height="56" rx="10" fill="#1d4ed8"/>
+      <text x="80" y="244" font-size="14" font-weight="800" fill="#ffffff">2. PROTECCIÓN COLECTIVA</text>
+      <text x="80" y="263" font-size="12" fill="#dbeafe">Barandillas, resguardos, extractores</text>
+
+      <rect x="64" y="288" width="292" height="56" rx="10" fill="#2563eb"/>
+      <text x="80" y="312" font-size="14" font-weight="800" fill="#ffffff">3. PROTECCIÓN INDIVIDUAL (EPI)</text>
+      <text x="80" y="331" font-size="12" fill="#dbeafe">Marcado CE, gratuito y personal</text>
+
+      <rect x="64" y="356" width="292" height="76" rx="10" fill="#eff6ff" stroke="#93c5fd"/>
+      <text x="210" y="382" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3a8a">EPI básicos en taller de FPB</text>
+      <text x="210" y="403" text-anchor="middle" font-size="12" fill="#334155">Casco · Gafas · Orejeras · Mascarilla</text>
+      <text x="210" y="421" text-anchor="middle" font-size="12" fill="#334155">Guantes · Calzado de seguridad S1-S3</text>
+    </g>
+
+    <!-- Señalización ISO derecha -->
+    <g filter="url(#cardShadow)">
+      <rect x="405" y="102" width="355" height="352" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+      <text x="582" y="134" text-anchor="middle" font-size="16" font-weight="800" fill="#1e3a8a">Señalización de seguridad</text>
+
+      <!-- Prohibición -->
+      <circle cx="465" cy="185" r="28" fill="#ffffff" stroke="#dc2626" stroke-width="6"/>
+      <line x1="446" y1="166" x2="484" y2="204" stroke="#dc2626" stroke-width="6"/>
+      <text x="510" y="180" font-size="14" font-weight="700" fill="#991b1b">PROHIBICIÓN (Rojo circular)</text>
+      <text x="510" y="199" font-size="12" fill="#475569">Prohibido fumar, pasar o tocar</text>
+
+      <!-- Advertencia -->
+      <polygon points="465,228 437,276 493,276" fill="#facc15" stroke="#0f172a" stroke-width="3.5" stroke-linejoin="round"/>
+      <text x="465" y="267" text-anchor="middle" font-size="22" font-weight="900" fill="#0f172a">!</text>
+      <text x="510" y="248" font-size="14" font-weight="700" fill="#854d0e">ADVERTENCIA (Amarillo triángulo)</text>
+      <text x="510" y="267" font-size="12" fill="#475569">Riesgo eléctrico, piso mojado, calor</text>
+
+      <!-- Obligación -->
+      <circle cx="465" cy="322" r="28" fill="#2563eb"/>
+      <path d="M453 322 L462 331 L478 313" fill="none" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="510" y="317" font-size="14" font-weight="700" fill="#1e3a8a">OBLIGACIÓN (Azul circular)</text>
+      <text x="510" y="336" font-size="12" fill="#475569">Uso obligatorio de gafas, casco, guantes</text>
+
+      <!-- Salvamento e Incendios -->
+      <rect x="437" y="370" width="26" height="44" rx="4" fill="#16a34a"/>
+      <path d="M450 382 L450 402 M440 392 L460 392" stroke="#ffffff" stroke-width="4"/>
+      <rect x="469" y="370" width="26" height="44" rx="4" fill="#dc2626"/>
+      <path d="M477 398 C477 388 487 385 483 377 C489 382 490 395 482 402 Z" fill="#ffffff"/>
+      <text x="510" y="387" font-size="13.5" font-weight="700" fill="#0f172a">SALVAMENTO (Verde) / FUEGO (Rojo)</text>
+      <text x="510" y="406" font-size="12" fill="#475569">Salida, botiquín y extintores</text>
+    </g>
+  </g>
+
+</svg>

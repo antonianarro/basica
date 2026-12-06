@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 410" width="800" height="410" role="img">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eff6ff"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+  <rect width="800" height="410" rx="22" fill="url(#bgGrad)"/>
+  
+  <g font-family="system-ui, -apple-system, sans-serif">
+    <text x="400" y="48" text-anchor="middle" font-size="22" font-weight="800" fill="#1e3a8a">Árbol de Decisión en Primeros Auxilios (Conducta P.A.S.)</text>
+    <g filter="url(#cardShadow)">
+      <rect x="45" y="84" width="210" height="100" rx="14" fill="#1d4ed8"/>
+      <text x="150" y="116" text-anchor="middle" font-size="16" font-weight="800" fill="#ffffff">1. PROTEGER</text>
+      <text x="150" y="142" text-anchor="middle" font-size="12.5" fill="#dbeafe">Cortar luz / parar máquina</text>
+      <text x="150" y="162" text-anchor="middle" font-size="12.5" fill="#dbeafe">Señalizar y evitar más heridos</text>
+
+      <path d="M262 134 L288 134 M278 126 L290 134 L278 142" fill="none" stroke="#0f172a" stroke-width="3.5" stroke-linecap="round"/>
+
+      <rect x="295" y="84" width="210" height="100" rx="14" fill="#dc2626"/>
+      <text x="400" y="116" text-anchor="middle" font-size="16" font-weight="800" fill="#ffffff">2. AVISAR (112)</text>
+      <text x="400" y="142" text-anchor="middle" font-size="12.5" fill="#fee2e2">Lugar exacto + qué ocurrió</text>
+      <text x="400" y="162" text-anchor="middle" font-size="12.5" fill="#fee2e2">N.º heridos y estado · No colgar</text>
+
+      <path d="M512 134 L538 134 M528 126 L540 134 L528 142" fill="none" stroke="#0f172a" stroke-width="3.5" stroke-linecap="round"/>
+
+      <rect x="545" y="84" width="210" height="100" rx="14" fill="#16a34a"/>
+      <text x="650" y="116" text-anchor="middle" font-size="16" font-weight="800" fill="#ffffff">3. SOCORRER</text>
+      <text x="650" y="142" text-anchor="middle" font-size="12.5" fill="#dcfce7">Valorar consciencia y</text>
+      <text x="650" y="162" text-anchor="middle" font-size="12.5" fill="#dcfce7">respiración (máx. 10 seg.)</text>
+
+      <!-- Ramas abajo -->
+      <rect x="45" y="220" width="220" height="155" rx="14" fill="#ffffff" stroke="#86efac" stroke-width="2.5"/>
+      <text x="155" y="250" text-anchor="middle" font-size="14" font-weight="800" fill="#166534">Consciente</text>
+      <text x="155" y="276" text-anchor="middle" font-size="12.5" fill="#334155">Tranquilizar y vigilar</text>
+      <text x="155" y="300" text-anchor="middle" font-size="12.5" fill="#334155">• Hemorragia: presión directa</text>
+      <text x="155" y="322" text-anchor="middle" font-size="12.5" fill="#334155">• Quemadura: agua 10-20 min</text>
+      <text x="155" y="344" text-anchor="middle" font-size="12.5" fill="#334155">• Atragantamiento: 5+5 Heimlich</text>
+
+      <rect x="290" y="220" width="220" height="155" rx="14" fill="#ffffff" stroke="#93c5fd" stroke-width="2.5"/>
+      <text x="400" y="250" text-anchor="middle" font-size="14" font-weight="800" fill="#1e3a8a">Inconsciente + SÍ respira</text>
+      <text x="400" y="282" text-anchor="middle" font-size="13.5" font-weight="800" fill="#0f766e">Posición Lateral de</text>
+      <text x="400" y="302" text-anchor="middle" font-size="13.5" font-weight="800" fill="#0f766e">Seguridad (PLS)</text>
+      <text x="400" y="332" text-anchor="middle" font-size="12" fill="#334155">Evita ahogarse con lengua o</text>
+      <text x="400" y="350" text-anchor="middle" font-size="12" fill="#334155">vómito hasta llegar el 112</text>
+
+      <rect x="535" y="220" width="220" height="155" rx="14" fill="#fef2f2" stroke="#dc2626" stroke-width="2.5"/>
+      <text x="645" y="250" text-anchor="middle" font-size="14" font-weight="800" fill="#991b1b">Inconsciente + NO respira</text>
+      <text x="645" y="282" text-anchor="middle" font-size="14" font-weight="800" fill="#dc2626">RCP + PEDIR DESA</text>
+      <text x="645" y="310" text-anchor="middle" font-size="12.5" fill="#334155">Centro del pecho · 5–6 cm</text>
+      <text x="645" y="332" text-anchor="middle" font-size="12.5" font-weight="700" fill="#991b1b">100–120 compresiones/min</text>
+      <text x="645" y="354" text-anchor="middle" font-size="12" fill="#334155">Sin parar hasta relevo / 112</text>
+    </g>
+  </g>
+
+</svg>

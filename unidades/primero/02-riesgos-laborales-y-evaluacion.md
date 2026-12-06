@@ -8,17 +8,18 @@
 
 1. Qué son las **condiciones de trabajo** y los **factores de riesgo**.
 2. Clasificar los riesgos en **cuatro grandes grupos**: seguridad, medioambientales, ergonómicos y psicosociales.
-3. Reconocer **situaciones de riesgo habituales** en distintos talleres y puestos de FP Básica.
-4. Entender qué es y para qué sirve la **Evaluación de Riesgos** en una empresa (probabilidad × gravedad).
-5. Relacionar los **daños profesionales más frecuentes** de tu perfil con su causa y prevención.
+3. Reconocer **situaciones de riesgo habituales** en distintos talleres, oficinas, tiendas y cocinas de FP Básica.
+4. Relacionar los **daños profesionales más frecuentes** (accidentes y enfermedades) con tu perfil profesional.
+5. Entender qué es y para qué sirve la **Evaluación de Riesgos** en una empresa aplicando la fórmula **Probabilidad × Gravedad**.
+6. Saber cómo observar el puesto, completar la **checklist de riesgos** y revisar la evaluación con tu **tutor de empresa**.
 
 ---
 
 ## 1. Condiciones de trabajo y clasificación de factores de riesgo
 
-Llamamos **condiciones de trabajo** a todo lo que rodea tu tarea: el local, las máquinas, el ruido, los productos químicos, las posturas, los horarios y las relaciones con compañeros y jefes. Cuando alguna de esas condiciones puede causar daño, hablamos de un **factor de riesgo**.
+Llamamos **condiciones de trabajo** a todo lo que rodea tu tarea diaria: el local, las máquinas, el ruido, los productos químicos, las posturas, los horarios y el trato con compañeros y encargados. Cuando alguna de esas condiciones puede causar daño, hablamos de un **factor de riesgo**.
 
-Para no dejarnos nada sin revisar, los factores de riesgo se dividen en **4 grandes grupos**:
+Para revisarlo todo sin olvidar nada, los factores de riesgo se dividen en **4 grandes grupos**:
 
 ```text
                        FACTORES DE RIESGO LABORAL
@@ -34,123 +35,281 @@ Para no dejarnos nada sin revisar, los factores de riesgo se dividen en **4 gran
 ```
 
 ### A) Factores ligados a las condiciones de seguridad (provocan accidentes)
-- **Lugares de trabajo:** Suelos resbaladizos, objetos tirados en pasillos, escaleras sin barandilla o poca limpieza.
-- **Equipos, máquinas y herramientas:** Cortes, golpes, atrapamientos con piezas que giran o proyección de chispas/virutas si las herramientas están dañadas o sin resguardos.
-- **Riesgo eléctrico:** Contacto **directo** (tocar un cable con corriente) o **indirecto** (tocar la carcasa metálica de una máquina averiada). *Regla básica: manos siempre secas y no tirar nunca del cable al desenchufar.*
-- **Incendios y explosiones:** Acumular cartones, disolventes o trapos con grasa cerca de chispas, estufas o enchufes sobrecargados.
 
-### B) Factores medioambientales — Higiene Industrial (suelen causar enfermedades profesionales)
+- **Lugares de trabajo:** Suelos resbaladizos o con grasa, cajas o cables en pasillos, escaleras sin barandilla o poca limpieza.
+- **Equipos, máquinas y herramientas:** Cortes, golpes, atrapamientos con partes que giran (taladros, sierras, batidoras) o proyección de chispas y virutas si faltan resguardos o la herramienta está rota.
+- **Riesgo eléctrico:** Puede ocurrir por **contacto directo** (tocar un cable pelado con corriente) o por **contacto indirecto** (tocar la carcasa metálica de una máquina que tiene una avería interna y da calambre).
+- **Incendios y explosiones:** Acumular cartones, disolventes o trapos con grasa cerca de chispas, estufas o regletas sobrecargadas.
+
+### Cómo actuar paso a paso con electricidad y máquinas
+
+1. Revisa con la vista que el cable y el enchufe estén sanos **antes de conectar**.
+2. Trabaja siempre con las **manos y el suelo secos**.
+3. Para desenchufar, sujeta **la clavija**; nunca tires del cable.
+4. No quites ni bloquees ninguna carcasa o resguardo de la máquina.
+5. Desenchufa siempre antes de limpiar, cambiar una broca o desatascar una pieza.
+
+### B) Factores medioambientales — Higiene Industrial (suelen causar enfermedades)
+
 - **Agentes físicos:**
-  - **Ruido:** Pérdida de audición y dolor de cabeza (a partir de **80 dB** hay que proteger; desde **85 dB** los protectores auditivos son obligatorios).
-  - **Vibraciones:** Uso seguido de taladros, lijadoras o amoladoras.
-  - **Temperatura y humedad:** Golpe de calor en cocinas/talleres o frío en almacenes.
-  - **Iluminación:** Poca luz o reflejos provocan fatiga visual y tropiezos.
-  - **Radiaciones:** Sol (UV al aire libre), soldadura o rayos X.
-- **Agentes químicos:** Gases, vapores, polvos o líquidos tóxicos, corrosivos o irritantes (lejías, desengrasantes, tintes, disolventes, pinturas).
-  - *Regla de oro:* **Nunca trasvases químicos a botellas de agua o refresco.** Lee la **etiqueta** y la **Ficha de Datos de Seguridad (FDS)**.
-- **Agentes biológicos:** Bacterias, virus u hongos (alimentos en mal estado, basura, heridas, peluquería o limpieza).
+  - **Ruido:** Causa pérdida lenta de audición (sordera), pitidos y dolor de cabeza. A partir de **80 decibelios (dB)** la empresa debe dar protectores; desde **85 dB** usarlos es **obligatorio**.
+  - **Vibraciones:** Uso seguido de taladros percutores, lijadoras o amoladoras que dañan muñecas y espalda.
+  - **Temperatura y humedad:** Golpe de calor en cocinas o talleres en verano, o enfriamiento en almacenes y cámaras.
+  - **Iluminación:** Poca luz o reflejos molestos causan fatiga visual, errores y tropiezos.
+  - **Radiaciones:** Sol al trabajar al aire libre, luz de soldadura o rayos X.
+- **Agentes químicos:** Polvos, gases, vapores o líquidos tóxicos, corrosivos o irritantes (lejías, desengrasantes, tintes, disolventes, pinturas). Entran al cuerpo al respirarlos, tocarlos o tragarlos por error.
+- **Agentes biológicos:** Seres vivos microscópicos (bacterias, virus u hongos) presentes en basura, restos de comida, heridas, aguas sucias o útiles de peluquería sin desinfectar.
+
+> **¡Regla de oro!** **Nunca trasvases productos químicos a botellas de agua o refresco.** Lee siempre la etiqueta y consulta la **Ficha de Datos de Seguridad (FDS)**, que es el documento oficial que explica los riesgos de cada producto y qué hacer si salpica o se derrama.
 
 ### C) Factores ergonómicos y carga de trabajo
-- **Carga física:** Levantar pesos mal, posturas forzadas o movimientos repetitivos todo el turno.
-  - *Cómo levantar un peso bien:* Pies separados, espalda recta, **doblar las rodillas** (nunca la espalda), carga pegada al cuerpo y girar con los pies, no con la cintura.
-- **Pantallas (PVD / ordenadores):** Pantalla a 40–60 cm y a la altura de los ojos, espalda apoyada, pies en el suelo y descansos visuales breves.
-- **Carga mental:** Demasiada prisa, tener que atender muchas cosas a la vez sin descanso.
+
+La **ergonomía** adapta las mesas, sillas, herramientas y tareas al cuerpo humano para evitar dolores y lesiones.
+
+- **Carga física:** Levantar pesos mal, trabajar con brazos por encima del hombro o repetir el mismo movimiento miles de veces.
+- **Pantallas de Visualización de Datos (PVD):** Ordenadores o cajas registradoras con pantalla. Para cuidar cuello, espalda y ojos: parte superior del monitor **a la altura de los ojos** y a **40–60 cm**, espalda apoyada en el respaldo, pies en el suelo y descansos visuales cortos cada hora.
+- **Carga mental:** Tener que atender a muchas cosas a la vez con mucha prisa y sin pausas.
+
+### Cómo levantar un peso paso a paso (sin dañar la espalda)
+
+1. Separa ligeramente los pies para tener buen equilibrio.
+2. Acércate al objeto todo lo que puedas.
+3. **Dobla las rodillas** y mantén la **espalda recta** (nunca dobles la cintura con piernas estiradas).
+4. Agarra la carga con firmeza y llévala **pegada al cuerpo**.
+5. Si tienes que girar, mueve **los pies**, nunca retuerzas la espalda. Si pesa demasiado (más de 25 kg en condiciones generales o menos para menores), pide ayuda o usa un carro.
 
 ### D) Factores psicosociales
-Tienen que ver con cómo se organiza el trabajo y el trato entre personas: falta de claridad en las órdenes, turnos mal avisados, tareas muy repetitivas sin descanso o falta de respeto y acoso.
+
+Tienen que ver con cómo se organiza el trabajo y cómo se tratan las personas: órdenes confusas, prisas imposibles, turnos avisados a última hora, tareas muy monótonas sin descanso, falta de respeto o acoso laboral.
+
+### Errores frecuentes frente a buenas prácticas
+
+| Error frecuente | Práctica correcta |
+| :--- | :--- |
+| Guardar desengrasante o disolvente en una botella de agua vacía. | Mantener siempre el **envase original con su etiqueta** legible y su tapón cerrado. |
+| Agacharse con las piernas rectas para subir una caja pesada del suelo. | **Flexionar las rodillas**, pegar la caja al cuerpo y mantener recta la espalda. |
+| Desenchufar el ordenador o taladro dando un tirón al cable. | Sujetar la **clavija de plástico** firmemente y sacar el enchufe recto. |
+| Trabajar con un portátil sobre las rodillas 5 horas mirando hacia abajo. | Colocar pantalla elevada a la altura visual (40–60 cm) y apoyar espalda y pies. |
+
+> **Ejemplo en FP Básica (Electricidad y Electrónica):** Si en el taller de instalaciones conectas un comprobador a un cuadro eléctrico con las manos húmedas y un cable pelado, te expones a un riesgo de **seguridad (contacto eléctrico directo)**. Si además perforas una pared de ladrillo durante una hora con taladro percutor sin tapones, sumas riesgo **medioambiental físico (ruido y vibraciones)**.
+
+> **Ejemplo en FP Básica (Peluquería y Estética):** Al mezclar tintes y decolorantes en una zona cerrada sin ventilación y sin guantes se juntan tres riesgos: **químico** (inhalar vapores y dermatitis en manos), **ergonómico** (estar de pie 7 horas seguidas) y de **seguridad** (resbalar con restos de pelo y agua en el suelo).
 
 ---
 
-## 2. Situaciones de riesgo habituales por perfil profesional
+## 2. Situaciones de riesgo habituales y daños propios por perfil profesional
 
-Cada especialidad de FP Básica tiene peligros muy concretos en su día a día:
+Cada especialidad de FP Básica tiene peligros muy repetidos en su día a día. Saber cuáles son los de tu oficio te ayuda a adelantarte antes de que causen un **accidente** (súbito) o una **enfermedad profesional** (lenta).
 
-| Familia profesional FPB | Situación de riesgo muy habitual | Grupo de riesgo | Daño más probable |
+| Familia profesional FPB | Situación de riesgo habitual | Grupo de riesgo | Daños propios más probables |
 | :--- | :--- | :--- | :--- |
-| **Electricidad y Electrónica** | Trabajar cerca de cables con tensión o cortar sin gafas ni guantes aislantes. | Seguridad | Descarga eléctrica, corte o proyección de partículas en ojos. |
-| **Informática de Oficina** | Regletas sobrecargadas + pasar 6 horas con el cuello torcido ante el portátil. | Seguridad / Ergonómico | Cortocircuito/tropiezo y dolor cervical o tendinitis. |
-| **Servicios Administrativos** | Cajones abiertos en zona de paso y silla mal regulada frente al monitor. | Seguridad / Ergonómico | Golpes/caídas, fatiga visual y dolor de espalda. |
-| **Cocina y Restauración** | Aceite salpicando, cuchillos mal guardados, calor intenso y suelo mojado. | Seguridad / Medioambiental | Quemaduras, cortes, resbalones y golpe de calor. |
-| **Peluquería y Estética** | Tintes/decolorantes sin ventilación ni guantes, estar de pie 7 horas y suelos con pelo. | Químico / Ergonómico / Seguridad | Dermatitis, irritación respiratoria, varices/lumbalgia y caídas. |
-| **Comercio y Marketing** | Bajar cajas pesadas de estanterías altas doblando la espalda o usando cajas rotas como escalón. | Ergonómico / Seguridad | Lumbalgia/hernia y caída desde altura. |
-| **Mantenimiento de Vehículos** | Inhalar vapores de disolventes/gases de escape, ruido de herramientas y grasa en el suelo. | Medioambiental / Seguridad | Intoxicación, pérdida auditiva y resbalón o aplastamiento. |
+| **Electricidad y Electrónica** | Trabajar cerca de cables con corriente, cortar sin gafas o usar escalera metálica inestable. | Seguridad | Descarga eléctrica, quemadura por arco eléctrico, caída o partícula en ojos. |
+| **Informática de Oficina** | Regletas sobrecargadas, cables por el suelo y 6 horas con el cuello torcido ante la pantalla. | Seguridad / Ergonómico | Tropiezo, cortocircuito, dolor cervical, fatiga visual y tendinitis en muñeca. |
+| **Servicios Administrativos** | Cajones de archivador abiertos, silla sin regular y trato tenso con clientes impacientes. | Seguridad / Ergonómico / Psicosocial | Golpe en piernas, lumbalgia, fatiga ocular y estrés laboral. |
+| **Cocina y Restauración** | Aceite caliente salpicando, cuchillos sin funda, suelo húmedo y calor fuerte junto a hornos. | Seguridad / Medioambiental | Quemaduras, cortes profundos, resbalones, golpe de calor y hongos por humedad. |
+| **Peluquería y Estética** | Tintes sin guantes ni extracción, tijeras/navajas, estar de pie y ruido continuo de secadores. | Químico / Seguridad / Ergonómico | Dermatitis alérgica, cortes, varices, dolor lumbar y fatiga auditiva. |
+| **Comercio y Marketing** | Bajar cajas pesadas doblando la espalda, bloquear salidas con palés y subirse a cajas. | Ergonómico / Seguridad | Lumbalgia/hernia, caída desde altura y golpes por caída de mercancía. |
+| **Mantenimiento de Vehículos** | Inhalar vapores de disolventes/gases de escape, ruido de radial/pistola neumática y grasa en suelo. | Medioambiental / Seguridad | Intoxicación respiratoria, pérdida auditiva, resbalón y atrapamiento o aplastamiento. |
 
-> **Ejemplo en FP Básica (Comercio):** En un almacén de tienda, un alumno apila cajas tapando la salida de emergencia y sube de pie sobre un palé inestable para alcanzar una balda. Ahí se juntan dos riesgos graves de **seguridad**: bloqueo de evacuación y caída en altura.
+### Cómo inspeccionar tu puesto en 1 minuto antes de empezar (paso a paso)
+
+1. **Mira el suelo y los pasillos:** ¿Hay agua, aceite, cables sueltos o cajas estorbando la salida?
+2. **Revisa máquinas y herramientas:** ¿Tienen todas sus protecciones puestas y el cable en buen estado?
+3. **Comprueba productos y ambiente:** ¿Están tapados y etiquetados los líquidos? ¿Funciona la ventilación o campana?
+4. **Ajusta tu postura y tus EPI:** Regula la silla o mesa a tu altura y ponte los equipos necesarios antes de empezar.
+
+> **Ojo en el taller / empresa:** Hay peligros que «avisan a la vista» (un cuchillo, una chispa, un suelo mojado) y otros **peligros invisibles** que no duelen el primer día (un ruido de 88 dB, un vapor químico suave o una mala postura en el ordenador). Los invisibles son los que causan enfermedades profesionales con el paso del tiempo.
+
+> **Ejemplo en FP Básica (Comercio y Marketing):** En la trastienda de una tienda, un alumno apila cajas tapando la puerta de salida y se sube de pie sobre un palé de madera para alcanzar una balda alta. Ahí combina dos peligros de **seguridad** (bloqueo de evacuación y caída en altura) y, si además baja cajas de 20 kg girando la cintura, añade riesgo **ergonómico** de lesión lumbar.
+
+> **Ejemplo en FP Básica (Cocina y Restauración):** Durante un servicio rápido, una freidora humea sin que funcione la campana extractora y el suelo tiene salpicaduras de aceite. El alumnado se expone a quemaduras (seguridad), resbalones (seguridad) e irritación respiratoria por humos (medioambiental químico).
 
 ---
 
 ## 3. ¿Qué es y para qué sirve la Evaluación de Riesgos?
 
-La **Evaluación de Riesgos** es el estudio obligatorio que hace la empresa (normalmente a través de su Servicio de Prevención) para **revisar puesto por puesto qué peligros existen**, quién puede dañarse y si las medidas actuales son suficientes.
+La **Evaluación de Riesgos** es el estudio técnico obligatorio que realiza la empresa (a través de su Servicio de Prevención) para **revisar puesto por puesto qué peligros existen**, qué personas pueden dañarse y si las medidas de seguridad actuales bastan o hay que mejorarlas.
 
-Para decidir qué riesgo hay que corregir **con más urgencia**, se valoran dos cosas:
+No se hace una sola vez y se guarda en un cajón: debe actualizarse cuando cambian máquinas, productos o tareas, o cuando ocurre un accidente.
+
+Para decidir **qué riesgo hay que corregir primero con más urgencia**, la evaluación combina dos preguntas:
 
 ```text
-   NIVEL DE RIESGO  =  PROBABILIDAD (¿es fácil que pase?)  ×  GRAVEDAD (¿qué daño haría?)
+   NIVEL DE RIESGO  =  PROBABILIDAD (¿es fácil que ocurra?)  ×  GRAVEDAD (¿qué daño haría?)
 ```
 
-| Probabilidad \ Gravedad | Ligeramente dañino (rasguño) | Dañino (corte, esguince) | Extremadamente dañino (electrocución, amputación) |
+| Probabilidad \ Gravedad | Ligeramente dañino (rasguño, molestia leve) | Dañino (corte, esguince, quemadura moderada) | Extremadamente dañino (electrocución, amputación, muerte) |
 | :--- | :---: | :---: | :---: |
-| **Baja** | Riesgo Trivial | Riesgo Tolerable | Riesgo Moderado |
-| **Media** | Riesgo Tolerable | Riesgo Moderado | **Riesgo Importante** |
-| **Alta** | Riesgo Moderado | **Riesgo Importante** | **Riesgo Intolerable (¡Parar!)** |
+| **Baja** *(casi nunca pasa)* | **Trivial** *(no exige acción extra)* | **Tolerable** *(vigilar y mejorar si se puede)* | **Moderado** *(poner medidas en plazo fijado)* |
+| **Media** *(puede pasar a veces)* | **Tolerable** *(vigilar)* | **Moderado** *(corregir en plazo concreto)* | **Importante** *(¡No empezar hasta reducirlo!)* |
+| **Alta** *(pasa muy fácil)* | **Moderado** *(corregir pronto)* | **Importante** *(reducir de forma urgente)* | **Intolerable (¡PARAR DE INMEDIATO!)** |
 
-**¿Para qué te sirve a ti conocer la evaluación de riesgos de tu puesto?**
-- Para saber **qué peligros concretos existen** antes de empezar a trabajar.
-- Para saber **qué EPI es obligatorio usar** en cada tarea.
-- Para comprobar si una máquina o tarea es segura para un estudiante en prácticas.
+### ¿Para qué te sirve a ti conocer la evaluación de riesgos de tu puesto?
+
+- Para saber **qué peligros reales hay** en tu área antes de tocar nada.
+- Para saber **qué medidas y qué EPI** son obligatorios en cada tarea concreta.
+- Para entender por qué ciertas máquinas o zonas están prohibidas para alumnado menor de edad o sin formación específica.
+
+> **Ejemplo en FP Básica (Informática de Oficina):** En un aula de ordenadores hay dos fallos: una silla con el respaldo algo duro (probabilidad media × ligeramente dañino = **Tolerable**) y un cable de corriente pelado junto a la pata metálica de la mesa (probabilidad media × extremadamente dañino = **Importante**). La evaluación demuestra que primero hay que cortar corriente y cambiar el cable pelado de inmediato.
+
+> **Ejemplo en FP Básica (Mantenimiento de Vehículos):** Si un alumno trabaja bajo un coche sujeto solo por un gato hidráulico viejo sin borriquetas de seguridad, la probabilidad es media/alta y la gravedad es extrema (aplastamiento mortal): es un **Riesgo Intolerable** que obliga a parar al momento.
 
 ### En tu estancia en empresa (Dualización — CE 2.a, 2.b y 2.c: 2,00 %)
 
-En este tema se concentra la mayor parte práctica en empresa de 1.º curso:
-1. **Detectar *in situ* los factores de riesgo de tu puesto (0,75 %):** lo anotarás en tu **cuaderno de prácticas** y el tutor usará su **rúbrica**.
-2. **Cumplimentar la checklist de situaciones de riesgo del taller o empresa (0,75 %):** marcada y **visada por el tutor**.
-3. **Revisar con el tutor la evaluación de riesgos de tu puesto (0,50 %):** mediante un **registro de revisión firmado** por ambos tras explicarte los riesgos del puesto.
+Este tema tiene un peso práctico muy importante en tu estancia en empresa (**2,00 % del curso**), repartido en tres evidencias concretas:
+
+1. **Detectar *in situ* los factores de riesgo de tu puesto (CE 2.a — 0,75 %):**
+   - *Qué observar:* peligros de seguridad, ruido/químicos, posturas y ritmo en tu puesto real.
+   - *Evidencia:* anotaciones en tu **cuaderno de prácticas** + **rúbrica de observación del tutor de empresa**.
+2. **Cumplimentar la checklist de situaciones de riesgo del taller o empresa (CE 2.b — 0,75 %):**
+   - *Qué observar:* estado de suelos, máquinas, cables, envases, iluminación y posturas en la zona donde trabajas.
+   - *Evidencia:* **checklist oficial cumplimentada y visada por el tutor** (Actividad 10).
+3. **Revisar con el tutor la evaluación de riesgos de tu puesto (CE 2.c — 0,50 %):**
+   - *Qué preguntar al tutor/a:* *«¿Podemos revisar juntos los riesgos principales de mi puesto en la evaluación de riesgos de la empresa y qué medidas debo respetar?»*.
+   - *Evidencia:* **registro de revisión firmado** por ambos en tu ficha de dualización.
 
 ---
 
 ## Actividades prácticas
 
-### Actividad 1: Clasifica los factores de riesgo y propón la mejora
-Para cada situación, indica el **grupo de riesgo** (seguridad, medioambiental, ergonómico o psicosocial), el **daño probable** y **una medida para corregirlo**:
+### Actividad 1: Comprensión y vocabulario clave — «Conecta el factor con su grupo y daño»
+- **Modalidad y tiempo estimado:** Individual · 15 minutos.
+- **Criterio de Evaluación:** CE 2.a (Factores de riesgo y daños derivados).
 
-1. Pasar toda la jornada limpiando hornos con un producto desengrasante fuerte en un cuarto sin extractor ni ventanas.
-2. Trabajar en un taller de chapa con una radial a 90 dB durante 5 horas sin tapones ni orejeras.
-3. Mover sacos de 25 kg desde el suelo hasta un carro girando la cintura bruscamente.
-4. Tener un encargado que cambia las tareas cada 15 minutos a gritos y exige terminar en la mitad de tiempo.
-5. Dejar un cable alargador cruzando por medio del pasillo principal de la oficina.
+Copia la tabla y relaciona cada término con su grupo de riesgo y un daño posible:
 
-### Actividad 2: Estudio de casos — «El primer día de prácticas de Raúl»
-> Raúl estudia FP Básica de Mantenimiento de Vehículos (o imagina un taller de tu ciclo). El primer día ve un charco de aceite junto al elevador, una lata de disolvente sin etiqueta, un compañero lijando sin gafas protectoras y varios cables pelados en una regleta. Tiene ganas de quedar bien y piensa que si dice algo parecerá «quejica».
+| Elemento / Situación | Grupo de riesgo (Seguridad / Medioambiental / Ergonómico / Psicosocial) | Daño probable |
+| :--- | :--- | :--- |
+| 1. Carcasa metálica con derivación eléctrica (contacto indirecto) | | |
+| 2. Ruido continuo de 88 dB en el taller | | |
+| 3. Levantar cajas de 20 kg doblando la espalda | | |
+| 4. Turnos que cambian cada día sin previo aviso | | |
+| 5. Desatascador corrosivo en botella sin etiqueta | | |
 
-Responde:
-1. Clasifica los **4 peligros** que ve Raúl según su grupo de riesgo.
-2. ¿Qué **daños propios de ese perfil profesional** podría sufrir alguien en esas condiciones?
-3. Si aplicamos la fórmula `Probabilidad × Gravedad`, ¿cuál de los peligros crees que tiene mayor prioridad de corrección y por qué?
-4. ¿Qué debería hacer Raúl según sus deberes y derechos en PRL?
+### Actividad 2: Clasificación comparativa — «Los 4 grupos de riesgo en mi taller»
+- **Modalidad y tiempo estimado:** Parejas · 20 minutos.
+- **Criterio de Evaluación:** CE 2.a y CE 2.d.
 
-### Actividad 3: Checklist de riesgos cotidianos (Aula-Taller y Empresa · Dualización CE 2.a, 2.b y 2.c)
-Utiliza esta **checklist oficial de clase/empresa** para revisar tu taller del instituto (ensayo) y, después, tu puesto en la empresa:
+Elegid vuestra familia profesional de FP Básica y completad una ficha con **2 ejemplos reales de cada grupo de riesgo** propios de vuestro taller o futuro puesto:
 
-| N.º | Situación a comprobar en el puesto | Sí / Correcto | No / Riesgo detectado | Observaciones (qué hay que mejorar) |
+| Grupo de riesgo | 2 ejemplos concretos en mi familia profesional | ¿Accidente o enfermedad? | Medida para evitarlo |
+| :--- | :--- | :--- | :--- |
+| **Seguridad** | | | |
+| **Medioambiental** | | | |
+| **Ergonómico** | | | |
+| **Psicosocial** | | | |
+
+- **Ayuda / Pista de apoyo (DUA):** Consulta la tabla del **apartado 2** («Situaciones de riesgo habituales por perfil profesional») como punto de partida antes de buscar ejemplos nuevos.
+- **Reto extra (DUA):** Añade cuál de los 8 ejemplos que habéis escrito pertenece a los llamados **«peligros invisibles»** (daño lento) y justifica por qué suele pasar desapercibido al empezar a trabajar.
+
+### Actividad 3: Detecta el error — «¿Qué está mal en esta oficina y este almacén?»
+- **Modalidad y tiempo estimado:** Parejas · 15 minutos.
+- **Criterio de Evaluación:** CE 2.b (Situaciones de riesgo habituales).
+
+Lee estas dos escenas breves y señala **6 errores concretos** (3 en cada escena), indicando su grupo de riesgo:
+- **Escena A (Oficina administrativa):** *«Sofía tiene la pantalla del ordenador abajo sobre la mesa mirando hacia el suelo, un cajón del archivador abierto en medio del pasillo y el cable de la impresora tenso tirando de una regleta llena de enchufes.»*
+- **Escena B (Almacén de comercio):** *«Pablo coge una caja de 22 kg con las piernas estiradas doblando la espalda, sube después encima de una caja de cartón para llegar a una estantería alta y bebe agua junto a una garrafa de lejía sin etiqueta.»*
+
+### Actividad 4: Estudio de caso realista — «El primer día de prácticas de Raúl»
+- **Modalidad y tiempo estimado:** Individual · 20 minutos.
+- **Criterio de Evaluación:** CE 2.a, CE 2.b y CE 2.c.
+
+> *«Raúl estudia FP Básica de Mantenimiento de Vehículos. El primer día en el taller ve: 1) un charco de aceite junto al elevador, 2) una lata de disolvente sin etiqueta, 3) un compañero lijando metal sin gafas protectoras y 4) cables pelados en una regleta en el suelo. Tiene miedo de quedar como un "quejica" si dice algo.»*
+
+Responde paso a paso:
+1. Clasifica los **4 peligros** según su grupo de riesgo (seguridad, medioambiental, ergonómico o psicosocial).
+2. Indica qué **daño propio del sector** podría causar cada uno (diferencia si es accidente o enfermedad).
+3. Aplicando la fórmula `Probabilidad × Gravedad`, ¿cuáles son los dos riesgos más urgentes de corregir y por qué?
+4. ¿Por qué avisar al tutor **no es ser un quejica**, sino cumplir con la ley?
+
+### Actividad 5: Producto visual — «Guía rápida ilustrada: Espalda sana y puesto PVD»
+- **Modalidad y tiempo estimado:** Grupos de 3 · 25 minutos.
+- **Criterio de Evaluación:** CE 2.a y CE 2.d.
+
+Cread una hoja visual dividida en dos mitades para el taller o aula de informática:
+- **Mitad izquierda («5 pasos para levantar peso sin lesionarte»):** dibujo o esquema sencillo con flechas (pies separados, espalda recta, doblar rodillas, carga pegada, girar con los pies).
+- **Mitad derecha («Tu puesto con ordenador en 5 ajustes»):** altura de pantalla (40–60 cm y altura visual), respaldo, pies en el suelo, muñecas rectas y descansos visuales.
+
+### Actividad 6: Role-playing en parejas — «Preguntar por la Evaluación de Riesgos»
+- **Modalidad y tiempo estimado:** Parejas · 15 minutos.
+- **Criterio de Evaluación:** CE 2.c.
+
+Simulad el encuentro del primer día entre el **tutor o tutora de empresa** y el **estudiante en prácticas**:
+1. El estudiante saluda con educación y pide revisar los riesgos principales del puesto usando 3 preguntas clave (peligros de la zona, máquinas prohibidas/permitidas y EPI necesarios).
+2. El tutor explica 3 riesgos concretos del puesto (por ejemplo, de cocina, peluquería, comercio o electricidad) y el estudiante los anota en voz alta para confirmar que los ha entendido.
+3. Cambiad los roles y valorad claridad, respeto y precisión en las anotaciones.
+
+### Actividad 7: Trabajo cooperativo y debate — «¿Qué riesgo corregimos primero?»
+- **Modalidad y tiempo estimado:** Grupos de 4 · 25 minutos.
+- **Criterio de Evaluación:** CE 2.c.
+
+La dirección de un taller pequeño solo tiene presupuesto esta semana para corregir **2 de estos 4 fallos**. Debatid en equipo y ordenadlos del **1 (más urgente) al 4 (menos urgente)** usando la matriz **Probabilidad × Gravedad**:
+- **Fallo A:** Un cuadro eléctrico abierto con cables sueltos en zona de paso húmeda.
+- **Fallo B:** Una lámpara del almacén que parpadea un poco en una esquina poco usada.
+- **Fallo C:** Falta de campana extractora donde se aplican disolventes 4 horas al día.
+- **Fallo D:** Una silla algo desgastada en la sala de descanso.
+
+- **Ayuda / Pista de apoyo (DUA):** Calcula primero la categoría de cada fallo (Trivial, Tolerable, Moderado, Importante o Intolerable) mirando la tabla del **apartado 3**.
+- **Reto extra (DUA):** Propón una solución temporal de coste cero para el fallo que haya quedado en puesto 3 o 4 mientras llega el presupuesto.
+
+### Actividad 8: Supuesto práctico aplicado — «Calculamos el nivel de riesgo»
+- **Modalidad y tiempo estimado:** Parejas · 20 minutos.
+- **Criterio de Evaluación:** CE 2.c y CE 2.d.
+
+Completa esta mini-evaluación de riesgos aplicando la matriz `Probabilidad × Gravedad` del apartado 3:
+
+| Situación observada | Probabilidad (Baja / Media / Alta) | Gravedad (Lig. dañino / Dañino / Extr. dañino) | Nivel de riesgo resultante | ¿Se puede trabajar así? (Sí / Parar) | Medida correctora |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 1. Subirse a una escalera rota sin zapatas antideslizantes a 3 metros. | | | | | |
+| 2. Un cajón de archivo que roza un poco al abrirse. | | | | | |
+| 3. Limpiar baños mezclando lejía y amoniaco en un cuarto sin ventana. | | | | | |
+
+### Actividad 9: Reto digital / investigación guiada — «Desciframos una Ficha de Datos de Seguridad (FDS)»
+- **Modalidad y tiempo estimado:** Parejas con ordenador/móvil · 25 minutos.
+- **Criterio de Evaluación:** CE 2.a y CE 2.b.
+
+Buscad en internet la **Ficha de Datos de Seguridad (FDS)** de un producto químico real usado en vuestro sector (por ejemplo: lejía industrial, acetona/quitaesmalte, disolvente universal, desengrasante de hornos o alcohol isopropílico para electrónica) y anotad:
+1. Nombre del producto y pictograma de peligro que aparece en la sección 2.
+2. Qué EPI exige la sección 8 (guantes, gafas o mascarilla).
+3. Qué hay que hacer si entra en contacto con los ojos (sección 4: primeros auxilios).
+
+### Actividad 10: Ficha oficial de dualización (Empresa · CE 2.a, 2.b y 2.c — 2,00 %) — «Checklist de riesgos y evaluación del puesto»
+- **Modalidad y tiempo estimado:** Individual (ensayo previo en taller del instituto + realización real en empresa) · 1.ª–2.ª semana de estancia.
+- **Criterio de Evaluación:** CE 2.a (0,75 %), CE 2.b (0,75 %) y CE 2.c (0,50 %).
+
+Completa primero esta ficha en tu taller del instituto como ensayo y, después, llévala a tu centro de trabajo para revisarla con tu tutor o tutora de empresa:
+
+| N.º | Situación a comprobar en el puesto (CE 2.b) | Sí / Correcto | No / Riesgo detectado | Observaciones (factor de riesgo y mejora · CE 2.a) |
 | :---: | :--- | :---: | :---: | :--- |
-| 1 | Suelos limpios, secos y sin cables o cajas en los pasos | [ ] | [ ] | |
-| 2 | Máquinas y herramientas con protecciones intactas y buen estado | [ ] | [ ] | |
+| 1 | Suelos limpios, secos y sin cables o cajas en las zonas de paso | [ ] | [ ] | |
+| 2 | Máquinas y herramientas con resguardos intactos y buen mantenimiento | [ ] | [ ] | |
 | 3 | Enchufes, cuadros eléctricos y cables sin daños ni sobrecargas | [ ] | [ ] | |
-| 4 | Productos químicos en su envase original con etiqueta visible | [ ] | [ ] | |
-| 5 | Iluminación, ventilación y nivel de ruido cómodos para trabajar | [ ] | [ ] | |
-| 6 | Altura de mesa/silla o técnica de levantamiento de cargas adecuada | [ ] | [ ] | |
-| 7 | He revisado con el tutor los riesgos específicos de mi puesto | [ ] | [ ] | |
+| 4 | Productos químicos en envase original, tapados, etiquetados y con FDS | [ ] | [ ] | |
+| 5 | Iluminación, ventilación, temperatura y ruido adecuados (menor de 80 dB o con EPI) | [ ] | [ ] | |
+| 6 | Postura, altura de mesa/pantalla (PVD) o técnica de cargas correcta | [ ] | [ ] | |
+| 7 | Ambiente de trabajo respetuoso, órdenes claras y pausas adecuadas | [ ] | [ ] | |
 
-- **Registro de revisión de evaluación de riesgos (CE 2.c):** *El tutor de empresa me ha explicado los riesgos principales de mi puesto y las medidas de prevención aplicables.*  
-  Fecha: ____________ · Firma alumno/a: _______________ · Firma tutor/a empresa: _______________
+- **Notas de observación *in situ* en mi cuaderno (CE 2.a — 0,75 %):** Describe los **3 factores de riesgo principales** de tu puesto real y qué daño podrían producir:
+  1. ____________________________________________________________________________________
+  2. ____________________________________________________________________________________
+  3. ____________________________________________________________________________________
+- **Registro de revisión de la Evaluación de Riesgos (CE 2.c — 0,50 %):** *El tutor o tutora de empresa me ha explicado los riesgos específicos de mi puesto recogidos en la evaluación de riesgos y las medidas preventivas que debo aplicar.*
+
+Fecha: ____________ · Firma alumno/a: _______________ · Firma y sello/visto bueno tutor/a empresa: _______________
 
 <details>
 <summary><strong>Pauta de corrección y criterios de logro (docente)</strong></summary>
 
-- **Actividad 1:** 1) Medioambiental químico → irritación/intoxicación → ventilación/extracción + EPI respiratorio/guantes; 2) Medioambiental físico (ruido >85 dB) → hipoacusia/sordera → aislamiento/mantenimiento + orejeras; 3) Ergonómico (carga física) → lumbalgia/hernia → carro/ayuda mecánica + doblar rodillas sin girar tronco; 4) Psicosocial → estrés/ansiedad → organización clara y trato respetuoso; 5) Seguridad → tropiezo/caída/contacto eléctrico → canaleta o enchufe cercano.
-- **Actividad 2:** Identifica aceite (seguridad - caída), disolvente sin etiqueta (químico - intoxicación/quemadura/error de uso), lijado sin gafas (seguridad - proyección de partículas en ojos), cables pelados (seguridad eléctrico - electrocución/incendio). Justifica que electrocución/incendio y partículas en ojos tienen gravedad alta/extrema. Concluye que avisar al encargado/tutor es un deber legal, nunca «quejarse».
-- **Actividad 3 (Dualizada):** Se evalúa con rúbrica de observación del cuaderno y checklist visada/firmada por el tutor de empresa (2,00 % total).
+- **Actividad 1:** 1) Seguridad → descarga eléctrica/electrocución; 2) Medioambiental físico → pérdida auditiva/hipoacusia; 3) Ergonómico → lumbalgia/hernia discal; 4) Psicosocial → estrés/ansiedad; 5) Medioambiental químico → intoxicación o quemadura química.
+- **Actividad 2:** Criterio de logro: aporta 2 ejemplos coherentes por grupo ajustados a su ciclo y diferencia daños súbitos (accidentes) frente a lentos (enfermedades/fatiga).
+- **Actividad 3:** Escena A: monitor bajo (ergonómico), cajón abierto en paso (seguridad), cable tenso y regleta sobrecargada (seguridad eléctrico/incendio). Escena B: carga doblando espalda (ergonómico), subirse a caja de cartón (seguridad caída en altura), bebida junto a lejía sin etiqueta (químico/intoxicación).
+- **Actividad 4:** Clasifica aceite (seguridad), disolvente sin etiqueta (químico), lijado sin gafas (seguridad), cables pelados (seguridad eléctrico). Prioriza cables pelados y lijado sin gafas por gravedad alta/extrema. Destaca que avisar es un deber legal.
+- **Actividad 5:** Cartel visual claro con los 5 pasos de levantamiento seguro y los 5 ajustes ergonómicos PVD.
+- **Actividad 6:** Rúbrica oral: tono educado, 3 preguntas concretas sobre el puesto y toma de notas fiable.
+- **Actividad 7:** Orden correcto: 1.º Fallo A (Intolerable/Importante: riesgo eléctrico mortal), 2.º Fallo C (Importante: exposición química diaria), 3.º Fallo B (Tolerable/Moderado: poca luz ocasional), 4.º Fallo D (Trivial/Tolerable).
+- **Actividad 8:** 1) Alta/Media × Extr. dañino = Intolerable/Importante (Parar); 2) Baja × Lig. dañino = Trivial (Sí, reparar sin urgencia); 3) Alta × Extr. dañino = Intolerable por gases tóxicos de cloro (Parar de inmediato).
+- **Actividad 9:** Localiza FDS real y extrae correctamente pictograma (sección 2), EPI (sección 8) y lavado ocular inmediato con agua 15 min (sección 4).
+- **Actividad 10 (Dualizada — CE 2.a, 2.b y 2.c, 2,00 %):** Se evalúa mediante rúbrica del tutor sobre observación en cuaderno (0,75 %), checklist visada (0,75 %) y registro firmado tras explicar la evaluación del puesto (0,50 %).
 
 </details>
 
@@ -164,7 +323,7 @@ Utiliza esta **checklist oficial de clase/empresa** para revisar tu taller del i
 - c) El ruido continuo de una máquina.
 - d) La mala relación entre compañeros.
 
-**2. ¿A partir de qué nivel de ruido es OBLIGATORIO el uso de protectores auditivos en el puesto de trabajo?**
+**2. ¿A partir de qué nivel de ruido es OBLIGATORIO usar protectores auditivos en el puesto de trabajo?**
 - a) 20 dB.
 - b) 50 dB.
 - c) 85 dB.
@@ -178,7 +337,7 @@ Utiliza esta **checklist oficial de clase/empresa** para revisar tu taller del i
 
 **4. ¿Qué dos tipos de contacto eléctrico pueden ocurrir en un taller?**
 - a) Contacto visual y contacto sonoro.
-- b) Contacto directo (cable con tensión) e indirecto (carcasa metálica con fallo).
+- b) Contacto directo (tocar parte con tensión) e indirecto (carcasa metálica con avería).
 - c) Contacto leve y contacto *in itinere*.
 - d) Contacto frío y contacto caliente.
 
@@ -218,19 +377,33 @@ Utiliza esta **checklist oficial de clase/empresa** para revisar tu taller del i
 - c) El Currículum Vitae.
 - d) La nómina mensual.
 
+**11. Los virus, bacterias y hongos presentes en residuos, alimentos en mal estado o utensilios sin desinfectar pertenecen al grupo de:**
+- a) Agentes biológicos.
+- b) Factores ergonómicos.
+- c) Riesgos eléctricos.
+- d) Riesgos psicosociales.
+
+**12. En una peluquería o en un taller con disolventes, la aparición lenta de una alergia en la piel (dermatitis) tras meses sin usar guantes se debe principalmente a un factor:**
+- a) Psicosocial.
+- b) Medioambiental químico.
+- c) De carga física.
+- d) De iluminación.
+
 <details>
 <summary><strong>Ver soluciones del test (haz clic para desplegar)</strong></summary>
 
-1. **b)** Las caídas por suelos resbaladizos o falta de barandillas son riesgos de seguridad (producen accidentes).
-2. **c)** Desde 80 dB deben tomarse medidas/entregarse protectores; desde 85 dB su uso es obligatorio.
+1. **b)** Las caídas por suelos resbaladizos, falta de barandillas o máquinas sin resguardo son riesgos de seguridad (producen accidentes).
+2. **c)** Desde 80 dB deben tomarse medidas y ofrecer protectores; desde 85 dB su uso es obligatorio.
 3. **c)** Guardar productos químicos en envases de bebida es causa frecuente de intoxicaciones graves por confusión.
-4. **b)** Directo al tocar partes activas con corriente; indirecto al tocar partes metálicas que quedaron bajo tensión por una avería.
-5. **b)** Flexionar piernas y mantener la espalda recta evita lesiones graves en la columna lumbar.
+4. **b)** Contacto directo al tocar partes activas con corriente; indirecto al tocar partes metálicas que quedaron bajo tensión por un fallo.
+5. **b)** Flexionar las rodillas y mantener recta la espalda evita lesiones graves en la columna lumbar.
 6. **b)** Colocar el monitor a la altura visual y 40–60 cm previene dolor cervical y fatiga ocular.
 7. **a)** Los factores psicosociales dependen de la organización del trabajo y las relaciones humanas.
-8. **b)** Riesgo = Probabilidad × Gravedad (severidad del posible daño).
-9. **c)** Un riesgo intolerable impide empezar o continuar la tarea hasta que se elimine o controle.
-10. **b)** La Ficha de Datos de Seguridad (FDS) acompaña a cada producto químico peligroso en la empresa.
+8. **b)** Nivel de Riesgo = Probabilidad × Gravedad (severidad del daño posible).
+9. **c)** Un riesgo intolerable impide empezar o continuar la tarea hasta que se elimine o controle el peligro.
+10. **b)** La Ficha de Datos de Seguridad (FDS) acompaña a todo producto químico peligroso en la empresa.
+11. **a)** Microorganismos como bacterias, virus y hongos forman los agentes biológicos dentro de los factores medioambientales.
+12. **b)** La exposición repetida a sustancias químicas irritantes o alergénicas sin protección produce dermatitis química.
 
 </details>
 
@@ -238,21 +411,25 @@ Utiliza esta **checklist oficial de clase/empresa** para revisar tu taller del i
 
 ## Resumen rápido del tema
 
-- Los factores de riesgo se clasifican en **4 grupos**: **seguridad** (accidentes), **medioambientales** (físicos, químicos y biológicos), **ergonómicos** (cargas, posturas, pantallas) y **psicosociales** (organización, estrés, clima).
-- Nunca manipules electricidad con manos mojadas, ni trasvases **químicos** a botellas de bebida, ni levantes pesos doblando la espalda.
-- Cada perfil de FP Básica tiene **daños propios** (cortes/quemaduras en cocina, dermatitis en peluquería, descargas en electricidad, fatiga postural en oficina, etc.).
-- La **Evaluación de Riesgos** mide **Probabilidad × Gravedad** para priorizar qué corregir primero.
-- En la empresa detectarás los riesgos reales de tu puesto con una **checklist** y revisarás la evaluación con tu tutor.
+- Los factores de riesgo se dividen en **4 grupos**: **seguridad** (accidentes), **medioambientales** (físicos, químicos y biológicos), **ergonómicos** (cargas, posturas y pantallas) y **psicosociales** (organización, prisas y clima).
+- Frente a la electricidad: revisa cables, trabaja con **manos secas**, no tires del cable y respeta las carcasas.
+- Frente a químicos: **nunca trasvases a botellas de bebida** y consulta la **FDS**.
+- Frente a cargas y pantallas: dobla las **rodillas** (nunca la espalda) y sitúa el monitor a **40–60 cm** a la altura de los ojos.
+- Cada perfil de FP Básica sufre **daños propios** visibles e invisibles; detectarlos antes evita accidentes y enfermedades profesionales.
+- La **Evaluación de Riesgos** combina **Probabilidad × Gravedad**; un riesgo **Intolerable** obliga a parar el trabajo de inmediato.
+- En la empresa detectarás riesgos en tu cuaderno, completarás la **checklist** y firmarás el registro de revisión con tu tutor (**2,00 %**).
 
 ---
 
 ## Glosario
 
-- **Carga física:** Esfuerzo corporal requerido para hacer un trabajo (posturas, movimientos repetitivos y manejo de cargas).
-- **Condiciones de trabajo:** Cualquier característica del puesto que pueda influir en la generación de riesgos para la seguridad y salud.
-- **Contacto eléctrico indirecto:** Tocar una parte metálica de una máquina que no debería tener corriente, pero la tiene por una avería.
+- **Agente biológico:** Microorganismo (bacteria, virus, hongo) capaz de originar infecciones, alergias o toxicidad en el trabajo.
+- **Carga física:** Esfuerzo corporal exigido por un trabajo (posturas forzadas, movimientos repetitivos y manejo manual de cargas).
+- **Condiciones de trabajo:** Cualquier característica del puesto que pueda influir en la aparición de riesgos para la seguridad y salud.
+- **Contacto eléctrico indirecto:** Tocar una parte metálica de una máquina que no debería tener corriente, pero la tiene por una avería interna.
 - **Ergonomía:** Técnica que adapta herramientas, mobiliario y tareas al cuerpo humano para evitar lesiones y fatiga.
-- **Evaluación de riesgos:** Estudio que estima la magnitud de los riesgos que no se han podido evitar (Probabilidad × Gravedad).
+- **Evaluación de riesgos:** Estudio técnico obligatorio que mide la importancia de los riesgos que no se han podido evitar (Probabilidad × Gravedad).
 - **Factor de riesgo:** Elemento o condición del trabajo que aumenta la posibilidad de sufrir un daño.
-- **Ficha de Datos de Seguridad (FDS):** Documento técnico detallado sobre riesgos, manejo y emergencias de un producto químico.
-- **PVD (Pantalla de Visualización de Datos):** Equipos con pantalla (ordenadores, monitores) cuyo uso prolongado exige buena postura y descansos visuales.
+- **Ficha de Datos de Seguridad (FDS):** Documento técnico oficial que detalla peligros, EPI necesarios y primeros auxilios de un producto químico.
+- **PVD (Pantalla de Visualización de Datos):** Equipos con pantalla (ordenadores, monitores) cuyo uso seguido exige postura correcta y pausas visuales.
+- **Riesgo intolerable:** Nivel máximo de riesgo que prohíbe iniciar o seguir una tarea hasta que el peligro se elimine o controle.

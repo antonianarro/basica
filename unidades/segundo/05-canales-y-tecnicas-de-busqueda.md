@@ -6,108 +6,294 @@
 
 ## ¿Qué vas a aprender en este tema?
 
-1. Distinguir todas las **fuentes y canales de empleo**: portales digitales, servicios públicos, **ETT**, bolsas de empleo y redes profesionales.
-2. Descubrir qué es el **mercado oculto de empleo** y cómo aprovechar tu **red de contactos (*networking*)**.
-3. Aplicar la **autocandidatura** (presencial y online) en empresas reales de tu zona.
-4. **Analizar ofertas de empleo reales** de tu sector: descifrar requisitos técnicos, competencias y **detectar estafas**.
-5. Completar en tu empresa la **ficha de canales de acceso** y la **ficha de análisis de perfiles y puestos**.
+1. Distinguir y combinar todas las **fuentes y canales de empleo**: portales digitales, servicios públicos, **ETT**, bolsas del instituto, gremios y redes profesionales.
+2. Comprender cómo funciona el **mercado oculto de empleo** (entre el 60 % y el 70 % de los puestos) y activar tu **red de contactos (*networking*)** sin vergüenza.
+3. Aplicar técnicas de **autocandidatura presencial y digital** con guiones reales y mensajes claros.
+4. **Desmenuzar ofertas de empleo reales** de tu sector separando funciones, condiciones, requisitos imprescindibles y requisitos valorables.
+5. **Detectar ofertas falsas y estafas laborales** antes de enviar datos personales o dinero.
+6. Investigar en tu estancia en empresa los **canales reales del sector** y los **perfiles profesionales de la plantilla** (**CE 8.b y 8.c**).
 
 ---
 
 ## 1. Canales de acceso al empleo: no pongas todo en una sola cesta
 
-Quien busca trabajo solo mirando una aplicación móvil se pierde más de la mitad de las oportunidades. Conviene combinar varios **canales de búsqueda**:
+Quien busca trabajo mirando únicamente una aplicación del móvil se pierde más de la mitad de las vacantes reales de su comarca. Combinar **varios canales** multiplica tus posibilidades y te permite encontrar ofertas con menos competencia.
 
-| Canal de búsqueda | ¿Cómo funciona? | Consejos prácticos en FP Básica |
-| :--- | :--- | :--- |
-| **Portales de empleo digitales** | Creas tu perfil, activas alertas por localidad y te inscribes a ofertas. | **InfoJobs, Indeed, JobToday**, portal **Empléate** (SEPE). Usa filtros exactos y revisa qué pide la oferta antes de pulsar «Enviar». |
-| **Servicios Públicos de Empleo** | Inscripción como demandante para acceder a ofertas locales, orientación y cursos. | **SEPE** y servicio autonómico (Labora, SAE, SOC, Lanbide…), además de **Agencias de Desarrollo Local** de tu ayuntamiento. |
-| **Empresas de Trabajo Temporal (ETT)** | Contratan personal para cederlo temporalmente a otras empresas en picos de trabajo o sustituciones. | Adecco, Randstad, Manpower, etc. Muy útiles para ganar primera experiencia en almacén, comercio, hostelería o industria. *(Tienes derecho a cobrar lo mismo que fija el convenio de la empresa usuaria).* |
-| **Redes profesionales** | Perfiles digitales enfocados exclusivamente al trabajo y sectores. | **LinkedIn:** sigue a empresas de tu comarca, muestra tu título de FP Básica, prácticas y certificaciones. |
-| **Bolsas del centro y gremios** | Listados de ofertas que llegan directamente a tu instituto o asociaciones empresariales. | Mantén buena relación con tu tutoría y revisa el tablón o aula virtual de orientación del centro. |
+| Canal de búsqueda | ¿Cómo funciona? | Ventajas e inconvenientes | Consejos prácticos en FP Básica |
+| :--- | :--- | :--- | :--- |
+| **Portales de empleo digitales** | Creas tu perfil, activas alertas por municipio/categoría y te inscribes online. | Muy cómodos y con muchas ofertas, pero reciben decenas de CV en pocas horas. | **InfoJobs, Indeed, JobToday** y portal **Empléate** (SEPE). Completa tu perfil al 100 % y responde rápido si envían mensajes. |
+| **Servicios Públicos de Empleo y ADL** | Inscripción como demandante para acceder a ofertas locales, orientación y cursos. | Ofertas verificadas y acceso gratuito a orientación y formación. | **SEPE** y servicio autonómico (Labora, SAE, SOC, Lanbide…), más las **Agencias de Desarrollo Local (ADL)** de tu ayuntamiento. |
+| **Empresas de Trabajo Temporal (ETT)** | Contratan personal para cederlo temporalmente a una *empresa usuaria* en picos de trabajo o sustituciones. | Puerta muy rápida al primer empleo; muchos contratos pasan luego a plantilla fija. | Adecco, Randstad, Manpower, Synergie, etc. **Importante:** por ley tienes derecho a cobrar **el mismo salario que fija el convenio de la empresa donde trabajas**. |
+| **Redes profesionales (LinkedIn)** | Perfil digital orientado al trabajo donde conectas con empresas, técnicos y compañeros. | Muy útil en informática, administración, comercio y mantenimiento industrial; menos usada en bares pequeños. | Crea un perfil limpio con tu título de FP Básica, prácticas, cursos (PRL, carnet) y sigue a empresas reales de tu provincia. |
+| **Bolsas del centro, gremios y asociaciones** | Ofertas que llegan directamente al instituto o a asociaciones de comerciantes/talleres. | Poca competencia porque van dirigidas justo a tu perfil. | Consulta el tablón o aula virtual de orientación del instituto y mantén buena relación con tu tutoría tras titularte. |
+
+> **Ejemplo en FP Básica (Comercio y Marketing):** Alba no se limita a pulsar «Inscribirme» en JobToday. Además, deja su perfil en dos ETT de logística de su polígono para campañas de rebajas, se apunta a la bolsa de empleo del comercio local en su ayuntamiento y revisa cada lunes los correos del departamento de orientación de su IES. En tres semanas consigue dos entrevistas por vías distintas.
+
+> **¡Regla de oro!** Si una ETT o cualquier intermediario te dice que te cobra una comisión por buscarte trabajo o te paga por debajo del convenio de la empresa usuaria, **desconfía**: en España la intermediación de las ETT es gratuita para el trabajador y rige la igualdad salarial.
 
 ---
 
-## 2. El mercado oculto: *networking* y autocandidatura
+## 2. El mercado oculto: *networking* y autocandidatura paso a paso
 
-Se calcula que **más del 60–70 % de los puestos de entrada** en pymes y comercios locales **no se publican nunca en portales de internet**. Se cubren a través del **mercado oculto**: recomendaciones, antiguos alumnos en prácticas o personas que entregaron su currículum en persona.
+Se calcula que **entre el 60 % y el 70 % de los puestos de entrada** en pymes, talleres, peluquerías, comercios y restaurantes **no se publican nunca en portales de internet**. Se cubren a través del **mercado oculto**: recomendaciones de confianza, antiguos alumnos en prácticas o personas que dejaron su CV en persona justo cuando hacía falta alguien.
 
 ```text
-  MERCADO VISIBLE (30-40 %)          MERCADO OCULTO (60-70 %)
-  - Portales de empleo               - Red de contactos (networking)
-  - Anuncios en prensa/web           - Antiguas empresas de prácticas
-  - Oposiciones / ETT                - Autocandidatura presencial o digital
+  +-----------------------------------+-----------------------------------+
+  |     MERCADO VISIBLE (30-40 %)     |      MERCADO OCULTO (60-70 %)     |
+  +-----------------------------------+-----------------------------------+
+  | - Portales (InfoJobs, Indeed...)  | - Red de contactos (networking)   |
+  | - Portal Empléate / SEPE          | - Antiguas empresas de prácticas  |
+  | - Anuncios en webs / prensa       | - Autocandidatura en mano o web   |
+  | - ETT / Empleo público            | - Recomendaciones de profesores   |
+  +-----------------------------------+-----------------------------------+
 ```
 
-### Dos técnicas activas muy eficaces en FP Básica
+### Técnica 1: Tu red de contactos (*networking*) sin pedir «enchufe»
 
-1. **Red de contactos (*networking*):** No es «enchufe», es **informar con naturalidad** a tu entorno (familiares, vecinos, entrenadores, antiguos compañeros, profesores, clientes conocidos y tu propia empresa de prácticas) de que acabas tu FP Básica y qué sabes hacer.
-2. **Autocandidatura:** Elegir 10–15 empresas de tu zona donde encaja tu oficio aunque no hayan sacado oferta pública:
-   - **Digital:** Entra en el apartado *«Trabaja con nosotros»* de su web o envía un correo breve y educado con tu CV en PDF.
-   - **Presencial:** Acude en **horario tranquilo** (evita horas punta en bares o tiendas), vestido limpio y arreglado, pide hablar brevemente con el encargado y entrega tu CV en mano con una sonrisa.
+Hacer **networking** no es pedir favores injustos: es **contar con naturalidad y respeto** a tu entorno qué has estudiado, qué sabes hacer y qué puesto buscas para que se acuerden de ti si surge una vacante:
+- **Círculo cercano:** familia, vecinos, amistades, padres de amigos.
+- **Círculo formativo:** profesorado de FP Básica, tutores de prácticas, compañeros de promoción que ya trabajan.
+- **Círculo de barrio o sector:** el taller donde llevas la bici/moto, la tienda del barrio, clubes deportivos o asociaciones.
 
-> **Ejemplo en FP Básica (Peluquería / Electricidad):** Un alumno de Electricidad busca en Google Maps todas las empresas instaladoras y de mantenimiento en un radio de 15 km de su pueblo, prepara una lista de 12 empresas y visita 4 cada mañana con su CV en carpeta y una presentación de 20 segundos.
+### Técnica 2: Autocandidatura presencial y digital (con guiones modelo)
+
+La **autocandidatura** consiste en ofrecer tu CV a 10–15 empresas reales de tu comarca aunque no hayan publicado ninguna oferta:
+
+| Vía de autocandidatura | Cuándo y cómo aplicarla | Guion / Modelo concreto listo para usar |
+| :--- | :--- | :--- |
+| **Presencial (en mano)** | Acude en **horario tranquilo** (en bares: 10:00–12:00 o 16:30–18:00; en tiendas: primera hora o media tarde), bien aseado y con el CV en una carpeta rígida. Pide hablar con el encargado. | *«Buenos días, disculpe la molestia. Soy [Nombre], termino ahora la FP Básica de [especialidad] y he hecho prácticas en [tipo de empresa]. Me gustaría dejarle mi currículum por si necesitan apoyo próximamente. Muchas gracias por su tiempo.»* |
+| **Digital (correo o web)** | Entra en el apartado *«Trabaja con nosotros»* de la web o escribe al correo corporativo adjuntando tu `CV_Nombre_Apellido.pdf` (nunca sin texto). | **Asunto:** *Candidatura espontánea – Auxiliar de [puesto] – [Nombre Apellido]*<br>**Cuerpo:** *«Estimado/a responsable de selección: Le escribo porque conozco su empresa en [localidad] y finalizo este curso la FP Básica de [ciclo]. Durante mis prácticas he realizado tareas de [2 tareas concretas] y cuento con formación en PRL. Adjunto mi CV en PDF por si encajara en futuras vacantes. Un cordial saludo, [Nombre · Teléfono].»* |
+
+> **Ejemplo en FP Básica (Peluquería y Estética / Electricidad y Electrónica):** Un alumno de Electricidad busca en Google Maps todas las empresas instaladoras y de mantenimiento en un radio de 15 km de su localidad. Selecciona 12, prepara un listado con su dirección y correo, visita 4 en mano entre las 09:30 y las 11:00 con su CV en carpeta y envía correo profesional a las 8 restantes. Dos semanas después una de ellas lo llama para cubrir una baja sin haber publicado anuncio en ningún portal.
+
+> **Ojo con los errores frecuentes:** En autocandidatura presencial, **nunca vayas en hora punta** (por ejemplo, a las 14:00 en un restaurante o un sábado por la tarde en una tienda llena) ni entregues el currículum doblado en el bolsillo o con manchas. Tampoco envíes un correo vacío con solo el archivo adjunto.
 
 ---
 
-## 3. Cómo analizar una oferta de empleo real (y evitar estafas)
+## 3. Anatomía de una oferta de empleo real (desmenuzada)
 
-Antes de inscribirte, disecciona la oferta en cuatro partes:
-1. **Puesto y funciones reales:** ¿Qué harás exactamente cada día?
-2. **Requisitos imprescindibles vs. valorables:** Diferencia lo obligatorio (ej. *título o permiso de conducir*) de lo deseable (*experiencia previa*). Si cumples el 70–80 % de lo que piden, **inscríbete igualmente**.
-3. **Condiciones:** Tipo de contrato, jornada (completa/parcial), turnos, ubicación y salario (bruto/neto o según convenio).
-4. **Señales de estafa laboral (¡alerta roja!):** Desconfía de inmediato si te piden **pagar dinero por adelantado** (por material, curso obligatorio o gestión), si prometen **sueldos altísimos sin experiencia ni entrevista**, si usan un teléfono de tarificación especial o si piden foto de tu **DNI y número de cuenta por WhatsApp** antes de haber firmado contrato.
+Antes de inscribirte a una oferta, léela completa dos veces y desmenúzala para saber si encajas y adaptar tu candidatura. Observa este ejemplo real de oferta dirigida a un perfil inicial de FP Básica:
+
+```text
+  =======================================================================
+  OFERTA: AUXILIAR DE SOPORTE INFORMÁTICO Y ALMACÉN TI (REF. 2026-08)
+  =======================================================================
+  Empresa: TecnoPyme Soluciones S.L. | Ubicación: Polígono Las Atalayas (Alicante)
+  Contrato: Indefinido tras periodo de prueba | Jornada: Completa (L-V, 08:30-16:30)
+  Salario: 18.000 € - 19.200 € brutos/año según Convenio del Metal/Comercio.
+
+  FUNCIONES PRINCIPALES:
+  - Montaje básico, limpieza y actualización de equipos informáticos.
+  - Recepción de paquetes, etiquetado de stock y control de albaranes.
+  - Apoyo en cableado de red y atención cordial a clientes en mostrador.
+
+  REQUISITOS IMPRESCINDIBLES:
+  - Titulación de FP Básica en Informática de Oficina o Informática y Comunicaciones.
+  - Residencia en la comarca o disponibilidad para llegar puntual a las 08:30.
+  - Responsabilidad, orden y trato respetuoso en equipo.
+
+  SE VALORARÁ (NO EXCLUYENTE):
+  - Prácticas previas en tienda o departamento de soporte.
+  - Permiso de conducir AM/B o formación básica en PRL.
+  =======================================================================
+```
+
+### Cómo analizar cada bloque de la oferta
+
+| Parte de la oferta | Qué debes mirar con lupa | Qué decisión tomar |
+| :--- | :--- | :--- |
+| **1. Puesto y ubicación** | Nombre real del puesto y distancia exacta desde tu casa. | Comprueba horarios de autobús o ruta antes de inscribirte. |
+| **2. Contrato, jornada y salario** | Tipo de contrato, horario (continuo o partido) y si indica **salario bruto** (antes de descuentos) y **convenio colectivo**. | Recuerda que el sueldo bruto anual se divide en 12 o 14 pagas y luego se descuentan IRPF y Seguridad Social. |
+| **3. Funciones reales** | Verbos concretos del día a día (*montar, etiquetar, atender, limpiar, cablear*). | Usa esas mismas palabras clave en tu CV o carta si ya las hiciste en taller o prácticas. |
+| **4. Imprescindible vs. valorable** | Lo *imprescindible* es obligatorio; lo *valorable* suma puntos pero no te descarta. | **Regla del 70–80 %:** si cumples lo obligatorio y gran parte de lo demás, **inscríbete igualmente**. |
+
+> **Ejemplo en FP Básica (Informática de Oficina):** Darío ve una oferta de *Auxiliar de oficina y soporte*. Cumple todos los requisitos imprescindibles (título de FPB, puntualidad, ofimática y residencia cercana), pero en «Se valorará» piden *«Inglés B1»* y él tiene un A2. En vez de descartarse solo, se inscribe destacando sus prácticas en archivo digital, su rapidez mecanografiando y que está reforzando inglés. Lo llaman a entrevista porque el resto del perfil encajaba al 90 %.
+
+> **¡Regla de oro!** Nunca mientas en un requisito obligatorio (por ejemplo, decir que tienes carnet B o un idioma que no dominas): se descubre en la primera prueba y pierdes toda la credibilidad.
+
+---
+
+## 4. Cómo detectar ofertas falsas y protegerte de estafas laborales
+
+En redes sociales, mensajería y algunos portales no verificados circulan anuncios engañosos dirigidos especialmente a jóvenes que buscan su primer empleo. Aprende a usar este **semáforo de seguridad**:
+
+| Nivel de alerta | Qué aparece en el anuncio | Qué debes hacer |
+| :--- | :--- | :--- |
+| **Verde · Oferta fiable** | Nombre de empresa identificable, funciones concretas, salario según convenio o rango realista, entrevista presencial o videollamada oficial. | Investiga brevemente la empresa, guarda copia de la oferta e inscríbete. |
+| **Amarillo · Dudosa / Incompleta** | Poca información sobre tareas, no dice el nombre de la empresa (a veces ocurre en consultoras/ETT) o salario «a convenir». | Verifica que el portal o ETT sea oficial; pregunta con educación las condiciones en la primera llamada. |
+| **Rojo · Estafa laboral clara** | Piden **dinero por adelantado** (Bizum/transferencia por «uniforme, envío de material o curso obligatorio»), prometen **sueldos altísimos sin experiencia** («2.500 € desde casa montando piezas»), piden **foto del DNI por ambas caras o cuenta bancaria por WhatsApp** antes de firmar contrato, o usan teléfonos 807/905. | **No envíes datos ni dinero.** Corta el contacto, haz captura y repórtalo en el portal o plataforma (y coméntalo con tu familia o tutoría). |
+
+> **Ejemplo en FP Básica (Cocina y Restauración):** A Lucía le llega por un grupo de mensajería un enlace que promete *«Trabajo de ayudante en hotel 5 estrellas: 2.200 € netos, incorporación inmediata sin entrevista. Paga 29 € por Bizum para tramitar tu carnet de manipulador express y envía foto de tu DNI»*. Lucía detecta tres alertas rojas seguidas (sueldo irreal sin entrevista, pago previo por Bizum y petición de DNI por chat), bloquea el contacto y avisa a sus compañeros en clase para que nadie caiga.
+
+> **Ojo con las ofertas falsas:** Ninguna empresa seria te pedirá pagar por trabajar ni te exigirá copia completa de tu DNI, tarjeta sanitaria o número de cuenta bancaria **antes de haber superado la selección y tener un contrato real sobre la mesa**.
 
 ### En tu estancia en empresa (Dualización — CE 8.b y 8.c: 2,00 %)
 
-En tu estancia en empresa completarás dos fichas prácticas revisadas y valoradas por tu tutor:
-1. **Ficha de canales de acceso del sector (1,00 %):** qué portales, ETT, bolsas o vías usan realmente las empresas de tu especialidad para encontrar gente.
-2. **Ficha de análisis de perfiles y requisitos de la empresa (1,00 %):** qué puestos existen en esa empresa, qué formación técnica, carnets y competencias personales exigen en cada uno.
+En tu estancia en empresa vas a comprobar sobre el terreno cómo funciona lo aprendido en este tema completando **dos fichas prácticas oficiales** (**Actividad 10**):
+1. **Canales de acceso al empleo del sector (CE 8.b · 1,00 %):** preguntarás y observarás qué portales, ETT, bolsas de centros de FP, redes o vías de autocandidatura utiliza realmente esa empresa para cubrir vacantes.
+2. **Análisis de perfiles y requisitos de la empresa (CE 8.c · 1,00 %):** compararás dos puestos reales de la empresa —uno de entrada (nivel FP Básica) y otro de mayor cualificación (Grado Medio/Superior o encargado)— anotando funciones, titulaciones, carnets y las **2 competencias personales más valoradas**.
 
 ---
 
 ## Actividades prácticas
 
-### Actividad 1: Estudio y disección de 2 ofertas reales de tu sector
-Busca **2 ofertas de empleo reales** de tu especialidad en InfoJobs, Empléate o el servicio autonómico de empleo y analiza en una tabla:
-1. Empresa y localidad (¿cómo llegarías hasta allí?).
-2. 3 tareas principales del puesto.
-3. Requisitos técnicos y competencias personales que piden.
-4. ¿Cumples los requisitos hoy o qué te falta para cumplirlos en 6 meses?
+### Actividad 1: Vocabulario clave de canales y técnicas de empleo
+**Modalidad y tiempo estimado:** Individual · 20 minutos.  
+**Criterio de Evaluación (CE):** CE 8.b y CE 8.c (comprensión de fuentes, canales y análisis de ofertas).
 
-### Actividad 2: Mapa de tu red de contactos y lista de autocandidatura
-1. Escribe al menos **5 personas de tu entorno real** (familia, amistades, profesores, antiguos tutores, conocidos de deporte/barrio) que trabajen o conozcan negocios de tu sector y redacta un **mensaje breve y respetuoso** para contarles que buscas trabajo.
-2. Haz un listado de **5 empresas reales de tu zona** para presentar autocandidatura (indicando su dirección o sección web *«Trabaja con nosotros»*).
+Define con tus propias palabras estos **6 términos** y pon un ejemplo real de tu familia profesional junto a cada uno:
+1. **Mercado oculto** — 2. **Empresa usuaria (en una ETT)** — 3. **Autocandidatura** — 4. **Networking** — 5. **Requisito imprescindible vs. valorable** — 6. **Salario bruto vs. salario neto**.
 
-### Actividad 3: Detecta ofertas sospechosas
-Analiza estos dos anuncios vistos en internet e indica si son **fiables o posibles estafas** y por qué:
-- *Anuncio A:* «Se busca ayudante de almacén. Contrato indefinido a jornada completa según Convenio de Logística. Imprescindible carnet B. Inscripción en portal oficial de la ETT.»
-- *Anuncio B:* «Gana 2.800 € al mes montando bolígrafos desde casa sin experiencia. Envía foto de tu DNI por ambas caras y 35 € por Bizum para el envío del primer paquete de material.»
+---
 
-### Actividad 4: Ficha de canales y perfiles en la empresa (Dualización · CE 8.b y 8.c)
-Completa estas dos comprobaciones en tu empresa de prácticas:
+### Actividad 2: Cuadro comparativo — ¿Qué canal elijo según mi objetivo?
+**Modalidad y tiempo estimado:** En parejas · 25 minutos.  
+**Criterio de Evaluación (CE):** CE 8.b (identificación y selección de canales de acceso al empleo).
+
+Completa esta tabla valorando cada canal del **1 (bajo) al 5 (alto)** para un titulado reciente de tu especialidad de FP Básica y justifica tu valoración:
+
+| Canal de acceso | Rapidez de respuesta (1–5) | Competencia de candidatos (1–5) | Utilidad en tu sector (1–5) | ¿Para qué tipo de puesto funciona mejor? |
+| :--- | :---: | :---: | :---: | :--- |
+| **Portales digitales (InfoJobs/Indeed)** | | | | |
+| **SEPE (`Empléate`) y servicio autonómico** | | | | |
+| **ETT** | | | | |
+| **LinkedIn** | | | | |
+| **Autocandidatura en mano / web** | | | | |
+| **Bolsa del instituto / contactos** | | | | |
+
+---
+
+### Actividad 3: Detecta el error — «Cazadores de ofertas trampa»
+**Modalidad y tiempo estimado:** Individual o en parejas · 25 minutos.  
+**Criterio de Evaluación (CE):** CE 8.c (análisis crítico de ofertas y prevención de fraudes).
+
+Analiza estos tres anuncios reales simulados y clasifícalos en **Fiable (Verde)**, **Dudosa (Amarilla)** o **Estafa (Roja)** justificando cada señal que encuentres:
+
+- **Anuncio A:** *«Se busca auxiliar de almacén y reparto local. Contrato temporal de 6 meses con posibilidad de indefinido, jornada completa de lunes a viernes según Convenio de Logística. Imprescindible permiso de conducir AM/B. Inscripción mediante portal oficial de ETT.»*
+- **Anuncio B:** *«Gana 2.600 € al mes montando cajas desde casa sin experiencia ni horarios. Envía foto de tu DNI por ambas caras y 35 € por Bizum para gastos de envío del primer lote de material.»*
+- **Anuncio C:** *«Se necesita ayudante de peluquería para importante salón. Incorporación inmediata. Enviar CV a `pelu_oferta_anonima@gmail.com` o llamar al 807 40 00 00 para concertar cita.»*
+
+- **Ayuda / Pista de apoyo:** Revisa el semáforo de seguridad del apartado 4: fíjate en pagos por Bizum, solicitud anticipada de DNI, teléfonos de tarificación especial (`807`) y transparencia en convenio/empresa.
+- **Reto extra:** Redacta un breve aviso de **4 líneas** explicando a un amigo por qué nunca debe enviar la foto de su DNI antes de firmar contrato.
+
+---
+
+### Actividad 4: Estudio de caso — «Solo miro InfoJobs y no me llama nadie»
+**Modalidad y tiempo estimado:** Individual · 25 minutos.  
+**Criterio de Evaluación (CE):** CE 8.b (aplicación de técnicas activas en el mercado oculto).
+
+> Raúl terminó 2.º de FPB de Mantenimiento de Vehículos hace dos meses. Cada tarde abre una sola app en el móvil, ve que solo hay 2 ofertas en su pueblo que piden «3 años de experiencia» y cierra el móvil desanimado pensando que no hay trabajo. Tiene tíos que trabajan en una empresa de reparto, un antiguo tutor de prácticas que quedó contento con él y vive a 10 minutos de un polígono con 14 talleres y lavaderos.
+
+Responde:
+1. ¿Por qué está perdiendo Raúl casi el **70 % de las oportunidades** de su zona?
+2. Diseña para Raúl un **plan de rescate con 4 acciones concretas** combinando canales visibles y mercado oculto.
+3. Escribe el mensaje de WhatsApp educado que Raúl podría enviar a su antiguo tutor de prácticas para avisarle de que ya busca empleo.
+
+---
+
+### Actividad 5: Producto visual — Mapa de *networking* y ruta local de autocandidatura
+**Modalidad y tiempo estimado:** Individual · 30 minutos.  
+**Criterio de Evaluación (CE):** CE 8.b (planificación de red de contactos y autocandidatura).
+
+1. Dibuja en tu cuaderno o documento digital **3 círculos concéntricos** de tu red de contactos real:
+   - *Círculo 1 (cercano):* 3 familiares o amigos que trabajen o conozcan negocios.
+   - *Círculo 2 (centro educativo):* 2 profesores, orientadores o excompañeros del ciclo.
+   - *Círculo 3 (barrio/sector):* 2 comercios, talleres o contactos de tu entorno donde te conozcan.
+2. Usando Google Maps o tu conocimiento del municipio, elabora una **ruta real de 6 empresas** accesibles de tu sector para entregar autocandidatura (anota: *Nombre de la empresa | Dirección o web | Mejor franja horaria para acudir | Canal: mano o email*).
+
+---
+
+### Actividad 6: Role-playing — «20 segundos en el mostrador»
+**Modalidad y tiempo estimado:** Por parejas · 30 minutos.  
+**Criterio de Evaluación (CE):** CE 8.b (técnica de autocandidatura presencial).
+
+Por parejas, simulad la entrega presencial de un currículum en un comercio, taller, restaurante o peluquería real de vuestra especialidad:
+- **Rol A (Encargado/a):** Está atendiendo el local en horario tranquilo; responde de forma realista (una vez con interés y otra diciendo *«ahora mismo no buscamos»*).
+- **Rol B (Candidato/a):** Entra con postura erguida, saluda con educación, espera su turno sin interrumpir a un cliente, realiza su presentación de **20 segundos**, entrega el CV en carpeta y se despide agradeciendo el tiempo aunque le digan que no hay vacante en ese momento.
+
+- **Ayuda / Pista de apoyo:** Apóyate en el guion del apartado 2: *Saludo → quién eres y qué has estudiado → qué sabes hacer en prácticas → entrega del CV → gracias*.
+- **Reto extra:** Añade una respuesta cordial por si el encargado te dice: *«Déjalo ahí encima y ya te llamaremos si hace falta»* (pregunta con educación a quién debes dirigirte o si tienen correo de selección).
+
+---
+
+### Actividad 7: Trabajo cooperativo y debate — «¿ETT sí o no? ¿Enchufe o *networking*?»
+**Modalidad y tiempo estimado:** Grupos de 4 personas · 35 minutos.  
+**Criterio de Evaluación (CE):** CE 8.b (valoración crítica de ETT y *networking*).
+
+En equipos de 4, discutid durante 15 minutos y preparad una postura argumentada de 2 minutos sobre estas dos cuestiones reales:
+1. **Debate A:** *«¿Merece la pena aceptar un primer contrato corto de 1 mes por una ETT al terminar FP Básica o es mejor esperar meses a un contrato indefinido directo?»* (Tened en cuenta derechos salariales, experiencia en el CV y aprendizaje real).
+2. **Debate B:** *«¿Dónde está la diferencia entre pedir "enchufe" sin valer para el puesto y usar el networking de forma profesional?»*
+
+Al final, un portavoz de cada grupo expone las conclusiones y se sintetizan en la pizarra las 4 ideas clave de clase.
+
+---
+
+### Actividad 8: Supuesto práctico aplicado — Disección de 2 ofertas reales de tu sector
+**Modalidad y tiempo estimado:** Individual · 35 minutos.  
+**Criterio de Evaluación (CE):** CE 8.c (análisis de ofertas reales y adecuación de perfil).
+
+Busca **2 ofertas de empleo reales** de tu especialidad en `Empléate`, servicio autonómico, InfoJobs o Indeed y completa la ficha comparativa:
+
+| Elemento analizado | Oferta real 1 | Oferta real 2 |
+| :--- | :--- | :--- |
+| **Puesto, empresa y localidad** | | |
+| **Canal donde la encontraste** | | |
+| **3 funciones principales del día a día** | | |
+| **Requisitos imprescindibles (obligatorios)** | | |
+| **Requisitos valorables (no excluyentes)** | | |
+| **Condiciones (contrato, jornada, salario/convenio)** | | |
+| **¿Cumples al menos el 70–80 %? ¿Qué te falta reforzar?** | | |
+
+---
+
+### Actividad 9: Reto digital / Portfolio — Correo de autocandidatura y borrador de LinkedIn
+**Modalidad y tiempo estimado:** Individual · 30 minutos.  
+**Criterio de Evaluación (CE):** CE 8.b y CE 8.c (herramientas digitales de acceso al empleo).
+
+Prepara dos piezas reales para tu portfolio de búsqueda:
+1. **Correo completo de autocandidatura:** dirigido a una empresa real de tu comarca (con asunto profesional, cuerpo de 3 párrafos breves adaptado a lo que hace esa empresa y despedida con teléfono).
+2. **Borrador de perfil profesional en LinkedIn:**
+   - **Titular (1 línea):** ej. *Técnico Básico en [Especialidad] | [2 competencias clave]*.
+   - **Acerca de / Extracto (3–4 líneas):** qué formación terminas, qué tareas dominas de tus prácticas y qué puesto buscas.
+   - **Lista de 5 aptitudes técnicas/personales** para añadir al perfil.
+
+---
+
+### Actividad 10: Ficha de canales y perfiles en la empresa (Dualización · CE 8.b y 8.c)
+**Modalidad y tiempo estimado:** Individual en empresa · 20 minutos.  
+**Criterio de Evaluación (CE):** CE 8.b (1,00 %) y CE 8.c (1,00 %) — total 2,00 % en empresa.
+
+Completa estas dos comprobaciones oficiales durante tu estancia en empresa con la orientación de tu tutor/a:
 
 | Parte A: Canales de acceso al empleo en el sector (CE 8.b · 1,00 %) | Respuesta observada en empresa |
 | :--- | :--- |
-| Portales o webs concretas que consulta la empresa | |
-| ¿Trabajan con ETT, bolsas de FP o servicio público de empleo? | |
-| ¿Tienen en cuenta los CV entregados por autocandidatura / recomendaciones? | |
+| **1. Portales digitales o webs concretas que consulta la empresa** | |
+| **2. ¿Trabajan con ETT, bolsas de centros de FP o servicio público de empleo?** | |
+| **3. ¿Tienen en cuenta los CV entregados en mano/web (autocandidatura) o recomendaciones?** | |
+| **4. Canal que más contrataciones reales les ha dado el último año** | |
 
 | Parte B: Perfiles y requisitos de puestos en la empresa (CE 8.c · 1,00 %) | Puesto 1 (Entrada / FP Básica) | Puesto 2 (Mayor cualificación) |
 | :--- | :--- | :--- |
-| Nombre del puesto | | |
-| Titulación / formación / carnets requeridos | | |
-| 2 competencias personales o sociales más valoradas | | |
+| **Nombre exacto del puesto** | | |
+| **Tareas principales diarias** | | |
+| **Titulación / formación / carnets requeridos** | | |
+| **2 competencias personales o sociales más valoradas** | | |
 
-*Fichas revisadas y valoradas por el tutor de empresa:* Fecha: __________ · Firma tutor/a: _______________
+*Fichas revisadas y valoradas por el tutor de empresa (CE 8.b y 8.c · 2,00 %):* Fecha: ______________ · Nombre y firma tutor/a: __________________________
 
 <details>
 <summary><strong>Pauta de corrección y criterios de logro (docente)</strong></summary>
 
-- **Actividad 1:** Identifica correctamente funciones, requisitos diferenciando imprescindibles de valorables y analiza su propio encaje.
-- **Actividad 2:** Redacta un mensaje educado (sin exigir «enchufe», solo disponibilidad y formación) y localiza empresas reales accesibles de su zona.
-- **Actividad 3:** Anuncio A fiable (condiciones concretas, convenio, canal oficial); Anuncio B estafa clara (remuneración irreal, pago previo por Bizum, solicitud de DNI previo sin contrato).
-- **Actividad 4 (Dualizada):** Parte A revisada (1,00 %) y Parte B valorada por el tutor con perfiles reales de la empresa (1,00 %).
+- **Actividad 1:** Define con precisión los 6 términos (destacando igualdad salarial en ETT y diferencia entre bruto/neto y obligatorio/valorable) con ejemplos coherentes de su ciclo.
+- **Actividad 2:** Valora con criterio realista los 6 canales según su especialidad (por ejemplo, LinkedIn más alto en Informática/Administración y autocandidatura en mano muy alta en Peluquería/Hostelería/Comercio).
+- **Actividad 3:** Clasifica correctamente **A = Fiable (Verde)** (convenio, canal ETT oficial, requisitos claros), **B = Estafa (Roja)** (sueldo irreal sin experiencia, pago de 35 € por Bizum, foto DNI por ambas caras), **C = Dudosa/Estafa (Roja-Amarilla)** (teléfono de tarificación especial `807` y correo genérico anónimo).
+- **Actividad 4:** Identifica que ignora el 60–70 % del mercado oculto, propone un plan con 4 acciones reales (avisar a tutor/tíos, ruta por los 14 talleres del polígono, alta en ETT/SEPE, seguir formándose) y redacta un WhatsApp respetuoso.
+- **Actividad 5:** Incluye contactos reales en los 3 círculos y una ruta verificable de 6 empresas de su zona con franja horaria adecuada.
+- **Actividad 6:** Ejecuta el role-playing con cortesía, esperando sin interrumpir, presentando formación y prácticas en ~20 s y reaccionando bien ante un rechazo amable.
+- **Actividad 7:** Argumenta con datos legales (las ETT pagan según convenio de la empresa usuaria y dan experiencia inicial) y distingue recomendación basada en desempeño real frente a favoritismo.
+- **Actividad 8:** Extrae con rigor funciones, requisitos imprescindibles frente a valorables, condiciones reales y analiza honestamente su porcentaje de encaje (regla 70–80 %).
+- **Actividad 9:** Redacta asunto claro, texto adaptado sin erratas y borrador de LinkedIn completo y coherente con FP Básica.
+- **Actividad 10 (Dualizada · 2,00 %):** Parte A completa (1,00 %) y Parte B con dos puestos reales comparados en funciones, titulaciones y competencias (1,00 %), visadas con fecha y firma del tutor de empresa.
 
 </details>
 
@@ -115,79 +301,93 @@ Completa estas dos comprobaciones en tu empresa de prácticas:
 
 ## Test de autoevaluación
 
-**1. ¿Qué es el «mercado oculto de empleo»?**
-- a) Trabajar de noche sin luces.
-- b) Las ofertas que no se publican en internet y se cubren mediante contactos, recomendaciones o autocandidaturas.
-- c) Solo las oposiciones del Estado.
-- d) Únicamente los anuncios de televisión.
+**1. ¿Por qué conviene combinar varios canales de empleo en lugar de usar solo una app en el móvil?**
+- a) Porque cada app cobra una cuota mensual obligatoria.
+- b) Porque más de la mitad de las vacantes no salen en un único portal y combinar canales reduce la competencia.
+- c) Porque está prohibido inscribirse en más de una oferta al mes.
+- d) Para gastar más datos del teléfono.
 
-**2. ¿Qué es una Empresa de Trabajo Temporal (ETT)?**
-- a) Una empresa ilegal que no paga salario.
-- b) Una empresa autorizada para contratar trabajadores y ponerlos a disposición temporal de otra empresa.
+**2. ¿Qué es el «mercado oculto de empleo»?**
+- a) Trabajar de noche sin contrato.
+- b) Las vacantes (60–70 % en pymes) que no se publican en internet y se cubren mediante contactos, prácticas o autocandidatura.
+- c) Únicamente las oposiciones del Estado.
+- d) Los anuncios que solo salen en televisión.
+
+**3. ¿Qué es una Empresa de Trabajo Temporal (ETT)?**
+- a) Una empresa ilegal que no paga cotizaciones.
+- b) Una empresa autorizada que contrata personal para cederlo temporalmente a otra empresa usuaria en picos de trabajo o sustituciones.
 - c) Un organismo público del ayuntamiento.
-- d) Una red social de vídeos.
+- d) Una aplicación para editar currículums.
 
-**3. Cuando trabajas contratado a través de una ETT en otra empresa, tienes derecho a cobrar:**
-- a) La mitad del salario mínimo.
-- b) Exactamente lo mismo que corresponda según el convenio colectivo de la empresa donde trabajas.
-- c) Solo propinas.
-- d) Nada durante las dos primeras semanas.
+**4. Cuando trabajas contratado por una ETT en una empresa usuaria, ¿qué salario tienes derecho a cobrar por ley?**
+- a) La mitad del salario mínimo interprofesional.
+- b) Exactamente lo que corresponda según el convenio colectivo de la empresa usuaria donde prestas servicio.
+- c) Solo propinas y dietas.
+- d) Nada durante el primer mes por gastos de gestión.
 
-**4. ¿En qué consiste la técnica de la «autocandidatura»?**
-- a) Esperar sentado a que te llame el SEPE.
-- b) Enviar o entregar tu currículum directamente a empresas donde te gustaría trabajar aunque no hayan publicado oferta.
-- c) Presentarte a unas oposiciones de juez.
-- d) Copiar la carta de presentación de otro compañero.
+**5. ¿En qué consiste la técnica de la «autocandidatura»?**
+- a) Esperar en casa a que te llame el SEPE.
+- b) Enviar o entregar tu CV directamente a empresas donde encaja tu perfil aunque no hayan publicado ninguna oferta.
+- c) Presentarte a unas oposiciones sin estudiar.
+- d) Copiar el currículum de un compañero cambiando solo la foto.
 
-**5. Si vas a entregar tu CV en mano a un comercio o restaurante, ¿qué es lo más recomendable?**
-- a) Ir en pijama a la hora de más clientes.
-- b) Acudir en un horario tranquilo, bien arreglado, saludar con educación y entregarlo al encargado o responsable.
-- c) Dejarlo tirado encima de una mesa sin decir nada.
-- d) Mandar a un amigo a que lo entregue por ti.
+**6. Si vas a entregar tu CV en mano a un comercio, taller o restaurante, ¿cuál es el momento y modo adecuados?**
+- a) Ir en hora punta con ropa deportiva de estar por casa.
+- b) Acudir en un horario tranquilo, bien aseado, llevar el CV en carpeta, saludar con educación y presentarte brevemente al encargado.
+- c) Dejarlo encima de una mesa sin hablar con nadie.
+- d) Interrumpir al encargado mientras cobra a un cliente.
 
-**6. ¿Para qué sirve principalmente la red profesional LinkedIn?**
-- a) Para subir memes y bailes.
-- b) Para mostrar tu formación, seguir empresas de tu sector, ver ofertas y crear red de contactos profesionales.
-- c) Para pagar impuestos de autónomos.
+**7. ¿Qué es hacer *networking* de forma profesional al terminar la FP Básica?**
+- a) Pedir que te regalen un puesto aunque no sepas hacer nada.
+- b) Informar con respeto a tu entorno (familia, tutores, conocidos y antiguos compañeros) de tu formación y disponibilidad para que piensen en ti si surge una vacante.
+- c) Arreglar cables de red únicamente.
+- d) Trabajar gratis los fines de semana.
+
+**8. ¿Para qué sirve principalmente la red profesional LinkedIn?**
+- a) Para subir bailes y retos virales.
+- b) Para mostrar tu perfil formativo, seguir empresas de tu sector, buscar ofertas y ampliar tu red profesional.
+- c) Para pedir préstamos rápidos.
 - d) Para sustituir al DNI electrónico.
 
-**7. Al leer una oferta de empleo real, si cumples todos los requisitos obligatorios pero te falta alguno «valorable», ¿qué conviene hacer?**
+**9. Al analizar una oferta de empleo real, si cumples los requisitos «imprescindibles» pero te falta alguno «valorable» (cumples el 70–80 %), ¿qué conviene hacer?**
 - a) Descartarla al instante sin intentarlo.
-- b) Inscribirte igualmente destacando tus puntos fuertes, prácticas y ganas de aprender.
-- c) Mentir poniendo títulos que no tienes.
-- d) Llamar para discutir sobre la oferta.
+- b) Inscribirte igualmente destacando tus puntos fuertes, tus prácticas reales y tus ganas de aprender.
+- c) Mentir poniendo títulos o idiomas que no tienes.
+- d) Escribir insultando a la empresa por pedir demasiado.
 
-**8. ¿Cuál de estas señales delata casi siempre una ESTAFA de empleo por internet?**
-- a) Indicar el convenio colectivo aplicable.
+**10. ¿Qué diferencia hay entre el salario «bruto» y el «neto» en una oferta?**
+- a) El bruto es el total antes de descuentos (IRPF y Seguridad Social) y el neto es lo que llega finalmente a tu cuenta bancaria.
+- b) El neto siempre es mayor que el bruto.
+- c) Significan lo mismo.
+- d) El bruto solo se paga en verano.
+
+**11. ¿Cuál de estas señales delata casi siempre una ESTAFA laboral en internet?**
+- a) Indicar el convenio colectivo aplicable y el horario.
 - b) Pedir que envíes el CV en PDF.
-- c) Exigir dinero por adelantado (Bizum/transferencia) para «material» o pedir foto del DNI antes de ninguna entrevista real.
-- d) Citar al candidato a una entrevista presencial en la sede de la empresa.
+- c) Exigir dinero por adelantado (Bizum/transferencia) para «material o curso obligatorio», usar teléfonos `807` o pedir foto del DNI por WhatsApp sin entrevista ni contrato.
+- d) Citar al candidato a una entrevista presencial en la sede oficial de la empresa.
 
-**9. ¿Qué es el *networking*?**
-- a) Crear y cuidar una red de contactos profesionales que puedan avisarte de oportunidades laborales.
-- b) Arreglar cables de internet únicamente.
-- c) Trabajar sin contrato con familiares.
-- d) Hacer horas extra gratis.
-
-**10. ¿Qué ventaja tiene analizar los perfiles reales de los puestos de tu empresa de prácticas?**
-- a) Te ayuda a saber qué formación, carnets o competencias necesitas reforzar para optar a esos puestos en el futuro.
-- b) Sirve para evitar tener que hacer entrevistas.
-- c) No aporta ninguna información útil.
-- d) Permite cobrar sin fichar.
+**12. ¿Qué utilidad práctica tiene completar en tu empresa las dos fichas de dualización (canales y perfiles de puestos)?**
+- a) Te muestra por qué vías contrata realmente tu sector y qué formación, carnets o competencias necesitas para progresar dentro de él.
+- b) Sirve para no volver a hacer ningún currículum.
+- c) Te exime de cumplir el horario de prácticas.
+- d) No tiene relación con la búsqueda de empleo.
 
 <details>
 <summary><strong>Ver soluciones del test (haz clic para desplegar)</strong></summary>
 
-1. **b)** Gran parte de las vacantes en pymes no llega a los portales públicos.
-2. **b)** Las ETT actúan como intermediarias legales para necesidades temporales y son una puerta frecuente al primer empleo.
-3. **b)** La ley garantiza igualdad retributiva respecto al convenio de la empresa usuaria.
-4. **b)** Demuestra iniciativa propia y accede al mercado oculto de ofertas no publicadas.
-5. **b)** Elegir una hora tranquila facilita que te atiendan bien y causes buena impresión.
-6. **b)** LinkedIn es la principal red profesional digital para conectar con empresas y sectores.
-7. **b)** Lo «valorable» no excluye la candidatura; mostrar actitud y encaje puede darte la entrevista.
-8. **c)** Ningún empleo legítimo cobra al candidato por trabajar ni pide datos bancarios/DNI sin garantías.
-9. **a)** Mantener contacto respetuoso con entorno educativo y laboral multiplica las referencias.
-10. **a)** Conocer los requisitos reales orienta tu formación posterior (Grado Medio, carnets, idiomas).
+1. **b)** Diversificar canales evita depender de una única plataforma saturada de candidaturas.
+2. **b)** En pymes y negocios locales gran parte de las vacantes se cubren por recomendaciones o entrega directa.
+3. **b)** Las ETT actúan como intermediarias legales autorizadas y facilitan primeras experiencias laborales.
+4. **b)** La normativa garantiza igualdad retributiva respecto al convenio aplicable en la empresa usuaria.
+5. **b)** Demuestra iniciativa propia y abre la puerta al mercado oculto de ofertas no publicadas.
+6. **b)** Elegir una hora tranquila y presentar una imagen cuidada facilita que te atiendan bien.
+7. **b)** Movilizar de forma educada tu red de contactos multiplica las oportunidades reales sin pedir favoritismos.
+8. **b)** LinkedIn es la principal red profesional para conectar con empresas, sectores y ofertas.
+9. **b)** Lo «valorable» no excluye la candidatura; la actitud y las prácticas pueden conseguirte la entrevista.
+10. **a)** Conviene distinguir ambos conceptos al valorar si el sueldo ofrecido se ajusta a convenio y necesidades.
+11. **c)** Ningún empleo legítimo cobra al candidato por trabajar ni pide datos sensibles por chat sin garantías.
+12. **a)** Conocer canales y requisitos reales orienta tanto tu búsqueda inmediata como tu futuro itinerario formativo.
 
 </details>
 
@@ -195,18 +395,24 @@ Completa estas dos comprobaciones en tu empresa de prácticas:
 
 ## Resumen rápido del tema
 
-- Combina siempre varios **canales**: portales digitales, servicios públicos (**SEPE**/autonómicos), **ETT**, bolsas del centro y **LinkedIn**.
-- Aprovecha el **mercado oculto** mediante **networking** (red de contactos) y **autocandidatura** (presencial en hora tranquila o web).
-- Analiza cada **oferta real** separando requisitos obligatorios de valorables y protégete frente a **estafas** (nunca pagues por trabajar).
-- En la empresa investigarás qué **canales usan en el sector** y qué **perfiles y requisitos** piden en sus puestos.
+- Combina varios **canales de acceso**: portales digitales (**InfoJobs, Indeed, JobToday, Empléate**), servicios públicos (**SEPE**/autonómico y ADL), **ETT**, bolsas del centro y **LinkedIn**.
+- En las **ETT** tienes derecho legal a cobrar **el mismo salario que fija el convenio de la empresa usuaria**, y nunca deben cobrarte por buscarte trabajo.
+- Aprovecha el **mercado oculto (60–70 %)** mediante **networking** (tus 3 círculos de contactos) y **autocandidatura** presencial (en hora tranquila, con guion de 20 s) o digital.
+- Desmenuza cada **oferta real** separando funciones, condiciones salariales/jornada y requisitos **imprescindibles** de **valorables** (si cumples el 70–80 %, inscríbete).
+- Protégete frente a **estafas laborales**: nunca pagues dinero por adelantado ni envíes foto de tu DNI o cuenta bancaria por WhatsApp antes de firmar contrato.
+- En la empresa investigarás qué **canales usan en tu sector** (**CE 8.b**) y compararás **dos perfiles de puestos reales** (**CE 8.c**).
 
 ---
 
 ## Glosario
 
-- **Autocandidatura:** Ofrecimiento espontáneo de tu CV a empresas de tu interés sin esperar a que publiquen una vacante.
-- **ETT (Empresa de Trabajo Temporal):** Empresa legal que contrata personal para trabajar temporalmente en otra empresa usuaria.
+- **Agencia de Desarrollo Local (ADL):** Servicio municipal gratuito que conecta empresas del municipio con personas que buscan empleo y ofrece orientación.
+- **Autocandidatura:** Ofrecimiento espontáneo de tu CV (en mano o por correo/web) a empresas de tu interés sin esperar a que publiquen una oferta.
+- **Convenio colectivo:** Acuerdo negociado entre representantes de empresas y trabajadores que fija salarios mínimos, horarios y condiciones del sector.
+- **Empresa usuaria:** Empresa real donde trabaja temporalmente una persona contratada a través de una ETT.
+- **ETT (Empresa de Trabajo Temporal):** Empresa legalmente autorizada que contrata personal para cederlo temporalmente a otra empresa.
 - **LinkedIn:** Red social profesional enfocada al empleo, empresas y contactos laborales.
-- **Mercado oculto:** Conjunto de vacantes que se cubren internamente o por contactos sin anunciarse en portales públicos.
+- **Mercado oculto:** Conjunto de vacantes (60–70 % en pymes) que se cubren por contactos, prácticas o autocandidatura sin publicarse en portales.
 - **Networking:** Construcción y cuidado de una red de contactos personales y profesionales en torno a tu oficio.
 - **Portal de empleo:** Plataforma web (InfoJobs, Indeed, Empléate) donde las empresas publican ofertas y reciben candidaturas.
+- **Requisito imprescindible vs. valorable:** El primero es obligatorio para optar al puesto; el segundo suma puntos pero no suele excluirte si cumples el resto del perfil.
